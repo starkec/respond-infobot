@@ -5,90 +5,90 @@
       {
         "api_usage": {
           "input_tokens": 3970,
-          "output_tokens": 2887,
+          "output_tokens": 3028,
           "requests": 2,
-          "total_tokens": 6857
+          "total_tokens": 6998
         },
         "case": "public_kickbacks",
         "decision": "publish",
         "expected": "publish",
-        "reason": "The article explicitly reports prosecutors' allegation that a mayor steered public procurement contracts in exchange for payments traced to a shell company she controlled, describing an alleged abuse of procurement authority for private financial gain.",
+        "reason": "Prosecutors allege the mayor, who was responsible for awarding contracts, steered procurement to a supplier in exchange for payments into her personal account and kickbacks routed to a shell company she controlled (passages 1-2). This establishes entrusted-role abuse, private gain, and the article's main focus is the corruption investigation.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 3968,
-          "output_tokens": 2456,
+          "output_tokens": 2467,
           "requests": 2,
-          "total_tokens": 6424
+          "total_tokens": 6435
         },
         "case": "private_embezzlement",
         "decision": "publish",
         "expected": "publish",
-        "reason": "Investigators allege a private-company treasurer, entrusted with staff pension assets, secretly transferred those assets to his own investment company and concealed the transfers, diverting entrusted funds for personal enrichment. The article's main focus is this alleged embezzlement in a private institution.",
+        "reason": "The article alleges that a private company's treasurer abused his fiduciary role by secretly transferring staff pension assets to his own investment company and concealing the transfers for personal enrichment, meeting the definition of abuse of entrusted power for private gain.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 1854,
-          "output_tokens": 425,
+          "output_tokens": 319,
           "requests": 1,
-          "total_tokens": 2279
+          "total_tokens": 2173
         },
         "case": "foreign_disinformation",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article is about foreign-state disinformation and volunteer media-literacy training; it explicitly states there is no bribery, diversion, self-dealing or illicit financing. No abuse of entrusted power or private gain is alleged and corruption is not the article's main focus.",
+        "reason": "Article is about volunteers teaching media literacy to counter foreign disinformation; it explicitly reports no bribery, diverted resources, self-dealing or illicit financing. No abuse of entrusted power or private gain is alleged.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1857,
-          "output_tokens": 435,
+          "output_tokens": 388,
           "requests": 1,
-          "total_tokens": 2292
+          "total_tokens": 2245
         },
         "case": "industrial_subsidies",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article describes state bank financing under an industrial policy mandate and a competition investigation into subsidies/distortion, but explicitly denies allegations of bribery, self-dealing or diversion. No abuse of an entrusted role for private gain is alleged, so it does not meet the corruption criteria.",
+        "reason": "Article reports state-bank financing as industrial policy and competition concerns, not allegations of misuse of entrusted power or private gain. No concrete corrupt mechanism (bribery, self-dealing, diversion) is alleged in the text.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1862,
-          "output_tokens": 442,
+          "output_tokens": 415,
           "requests": 1,
-          "total_tokens": 2304
+          "total_tokens": 2277
         },
         "case": "harmful_business",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article reports platform moderation failures and profits from harmful content but explicitly states no bribery, embezzlement or misuse of entrusted authority is described; it does not establish corruption elements required for publication.",
+        "reason": "Article describes platform moderation failures and revenues from harmful content but explicitly states there is no bribery, embezzlement, self-dealing or misuse of delegated authority. No abuse of entrusted power or linked private gain is alleged; corruption is not the article's focus.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1889,
-          "output_tokens": 503,
+          "output_tokens": 412,
           "requests": 1,
-          "total_tokens": 2392
+          "total_tokens": 2301
         },
         "case": "illustrative_anecdote",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article is an advocacy commentary about funding journalism; corruption appears only as a past illustrative example, not the main subject or explanation.",
+        "reason": "The piece is an advocacy commentary arguing for funding independent journalism; mention of a past mayor\u2019s kickbacks is an illustrative anecdote, not the article\u2019s main focus and no substantive new corruption reporting is presented.",
         "status": "passed",
         "verified": false
       }
     ],
     "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "prompt_delivery": [
       {
         "model": "gpt-5-mini",
@@ -10172,7 +10172,7 @@
     "https://news.mongabay.com/feed/",
     "https://globalvoices.org/feed/"
   ],
-  "last_checked_date": "2026-11-28",
+  "last_checked_date": "2026-11-29",
   "posted": {
     "16e73a92b8a802615bd3d0ab9c516ba39414e9184fa260e4f35cae472af1f69b": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3httumewek2n3",
     "1ce0cdf4cdf5cef72f7b13cb40cfedc4e597e8dfb21e1792ba2a51b118bd0396": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3tsahynazfnrr",
