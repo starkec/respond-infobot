@@ -5216,6 +5216,91 @@
       "title": "Colombia president\u2019s move on mining, oil weakens country\u2019s Amazon protections, experts warn",
       "url": "https://news.mongabay.com/2026/11/colombia-presidents-move-on-mining-oil-weakens-countrys-amazon-protections-experts-warn/"
     },
+    "7c01bebb7b48a3fe7a89b171fe4c4b5fb416b763253722a7a17ecb133e38ebe4": {
+      "api_usage": {
+        "input_tokens": 4658,
+        "output_tokens": 471,
+        "requests": 1,
+        "total_tokens": 5129
+      },
+      "article_focus": "Status of justice reforms in Senegal: progress in local courts, stalled high-level reforms and budgetary/political obstacles",
+      "article_input": {
+        "available_text_chars": 9666,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "714f98159983845783e0d4553572ebee449cf015e30e4142b3d784d5941b1b0b",
+        "text_chars": 9666,
+        "truncated": false
+      },
+      "author": "Laura",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-11-29T12:01:46Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports on judicial reforms, budgetary disputes and overuse of pretrial detention in Senegal but does not allege or describe any concrete abuse of entrusted power for private gain or specific corrupt mechanism. Missing explicit misuse and improper benefit means it does not meet the corruption criteria.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4658,
+          "output_tokens": 471,
+          "requests": 1,
+          "total_tokens": 5129
+        },
+        "article_focus": "Status of justice reforms in Senegal: progress in local courts, stalled high-level reforms and budgetary/political obstacles",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports on judicial reforms, budgetary disputes and overuse of pretrial detention in Senegal but does not allege or describe any concrete abuse of entrusted power for private gain or specific corrupt mechanism. Missing explicit misuse and improper benefit means it does not meet the corruption criteria.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Justice reforms advance in courts, but stall at the top in Senegal",
+      "url": "https://globalvoices.org/2026/11/29/justice-reforms-advance-in-courts-but-stall-at-the-top-in-senegal/"
+    },
     "7ca63eb503b7f2412a1a88318387b11f92ab87ad5b60fbc7d2674c97fd0a250f": {
       "api_usage": {
         "input_tokens": 1479,
@@ -10428,6 +10513,7 @@
     "797a25b4578166cbd19e04b744020805468b791ca808e2423d0586bcd042fc2c",
     "7a4e232949ce130b31ea8aef31c6538ac496d2a9f34b081ae5aea3bc6fd767bb",
     "7b62d32d09f0d492c0111a748c379d94f6d1050161dea82ff418f991c249e8c1",
+    "7c01bebb7b48a3fe7a89b171fe4c4b5fb416b763253722a7a17ecb133e38ebe4",
     "7ca63eb503b7f2412a1a88318387b11f92ab87ad5b60fbc7d2674c97fd0a250f",
     "7d149e884630ea9f5d319ae6c7609bbac736709d7dbd439533e059013e8dd27a",
     "7d32d56b8063265c78ca9c889aa6a35330c81f28e3c53ab62cdb69a29013bcd7",
