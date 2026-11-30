@@ -5,90 +5,90 @@
       {
         "api_usage": {
           "input_tokens": 3970,
-          "output_tokens": 3028,
+          "output_tokens": 2170,
           "requests": 2,
-          "total_tokens": 6998
+          "total_tokens": 6140
         },
         "case": "public_kickbacks",
         "decision": "publish",
         "expected": "publish",
-        "reason": "Prosecutors allege the mayor, who was responsible for awarding contracts, steered procurement to a supplier in exchange for payments into her personal account and kickbacks routed to a shell company she controlled (passages 1-2). This establishes entrusted-role abuse, private gain, and the article's main focus is the corruption investigation.",
+        "reason": "Article reports prosecutors' allegations that a mayor used her authority over procurement to steer contracts in exchange for payments traced to a shell company she controlled\u2014this clearly alleges abuse of entrusted power for private gain and is focused on the corruption investigation.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 3968,
-          "output_tokens": 2467,
+          "output_tokens": 2091,
           "requests": 2,
-          "total_tokens": 6435
+          "total_tokens": 6059
         },
         "case": "private_embezzlement",
         "decision": "publish",
         "expected": "publish",
-        "reason": "The article alleges that a private company's treasurer abused his fiduciary role by secretly transferring staff pension assets to his own investment company and concealing the transfers for personal enrichment, meeting the definition of abuse of entrusted power for private gain.",
+        "reason": "The article's main subject is an allegation that a company's treasurer, entrusted with staff pension assets, secretly transferred those assets to his own investment company and concealed the transfers \u2014 a clear allegation of abuse of entrusted power for private enrichment (diversion/embezzlement). The text focuses on that corrupt conduct.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 1854,
-          "output_tokens": 319,
+          "output_tokens": 418,
           "requests": 1,
-          "total_tokens": 2173
+          "total_tokens": 2272
         },
         "case": "foreign_disinformation",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article is about volunteers teaching media literacy to counter foreign disinformation; it explicitly reports no bribery, diverted resources, self-dealing or illicit financing. No abuse of entrusted power or private gain is alleged.",
+        "reason": "Article focuses on foreign disinformation and media-literacy training; it explicitly reports no bribery, diverted resources, self-dealing or illicit financing. No entrusted-role abuse or private gain is alleged, so it does not meet corruption criteria.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1857,
-          "output_tokens": 388,
+          "output_tokens": 437,
           "requests": 1,
-          "total_tokens": 2245
+          "total_tokens": 2294
         },
         "case": "industrial_subsidies",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article reports state-bank financing as industrial policy and competition concerns, not allegations of misuse of entrusted power or private gain. No concrete corrupt mechanism (bribery, self-dealing, diversion) is alleged in the text.",
+        "reason": "Article describes state bank lending to support industrial policy and a competition probe into subsidies/preferential loans, but explicitly states there are no allegations of self-dealing, kickbacks, diversion or illicit patronage. No abuse of an entrusted role for private gain is alleged, so it does not meet the corruption definition.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1862,
-          "output_tokens": 415,
+          "output_tokens": 642,
           "requests": 1,
-          "total_tokens": 2277
+          "total_tokens": 2504
         },
         "case": "harmful_business",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article describes platform moderation failures and revenues from harmful content but explicitly states there is no bribery, embezzlement, self-dealing or misuse of delegated authority. No abuse of entrusted power or linked private gain is alleged; corruption is not the article's focus.",
+        "reason": "Article reports platform moderation failures and revenue from harmful content but explicitly states there is no bribery, embezzlement, self-dealing or misuse of delegated authority; it does not establish abuse of entrusted power or private gain as defined for corruption coverage.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1889,
-          "output_tokens": 412,
+          "output_tokens": 633,
           "requests": 1,
-          "total_tokens": 2301
+          "total_tokens": 2522
         },
         "case": "illustrative_anecdote",
         "decision": "skip",
         "expected": "skip",
-        "reason": "The piece is an advocacy commentary arguing for funding independent journalism; mention of a past mayor\u2019s kickbacks is an illustrative anecdote, not the article\u2019s main focus and no substantive new corruption reporting is presented.",
+        "reason": "The piece is primarily an advocacy commentary arguing for journalism funding; it only references an old corruption conviction as an illustrative example. Corruption is not the article's main informational purpose, so it does not meet the threshold for publication to the corruption feed.",
         "status": "passed",
         "verified": false
       }
     ],
     "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "prompt_delivery": [
       {
         "model": "gpt-5-mini",
@@ -7355,6 +7355,91 @@
       "title": "To boost conservation of kelp forests, start by naming them (commentary)",
       "url": "https://news.mongabay.com/2026/11/to-boost-conservation-of-kelp-forests-start-by-naming-them-commentary/"
     },
+    "acb631e584693264d6df3ef22ecc8fe6a59af00b8a27aaa5b3823097b2bd8f4a": {
+      "api_usage": {
+        "input_tokens": 4616,
+        "output_tokens": 368,
+        "requests": 1,
+        "total_tokens": 4984
+      },
+      "article_focus": "Reporting on tiger recovery in Salak Phra Wildlife Sanctuary and conservation measures (prey reintroductions, monitoring, anti-poaching and corridor protection) that enabled recolonization and breeding.",
+      "article_input": {
+        "available_text_chars": 9288,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "7268aa310949ce92f8f73e568a68eae9b6627041c04bb6802162a16b101116fe",
+        "text_chars": 9288,
+        "truncated": false
+      },
+      "author": "Carolyn Cowan",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-11-30T02:15:50Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on tiger recovery and conservation actions (prey reintroductions, camera-trap evidence, anti-poaching patrols) and does not allege any abuse of an entrusted role, private gain, or concrete corrupt mechanism required to classify it as corruption reporting or analysis.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4616,
+          "output_tokens": 368,
+          "requests": 1,
+          "total_tokens": 4984
+        },
+        "article_focus": "Reporting on tiger recovery in Salak Phra Wildlife Sanctuary and conservation measures (prey reintroductions, monitoring, anti-poaching and corridor protection) that enabled recolonization and breeding.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on tiger recovery and conservation actions (prey reintroductions, camera-trap evidence, anti-poaching patrols) and does not allege any abuse of an entrusted role, private gain, or concrete corrupt mechanism required to classify it as corruption reporting or analysis.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Tigers reclaim lost territory in Thailand as conservation efforts start to pay off",
+      "url": "https://news.mongabay.com/2026/11/tigers-reclaim-lost-territory-in-thailand-as-conservation-efforts-start-to-pay-off/"
+    },
     "adf900c37bc2ef345eeaded08e1d1ab80b5dadbfbbfd7a393c458e01346a6fd7": {
       "api_usage": {
         "input_tokens": 4888,
@@ -10257,7 +10342,7 @@
     "https://news.mongabay.com/feed/",
     "https://globalvoices.org/feed/"
   ],
-  "last_checked_date": "2026-11-29",
+  "last_checked_date": "2026-11-30",
   "posted": {
     "16e73a92b8a802615bd3d0ab9c516ba39414e9184fa260e4f35cae472af1f69b": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3httumewek2n3",
     "1ce0cdf4cdf5cef72f7b13cb40cfedc4e597e8dfb21e1792ba2a51b118bd0396": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3tsahynazfnrr",
@@ -10602,6 +10687,7 @@
     "a8dd0137d17b8b26c40df4cde196c047226baf53b9b9450f8ac555d90f39a131",
     "aac139561d3365105a3cebe6a5c96744722544c48404d3f1d02532169dc08f9a",
     "abbe566fe3e2cac0f61685c0a48c62f8fc8f7404e8c469d47b3893471aeddf9d",
+    "acb631e584693264d6df3ef22ecc8fe6a59af00b8a27aaa5b3823097b2bd8f4a",
     "ad3b81aafd8434ab6833e6db26c20fb53412ef6562a6c454cf03a3410b0c5ce5",
     "adf900c37bc2ef345eeaded08e1d1ab80b5dadbfbbfd7a393c458e01346a6fd7",
     "ae0358698415e799d17c937c4e5604a443fd4ce7c614f547210219aa6d1e2f15",
