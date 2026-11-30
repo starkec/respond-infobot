@@ -732,6 +732,91 @@
       "title": "Plan to breed rare Asian golden cats for pets raises conservation concerns",
       "url": "https://news.mongabay.com/short-article/2026/11/plan-to-breed-rare-asian-golden-cats-for-pets-raises-conservation-concerns/"
     },
+    "11fb5c3638158d110ca7d9ad50cf56b25b65922699809650f0f2595daf576042": {
+      "api_usage": {
+        "input_tokens": 3393,
+        "output_tokens": 324,
+        "requests": 1,
+        "total_tokens": 3717
+      },
+      "article_focus": "Report on the formal description and conservation implications of a newly recognized deep-sea shark species in the Indian Ocean, including its misidentification history and bycatch in fisheries.",
+      "article_input": {
+        "available_text_chars": 5344,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "e484d44471e7a281b3eb96004c7beab31578331992b0fc04db1f19576bd79dc4",
+        "text_chars": 5344,
+        "truncated": false
+      },
+      "author": "Naina Rao",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-11-30T11:49:33Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports a scientific species discovery and fisheries/bycatch info; it contains no allegations of abuse of entrusted power or private gain via corrupt mechanisms. No corrupt actors, misuse of entrusted roles, or improper benefits are described.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3393,
+          "output_tokens": 324,
+          "requests": 1,
+          "total_tokens": 3717
+        },
+        "article_focus": "Report on the formal description and conservation implications of a newly recognized deep-sea shark species in the Indian Ocean, including its misidentification history and bycatch in fisheries.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports a scientific species discovery and fisheries/bycatch info; it contains no allegations of abuse of entrusted power or private gain via corrupt mechanisms. No corrupt actors, misuse of entrusted roles, or improper benefits are described.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "New-to-science deep-sea shark species found in Indian Ocean",
+      "url": "https://news.mongabay.com/short-article/2026/11/new-to-science-deep-sea-shark-species-found-in-indian-ocean/"
+    },
     "1346b7e7b4e34091e937621c1f931f773449969deca891623f1f064d99d27d3c": {
       "api_usage": {
         "input_tokens": 4517,
@@ -1087,6 +1172,91 @@
       "title": "Rising seas could reshape habitats for more than 40% of world\u2019s land vertebrates",
       "url": "https://news.mongabay.com/2026/11/rising-seas-could-reshape-habitats-for-more-than-40-of-worlds-land-vertebrates/"
     },
+    "172b7f7d6a9866cf52ff061af6685074a152af4a496f479b3e24f138c102bcb3": {
+      "api_usage": {
+        "input_tokens": 3371,
+        "output_tokens": 249,
+        "requests": 1,
+        "total_tokens": 3620
+      },
+      "article_focus": "natural history / species discovery",
+      "article_input": {
+        "available_text_chars": 5153,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "c6f897e6d33c92a47b73d3fb4063abb421b12638c55cc26307d75d75689140bf",
+        "text_chars": 5153,
+        "truncated": false
+      },
+      "author": "Naina Rao",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-11-30T11:49:08Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports biodiversity discoveries (new frog species) and natural-history observations; it does not allege misuse of entrusted power or any corrupt benefit.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3371,
+          "output_tokens": 249,
+          "requests": 1,
+          "total_tokens": 3620
+        },
+        "article_focus": "natural history / species discovery",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports biodiversity discoveries (new frog species) and natural-history observations; it does not allege misuse of entrusted power or any corrupt benefit.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Five new frogs just dropped in the Indian Himalayas. And one of them eats snails whole",
+      "url": "https://news.mongabay.com/short-article/2026/11/five-new-frogs-just-dropped-in-the-indian-himalayas-and-one-of-them-eats-snails-whole/"
+    },
     "188e708e4f83f2f1d8a41ab3afc2a1ef899cf50d146822d0b76f7e34a03da5ad": {
       "api_usage": {
         "input_tokens": 3255,
@@ -1243,6 +1413,91 @@
       "source": "ICIJ",
       "title": "New study shows proposed UN tax convention could see countries recover nearly $400 billion in taxes",
       "url": "https://www.icij.org/news/2026/11/new-study-shows-proposed-un-tax-convention-could-see-countries-recover-nearly-400-billion-in-taxes/"
+    },
+    "1a3d46a29c460801d61e59fce717f62da994b4be9f42cab5947a394972799617": {
+      "api_usage": {
+        "input_tokens": 6892,
+        "output_tokens": 480,
+        "requests": 1,
+        "total_tokens": 7372
+      },
+      "article_focus": "Report on threats to red pandas in Kachin state from rare earth mining, hunting and trafficking, and the challenges faced by conservationists amid conflict and weak enforcement.",
+      "article_input": {
+        "available_text_chars": 17679,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "fcb4679ac6739183f9d5dcca31ffd963cdb63f063ea0670b0d7e0c5ef2130332",
+        "text_chars": 17679,
+        "truncated": false
+      },
+      "author": "Emily FishbeinEsther JJauman Naw",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-11-30T11:49:13Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "resource_or_rights_policy",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article documents environmental harm, trafficking and weak enforcement but does not allege specific abuse of an entrusted role for private gain (no officials diverting resources, bribery, self-dealing or corrupt appointments). Coverage is conservation-focused, not substantive corruption reporting.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6892,
+          "output_tokens": 480,
+          "requests": 1,
+          "total_tokens": 7372
+        },
+        "article_focus": "Report on threats to red pandas in Kachin state from rare earth mining, hunting and trafficking, and the challenges faced by conservationists amid conflict and weak enforcement.",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "resource_or_rights_policy",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article documents environmental harm, trafficking and weak enforcement but does not allege specific abuse of an entrusted role for private gain (no officials diverting resources, bribery, self-dealing or corrupt appointments). Coverage is conservation-focused, not substantive corruption reporting.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "In Myanmar\u2019s Kachin state, local red panda conservation faces trials and tribulations",
+      "url": "https://news.mongabay.com/2026/11/in-myanmars-kachin-state-local-red-panda-conservation-faces-trials-and-tribulations/"
     },
     "1b0542aa6c8f6e33697329ac042a6ee28e411043bddbf581d3d14cb9d65730cd": {
       "api_usage": {
@@ -4112,6 +4367,91 @@
       "title": "Bigger and more-frequent wildfires threaten water supplies across the US",
       "url": "https://news.mongabay.com/short-article/2026/11/bigger-and-more-frequent-wildfires-threaten-water-supplies-across-the-us/"
     },
+    "64300ada088b75b30af7237c9e0a61f08291f5379026aa6e26019c13b01480b1": {
+      "api_usage": {
+        "input_tokens": 4201,
+        "output_tokens": 284,
+        "requests": 1,
+        "total_tokens": 4485
+      },
+      "article_focus": "reporting on dugong conservation, seagrass loss and use of drones/satellites to guide restoration",
+      "article_input": {
+        "available_text_chars": 7936,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "770f01282e39441d4bf96ee47ed43c730afed37dec228566e5586cc2dc2be883",
+        "text_chars": 7936,
+        "truncated": false
+      },
+      "author": "Pratch Rujivanarom",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-11-30T11:49:22Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a conservation/science report about dugong declines and seagrass mapping; it does not allege misuse of entrusted power or private gain tied to that misuse.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4201,
+          "output_tokens": 284,
+          "requests": 1,
+          "total_tokens": 4485
+        },
+        "article_focus": "reporting on dugong conservation, seagrass loss and use of drones/satellites to guide restoration",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a conservation/science report about dugong declines and seagrass mapping; it does not allege misuse of entrusted power or private gain tied to that misuse.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "From sky to seabed: Thai scientists harness drones and satellites to help save dugong population",
+      "url": "https://news.mongabay.com/2026/11/from-sky-to-seabed-thai-scientists-harness-drones-and-satellites-to-help-save-dugong-population/"
+    },
     "643aed1aa8dd93439450482b47c8aa701f4c92aef4e0bb294b0c6a9c907bf8cc": {
       "api_usage": {
         "input_tokens": 1692,
@@ -5300,6 +5640,91 @@
       "source": "Global Voices",
       "title": "Justice reforms advance in courts, but stall at the top in Senegal",
       "url": "https://globalvoices.org/2026/11/29/justice-reforms-advance-in-courts-but-stall-at-the-top-in-senegal/"
+    },
+    "7c8b89d089ab262b47140fbbe1d562f113cd68b41b4e5145c977f5fe99d543e4": {
+      "api_usage": {
+        "input_tokens": 2775,
+        "output_tokens": 276,
+        "requests": 1,
+        "total_tokens": 3051
+      },
+      "article_focus": "Wildlife conservation update reporting population survey and captive-release intervention",
+      "article_input": {
+        "available_text_chars": 3231,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "54d43ff80b24319be953e373ba16b147a8b19b9e8eccba81cf17e5945322d94f",
+        "text_chars": 3231,
+        "truncated": false
+      },
+      "author": "Rhett Ayers Butler",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-11-30T11:49:04Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on Devils Hole pupfish population recovery and conservation actions; it contains no allegations or descriptions of misuse of entrusted power or private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2775,
+          "output_tokens": 276,
+          "requests": 1,
+          "total_tokens": 3051
+        },
+        "article_focus": "Wildlife conservation update reporting population survey and captive-release intervention",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on Devils Hole pupfish population recovery and conservation actions; it contains no allegations or descriptions of misuse of entrusted power or private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Devils Hole pupfish population doubles, but remains historically low",
+      "url": "https://news.mongabay.com/short-article/2026/11/devils-hole-pupfish-population-doubles-but-remains-historically-low/"
     },
     "7ca63eb503b7f2412a1a88318387b11f92ab87ad5b60fbc7d2674c97fd0a250f": {
       "api_usage": {
@@ -8992,6 +9417,91 @@
       "title": "While Russia tries to manipulate information, local civil society is teaching Armenians media literacy",
       "url": "https://globalvoices.org/2026/11/11/while-russia-tries-to-manipulate-information-local-civil-society-is-teaching-armenians-media-literacy/"
     },
+    "d817a64be7500eb33d90ddc7fa634b3b11167fdba917dbb35c9b6798e4f3046e": {
+      "api_usage": {
+        "input_tokens": 3120,
+        "output_tokens": 443,
+        "requests": 1,
+        "total_tokens": 3563
+      },
+      "article_focus": "Conservation status and census results for Lear\u2019s macaw, threats to the species and habitat protection efforts.",
+      "article_input": {
+        "available_text_chars": 4230,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "847c528ca1e1293a53b1b98dbdd232f6ab79345c6cc069c21f3271b103cf24d0",
+        "text_chars": 4230,
+        "truncated": false
+      },
+      "author": "Mongabay.com",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-11-30T11:49:28Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is about Lear\u2019s macaw population trends and conservation threats (electrocution, habitat loss, trapping); it does not report abuse of entrusted power or private gain tied to that abuse.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3120,
+          "output_tokens": 443,
+          "requests": 1,
+          "total_tokens": 3563
+        },
+        "article_focus": "Conservation status and census results for Lear\u2019s macaw, threats to the species and habitat protection efforts.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is about Lear\u2019s macaw population trends and conservation threats (electrocution, habitat loss, trapping); it does not report abuse of entrusted power or private gain tied to that abuse.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Lear\u2019s macaw recovery may be stalling after two decades of growth in Brazil",
+      "url": "https://news.mongabay.com/short-article/2026/11/lears-macaw-recovery-may-be-stalling-after-two-decades-of-growth-in-brazil/"
+    },
     "d87905132e507522ecbfc073813b7dde5e9bde4960621febfd9f68f1282bfceb": {
       "api_usage": {
         "input_tokens": 2854,
@@ -9019,6 +9529,91 @@
       "source": "ICIJ",
       "title": "A reclusive billionaire, a \u2018fearless\u2019 dealer and a globe-spanning feud over priceless art",
       "url": "https://www.icij.org/investigations/hidden-treasures/a-reclusive-billionaire-a-fearless-dealer-and-a-globe-spanning-feud-over-priceless-art/"
+    },
+    "d885499373e4ef843d17ea4f72e1f5012a4772231af019b1e12d483fe8ab43c4": {
+      "api_usage": {
+        "input_tokens": 4533,
+        "output_tokens": 329,
+        "requests": 1,
+        "total_tokens": 4862
+      },
+      "article_focus": "Reporting on Netflix\u2019s release of a Pakistani Urdu-language series and the political/social pressure and unofficial Indian restrictions around Pakistani artists/content.",
+      "article_input": {
+        "available_text_chars": 9429,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "1e7f819cb4fcad4e7ce93eeb8524558f84bd3d1cdf07ba36888abc2d6ed451fe",
+        "text_chars": 9429,
+        "truncated": false
+      },
+      "author": "Rai M Azlan",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-11-30T11:49:00Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on cultural/political blocking and public pressure over a Pakistani Netflix series, not on abuse of entrusted power for private gain. No specific corrupt mechanism, diverted assets, bribery, or self-dealing is alleged.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4533,
+          "output_tokens": 329,
+          "requests": 1,
+          "total_tokens": 4862
+        },
+        "article_focus": "Reporting on Netflix\u2019s release of a Pakistani Urdu-language series and the political/social pressure and unofficial Indian restrictions around Pakistani artists/content.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on cultural/political blocking and public pressure over a Pakistani Netflix series, not on abuse of entrusted power for private gain. No specific corrupt mechanism, diverted assets, bribery, or self-dealing is alleged.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Netflix to debut first Pakistani original series amid a silent ban in India",
+      "url": "https://globalvoices.org/2026/11/30/netflix-to-debut-first-pakistani-original-series-amid-a-silent-ban-in-india/"
     },
     "d8c04bcd696e326d2c177ea05391c45c39b6032bd4d8eb1a15b6e19029090e16": {
       "api_usage": {
@@ -9750,6 +10345,91 @@
       "title": "Anatomy of a Chinese loanbook",
       "url": "https://www.icij.org/investigations/china-capital/anatomy-of-a-chinese-loanbook/"
     },
+    "e93629b93a2b0cb382bd8a8f41a23dcb588c3ad384a36ccf4d660f158907593a": {
+      "api_usage": {
+        "input_tokens": 7614,
+        "output_tokens": 430,
+        "requests": 1,
+        "total_tokens": 8044
+      },
+      "article_focus": "Analysis of the decline, informal and formal closure of local passenger railway lines in Central Europe and related data/methodology",
+      "article_input": {
+        "available_text_chars": 17317,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "b520a921921337408672764e373e55c24840b01115268d0f597559e1b4f287a3",
+        "text_chars": 17317,
+        "truncated": false
+      },
+      "author": "Ond\u0159ej Tepl\u00fd",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-11-30T11:48:55Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article analyses the decline and formal abolition of local passenger railway lines in Central European countries, describing closures, time lags and data sources. It contains no allegation or description of misuse of an entrusted role to obtain private benefit, nor any specific corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 7614,
+          "output_tokens": 430,
+          "requests": 1,
+          "total_tokens": 8044
+        },
+        "article_focus": "Analysis of the decline, informal and formal closure of local passenger railway lines in Central Europe and related data/methodology",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article analyses the decline and formal abolition of local passenger railway lines in Central European countries, describing closures, time lags and data sources. It contains no allegation or description of misuse of an entrusted role to obtain private benefit, nor any specific corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "EDJNet",
+      "title": "And then there were no railway lines left",
+      "url": "https://www.europeandatajournalism.eu/cp_data_news/and-then-there-were-no-railway-lines-left/"
+    },
     "ea686289a6df11233af0dd5e3cc485017f39056f5951db9ead5b8363270ac6fd": {
       "api_usage": {
         "input_tokens": 1438,
@@ -9797,6 +10477,91 @@
       "source": "Mongabay",
       "title": "There is no going back \u2018to the way it was before\u2019 the Iran war\u2019s energy shock, IEA says",
       "url": "https://news.mongabay.com/short-article/2026/11/there-is-no-going-back-to-the-way-it-was-before-the-iran-wars-energy-shock-iea-says/"
+    },
+    "eb08beeccde18f32467b54fedf3d2ddc4fdab24f144a496b6e1e2f2511c4b4b1": {
+      "api_usage": {
+        "input_tokens": 5159,
+        "output_tokens": 435,
+        "requests": 1,
+        "total_tokens": 5594
+      },
+      "article_focus": "Report on environmental and social impacts of El Ni\u00f1o-related drought on the Chambri people and their waterways",
+      "article_input": {
+        "available_text_chars": 11615,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "341878c844be5c7004b75fd7667ab0c8e2dcc44ebb441f55d36364cf8907333e",
+        "text_chars": 11615,
+        "truncated": false
+      },
+      "author": "Marie C. FlemingSam Friedberg",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-11-30T11:49:18Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article focuses on drought impacts and community life; it contains a single vague claim that government 'don't give us help because of corruption' without any concrete allegation of misuse of an entrusted role or specific private benefit. Insufficient detail to establish corruption criteria.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5159,
+          "output_tokens": 435,
+          "requests": 1,
+          "total_tokens": 5594
+        },
+        "article_focus": "Report on environmental and social impacts of El Ni\u00f1o-related drought on the Chambri people and their waterways",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article focuses on drought impacts and community life; it contains a single vague claim that government 'don't give us help because of corruption' without any concrete allegation of misuse of an entrusted role or specific private benefit. Insufficient detail to establish corruption criteria.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Drought dries up waterways at the heart of life for Papua New Guinea\u2019s Chambri people",
+      "url": "https://news.mongabay.com/2026/11/drought-dries-up-waterways-at-the-heart-of-life-for-papua-new-guineas-chambri-people/"
     },
     "eb556aa4090666f8ed4095e3b03a87feda84c862edd0671dc6e98b263efbdfb4": {
       "api_usage": {
@@ -10404,6 +11169,7 @@
     "11a3d114f7c704f244437815ff03623ba9f25a08f6af91a6d4e3344f4f21dc86",
     "11a51e721df673ad174913b211225de0461ce3e6e94cfc41cfa7d328b733321c",
     "11cbfe99c78a1626b5f07004611355c054cd85f923d27e9a35de004fd2ec34d0",
+    "11fb5c3638158d110ca7d9ad50cf56b25b65922699809650f0f2595daf576042",
     "120863f7a08274db4eb05a59218465b0487abbc771a50ad847a217ae1fc86356",
     "1346b7e7b4e34091e937621c1f931f773449969deca891623f1f064d99d27d3c",
     "136cc7bd9dbf5bb044e5dc9ec68dce7d3d28fb90231dbc6371be98180a13ac52",
@@ -10413,12 +11179,14 @@
     "16e3c53d58d184923b8ae05d9fe18ee1ce804b240504f01e77545ef168676c7e",
     "16e73a92b8a802615bd3d0ab9c516ba39414e9184fa260e4f35cae472af1f69b",
     "17075e2c26cbdb9730625976ea6bfd86b4ec5a1caff5c7912437d713ba9a3a53",
+    "172b7f7d6a9866cf52ff061af6685074a152af4a496f479b3e24f138c102bcb3",
     "17a1c46ca13aacc2aab3de45249a36039b483be1a66427873da5831258fbfdc1",
     "188e708e4f83f2f1d8a41ab3afc2a1ef899cf50d146822d0b76f7e34a03da5ad",
     "1935d472e8e701dce7c36888e3a1effef7b50ca8cbc9b6e63e34156303816671",
     "1973243d7d8bcc880564cc185677dd679bf1eb641396b0b8c3e865104ce999d6",
     "199f3c04f1b8ce915fd52f5088214a061bc42b3e19bfda51bbf23fa653898aa1",
     "19f0422dbb9dbfc85ada2d667ae865a4d0d5e275076c922f6a4a9c6bd625aff9",
+    "1a3d46a29c460801d61e59fce717f62da994b4be9f42cab5947a394972799617",
     "1b0542aa6c8f6e33697329ac042a6ee28e411043bddbf581d3d14cb9d65730cd",
     "1cae637d893585f62d63e8254fdf3865501ebef7f722afc5c107a33b003c1ec2",
     "1ce0b470440191d7a65970a79596b9a2263cc9fa02a61a33736b75483c7fff8a",
@@ -10547,6 +11315,7 @@
     "61c7c210c3e4abc3ac6d009cef12e4fc17989ac49475c6e043b3e7805358baa4",
     "62711518d243883399b4bd8f239d33ca354e5f4e952a99e300035d2888de8adf",
     "62b5d88a70778541be986ba38ba7254f727c96cb8ec29d480ac081daef089580",
+    "64300ada088b75b30af7237c9e0a61f08291f5379026aa6e26019c13b01480b1",
     "643aed1aa8dd93439450482b47c8aa701f4c92aef4e0bb294b0c6a9c907bf8cc",
     "6479e401f2a6d50d2af020ce91a59a6e3da07e9283cdfc94976ca18edd4a16c4",
     "6582788e60133dd65eb8afb62be19791f2d36c5fa58f9d27535bb17125fefc14",
@@ -10599,6 +11368,7 @@
     "7a4e232949ce130b31ea8aef31c6538ac496d2a9f34b081ae5aea3bc6fd767bb",
     "7b62d32d09f0d492c0111a748c379d94f6d1050161dea82ff418f991c249e8c1",
     "7c01bebb7b48a3fe7a89b171fe4c4b5fb416b763253722a7a17ecb133e38ebe4",
+    "7c8b89d089ab262b47140fbbe1d562f113cd68b41b4e5145c977f5fe99d543e4",
     "7ca63eb503b7f2412a1a88318387b11f92ab87ad5b60fbc7d2674c97fd0a250f",
     "7d149e884630ea9f5d319ae6c7609bbac736709d7dbd439533e059013e8dd27a",
     "7d32d56b8063265c78ca9c889aa6a35330c81f28e3c53ab62cdb69a29013bcd7",
@@ -10762,7 +11532,9 @@
     "d677be0704b3638f836af29de55a739489b0a17de2c37cf9c9f09f95f810f92d",
     "d7a71cfb9e4f8fbe7963398b2a05abdc83d2a49a3139c3a564a6c36ee99aac2e",
     "d7e4cdbe4f8272f0db94d2eb5019430c20769f26ff9c7440cf75007ce711eaef",
+    "d817a64be7500eb33d90ddc7fa634b3b11167fdba917dbb35c9b6798e4f3046e",
     "d87905132e507522ecbfc073813b7dde5e9bde4960621febfd9f68f1282bfceb",
+    "d885499373e4ef843d17ea4f72e1f5012a4772231af019b1e12d483fe8ab43c4",
     "d8c04bcd696e326d2c177ea05391c45c39b6032bd4d8eb1a15b6e19029090e16",
     "d8d373dad3e2fc7d728b95c754214d902f0957e7f6b16d52807c8eb7984cdc32",
     "d8d8b095f3b58c07698ef228ed05b6a7405edf8093f6dfb52dbc3f78462afa13",
@@ -10799,8 +11571,10 @@
     "e6d670bde16f2a9c69f5dd473c42a4850b36bfff3fd65ab32c54c03c05b1f442",
     "e736fc7febbfc54e187992cfd79dabb1803f6a20fa4164b43aeee9db506833a7",
     "e83f386a00584013c89a5b33b4cdad96786f110307887194b5cfa5242d933ae3",
+    "e93629b93a2b0cb382bd8a8f41a23dcb588c3ad384a36ccf4d660f158907593a",
     "ea686289a6df11233af0dd5e3cc485017f39056f5951db9ead5b8363270ac6fd",
     "ea981252a38f353875500959ba2ee6c387c3b99e93528506fc195a0e19c38a51",
+    "eb08beeccde18f32467b54fedf3d2ddc4fdab24f144a496b6e1e2f2511c4b4b1",
     "eb556aa4090666f8ed4095e3b03a87feda84c862edd0671dc6e98b263efbdfb4",
     "ebc3399faa1ff2be0effd6b2cd1708298e63974231f354c127c21181ddd1a2cd",
     "ec8e8dee0454417924be7160a7cb353f9bef50b2bc7bf9686bbfdb87b626aa10",
