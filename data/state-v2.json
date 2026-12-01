@@ -902,6 +902,91 @@
       "title": "Deadly accidents loom over labor dispute at Indonesia\u2019s largest nickel hub",
       "url": "https://news.mongabay.com/2026/11/deadly-accidents-loom-over-labor-dispute-at-indonesias-largest-nickel-hub/"
     },
+    "13817e8aa0ab7a5efacac0a09b5b3148a6e9a063de7d64ac252f96140af3b57e": {
+      "api_usage": {
+        "input_tokens": 5820,
+        "output_tokens": 522,
+        "requests": 1,
+        "total_tokens": 6342
+      },
+      "article_focus": "misinformation and industry influence impeding offshore wind development",
+      "article_input": {
+        "available_text_chars": 14138,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "b2d4feb787d8ceba78b43a3fd50f07a1233c93416f967fa278bdf7a8d5e266dc",
+        "text_chars": 14138,
+        "truncated": false
+      },
+      "author": "Sean Mowbray",
+      "autonomous_exclusion": true,
+      "benefit_type": "political_influence_without_corrupt_mechanism",
+      "checked_at": "2026-12-01T19:37:13Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "corrupt_financing_or_influence_buying",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports misinformation campaigns and funding links from fossil fuel interests to think tanks and opposition groups but does not identify an abuse of an entrusted public or fiduciary role or a concrete private gain tied to misuse of entrusted power. It is primarily about misinformation and industry influence, not a documented corrupt misuse of entrusted authority.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5820,
+          "output_tokens": 522,
+          "requests": 1,
+          "total_tokens": 6342
+        },
+        "article_focus": "misinformation and industry influence impeding offshore wind development",
+        "benefit_type": "political_influence_without_corrupt_mechanism",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "corrupt_financing_or_influence_buying",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports misinformation campaigns and funding links from fossil fuel interests to think tanks and opposition groups but does not identify an abuse of an entrusted public or fiduciary role or a concrete private gain tied to misuse of entrusted power. It is primarily about misinformation and industry influence, not a documented corrupt misuse of entrusted authority.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "From whale deaths to national security, misinformation buffets offshore wind development",
+      "url": "https://news.mongabay.com/2026/12/from-whale-deaths-to-national-security-misinformation-buffets-offshore-wind-development/"
+    },
     "13d200c5fb7d8ad05478bfe99bfda4d692316bc15ba56fbfb6cbf55153d0e148": {
       "api_usage": {
         "input_tokens": 1258,
@@ -2368,6 +2453,91 @@
       "title": "US leases American Samoan seabed for mining in auction deemed illegal by court",
       "url": "https://news.mongabay.com/2026/11/us-leases-american-samoan-seabed-for-mining-in-auction-deemed-illegal-by-court/"
     },
+    "29665bbcb7d8765364ed4e1cada10d7d71d0992eee15b324b8465227731d9f0a": {
+      "api_usage": {
+        "input_tokens": 3899,
+        "output_tokens": 411,
+        "requests": 1,
+        "total_tokens": 4310
+      },
+      "article_focus": "Humanitarian funding shortfall and loss of hospital coverage for Syrian refugees in Lebanon",
+      "article_input": {
+        "available_text_chars": 7642,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "2adaf42d9ae8246121a1a4149114b34c448b4bb0534ab5e5b584f174bb49185a",
+        "text_chars": 7642,
+        "truncated": false
+      },
+      "author": "Guest Contributor",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-01T19:35:45Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports on a funding shortfall and loss of UNHCR hospital coverage for Syrian refugees in Lebanon. It describes humanitarian, policy and service-access impacts, but does not allege abuse of an entrusted role for private gain or identify a corrupt mechanism or beneficiary.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3899,
+          "output_tokens": 411,
+          "requests": 1,
+          "total_tokens": 4310
+        },
+        "article_focus": "Humanitarian funding shortfall and loss of hospital coverage for Syrian refugees in Lebanon",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports on a funding shortfall and loss of UNHCR hospital coverage for Syrian refugees in Lebanon. It describes humanitarian, policy and service-access impacts, but does not allege abuse of an entrusted role for private gain or identify a corrupt mechanism or beneficiary.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "A year after losing hospital coverage, Syrian refugees in Lebanon still struggle for care",
+      "url": "https://globalvoices.org/2026/12/01/a-year-after-losing-hospital-coverage-syrian-refugees-in-lebanon-still-struggle-for-care/"
+    },
     "2a061958a56d79742820eac0c5672b42571eed316e0af973db351bc6235c708c": {
       "api_usage": {
         "input_tokens": 4667,
@@ -2502,6 +2672,91 @@
       "title": "An AI chatbot can explain your rights. But can it get you justice?",
       "url": "https://globalvoices.org/2026/11/18/an-ai-chatbot-can-explain-your-rights-but-can-it-get-you-justice/"
     },
+    "2e7e6073134ed9c71c91f3e5910c428704b747dc7e6796bb491e77c28f656444": {
+      "api_usage": {
+        "input_tokens": 4284,
+        "output_tokens": 430,
+        "requests": 1,
+        "total_tokens": 4714
+      },
+      "article_focus": "Assessment of COP31 outcomes for Small Island Developing States, climate finance, and political responses",
+      "article_input": {
+        "available_text_chars": 8657,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "50df9aec1a5ded6cfa176dd78a80353c7e0420b8ed0e5c3f3232add505485c0e",
+        "text_chars": 8657,
+        "truncated": false
+      },
+      "author": "Emma Lewis",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-01T19:35:51Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports COP31 failures, climate finance shortfalls and political disputes; it includes a claim that parties are \u2018held hostage by fossil fuel companies\u2019 but does not identify a concrete abuse of an entrusted role tied to private benefit, nor an explicit corrupt mechanism or beneficiary. Therefore it does not meet the strict corruption criteria.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4284,
+          "output_tokens": 430,
+          "requests": 1,
+          "total_tokens": 4714
+        },
+        "article_focus": "Assessment of COP31 outcomes for Small Island Developing States, climate finance, and political responses",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports COP31 failures, climate finance shortfalls and political disputes; it includes a claim that parties are \u2018held hostage by fossil fuel companies\u2019 but does not identify a concrete abuse of an entrusted role tied to private benefit, nor an explicit corrupt mechanism or beneficiary. Therefore it does not meet the strict corruption criteria.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "COP 31 was a flop \u2014 so where do Small Island Developing States go from here?",
+      "url": "https://globalvoices.org/2026/12/01/cop-31-was-a-flop-so-where-do-small-island-developing-states-go-from-here/"
+    },
     "3087e4ce7289364234d948ba0e8c812900234b497f3744d89afc4711627b2389": {
       "api_usage": {
         "input_tokens": 1485,
@@ -2549,6 +2804,91 @@
       "source": "Mongabay",
       "title": "Fruit bats emerge as unlikely allies in the Atlantic Forest restoration",
       "url": "https://news.mongabay.com/2026/11/fruit-bats-emerge-as-unlikely-allies-in-the-atlantic-forest-restoration/"
+    },
+    "32acf5b502767c4af74dfe4ad39479afa89225633c38c0570f0d96595151e65b": {
+      "api_usage": {
+        "input_tokens": 2505,
+        "output_tokens": 324,
+        "requests": 1,
+        "total_tokens": 2829
+      },
+      "article_focus": "reporting on cultural practices used for environmental conservation",
+      "article_input": {
+        "available_text_chars": 2385,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "0d34bb6c86eef547da437e39296659da37b81c3316c0b0b1e4368146edf26f93",
+        "text_chars": 2385,
+        "truncated": false
+      },
+      "author": "Jonathan Vit",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-01T19:36:48Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is cultural/environmental reporting about Vodun priestess and mangrove protection; no allegations or descriptions of abuse of entrusted power or private gain are present.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2505,
+          "output_tokens": 324,
+          "requests": 1,
+          "total_tokens": 2829
+        },
+        "article_focus": "reporting on cultural practices used for environmental conservation",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is cultural/environmental reporting about Vodun priestess and mangrove protection; no allegations or descriptions of abuse of entrusted power or private gain are present.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "We met a Vodun priestess while reporting in Benin",
+      "url": "https://news.mongabay.com/short-article/2026/12/we-met-a-vodun-priestess-while-reporting-in-benin/"
     },
     "34711c2647fff79013c96b9e9467801401badb2ed864628a56e60a3de1b921be": {
       "api_usage": {
@@ -2814,6 +3154,91 @@
       "title": "It\u2019s time to put Africa\u2019s forest communities on the map (commentary)",
       "url": "https://news.mongabay.com/2026/11/its-past-time-to-put-africas-forest-communities-on-the-map-commentary/"
     },
+    "3c9c8c73833a06d8af9df4ccc2cd27bbd2326895028956ede0e9bcdefc69a81a": {
+      "api_usage": {
+        "input_tokens": 7608,
+        "output_tokens": 523,
+        "requests": 1,
+        "total_tokens": 8131
+      },
+      "article_focus": "environmental reporting with focus on wildlife trafficking and mining-driven habitat loss",
+      "article_input": {
+        "available_text_chars": 19513,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "f657d847677ce4f7706f3bfb7cccb9f4163a49488d1d13c7afb7727a73a5b6e6",
+        "text_chars": 19513,
+        "truncated": false
+      },
+      "author": "Emily FishbeinEsther JJauman NawSelina Cheng",
+      "autonomous_exclusion": true,
+      "benefit_type": "other_explicit_corrupt_benefit",
+      "checked_at": "2026-12-01T19:36:40Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article documents illegal wildlife trafficking and includes posts by individuals identifying as a Myanmar official and a soldier selling red pandas, but it does not explicitly show those individuals misusing an entrusted public or fiduciary role (e.g., using official authority, resources or duties) to enable the trafficking. That leaves the key \u2018abuse of entrusted power\u2019 criterion insufficiently established from the supplied text.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 7608,
+          "output_tokens": 523,
+          "requests": 1,
+          "total_tokens": 8131
+        },
+        "article_focus": "environmental reporting with focus on wildlife trafficking and mining-driven habitat loss",
+        "benefit_type": "other_explicit_corrupt_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "review",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article documents illegal wildlife trafficking and includes posts by individuals identifying as a Myanmar official and a soldier selling red pandas, but it does not explicitly show those individuals misusing an entrusted public or fiduciary role (e.g., using official authority, resources or duties) to enable the trafficking. That leaves the key \u2018abuse of entrusted power\u2019 criterion insufficiently established from the supplied text.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "As rare earth mining expands in Myanmar, endangered red pandas are trafficked and killed",
+      "url": "https://news.mongabay.com/2026/11/as-rare-earth-mining-expands-in-myanmar-endangered-red-pandas-are-trafficked-and-killed/"
+    },
     "3d11fb1cb1a53fa666d3d7f1c54ca407bc04aad6ff87345580e9ede5f8cd2aea": {
       "api_usage": {
         "input_tokens": 3476,
@@ -3043,6 +3468,91 @@
       "title": "Nations hail new shark finning rules in the Atlantic. Conservationists say Japan blocked better ones",
       "url": "https://news.mongabay.com/2026/11/nations-hail-new-shark-finning-rules-in-the-atlantic-conservationists-say-japan-blocked-better-ones/"
     },
+    "4493842e5eae29986b2315f28c2e30d8db29e09d5402865db6bd78be825c14bc": {
+      "api_usage": {
+        "input_tokens": 3299,
+        "output_tokens": 310,
+        "requests": 1,
+        "total_tokens": 3609
+      },
+      "article_focus": "Indigenous land management and conservation (cultural burning paired with aviation)",
+      "article_input": {
+        "available_text_chars": 5214,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "a070e7abf8b416ec5b84bc6ce02fea3ac558548b1d69030408bec68f4ae76a52",
+        "text_chars": 5214,
+        "truncated": false
+      },
+      "author": "Mongabay.com",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-01T19:36:44Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article describes Indigenous-led cultural burning and aviation for conservation; it contains no allegations or descriptions of abuse of entrusted power, private gain, or corrupt mechanisms \u2014 corruption is not the subject.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3299,
+          "output_tokens": 310,
+          "requests": 1,
+          "total_tokens": 3609
+        },
+        "article_focus": "Indigenous land management and conservation (cultural burning paired with aviation)",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article describes Indigenous-led cultural burning and aviation for conservation; it contains no allegations or descriptions of abuse of entrusted power, private gain, or corrupt mechanisms \u2014 corruption is not the subject.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Indigenous nonprofit uses \u2018cultural burning\u2019 and aviation to restore Australian desert land",
+      "url": "https://news.mongabay.com/short-article/2026/12/indigenous-nonprofit-uses-cultural-burning-and-aviation-to-restore-australian-desert-land/"
+    },
     "44ff3c862d5d759a555fd5c4353384fa105bb915f2bdaec3b903d04f00b63754": {
       "api_usage": {
         "input_tokens": 1683,
@@ -3160,6 +3670,91 @@
       "title": "Global clean energy transition demands millions of acres, threatening indigenous rights: Report",
       "url": "https://news.mongabay.com/short-article/2026/11/global-clean-energy-transition-demands-millions-of-acres-threatening-indigenous-rights-report-2/"
     },
+    "49ca48dfd7e50ea269bacf7ba48a2138947ae57c0d33ac2e3ecc67319c9b3168": {
+      "api_usage": {
+        "input_tokens": 3383,
+        "output_tokens": 291,
+        "requests": 1,
+        "total_tokens": 3674
+      },
+      "article_focus": "conservation reporting / environmental news roundup",
+      "article_input": {
+        "available_text_chars": 5352,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "22865a1f393d190fd963a875618dc53a61d963a4a0e9949eb5783aa2168429f8",
+        "text_chars": 5352,
+        "truncated": false
+      },
+      "author": "David Brown",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-01T19:37:00Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a conservation roundup about Antarctica Day and environmental threats (climate change, krill fishing, protected areas). It reports diplomatic disagreement (vetoes) but contains no allegation of abuse of entrusted power for private gain, bribery, self-dealing, embezzlement or other corrupt mechanisms.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3383,
+          "output_tokens": 291,
+          "requests": 1,
+          "total_tokens": 3674
+        },
+        "article_focus": "conservation reporting / environmental news roundup",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a conservation roundup about Antarctica Day and environmental threats (climate change, krill fishing, protected areas). It reports diplomatic disagreement (vetoes) but contains no allegation of abuse of entrusted power for private gain, bribery, self-dealing, embezzlement or other corrupt mechanisms.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Antarctica Day 2026: Celebrating a wild place with many conservation challenges",
+      "url": "https://news.mongabay.com/short-article/2026/12/antarctica-day-2026-celebrating-a-wild-place-with-many-conservation-challenges/"
+    },
     "4a132d1169f022ec0362aa9ab1d77ff7dd978777fdf4988c9a4bd87368fb4f5c": {
       "api_usage": {
         "input_tokens": 1517,
@@ -3232,6 +3827,91 @@
       "title": "Central-north Amazonia has experienced an \u2018alarming\u2019 increase in temperatures: Study",
       "url": "https://news.mongabay.com/2026/11/central-north-amazonia-has-experienced-an-alarming-increase-in-temperatures-study/"
     },
+    "4eb316218f39c81d614b298b38caa96943d35bba21596064fcb88ef9107f62fb": {
+      "api_usage": {
+        "input_tokens": 5225,
+        "output_tokens": 349,
+        "requests": 1,
+        "total_tokens": 5574
+      },
+      "article_focus": "Reporting on NTNC partnerships to improve captive elephant and tiger welfare, and plans for a tiger sanctuary and improved husbandry.",
+      "article_input": {
+        "available_text_chars": 12517,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "453e639de20b3eb3b8fbd3650702ff6e5bfff07b13a2b824a588cf44b0052796",
+        "text_chars": 12517,
+        "truncated": false
+      },
+      "author": "Abhaya Raj Joshi",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-01T19:37:08Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on wildlife welfare partnerships and sanctuary plans; it contains no allegations or evidence of officials abusing entrusted power for private gain or any corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5225,
+          "output_tokens": 349,
+          "requests": 1,
+          "total_tokens": 5574
+        },
+        "article_focus": "Reporting on NTNC partnerships to improve captive elephant and tiger welfare, and plans for a tiger sanctuary and improved husbandry.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on wildlife welfare partnerships and sanctuary plans; it contains no allegations or evidence of officials abusing entrusted power for private gain or any corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Nepal seeks better lives for captive elephants and tigers through new partnerships",
+      "url": "https://news.mongabay.com/2026/12/nepal-seeks-better-lives-for-captive-elephants-and-tigers-through-new-partnerships/"
+    },
     "4f4aeba905ded89aba4b630a5266836ee24e70638645251202f762641b260fb7": {
       "api_usage": {
         "input_tokens": 1523,
@@ -3279,6 +3959,91 @@
       "source": "Mongabay",
       "title": "Kuala Lumpur otters raise river revival hopes",
       "url": "https://news.mongabay.com/2026/11/kuala-lumpur-otters-raise-river-clean-up-hopes/"
+    },
+    "514b06529cd742d2ad397e8c5343cec71126ba93e5ea0332d8eb3c73b56291d3": {
+      "api_usage": {
+        "input_tokens": 2323,
+        "output_tokens": 353,
+        "requests": 1,
+        "total_tokens": 2676
+      },
+      "article_focus": "Announcement of a geolocation challenge and community engagement for December",
+      "article_input": {
+        "available_text_chars": 1818,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "c2d53bf708d170f0bb24e5ce4bb6a5c598290c5e45b356c7b052cd95dc8e2a15",
+        "text_chars": 1818,
+        "truncated": false
+      },
+      "author": "Galen Reich",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-01T19:35:34Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a non-investigative community geolocation challenge; it contains no allegations or descriptions of misuse of entrusted power or improper private gain and does not focus on corruption.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2323,
+          "output_tokens": 353,
+          "requests": 1,
+          "total_tokens": 2676
+        },
+        "article_focus": "Announcement of a geolocation challenge and community engagement for December",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a non-investigative community geolocation challenge; it contains no allegations or descriptions of misuse of entrusted power or improper private gain and does not focus on corruption.",
+        "reasoning_effort": "low"
+      },
+      "source": "Bellingcat",
+      "title": "The December Daily: Test Yourself With Our Geolocation Challenge",
+      "url": "https://www.bellingcat.com/resources/2026/12/01/the-december-daily-test-yourself-with-our-geolocation-challenge/"
     },
     "514f7793f80048d694356ebb0bb158c75aaaebb437b761c65ae0fb56b672e9e7": {
       "api_usage": {
@@ -4718,6 +5483,91 @@
       "title": "Bush dogs are very rare. You\u2019re 100x more likely to see a jaguar",
       "url": "https://news.mongabay.com/short-article/2026/11/bush-dogs-are-very-rare-youre-100x-more-likely-to-see-a-jaguar/"
     },
+    "686ab66b2355d8702722980019473d6595fa356c0d2e9e02eb0fa46cef81e8ca": {
+      "api_usage": {
+        "input_tokens": 7782,
+        "output_tokens": 404,
+        "requests": 1,
+        "total_tokens": 8186
+      },
+      "article_focus": "Report on coastal Cameroon women\u2019s livelihoods, mangrove restoration, health risks and interventions to improve fish smoking and alternative incomes",
+      "article_input": {
+        "available_text_chars": 19901,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "63b49371f317098683ac8aa01020f243f9c149a36ef4572367254b253ad4e74d",
+        "text_chars": 19901,
+        "truncated": false
+      },
+      "author": "Fanta Mabo",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-01T19:37:25Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article focuses on livelihoods, mangrove restoration and health impacts of fish smoking; it contains no allegations or descriptions of officials or managers abusing entrusted power for private gain. No concrete corrupt conduct or improper benefit is established.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 7782,
+          "output_tokens": 404,
+          "requests": 1,
+          "total_tokens": 8186
+        },
+        "article_focus": "Report on coastal Cameroon women\u2019s livelihoods, mangrove restoration, health risks and interventions to improve fish smoking and alternative incomes",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article focuses on livelihoods, mangrove restoration and health impacts of fish smoking; it contains no allegations or descriptions of officials or managers abusing entrusted power for private gain. No concrete corrupt conduct or improper benefit is established.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "In coastal Cameroon, women depend on smoked fish, mangroves and conservation",
+      "url": "https://news.mongabay.com/2026/12/in-coastal-cameroon-women-depend-on-smoked-fish-mangroves-and-conservation/"
+    },
     "687c76dd10640da6058825a6b85e7343d89473c063fd4e651efd506a19a0b1c6": {
       "api_usage": {
         "input_tokens": 1498,
@@ -4826,6 +5676,91 @@
       "source": "Mongabay",
       "title": "Patax\u00f3 Indigenous people protest the arrest of a female vice-chief in Brazil\u2019s Bahia",
       "url": "https://news.mongabay.com/short-article/2026/11/pataxo-indigenous-people-protest-the-arrest-of-a-female-vice-chief-in-brazils-bahia/"
+    },
+    "6b58309f0986114e8dad04e65ad99983626003eac7c07401f4f3fd5b9a52a148": {
+      "api_usage": {
+        "input_tokens": 3336,
+        "output_tokens": 304,
+        "requests": 1,
+        "total_tokens": 3640
+      },
+      "article_focus": "Report on philanthropic funding to strengthen local management of six Southern African protected areas",
+      "article_input": {
+        "available_text_chars": 5405,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "25f27acd5fe8ff1e0bb731eeda82325e7276d483134b635ba82f1233cb237255",
+        "text_chars": 5405,
+        "truncated": false
+      },
+      "author": "Charles Mpaka",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-01T19:37:04Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports a $29.2M philanthropic grant for conservation management; it contains no allegations or descriptions of abuse of entrusted power, private gain from that abuse, or substantive coverage of a corrupt practice.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3336,
+          "output_tokens": 304,
+          "requests": 1,
+          "total_tokens": 3640
+        },
+        "article_focus": "Report on philanthropic funding to strengthen local management of six Southern African protected areas",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports a $29.2M philanthropic grant for conservation management; it contains no allegations or descriptions of abuse of entrusted power, private gain from that abuse, or substantive coverage of a corrupt practice.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "New grant backs local management of six key Southern African conservation areas",
+      "url": "https://news.mongabay.com/short-article/2026/12/new-grant-backs-local-management-of-six-key-southern-african-conservation-areas/"
     },
     "6b675f6ca7837402364ce0714bdfc4957454214060d097d7d8e5406e47ecdf88": {
       "api_usage": {
@@ -6051,6 +6986,91 @@
       "title": "World Anteater Day: Rewilding and restoration offer hope for enigmatic species",
       "url": "https://news.mongabay.com/short-article/2026/11/world-anteater-day-rewilding-and-restoration-offer-hope-for-enigmatic-species/"
     },
+    "8300262a1cd023e932348b602ab21bfd6f30a8f3b90e3088f745ecb8153cc902": {
+      "api_usage": {
+        "input_tokens": 4140,
+        "output_tokens": 547,
+        "requests": 1,
+        "total_tokens": 4687
+      },
+      "article_focus": "judicial reform and the role of an independent judiciary in Venezuela's political transition",
+      "article_input": {
+        "available_text_chars": 8414,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "fc5fb1fa6d0a1f16c5179893b50a1d08f8b09c5f4f21b82731b482552d5253c8",
+        "text_chars": 8414,
+        "truncated": false
+      },
+      "author": "Civic Media Observatory",
+      "autonomous_exclusion": true,
+      "benefit_type": "illicit_financing_or_enrichment",
+      "checked_at": "2026-12-01T19:35:40Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "corrupt_financing_or_influence_buying",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article focuses on the judiciary\u2019s role in Venezuela\u2019s democratic transition and candidate selection; it mentions an opaque oil deal under US Senate investigation for possible favoritism but does not establish an abuse of an entrusted role or a concrete corrupt mechanism tied to private gain in the supplied text, so key corruption criteria are not met.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4140,
+          "output_tokens": 547,
+          "requests": 1,
+          "total_tokens": 4687
+        },
+        "article_focus": "judicial reform and the role of an independent judiciary in Venezuela's political transition",
+        "benefit_type": "illicit_financing_or_enrichment",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "corrupt_financing_or_influence_buying",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article focuses on the judiciary\u2019s role in Venezuela\u2019s democratic transition and candidate selection; it mentions an opaque oil deal under US Senate investigation for possible favoritism but does not establish an abuse of an entrusted role or a concrete corrupt mechanism tied to private gain in the supplied text, so key corruption criteria are not met.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Venezuela\u2019s transition journey: A narrative on the crucial role of the judiciary",
+      "url": "https://globalvoices.org/2026/11/30/venezuelas-transition-journey-a-narrative-on-the-crucial-role-of-the-judiciary/"
+    },
     "844318798f9f4c7a3b89c6ddefc83339d0cf2c1755c0288ea78f676cb6f7b90c": {
       "api_usage": {
         "input_tokens": 1495,
@@ -7132,6 +8152,91 @@
       "title": "Audit says Europe\u2019s marine protected areas failing as 2030 deadline looms",
       "url": "https://news.mongabay.com/2026/11/audit-says-europes-marine-protected-areas-failing-as-2030-deadline-looms/"
     },
+    "980f7fe6640780fb8d32f7d18285dc408ad7ef3ddf4d446480aa818ba2d91b36": {
+      "api_usage": {
+        "input_tokens": 3397,
+        "output_tokens": 261,
+        "requests": 1,
+        "total_tokens": 3658
+      },
+      "article_focus": "conservation/rewilding reporting",
+      "article_input": {
+        "available_text_chars": 5311,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "60cb4cb32ee235155c9e8032f730df673b8b41b92caa61ad3b6d0f5f0690723d",
+        "text_chars": 5311,
+        "truncated": false
+      },
+      "author": "Mongabay.com",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-01T19:36:52Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is about a women-led conservation rewilding effort for Darwin\u2019s rheas; it contains no allegations or descriptions of misuse of entrusted power or private gain tied to such misuse. Therefore it does not meet the corruption criteria.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3397,
+          "output_tokens": 261,
+          "requests": 1,
+          "total_tokens": 3658
+        },
+        "article_focus": "conservation/rewilding reporting",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is about a women-led conservation rewilding effort for Darwin\u2019s rheas; it contains no allegations or descriptions of misuse of entrusted power or private gain tied to such misuse. Therefore it does not meet the corruption criteria.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Chile\u2019s Darwin\u2019s rheas make a comeback through a women-led rewilding effort",
+      "url": "https://news.mongabay.com/short-article/2026/12/chiles-darwins-rheas-make-a-comeback-through-a-women-led-rewilding-effort/"
+    },
     "981d86811afc547a72e76ae2fa18cd3f518c525d271e5e01a5c1849d3b455408": {
       "api_usage": {
         "input_tokens": 1531,
@@ -7619,16 +8724,164 @@
       "url": "https://news.mongabay.com/short-article/2026/11/brazil-deploys-national-security-force-to-indigenous-territory-following-invasion/"
     },
     "a3c169f3390afaf40edfceb96c44463ff249651681e607991c8c8ae3936e87c8": {
-      "checked_at": "2026-12-01T02:19:45Z",
+      "api_usage": {
+        "input_tokens": 7188,
+        "output_tokens": 7392,
+        "requests": 2,
+        "total_tokens": 14580
+      },
+      "article_focus": "Investigation exposing suspected North Korean remote IT workers infiltrating Canadian workplaces, including a BC government IT contract, to generate illicit revenue for Pyongyang\u2019s weapons programs.",
+      "article_input": {
+        "available_text_chars": 6007,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "aac43b89a3604b5ec4c72bcc13d104c036c23d85c9a710cb4c013bdd811ad5f5",
+        "text_chars": 6007,
+        "truncated": false
+      },
+      "author": "",
+      "benefit_type": "diverted_entrusted_assets",
+      "checked_at": "2026-12-01T19:35:29Z",
+      "checks": {
+        "abuse_of_entrusted_power": true,
+        "private_gain": true,
+        "substantive_corruption_coverage": true
+      },
       "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-      "decision": "review",
-      "evidence": [],
-      "id": "a3c169f3390afaf40edfceb96c44463ff249651681e607991c8c8ae3936e87c8",
-      "reason": "LLM classification failed (HTTP 504, RequestFailed).",
-      "retryable": true,
+      "conduct_type": "embezzlement_or_diversion",
+      "corruption_case": {
+        "actor": "Suspected North Korean remote IT workers",
+        "alleged_abuse": "Posing under false identities to obtain remote IT jobs, gaining trusted access to employer systems, stealing money or holding data ransom, and diverting wages",
+        "beneficiary": "North Korean regime / Pyongyang (weapons programs)",
+        "entrusted_role": "Software developers placed on an IT contract for British Columbia\u2019s business registry",
+        "improper_benefit": "Salaries and stolen funds funneled back to finance North Korea\u2019s weapons programs (illicit revenue)"
+      },
+      "coverage_type": "corruption_reporting",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [
+          "Columbia\u2019s business registry were likely North Korean, CBC found. They were placed on an IT contract with the government by a staffing firm based in the province\u2019s Lower Mainland. The first employee hired by the firm",
+          "programs in direct evasion of sanctions. In the process, they can gain access to proprietary information, hold data ransom from their employers or steal money directly from the companies that hired them. The United"
+        ],
+        "private_gain": [
+          "by covertly working remote tech jobs all over the world. To secure these positions, they pose as people of other nationalities and apply for remote jobs. Then they funnel their salaries back into Pyongyang\u2019s weapons",
+          "Nations estimates that the IT workers generate between $250 million and $600 million annually. Cybersecurity experts say that the U.S. workforce has long been the most common target, but the investigation by CBC\u2019s"
+        ],
+        "substantive_corruption_coverage": [
+          "about a Canadian resident who helped North Korean workers carry out fraudulent activities. Plus, in an undercover probe, reporters came face-to-face with an operative. The findings were part of a yearlong investigation",
+          "into the North Korean remote IT worker scheme, a state-directed operation to generate illicit revenue for the regime\u2019s weapons programs. Teams of skilled tech workers help finance North Korea\u2019s nuclear weapons programs"
+        ]
+      },
+      "decision": "publish",
+      "evidence": [
+        "into the North Korean remote IT worker scheme, a state-directed operation to generate illicit revenue for the regime\u2019s weapons programs. Teams of skilled tech workers help finance North Korea\u2019s nuclear weapons programs",
+        "by covertly working remote tech jobs all over the world. To secure these positions, they pose as people of other nationalities and apply for remote jobs. Then they funnel their salaries back into Pyongyang\u2019s weapons",
+        "Columbia\u2019s business registry were likely North Korean, CBC found. They were placed on an IT contract with the government by a staffing firm based in the province\u2019s Lower Mainland. The first employee hired by the firm"
+      ],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article documents a CBC yearlong investigation finding suspected North Korean remote IT workers placed on a British Columbia government IT contract who used those trusted positions to steal/divert salaries and funnel funds to Pyongyang\u2019s weapons programs. That shows abuse of an entrusted role for illicit financial gain and is the piece\u2019s central subject.",
+      "reasoning_effort": "high",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3466,
+          "output_tokens": 812,
+          "requests": 1,
+          "total_tokens": 4278
+        },
+        "article_focus": "reporting a state-directed remote IT worker operation that infiltrated employers (including a provincial government contract) to generate illicit revenue for North Korea\u2019s weapons programmes",
+        "benefit_type": "illicit_financing_or_enrichment",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "embezzlement_or_diversion",
+        "corruption_case": {
+          "actor": "North Korean remote IT workers (state-directed operators)",
+          "alleged_abuse": "posing as other nationalities and using fake IDs to obtain remote IT work for government and private employers, then using those roles to access proprietary data, steal money, or funnel earnings",
+          "beneficiary": "the North Korean regime/Pyongyang (weapons programmes)",
+          "entrusted_role": "software developers/remote contractors placed on an IT contract with the British Columbia government (business registry)",
+          "improper_benefit": "salaries and cryptocurrency routed back to North Korea to finance its nuclear/weapons programs (illicit revenue generation)"
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "documentary program the fifth estate explores the operation\u2019s evolving and widening reach. Suspected North Koreans hired for project with British Columbia government Four software developers who worked on British",
+            "Columbia\u2019s business registry were likely North Korean, CBC found. They were placed on an IT contract with the government by a staffing firm based in the province\u2019s Lower Mainland. The first employee hired by the firm",
+            "recommended the three other developers who were later hired for the project, CBC learned. These developers\u2019 online footprints also depicted patterns characteristic of North Korean tradecraft. For example, individual"
+          ],
+          "private_gain": [
+            "into the North Korean remote IT worker scheme, a state-directed operation to generate illicit revenue for the regime\u2019s weapons programs. Teams of skilled tech workers help finance North Korea\u2019s nuclear weapons programs",
+            "by covertly working remote tech jobs all over the world. To secure these positions, they pose as people of other nationalities and apply for remote jobs. Then they funnel their salaries back into Pyongyang\u2019s weapons",
+            "programs in direct evasion of sanctions. In the process, they can gain access to proprietary information, hold data ransom from their employers or steal money directly from the companies that hired them. The United"
+          ],
+          "substantive_corruption_coverage": [
+            "Skip to content An investigation by the Canadian Broadcasting Corporation has revealed that the government of British Columbia hired multiple remote contractors who were likely North Korean. CBC also uncovered details",
+            "into the North Korean remote IT worker scheme, a state-directed operation to generate illicit revenue for the regime\u2019s weapons programs. Teams of skilled tech workers help finance North Korea\u2019s nuclear weapons programs",
+            "documentary program the fifth estate explores the operation\u2019s evolving and widening reach. Suspected North Koreans hired for project with British Columbia government Four software developers who worked on British"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "into the North Korean remote IT worker scheme, a state-directed operation to generate illicit revenue for the regime\u2019s weapons programs. Teams of skilled tech workers help finance North Korea\u2019s nuclear weapons programs",
+          "Columbia\u2019s business registry were likely North Korean, CBC found. They were placed on an IT contract with the government by a staffing firm based in the province\u2019s Lower Mainland. The first employee hired by the firm",
+          "by covertly working remote tech jobs all over the world. To secure these positions, they pose as people of other nationalities and apply for remote jobs. Then they funnel their salaries back into Pyongyang\u2019s weapons"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "Article's primary purpose is reporting a state-directed scheme in which individuals hired as contractors for a government registry allegedly used those entrusted positions to generate and divert revenue to North Korea\u2019s weapons programs.",
+        "reasoning_effort": "low"
+      },
       "source": "ICIJ",
       "title": "North Koreans infiltrated Canadian workforce in weapons financing scheme, CBC documentary finds",
-      "url": "https://www.icij.org/news/2026/11/north-koreans-infiltrated-canadian-workforce-as-part-of-weapons-financing-scheme-cbc-documentary-finds/"
+      "url": "https://www.icij.org/news/2026/11/north-koreans-infiltrated-canadian-workforce-as-part-of-weapons-financing-scheme-cbc-documentary-finds/",
+      "verification": {
+        "api_usage": {
+          "input_tokens": 3722,
+          "output_tokens": 6580,
+          "requests": 1,
+          "total_tokens": 10302
+        },
+        "article_focus": "Investigation exposing suspected North Korean remote IT workers infiltrating Canadian workplaces, including a BC government IT contract, to generate illicit revenue for Pyongyang\u2019s weapons programs.",
+        "benefit_type": "diverted_entrusted_assets",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "embezzlement_or_diversion",
+        "corruption_case": {
+          "actor": "Suspected North Korean remote IT workers",
+          "alleged_abuse": "Posing under false identities to obtain remote IT jobs, gaining trusted access to employer systems, stealing money or holding data ransom, and diverting wages",
+          "beneficiary": "North Korean regime / Pyongyang (weapons programs)",
+          "entrusted_role": "Software developers placed on an IT contract for British Columbia\u2019s business registry",
+          "improper_benefit": "Salaries and stolen funds funneled back to finance North Korea\u2019s weapons programs (illicit revenue)"
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "Columbia\u2019s business registry were likely North Korean, CBC found. They were placed on an IT contract with the government by a staffing firm based in the province\u2019s Lower Mainland. The first employee hired by the firm",
+            "programs in direct evasion of sanctions. In the process, they can gain access to proprietary information, hold data ransom from their employers or steal money directly from the companies that hired them. The United"
+          ],
+          "private_gain": [
+            "by covertly working remote tech jobs all over the world. To secure these positions, they pose as people of other nationalities and apply for remote jobs. Then they funnel their salaries back into Pyongyang\u2019s weapons",
+            "Nations estimates that the IT workers generate between $250 million and $600 million annually. Cybersecurity experts say that the U.S. workforce has long been the most common target, but the investigation by CBC\u2019s"
+          ],
+          "substantive_corruption_coverage": [
+            "about a Canadian resident who helped North Korean workers carry out fraudulent activities. Plus, in an undercover probe, reporters came face-to-face with an operative. The findings were part of a yearlong investigation",
+            "into the North Korean remote IT worker scheme, a state-directed operation to generate illicit revenue for the regime\u2019s weapons programs. Teams of skilled tech workers help finance North Korea\u2019s nuclear weapons programs"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "into the North Korean remote IT worker scheme, a state-directed operation to generate illicit revenue for the regime\u2019s weapons programs. Teams of skilled tech workers help finance North Korea\u2019s nuclear weapons programs",
+          "by covertly working remote tech jobs all over the world. To secure these positions, they pose as people of other nationalities and apply for remote jobs. Then they funnel their salaries back into Pyongyang\u2019s weapons",
+          "Columbia\u2019s business registry were likely North Korean, CBC found. They were placed on an IT contract with the government by a staffing firm based in the province\u2019s Lower Mainland. The first employee hired by the firm"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "The article documents a CBC yearlong investigation finding suspected North Korean remote IT workers placed on a British Columbia government IT contract who used those trusted positions to steal/divert salaries and funnel funds to Pyongyang\u2019s weapons programs. That shows abuse of an entrusted role for illicit financial gain and is the piece\u2019s central subject.",
+        "reasoning_effort": "high"
+      }
     },
     "a4f88eec5649e3bf5d4aec14de4e278d38e911bc7b1302ba0605887f003c6779": {
       "api_usage": {
@@ -7876,6 +9129,91 @@
       "source": "Mongabay",
       "title": "Tigers reclaim lost territory in Thailand as conservation efforts start to pay off",
       "url": "https://news.mongabay.com/2026/11/tigers-reclaim-lost-territory-in-thailand-as-conservation-efforts-start-to-pay-off/"
+    },
+    "adc2451de586a46718eaf4af0169adf82fed255748fa23a50122e84a7423dc1a": {
+      "api_usage": {
+        "input_tokens": 5091,
+        "output_tokens": 326,
+        "requests": 1,
+        "total_tokens": 5417
+      },
+      "article_focus": "conservation science / biodiversity reporting",
+      "article_input": {
+        "available_text_chars": 11206,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "bc9f40248c952a8a87468441f8774894619914f31039a0213bc0e0a91c2a008f",
+        "text_chars": 11206,
+        "truncated": false
+      },
+      "author": "Isabel Gil",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-01T19:36:36Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is a conservation science piece about hidden bat diversity and extinction risk; it contains no allegations or descriptions of abuse of entrusted power or private gain, so it does not meet the corruption criteria.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5091,
+          "output_tokens": 326,
+          "requests": 1,
+          "total_tokens": 5417
+        },
+        "article_focus": "conservation science / biodiversity reporting",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is a conservation science piece about hidden bat diversity and extinction risk; it contains no allegations or descriptions of abuse of entrusted power or private gain, so it does not meet the corruption criteria.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Hidden bat diversity in the tropical Americas points to overlooked conservation risks",
+      "url": "https://news.mongabay.com/2026/11/hidden-bat-diversity-in-the-tropical-americas-points-to-overlooked-conservation-risks/"
     },
     "adf900c37bc2ef345eeaded08e1d1ab80b5dadbfbbfd7a393c458e01346a6fd7": {
       "api_usage": {
@@ -9111,6 +10449,91 @@
       "title": "Collapsed Surrogacy Agency Loses U.S. Civil Case After Court No-Show",
       "url": "https://www.occrp.org/en/news/collapsed-surrogacy-agency-loses-us-civil-case-after-court-no-show"
     },
+    "cef620d65138cd89c5713ddde03b13adecfd29deb30590414c65db968a3540bf": {
+      "api_usage": {
+        "input_tokens": 8967,
+        "output_tokens": 582,
+        "requests": 1,
+        "total_tokens": 9549
+      },
+      "article_focus": "Environmental policy and reef protection (Australian government actions and UNESCO lobbying)",
+      "article_input": {
+        "available_text_chars": 55434,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "df05582ed0da7d316a1b8a6a96b42127d2166bb79fab59eb649f8460d4492080",
+        "text_chars": 24000,
+        "truncated": true
+      },
+      "author": "Mike DiGirolamo",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-01T19:37:30Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "industrial_policy_or_competition",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article discusses government lobbying and fossil fuel approvals affecting the Great Barrier Reef but does not allege or document an abuse of entrusted power for private (improper) gain or any specific corrupt mechanism (bribery, self-dealing, embezzlement, nepotism, etc.). Therefore it does not meet the strict corruption criteria.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 8967,
+          "output_tokens": 582,
+          "requests": 1,
+          "total_tokens": 9549
+        },
+        "article_focus": "Environmental policy and reef protection (Australian government actions and UNESCO lobbying)",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "industrial_policy_or_competition",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article discusses government lobbying and fossil fuel approvals affecting the Great Barrier Reef but does not allege or document an abuse of entrusted power for private (improper) gain or any specific corrupt mechanism (bribery, self-dealing, embezzlement, nepotism, etc.). Therefore it does not meet the strict corruption criteria.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Peak El Ni\u00f1o is coming. Is Australia doing enough to protect the Great Barrier Reef?",
+      "url": "https://news.mongabay.com/podcast/2026/12/peak-el-nino-is-coming-is-australia-doing-enough-to-protect-the-great-barrier-reef/"
+    },
     "cfffa6b159022e3f22295050abe3d48ebebb1f226db8a88075c762025633e087": {
       "api_usage": {
         "input_tokens": 1511,
@@ -9268,6 +10691,167 @@
       "title": "El Ni\u00f1o drove drought, but climate change intensified Indonesia\u2019s fire crisis: Study",
       "url": "https://news.mongabay.com/short-article/2026/11/el-nino-drove-drought-but-climate-change-intensified-indonesias-fire-crisis-study/"
     },
+    "d3f244a148b8f06dac2a017175c387af59e1fcd4b94ee626d2673216e2049a9c": {
+      "api_usage": {
+        "input_tokens": 8242,
+        "output_tokens": 5427,
+        "requests": 2,
+        "total_tokens": 13669
+      },
+      "article_focus": "Analysis of alleged mining revenue leakage and diversion in Liberia's extractive sector",
+      "article_input": {
+        "available_text_chars": 8074,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "ad59586dcaa5c7c6b609a6f59b1796041f5db52a86ef018a9e6cbdf380d04f78",
+        "text_chars": 8074,
+        "truncated": false
+      },
+      "author": "Michael Jenkins",
+      "benefit_type": "diverted_entrusted_assets",
+      "checked_at": "2026-12-01T19:36:31Z",
+      "checks": {
+        "abuse_of_entrusted_power": true,
+        "private_gain": true,
+        "substantive_corruption_coverage": true
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "embezzlement_or_diversion",
+      "corruption_case": {
+        "actor": "Liberian government and agencies (e.g., Ministry of Mines and Energy)",
+        "alleged_abuse": "Under-reporting/monitoring gaps in mineral trade and diverting millions in legally required community payments to the country's central coffers",
+        "beneficiary": "the country's central government / national coffers",
+        "entrusted_role": "Monitoring mineral production and exports, collecting royalties, and administering legally required community compensation/payments",
+        "improper_benefit": "Estimated uncollected government revenue (~$97 million) and diverted community development payments; trade-reporting discrepancy (~$2.7 billion)"
+      },
+      "coverage_type": "corruption_analysis",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [
+          "entitled to various forms of compensation and development benefits, yet the government has taken millions of dollars legally required to benefit the communities most affected by mining and diverted them to the country\u2019s",
+          "recent assessment by our team at Forest Trends uncovered a staggering discrepancy: in the last 15 years, countries importing minerals from Liberia reported receiving at least $2.7 billion more than Liberia itself"
+        ],
+        "private_gain": [
+          "rates to this gap suggests to us that at least $97 million in government revenue has gone uncollected. That\u2019s money that could have helped finance schools, health care, clean water, and local development. These findings",
+          "entitled to various forms of compensation and development benefits, yet the government has taken millions of dollars legally required to benefit the communities most affected by mining and diverted them to the country\u2019s"
+        ],
+        "substantive_corruption_coverage": [
+          "Liberia lost billions in past mining revenues. Will the next boom benefit local communities? (commentary) Michael Jenkins 30 Nov 2026 Africa As Liberia prepares for another mining boom, billions in discrepancies in",
+          "recent assessment by our team at Forest Trends uncovered a staggering discrepancy: in the last 15 years, countries importing minerals from Liberia reported receiving at least $2.7 billion more than Liberia itself",
+          "entitled to various forms of compensation and development benefits, yet the government has taken millions of dollars legally required to benefit the communities most affected by mining and diverted them to the country\u2019s"
+        ]
+      },
+      "decision": "publish",
+      "evidence": [
+        "recent assessment by our team at Forest Trends uncovered a staggering discrepancy: in the last 15 years, countries importing minerals from Liberia reported receiving at least $2.7 billion more than Liberia itself",
+        "rates to this gap suggests to us that at least $97 million in government revenue has gone uncollected. That\u2019s money that could have helped finance schools, health care, clean water, and local development. These findings",
+        "entitled to various forms of compensation and development benefits, yet the government has taken millions of dollars legally required to benefit the communities most affected by mining and diverted them to the country\u2019s"
+      ],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Publish: the commentary presents specific, evidence-backed allegations of revenue leakage and diversion in Liberia\u2019s mining sector. It documents a $2.7B export-reporting gap (5), an estimated $97M in uncollected royalties (7), and that the government diverted legally required community payments to national coffers (13), satisfying entrusted-role abuse, improper gain, and corruption-focused analysis.",
+      "reasoning_effort": "high",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3993,
+          "output_tokens": 760,
+          "requests": 1,
+          "total_tokens": 4753
+        },
+        "article_focus": "corruption analysis",
+        "benefit_type": "diverted_entrusted_assets",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "embezzlement_or_diversion",
+        "corruption_case": {
+          "actor": "Liberian government (government authorities)",
+          "alleged_abuse": "diverting millions of dollars legally required to benefit affected communities into the country\u2019s general coffers and failing to properly monitor exports/revenues",
+          "beneficiary": "the country\u2019s coffers / government (implied state benefit)",
+          "entrusted_role": "management and disbursement of mining revenues and legally required payments to mining-affected communities",
+          "improper_benefit": "at least $97 million in government revenue uncollected/diverted (and a $2.7 billion discrepancy in trade records suggesting broader loss of revenue)"
+        },
+        "coverage_type": "corruption_analysis",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "entitled to various forms of compensation and development benefits, yet the government has taken millions of dollars legally required to benefit the communities most affected by mining and diverted them to the country\u2019s",
+            "reported exporting. A gap of this magnitude raises questions about how Liberia monitors its mineral production, exports, and revenues, and who is benefiting from weaknesses in that system. Applying existing royalty"
+          ],
+          "private_gain": [
+            "rates to this gap suggests to us that at least $97 million in government revenue has gone uncollected. That\u2019s money that could have helped finance schools, health care, clean water, and local development. These findings",
+            "recent assessment by our team at Forest Trends uncovered a staggering discrepancy: in the last 15 years, countries importing minerals from Liberia reported receiving at least $2.7 billion more than Liberia itself",
+            "entitled to various forms of compensation and development benefits, yet the government has taken millions of dollars legally required to benefit the communities most affected by mining and diverted them to the country\u2019s"
+          ],
+          "substantive_corruption_coverage": [
+            "Liberia lost billions in past mining revenues. Will the next boom benefit local communities? (commentary) Michael Jenkins 30 Nov 2026 Africa As Liberia prepares for another mining boom, billions in discrepancies in",
+            "recent assessment by our team at Forest Trends uncovered a staggering discrepancy: in the last 15 years, countries importing minerals from Liberia reported receiving at least $2.7 billion more than Liberia itself",
+            "entitled to various forms of compensation and development benefits, yet the government has taken millions of dollars legally required to benefit the communities most affected by mining and diverted them to the country\u2019s"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "recent assessment by our team at Forest Trends uncovered a staggering discrepancy: in the last 15 years, countries importing minerals from Liberia reported receiving at least $2.7 billion more than Liberia itself",
+          "rates to this gap suggests to us that at least $97 million in government revenue has gone uncollected. That\u2019s money that could have helped finance schools, health care, clean water, and local development. These findings",
+          "entitled to various forms of compensation and development benefits, yet the government has taken millions of dollars legally required to benefit the communities most affected by mining and diverted them to the country\u2019s"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "Article\u2019s main purpose is to analyse missing mining revenues and alleged diversion of legally required community payments to state coffers, presenting concrete figures and urging reform. It alleges abuse of public fiduciary responsibilities for material private/state gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Liberia lost billions in past mining revenues. Will the next boom benefit local communities? (commentary)",
+      "url": "https://news.mongabay.com/2026/11/liberia-lost-billions-in-past-mining-revenues-will-the-next-boom-benefit-local-communities-commentary/",
+      "verification": {
+        "api_usage": {
+          "input_tokens": 4249,
+          "output_tokens": 4667,
+          "requests": 1,
+          "total_tokens": 8916
+        },
+        "article_focus": "Analysis of alleged mining revenue leakage and diversion in Liberia's extractive sector",
+        "benefit_type": "diverted_entrusted_assets",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "embezzlement_or_diversion",
+        "corruption_case": {
+          "actor": "Liberian government and agencies (e.g., Ministry of Mines and Energy)",
+          "alleged_abuse": "Under-reporting/monitoring gaps in mineral trade and diverting millions in legally required community payments to the country's central coffers",
+          "beneficiary": "the country's central government / national coffers",
+          "entrusted_role": "Monitoring mineral production and exports, collecting royalties, and administering legally required community compensation/payments",
+          "improper_benefit": "Estimated uncollected government revenue (~$97 million) and diverted community development payments; trade-reporting discrepancy (~$2.7 billion)"
+        },
+        "coverage_type": "corruption_analysis",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "entitled to various forms of compensation and development benefits, yet the government has taken millions of dollars legally required to benefit the communities most affected by mining and diverted them to the country\u2019s",
+            "recent assessment by our team at Forest Trends uncovered a staggering discrepancy: in the last 15 years, countries importing minerals from Liberia reported receiving at least $2.7 billion more than Liberia itself"
+          ],
+          "private_gain": [
+            "rates to this gap suggests to us that at least $97 million in government revenue has gone uncollected. That\u2019s money that could have helped finance schools, health care, clean water, and local development. These findings",
+            "entitled to various forms of compensation and development benefits, yet the government has taken millions of dollars legally required to benefit the communities most affected by mining and diverted them to the country\u2019s"
+          ],
+          "substantive_corruption_coverage": [
+            "Liberia lost billions in past mining revenues. Will the next boom benefit local communities? (commentary) Michael Jenkins 30 Nov 2026 Africa As Liberia prepares for another mining boom, billions in discrepancies in",
+            "recent assessment by our team at Forest Trends uncovered a staggering discrepancy: in the last 15 years, countries importing minerals from Liberia reported receiving at least $2.7 billion more than Liberia itself",
+            "entitled to various forms of compensation and development benefits, yet the government has taken millions of dollars legally required to benefit the communities most affected by mining and diverted them to the country\u2019s"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "recent assessment by our team at Forest Trends uncovered a staggering discrepancy: in the last 15 years, countries importing minerals from Liberia reported receiving at least $2.7 billion more than Liberia itself",
+          "rates to this gap suggests to us that at least $97 million in government revenue has gone uncollected. That\u2019s money that could have helped finance schools, health care, clean water, and local development. These findings",
+          "entitled to various forms of compensation and development benefits, yet the government has taken millions of dollars legally required to benefit the communities most affected by mining and diverted them to the country\u2019s"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "Publish: the commentary presents specific, evidence-backed allegations of revenue leakage and diversion in Liberia\u2019s mining sector. It documents a $2.7B export-reporting gap (5), an estimated $97M in uncollected royalties (7), and that the government diverted legally required community payments to national coffers (13), satisfying entrusted-role abuse, improper gain, and corruption-focused analysis.",
+        "reasoning_effort": "high"
+      }
+    },
     "d4ce781fdd36226ef26db033d8fec4ceb69e784928a9450ec2580c6785d87daf": {
       "api_usage": {
         "input_tokens": 3322,
@@ -9400,6 +10984,107 @@
       "source": "Mongabay",
       "title": "Indiana Jones at the fish market: David Ebert on a life spent searching for \u2018lost sharks\u2019",
       "url": "https://news.mongabay.com/2026/11/indiana-jones-at-the-fish-market-david-ebert-on-a-life-spent-searching-for-lost-sharks/"
+    },
+    "d739dab6f8023bcf48623bae8349addfdc2c9c11b506374d0d5f353b51d87001": {
+      "api_usage": {
+        "input_tokens": 5089,
+        "output_tokens": 1071,
+        "requests": 1,
+        "total_tokens": 6160
+      },
+      "article_focus": "reporting an arrest and seizure of undeclared wildlife parts at a private conservancy, raising questions about compliance and oversight",
+      "article_input": {
+        "available_text_chars": 11740,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "b09980dd5afc2fbd4c24b39764fce87cf35e6323273774898e65eb984445467b",
+        "text_chars": 11740,
+        "truncated": false
+      },
+      "author": "Jackson Ambole Okata",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-01T19:37:21Z",
+      "checks": {
+        "abuse_of_entrusted_power": true,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "Justin Heath",
+        "alleged_abuse": "Undeclared possession of two elephant tusks, a dried lion skin and firearms found at the conservancy and at the CEO's residence",
+        "beneficiary": "undetermined/unknown",
+        "entrusted_role": "Chief Executive Officer of Ol Pejeta Conservancy",
+        "improper_benefit": "possession and retention of undeclared protected wildlife trophies (origin and purpose not established)"
+      },
+      "coverage_type": "corruption_reporting",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [
+          "Ol Pejeta CEO arrested by Kenyan authorities following seizure of undeclared wildlife parts Jackson Ambole Okata 1 Dec 2026 Africa Kenyan police arrested Justin Heath, the chief executive officer of Ol Pejeta",
+          "recovered seven firearms and ammunition of various calibers from the boot of a vehicle at the premises. The search was subsequently extended to the conservancy\u2019s armory, where detectives recovered two elephant tusks",
+          "weighing 31.10 kilograms and 28.50 kilograms, respectively, alongside a dried lion skin. \u201cNeither the tusks nor the lion skin had been declared to KWS or entered in the conservancy\u2019s records, raising further questions"
+        ],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [
+        "Ol Pejeta CEO arrested by Kenyan authorities following seizure of undeclared wildlife parts Jackson Ambole Okata 1 Dec 2026 Africa Kenyan police arrested Justin Heath, the chief executive officer of Ol Pejeta",
+        "recovered seven firearms and ammunition of various calibers from the boot of a vehicle at the premises. The search was subsequently extended to the conservancy\u2019s armory, where detectives recovered two elephant tusks",
+        "weighing 31.10 kilograms and 28.50 kilograms, respectively, alongside a dried lion skin. \u201cNeither the tusks nor the lion skin had been declared to KWS or entered in the conservancy\u2019s records, raising further questions"
+      ],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports an arrest of a conservancy CEO and recovery of undeclared protected wildlife trophies, suggesting misuse of an entrusted conservation role; however the piece does not establish a private benefit or corrupt mechanism (sale, self-dealing, kickbacks), so not all corruption criteria are met.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5089,
+          "output_tokens": 1071,
+          "requests": 1,
+          "total_tokens": 6160
+        },
+        "article_focus": "reporting an arrest and seizure of undeclared wildlife parts at a private conservancy, raising questions about compliance and oversight",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "Justin Heath",
+          "alleged_abuse": "Undeclared possession of two elephant tusks, a dried lion skin and firearms found at the conservancy and at the CEO's residence",
+          "beneficiary": "undetermined/unknown",
+          "entrusted_role": "Chief Executive Officer of Ol Pejeta Conservancy",
+          "improper_benefit": "possession and retention of undeclared protected wildlife trophies (origin and purpose not established)"
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "Ol Pejeta CEO arrested by Kenyan authorities following seizure of undeclared wildlife parts Jackson Ambole Okata 1 Dec 2026 Africa Kenyan police arrested Justin Heath, the chief executive officer of Ol Pejeta",
+            "recovered seven firearms and ammunition of various calibers from the boot of a vehicle at the premises. The search was subsequently extended to the conservancy\u2019s armory, where detectives recovered two elephant tusks",
+            "weighing 31.10 kilograms and 28.50 kilograms, respectively, alongside a dried lion skin. \u201cNeither the tusks nor the lion skin had been declared to KWS or entered in the conservancy\u2019s records, raising further questions"
+          ],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "review",
+        "evidence": [
+          "Ol Pejeta CEO arrested by Kenyan authorities following seizure of undeclared wildlife parts Jackson Ambole Okata 1 Dec 2026 Africa Kenyan police arrested Justin Heath, the chief executive officer of Ol Pejeta",
+          "recovered seven firearms and ammunition of various calibers from the boot of a vehicle at the premises. The search was subsequently extended to the conservancy\u2019s armory, where detectives recovered two elephant tusks",
+          "weighing 31.10 kilograms and 28.50 kilograms, respectively, alongside a dried lion skin. \u201cNeither the tusks nor the lion skin had been declared to KWS or entered in the conservancy\u2019s records, raising further questions"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "Article reports an arrest of a conservancy CEO and recovery of undeclared protected wildlife trophies, suggesting misuse of an entrusted conservation role; however the piece does not establish a private benefit or corrupt mechanism (sale, self-dealing, kickbacks), so not all corruption criteria are met.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Ol Pejeta CEO arrested by Kenyan authorities following seizure of undeclared wildlife parts",
+      "url": "https://news.mongabay.com/2026/12/ol-pejeta-ceo-arrested-by-kenyan-authorities-following-seizure-of-undeclared-wildlife-parts/"
     },
     "d7a71cfb9e4f8fbe7963398b2a05abdc83d2a49a3139c3a564a6c36ee99aac2e": {
       "api_usage": {
@@ -10599,6 +12284,99 @@
       "title": "Kiwi return to Wellington hills after 150 years in M\u0101ori-led conservation milestone",
       "url": "https://news.mongabay.com/short-article/2026/11/kiwi-return-to-wellington-hills-after-150-years-in-maori-led-conservation-milestone/"
     },
+    "ecddd3f6adf9b5e766a1fdb70f4ac8435fb5e37d84608b9498d89df48435855f": {
+      "api_usage": {
+        "input_tokens": 5913,
+        "output_tokens": 302,
+        "requests": 1,
+        "total_tokens": 6215
+      },
+      "article_focus": "Describing small community oyster reef restoration projects, methods, outcomes and community engagement",
+      "article_input": {
+        "available_text_chars": 13017,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "7dc33d6e73afaa7e270ec3198bd1280d05bdbbc425f8a0e8ffec4c7d8da7de37",
+        "text_chars": 13017,
+        "truncated": false
+      },
+      "author": "Liz Kimbrough",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-01T19:36:56Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [
+        "Small community projects are helping bring the world\u2019s lost oyster reefs back Liz Kimbrough 1 Dec 2026 Asia Oyster reefs are among the most endangered marine habitats on Earth, with an estimated 85% lost globally.",
+        "Thousands of small reef restoration projects have been built over the past decade using recycled oyster shells. Experts say community-built reefs cost far less and encourage community engagement. Restored reefs gain",
+        "its land. In 2019, volunteers stacked thousands of bags of recycled oyster shell by hand at a site in Lafourche parish, where Pointe-au-Chien is located. The result was a reef a bit longer than a football field, built"
+      ],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article describes community oyster reef restoration projects and ecological benefits; it does not allege misuse of entrusted power or private gain tied to an entrusted role, so it does not meet the strict definition of corruption.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5913,
+          "output_tokens": 302,
+          "requests": 1,
+          "total_tokens": 6215
+        },
+        "article_focus": "Describing small community oyster reef restoration projects, methods, outcomes and community engagement",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [
+          "Small community projects are helping bring the world\u2019s lost oyster reefs back Liz Kimbrough 1 Dec 2026 Asia Oyster reefs are among the most endangered marine habitats on Earth, with an estimated 85% lost globally.",
+          "Thousands of small reef restoration projects have been built over the past decade using recycled oyster shells. Experts say community-built reefs cost far less and encourage community engagement. Restored reefs gain",
+          "its land. In 2019, volunteers stacked thousands of bags of recycled oyster shell by hand at a site in Lafourche parish, where Pointe-au-Chien is located. The result was a reef a bit longer than a football field, built"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "The article describes community oyster reef restoration projects and ecological benefits; it does not allege misuse of entrusted power or private gain tied to an entrusted role, so it does not meet the strict definition of corruption.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Small community projects are helping bring the world\u2019s lost oyster reefs back",
+      "url": "https://news.mongabay.com/2026/12/small-community-projects-are-helping-bring-the-worlds-lost-oyster-reefs-back/"
+    },
     "ee69c3cdff7ba3c8e7929e016b97f6945a9a62126dc2dab2b27c395ce4706ebe": {
       "api_usage": {
         "input_tokens": 3318,
@@ -11119,7 +12897,7 @@
     "https://news.mongabay.com/feed/",
     "https://globalvoices.org/feed/"
   ],
-  "last_checked_date": "2026-11-30",
+  "last_checked_date": "2026-12-01",
   "posted": {
     "16e73a92b8a802615bd3d0ab9c516ba39414e9184fa260e4f35cae472af1f69b": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3httumewek2n3",
     "1ce0cdf4cdf5cef72f7b13cb40cfedc4e597e8dfb21e1792ba2a51b118bd0396": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3tsahynazfnrr",
@@ -11132,6 +12910,7 @@
     "75439f5babebc3c23633bae23a97d6126993e07682d3359c9b6c0e6ee9723645": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/bekwzfipyrky4",
     "8ff6f2fbfcc730ed27b9dcb55e5572bdb584ab41503cd2c3a22f670f4f06bf99": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/2zxrmzjygigbh",
     "a26e383d5e466f57111ac61c4b918ba5cc55b1e70ae4abab2ad741a47aa0a800": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/46vlsbpj6gvur",
+    "a3c169f3390afaf40edfceb96c44463ff249651681e607991c8c8ae3936e87c8": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/4bkfdygwkpyro",
     "adf900c37bc2ef345eeaded08e1d1ab80b5dadbfbbfd7a393c458e01346a6fd7": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/4vyc2shxw7vto",
     "ae0358698415e799d17c937c4e5604a443fd4ce7c614f547210219aa6d1e2f15": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/4w2usha43ftwt",
     "b462926530d19c3fbed01273189c237a19f36b6d030866b6596c63db3dcafdbf": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/5csomgosh5b3z",
@@ -11139,6 +12918,7 @@
     "c01b678f85dbff348cda14bb32244276a8cb56859d4f993365fe39fa1bfc60ac": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/62avbly4xrzto",
     "c50075cedfde695cd7af73e2b5e26545d056d3a831c8f8c54f10cb16265db5da": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/6e25ptvjxwuew",
     "cdf9ea3dee7a7d2fdab4882abcdb7b79db0f6cc100b110c9513dd789123f408d": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/6vyjebrrbozdj",
+    "d3f244a148b8f06dac2a017175c387af59e1fcd4b94ee626d2673216e2049a9c": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/7bwm6o76flw5h",
     "d7a71cfb9e4f8fbe7963398b2a05abdc83d2a49a3139c3a564a6c36ee99aac2e": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/7jdswzij6z5xy",
     "d87905132e507522ecbfc073813b7dde5e9bde4960621febfd9f68f1282bfceb": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/7kyc74gr72xd4",
     "dc3e2fbbd0b8bb9a5fe147b1bbaf33f48a1c86826a46e9b3ba67dd0ff3e9b5f2": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/7sjljrjcfliwu",
@@ -11185,6 +12965,7 @@
     "120863f7a08274db4eb05a59218465b0487abbc771a50ad847a217ae1fc86356",
     "1346b7e7b4e34091e937621c1f931f773449969deca891623f1f064d99d27d3c",
     "136cc7bd9dbf5bb044e5dc9ec68dce7d3d28fb90231dbc6371be98180a13ac52",
+    "13817e8aa0ab7a5efacac0a09b5b3148a6e9a063de7d64ac252f96140af3b57e",
     "13d200c5fb7d8ad05478bfe99bfda4d692316bc15ba56fbfb6cbf55153d0e148",
     "1598a200ac5e8e1ad032f32338cc408bcc5de67d904098c781035708b878cbcb",
     "1616a9fe44f6e110a20a18d3dc0ef3cd062020dc3f3f7b811c23f97f93753f24",
@@ -11231,6 +13012,7 @@
     "292d7fad868a6817fdbae613f8192200fe02d302fb9b63575b3f7b63a19d7913",
     "293a2c0fb5340971e6a983cebd75ae0b1fabbf26044dda5749ccf9457a37f63a",
     "294570f63cd6e493a0b0c105cd2bce3323a87b0085e2f7a44bda4323bb5f7e25",
+    "29665bbcb7d8765364ed4e1cada10d7d71d0992eee15b324b8465227731d9f0a",
     "29afecaac4590fe0c96f52174603536cd71ebc84489d9f36fbd476793714b9fa",
     "29bdd0b07201a59c1273112758591e23cbfba3e9edba3808eb49157678a8ee43",
     "2a061958a56d79742820eac0c5672b42571eed316e0af973db351bc6235c708c",
@@ -11239,6 +13021,7 @@
     "2c6909ee8a217daca897f52c9989b3707f8d0f674905f60f7dd0e88ccc661395",
     "2d6e89728dba8ad52ff6b340e567284def611bd07f4e8868436b56ed8cf4a5c0",
     "2dce151e180e653c918188e0bd7fb5e67b06efac8b264a23994b5be32f24d28d",
+    "2e7e6073134ed9c71c91f3e5910c428704b747dc7e6796bb491e77c28f656444",
     "2eed5c5afd63e5f5d765615bd54b45c23332925106fcc5ce4585ca49e3b569ac",
     "2f9035c46468d5014dac7192fee61c88a2f5c1d5e4b790a06f40e126b3e72dd7",
     "30804fa98bf9965a612a768607a843f70e2820597c503fefadf2f188c32bbad2",
@@ -11246,6 +13029,7 @@
     "319938c7a7d56a11948d8f8b6bb284b84e18b8741a0cbf508068042ac8bcef6f",
     "3205e9b96345b7511cf0632973f27022798f72d965ff7c413910a89684814bb8",
     "32372d315d5d21da8f59e4686bc7c4c25bcc8d41cf61d4b0f6eace60f27c8965",
+    "32acf5b502767c4af74dfe4ad39479afa89225633c38c0570f0d96595151e65b",
     "32ede1e9f21fdf490ba8681e5edb2cbe93459e6c823a6556c471aca798a4e98b",
     "34711c2647fff79013c96b9e9467801401badb2ed864628a56e60a3de1b921be",
     "34777dc9749a419a154e576ea4ef9fe3c107a4c303aeedc72ba35d6a05cfe8f4",
@@ -11265,6 +13049,7 @@
     "3b8f25daae542a9208109c17859279e6c7b06c6a3ff2b74928419cf6ca815eea",
     "3b9c91b452af52b0c8db07b8c05fcf92c19feb12b78870c1af80aee8c93c9815",
     "3b9e0da62e79a3681d70dde82e0c601d14553103d8334cb8c448b0f27289b1f5",
+    "3c9c8c73833a06d8af9df4ccc2cd27bbd2326895028956ede0e9bcdefc69a81a",
     "3cf58729cfc0917a3ec800b6565126fa6cdbf5fa95212d94112a27b10eb939bf",
     "3d11fb1cb1a53fa666d3d7f1c54ca407bc04aad6ff87345580e9ede5f8cd2aea",
     "3e643ff83cf2fbe0791d8950dadfb9f9cfe6a708a0484156cc7dbdea9ecc6e02",
@@ -11274,6 +13059,7 @@
     "412a9ff2eed29efb0c2d3ed5ff55e1cc333c82a758d5ca0d8c617946fb707c12",
     "4280ff1c14f07a896f9e041e5269dc972a763339853c4d9526293661ff4fc990",
     "42ac81d68e0aa018bb2c0f5c87a17f394d231bffe8a6aeb4b63d145ca47af4eb",
+    "4493842e5eae29986b2315f28c2e30d8db29e09d5402865db6bd78be825c14bc",
     "44ff3c862d5d759a555fd5c4353384fa105bb915f2bdaec3b903d04f00b63754",
     "4524c9f9358089d4774acbf38fd8914235e455b41b7ec23b80079d748e2b9845",
     "45c3d3327f58d875b0605d0c8a2175e0c2efd0528968f4ca5b275308276fad20",
@@ -11286,14 +13072,17 @@
     "488cd5cf1f3110ea2888555d84cafa225dc189ddb39267f4399da9bf04308ddb",
     "490d63fb47530eabcb97b67da155a5794264c48e360aaf8e8d7cf3021efce5cc",
     "493f0dadcbd9a2c2bf4541c530b1b57724bdb6323e43e1cd62efdec03ea8244b",
+    "49ca48dfd7e50ea269bacf7ba48a2138947ae57c0d33ac2e3ecc67319c9b3168",
     "4a132d1169f022ec0362aa9ab1d77ff7dd978777fdf4988c9a4bd87368fb4f5c",
     "4b5820e35b60ab0eeff40fc88150309090db155b15634ccb61160e81c9cd546d",
     "4b5bf258ea2e93cf931d2e958313d72e076689ba8bcce8bb67bd4b9f5ad7734c",
     "4c8c54bffa8d3402b43a2cd4e375a94d8f7eb33322f994f476e10e7c839d10d7",
     "4d206a4d6516585e30a9a0b7754b75b6470ce7be29ee115e9471d35046ddf845",
+    "4eb316218f39c81d614b298b38caa96943d35bba21596064fcb88ef9107f62fb",
     "4f4aeba905ded89aba4b630a5266836ee24e70638645251202f762641b260fb7",
     "4f8abe3e96ab31ad68ab990d43e01016caf8bafb4eb312997632dd615a9dc85b",
     "50e81e4e4ba9ddfc7d0c35564e74dbd89381da7290bd13dea606bbab8a7b0679",
+    "514b06529cd742d2ad397e8c5343cec71126ba93e5ea0332d8eb3c73b56291d3",
     "514f7793f80048d694356ebb0bb158c75aaaebb437b761c65ae0fb56b672e9e7",
     "517345c3038162d346d016951e703091d2fde552f8d2fcbe8a4ea9f7fa45164d",
     "52680ab1aa8ef9ae86b6eaa23c46a49dad72dd7585200d4a0c1a900f2bf2481e",
@@ -11336,10 +13125,12 @@
     "6713611317142462cfbbb9d88c5f8f18c42d9060f00355d5fe969c0ad8557ac8",
     "67a2ea346c95de0d96d33384aa7002833d01b83d160afc3827ebac33b2509831",
     "67d5710e91d0af9ef1a00959266c4921a1a070ad63d014ffc189cce5a279bd4f",
+    "686ab66b2355d8702722980019473d6595fa356c0d2e9e02eb0fa46cef81e8ca",
     "687c76dd10640da6058825a6b85e7343d89473c063fd4e651efd506a19a0b1c6",
     "68add1151efdb9dcfe44bd6d4168e0eac77312027111c85e66b74da1c3006bd3",
     "68d6d35fd52bd1f0281bf7659e365eaaa5e6bd7c85f9820ad0c0210f00db9736",
     "68dcdcf5d8bfcac2122ad08ba5884c1fe403a147b718fe03cb07f1b8bd370046",
+    "6b58309f0986114e8dad04e65ad99983626003eac7c07401f4f3fd5b9a52a148",
     "6b675f6ca7837402364ce0714bdfc4957454214060d097d7d8e5406e47ecdf88",
     "6bc12a38c71465dc4c380d4752488f46ae1260864930fe89ffbe948c7cbb1bed",
     "6beff2d8075cb9bd649b92c18193c21c585c42ae0cf65f18d29c585d35d1d041",
@@ -11397,6 +13188,7 @@
     "80d9998b73d8142cfd9d494f8b2abf4316bfe6f742404a0d6e326562bdd3ee3d",
     "812d62b831c2296e2414e9f052a8b3e4eb91ef999e69627230ff7cbc408765fe",
     "8173a8f14fa4db9cea809a17328ee5929949217836244585bffd51c8ab9585b7",
+    "8300262a1cd023e932348b602ab21bfd6f30a8f3b90e3088f745ecb8153cc902",
     "84065038687d9a853229bcf4223d03d9360ee044cba7ddd6d20ca94eba6c3f2e",
     "844318798f9f4c7a3b89c6ddefc83339d0cf2c1755c0288ea78f676cb6f7b90c",
     "878410766ce99015e93ab2f53b7a4fc5dcf26f0506f8c66bd7a96b12acefd096",
@@ -11434,6 +13226,7 @@
     "96b37c9b71c024dc4f04fd78a3df8eb1688a1c992db10674a33ab58ac39cb791",
     "96fc5fea4175cdfdb36a167622dc552e693f06b4cefe86f0dacdd22fb9343b13",
     "97120f26cae028120e881d78ab4443c549a1dbef4cf1f8558fe30924c9e050a6",
+    "980f7fe6640780fb8d32f7d18285dc408ad7ef3ddf4d446480aa818ba2d91b36",
     "981d86811afc547a72e76ae2fa18cd3f518c525d271e5e01a5c1849d3b455408",
     "9839f615dc45cdfb081fa94337a887a53f14afbc834902454537ad528f368dbc",
     "994b6b3d9dc91f85b906e2e97692d7f817647c0471f00ad847ab55f5c81e5764",
@@ -11460,6 +13253,7 @@
     "a284a2a36a0551751e333beb9fd0c3d9e207da5505804634a3de2b9e920dc2ed",
     "a368545cc94846e126159f5383cdd5a846a7da10e70bdc449d29fbcacf8a26ee",
     "a37f6a59e7ef68bddb31dfeae5606edfaf835d130b4b5c9941da403de6428582",
+    "a3c169f3390afaf40edfceb96c44463ff249651681e607991c8c8ae3936e87c8",
     "a44866f1afe4f053a13bf6b9dc753c674b050ffbaf117ffc660ec5a899211dd2",
     "a4f88eec5649e3bf5d4aec14de4e278d38e911bc7b1302ba0605887f003c6779",
     "a502e639773a64842d6c8103f392c3f6de8cc5025c316d96dc173edea22c605c",
@@ -11471,6 +13265,7 @@
     "abbe566fe3e2cac0f61685c0a48c62f8fc8f7404e8c469d47b3893471aeddf9d",
     "acb631e584693264d6df3ef22ecc8fe6a59af00b8a27aaa5b3823097b2bd8f4a",
     "ad3b81aafd8434ab6833e6db26c20fb53412ef6562a6c454cf03a3410b0c5ce5",
+    "adc2451de586a46718eaf4af0169adf82fed255748fa23a50122e84a7423dc1a",
     "adf900c37bc2ef345eeaded08e1d1ab80b5dadbfbbfd7a393c458e01346a6fd7",
     "ae0358698415e799d17c937c4e5604a443fd4ce7c614f547210219aa6d1e2f15",
     "af4f0acdb11b7fd630130f5d3338cbe47b8e552171cf0071eafc24e13ca4b2ee",
@@ -11531,6 +13326,7 @@
     "cdb54425c9228617cd693f37b7d82d594ea0cf289b4d1809460f787ba946f467",
     "cdf9ea3dee7a7d2fdab4882abcdb7b79db0f6cc100b110c9513dd789123f408d",
     "ce90d6ab9e3d1dc18fc8c3abbd43c8aaf1e03bd7a2684d69030c6ea722c2ab9d",
+    "cef620d65138cd89c5713ddde03b13adecfd29deb30590414c65db968a3540bf",
     "cfffa6b159022e3f22295050abe3d48ebebb1f226db8a88075c762025633e087",
     "d07e18c9c694dea7be04bfc372b745120a12ee57392eeb18ec638389b20215e0",
     "d08d6c0a0b796c95181c318b74cd7163d5cfae904905cf652d16bd5359660a70",
@@ -11539,9 +13335,11 @@
     "d1d7fc834e58046616e1ee7ee593d450908e6d190da02106edd402fbe748b3cd",
     "d21e342a81baca78c2e07ceab8c0a8c5d74d626d3974a5caed5a0faf5af7b69a",
     "d3aedc238ffe003b2aa3bcdc98865cec5009bb6c2cff532b3dd445cb8702de36",
+    "d3f244a148b8f06dac2a017175c387af59e1fcd4b94ee626d2673216e2049a9c",
     "d4ce781fdd36226ef26db033d8fec4ceb69e784928a9450ec2580c6785d87daf",
     "d5d04040527d6b170f46ef927374a3f3e250dd64d74977cefe5f75c66e156f97",
     "d677be0704b3638f836af29de55a739489b0a17de2c37cf9c9f09f95f810f92d",
+    "d739dab6f8023bcf48623bae8349addfdc2c9c11b506374d0d5f353b51d87001",
     "d7a71cfb9e4f8fbe7963398b2a05abdc83d2a49a3139c3a564a6c36ee99aac2e",
     "d7e4cdbe4f8272f0db94d2eb5019430c20769f26ff9c7440cf75007ce711eaef",
     "d817a64be7500eb33d90ddc7fa634b3b11167fdba917dbb35c9b6798e4f3046e",
@@ -11590,6 +13388,7 @@
     "eb556aa4090666f8ed4095e3b03a87feda84c862edd0671dc6e98b263efbdfb4",
     "ebc3399faa1ff2be0effd6b2cd1708298e63974231f354c127c21181ddd1a2cd",
     "ec8e8dee0454417924be7160a7cb353f9bef50b2bc7bf9686bbfdb87b626aa10",
+    "ecddd3f6adf9b5e766a1fdb70f4ac8435fb5e37d84608b9498d89df48435855f",
     "ee69c3cdff7ba3c8e7929e016b97f6945a9a62126dc2dab2b27c395ce4706ebe",
     "f11b5c403c62c8db2153a6ff7516f268b7f9ddccf1bd3a5bfe2ba2497177af5f",
     "f175129e200f41dff0406a5dcb924fe19733c1d8da177a916247160895f6ada7",
