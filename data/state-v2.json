@@ -5,90 +5,90 @@
       {
         "api_usage": {
           "input_tokens": 3970,
-          "output_tokens": 2170,
+          "output_tokens": 2390,
           "requests": 2,
-          "total_tokens": 6140
+          "total_tokens": 6360
         },
         "case": "public_kickbacks",
         "decision": "publish",
         "expected": "publish",
-        "reason": "Article reports prosecutors' allegations that a mayor used her authority over procurement to steer contracts in exchange for payments traced to a shell company she controlled\u2014this clearly alleges abuse of entrusted power for private gain and is focused on the corruption investigation.",
+        "reason": "Prosecutors allege a mayor used her authority over public procurement to steer contracts to a supplier in exchange for payments into her personal account and a shell company she controlled. The text establishes entrusted role, private benefit, and focuses on the corruption investigation.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 3968,
-          "output_tokens": 2091,
+          "output_tokens": 2357,
           "requests": 2,
-          "total_tokens": 6059
+          "total_tokens": 6325
         },
         "case": "private_embezzlement",
         "decision": "publish",
         "expected": "publish",
-        "reason": "The article's main subject is an allegation that a company's treasurer, entrusted with staff pension assets, secretly transferred those assets to his own investment company and concealed the transfers \u2014 a clear allegation of abuse of entrusted power for private enrichment (diversion/embezzlement). The text focuses on that corrupt conduct.",
+        "reason": "The article's main purpose is reporting alleged embezzlement: a company treasurer is accused of abusing his fiduciary role to divert staff pension assets to his own investment company for personal enrichment; the text explicitly describes the entrusted role, the transfers and the improper benefit.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 1854,
-          "output_tokens": 418,
+          "output_tokens": 423,
           "requests": 1,
-          "total_tokens": 2272
+          "total_tokens": 2277
         },
         "case": "foreign_disinformation",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article focuses on foreign disinformation and media-literacy training; it explicitly reports no bribery, diverted resources, self-dealing or illicit financing. No entrusted-role abuse or private gain is alleged, so it does not meet corruption criteria.",
+        "reason": "Article is about foreign disinformation and media-literacy volunteers; it explicitly states there are no corrupt acts (no bribery, diversion, self-dealing or illicit financing). Not primarily about corruption.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1857,
-          "output_tokens": 437,
+          "output_tokens": 572,
           "requests": 1,
-          "total_tokens": 2294
+          "total_tokens": 2429
         },
         "case": "industrial_subsidies",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article describes state bank lending to support industrial policy and a competition probe into subsidies/preferential loans, but explicitly states there are no allegations of self-dealing, kickbacks, diversion or illicit patronage. No abuse of an entrusted role for private gain is alleged, so it does not meet the corruption definition.",
+        "reason": "Article reports a state bank financing industrial policy and notes a competition probe into subsidies and preferential loans but explicitly states no allegations of bribery, self-dealing, diversion or patronage. It does not establish abuse of an entrusted role or private gain as defined, nor is corruption the article's main explanatory focus.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1862,
-          "output_tokens": 642,
+          "output_tokens": 487,
           "requests": 1,
-          "total_tokens": 2504
+          "total_tokens": 2349
         },
         "case": "harmful_business",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article reports platform moderation failures and revenue from harmful content but explicitly states there is no bribery, embezzlement, self-dealing or misuse of delegated authority; it does not establish abuse of entrusted power or private gain as defined for corruption coverage.",
+        "reason": "Article documents platform moderation failures and revenues from harmful content but explicitly states there is no bribery, embezzlement, self-dealing or corrupt use of delegated authority; no abuse of entrusted power or linked improper private gain is alleged and corruption is not the article's focus.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1889,
-          "output_tokens": 633,
+          "output_tokens": 671,
           "requests": 1,
-          "total_tokens": 2522
+          "total_tokens": 2560
         },
         "case": "illustrative_anecdote",
         "decision": "skip",
         "expected": "skip",
-        "reason": "The piece is primarily an advocacy commentary arguing for journalism funding; it only references an old corruption conviction as an illustrative example. Corruption is not the article's main informational purpose, so it does not meet the threshold for publication to the corruption feed.",
+        "reason": "Article is an advocacy commentary for journalism funding; corruption is only an illustrative, old case and not the article's main informational purpose.",
         "status": "passed",
         "verified": false
       }
     ],
     "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "prompt_delivery": [
       {
         "model": "gpt-5-mini",
@@ -7617,6 +7617,18 @@
       "source": "Mongabay",
       "title": "Brazil deploys national security force to Indigenous territory following invasion",
       "url": "https://news.mongabay.com/short-article/2026/11/brazil-deploys-national-security-force-to-indigenous-territory-following-invasion/"
+    },
+    "a3c169f3390afaf40edfceb96c44463ff249651681e607991c8c8ae3936e87c8": {
+      "checked_at": "2026-12-01T02:19:45Z",
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "decision": "review",
+      "evidence": [],
+      "id": "a3c169f3390afaf40edfceb96c44463ff249651681e607991c8c8ae3936e87c8",
+      "reason": "LLM classification failed (HTTP 504, RequestFailed).",
+      "retryable": true,
+      "source": "ICIJ",
+      "title": "North Koreans infiltrated Canadian workforce in weapons financing scheme, CBC documentary finds",
+      "url": "https://www.icij.org/news/2026/11/north-koreans-infiltrated-canadian-workforce-as-part-of-weapons-financing-scheme-cbc-documentary-finds/"
     },
     "a4f88eec5649e3bf5d4aec14de4e278d38e911bc7b1302ba0605887f003c6779": {
       "api_usage": {
