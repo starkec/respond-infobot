@@ -5,90 +5,90 @@
       {
         "api_usage": {
           "input_tokens": 3970,
-          "output_tokens": 2390,
+          "output_tokens": 2444,
           "requests": 2,
-          "total_tokens": 6360
+          "total_tokens": 6414
         },
         "case": "public_kickbacks",
         "decision": "publish",
         "expected": "publish",
-        "reason": "Prosecutors allege a mayor used her authority over public procurement to steer contracts to a supplier in exchange for payments into her personal account and a shell company she controlled. The text establishes entrusted role, private benefit, and focuses on the corruption investigation.",
+        "reason": "The article's main purpose is to report prosecutors' allegations that a mayor abused her procurement authority to steer contracts in exchange for payments. Passages explicitly show the entrusted role, payments to her personal account via a shell company, and an active investigation into kickbacks.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 3968,
-          "output_tokens": 2357,
+          "output_tokens": 2555,
           "requests": 2,
-          "total_tokens": 6325
+          "total_tokens": 6523
         },
         "case": "private_embezzlement",
         "decision": "publish",
         "expected": "publish",
-        "reason": "The article's main purpose is reporting alleged embezzlement: a company treasurer is accused of abusing his fiduciary role to divert staff pension assets to his own investment company for personal enrichment; the text explicitly describes the entrusted role, the transfers and the improper benefit.",
+        "reason": "The article's main purpose is to report an alleged embezzlement: a company treasurer entrusted with staff pension assets is accused of secretly transferring them to his own investment company and concealing the transfers, for personal enrichment (passages 1\u20132). All three corruption criteria are clearly supported.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 1854,
-          "output_tokens": 423,
+          "output_tokens": 362,
           "requests": 1,
-          "total_tokens": 2277
+          "total_tokens": 2216
         },
         "case": "foreign_disinformation",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article is about foreign disinformation and media-literacy volunteers; it explicitly states there are no corrupt acts (no bribery, diversion, self-dealing or illicit financing). Not primarily about corruption.",
+        "reason": "Article focuses on foreign disinformation and volunteer media-literacy training, and explicitly states there is no bribery, diverted resources, self-dealing or illicit financing. No abuse of entrusted power or private gain is alleged and corruption is not the article's main purpose.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1857,
-          "output_tokens": 572,
+          "output_tokens": 492,
           "requests": 1,
-          "total_tokens": 2429
+          "total_tokens": 2349
         },
         "case": "industrial_subsidies",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article reports a state bank financing industrial policy and notes a competition probe into subsidies and preferential loans but explicitly states no allegations of bribery, self-dealing, diversion or patronage. It does not establish abuse of an entrusted role or private gain as defined, nor is corruption the article's main explanatory focus.",
+        "reason": "Article describes state bank support for industrial policy and potential competition distortion; it does not allege misuse of an entrusted role for private gain or any corrupt mechanism.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1862,
-          "output_tokens": 487,
+          "output_tokens": 387,
           "requests": 1,
-          "total_tokens": 2349
+          "total_tokens": 2249
         },
         "case": "harmful_business",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article documents platform moderation failures and revenues from harmful content but explicitly states there is no bribery, embezzlement, self-dealing or corrupt use of delegated authority; no abuse of entrusted power or linked improper private gain is alleged and corruption is not the article's focus.",
+        "reason": "Article reports negligent content moderation and revenue from harmful content but explicitly states there is no bribery, embezzlement, self-dealing or corrupt misuse of delegated authority; does not meet the corruption definition.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1889,
-          "output_tokens": 671,
+          "output_tokens": 512,
           "requests": 1,
-          "total_tokens": 2560
+          "total_tokens": 2401
         },
         "case": "illustrative_anecdote",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article is an advocacy commentary for journalism funding; corruption is only an illustrative, old case and not the article's main informational purpose.",
+        "reason": "Article is an advocacy commentary about funding journalism; the mayor kickbacks are an illustrative past case, not the article's main focus, so substantive corruption coverage is not established.",
         "status": "passed",
         "verified": false
       }
     ],
     "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "prompt_delivery": [
       {
         "model": "gpt-5-mini",
@@ -4684,6 +4684,91 @@
       "title": "Ecuador copper mine advancing despite opposition from Indigenous communities",
       "url": "https://news.mongabay.com/2026/11/ecuador-copper-mine-advancing-despite-opposition-from-indigenous-communities/"
     },
+    "5ae502f99a8cb2e24dac520da79e25e6c95ba94dffd650770cdc7f279afa996d": {
+      "api_usage": {
+        "input_tokens": 5249,
+        "output_tokens": 453,
+        "requests": 1,
+        "total_tokens": 5702
+      },
+      "article_focus": "Workplace safety and industry practices in Hong Kong's construction sector",
+      "article_input": {
+        "available_text_chars": 12230,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "4a99fb5ad758373abd33b10f95d6d216576c4e16a4b3a0909deecdb6a26960dd",
+        "text_chars": 12230,
+        "truncated": false
+      },
+      "author": "Oiwan Lam",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-02T15:49:29Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "general_corporate_harm_or_negligence",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article focuses on workplace safety and industry practices (subcontracting, rushed schedules) rather than alleging misuse of entrusted power for private gain. It notes \u2018vested interests\u2019 in one accident report but gives no concrete allegation of corruption (bribery, self-dealing, diversion of entrusted assets or corrupt favouritism) tied to an identified entrusted role and improper private benefit.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5249,
+          "output_tokens": 453,
+          "requests": 1,
+          "total_tokens": 5702
+        },
+        "article_focus": "Workplace safety and industry practices in Hong Kong's construction sector",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "general_corporate_harm_or_negligence",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article focuses on workplace safety and industry practices (subcontracting, rushed schedules) rather than alleging misuse of entrusted power for private gain. It notes \u2018vested interests\u2019 in one accident report but gives no concrete allegation of corruption (bribery, self-dealing, diversion of entrusted assets or corrupt favouritism) tied to an identified entrusted role and improper private benefit.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "A veteran labour rights activist discusses Hong Kong\u2019s high construction industry fatality rate",
+      "url": "https://globalvoices.org/2026/12/02/a-veteran-labour-rights-activist-discusses-hong-kongs-high-construction-industry-fatality-rate/"
+    },
     "5b1df8d0f7df9ada3bc955d5b3b21cfbe359ae2de5cf655a103593e3ab9a9b80": {
       "api_usage": {
         "input_tokens": 1970,
@@ -7118,6 +7203,91 @@
       "source": "Mongabay",
       "title": "Ecuador\u2019s bioeconomy plan vows sustainability, but faces a test of government priorities",
       "url": "https://news.mongabay.com/2026/11/ecuadors-bioeconomy-plan-vows-sustainability-but-faces-a-test-of-government-priorities/"
+    },
+    "88543d499c892af3db8235f8b98d246e70c85a654bc74f76cf9257e8b78d4329": {
+      "api_usage": {
+        "input_tokens": 8698,
+        "output_tokens": 419,
+        "requests": 1,
+        "total_tokens": 9117
+      },
+      "article_focus": "Report on India\u2019s elephants being pressured by habitat loss, broken migration corridors, human\u2013elephant conflict and mitigation efforts.",
+      "article_input": {
+        "available_text_chars": 23095,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "91a1efee89e28e4b5e1c0fd37db2e7bac83de83499c6b6622f181e56b2b62033",
+        "text_chars": 23095,
+        "truncated": false
+      },
+      "author": "Nirmal Ghosh",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-02T15:49:34Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is primarily about habitat loss, human\u2013elephant conflict and conservation measures. It does not describe an abuse of an entrusted role for private gain, specific corrupt mechanisms, or concrete improper benefits tied to misuse of power.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 8698,
+          "output_tokens": 419,
+          "requests": 1,
+          "total_tokens": 9117
+        },
+        "article_focus": "Report on India\u2019s elephants being pressured by habitat loss, broken migration corridors, human\u2013elephant conflict and mitigation efforts.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is primarily about habitat loss, human\u2013elephant conflict and conservation measures. It does not describe an abuse of an entrusted role for private gain, specific corrupt mechanisms, or concrete improper benefits tied to misuse of power.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Broken corridors, shrinking forests leave India\u2019s elephants under pressure",
+      "url": "https://news.mongabay.com/2026/12/broken-corridors-shrinking-forests-leave-indias-elephants-under-pressure/"
     },
     "885a9aa9504595c34c5aead1556950198d2f06e6912eee1ebc01a562926b5d84": {
       "api_usage": {
@@ -11655,6 +11825,18 @@
       "title": "In Brazil\u2019s prey-rich Pantanal, jaguars reveal a surprisingly social side",
       "url": "https://news.mongabay.com/short-article/2026/11/in-brazils-prey-rich-pantanal-jaguars-reveal-a-surprisingly-social-side/"
     },
+    "e35279126a98042cd03d21273704629b7d5849904139cdc4868501cf605b9147": {
+      "checked_at": "2026-12-02T15:49:35Z",
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "decision": "review",
+      "evidence": [],
+      "id": "e35279126a98042cd03d21273704629b7d5849904139cdc4868501cf605b9147",
+      "reason": "LLM classification failed (HTTP 502, RequestFailed).",
+      "retryable": true,
+      "source": "Mongabay",
+      "title": "Authorities seize 677 wild animals at airport in Peru. Two Chinese nationals arrested",
+      "url": "https://news.mongabay.com/short-article/2026/12/authorities-seize-677-wild-animals-at-airport-in-peru-two-chinese-nationals-arrested/"
+    },
     "e35ff155a7cedb0641bd3a8d3078c4983838858783d7df06b7a143c5fffeab47": {
       "api_usage": {
         "input_tokens": 1490,
@@ -13102,6 +13284,7 @@
     "5a9d0e0935d2582357edf7e8989601040c26151c524460078ee1bef4048dfc69",
     "5abde0b4f0abb7a7b79c17df4159671c77b6de7e479e822c3b28adf46389348b",
     "5abfb9b774bee392e1e9262d8a4dc015d7514191ab3c7fb2dc4ce13f71b6cf07",
+    "5ae502f99a8cb2e24dac520da79e25e6c95ba94dffd650770cdc7f279afa996d",
     "5b1df8d0f7df9ada3bc955d5b3b21cfbe359ae2de5cf655a103593e3ab9a9b80",
     "5c8e56482e9e27d537a0ed3fbe488c0d65cc341f9a0815f2fa0cc53b519dde95",
     "5cc417834a276f0ff0c674f27e57c89bd56174e0f811cdc192a827661a02b9c1",
@@ -13195,6 +13378,7 @@
     "87e0d1ce728987a7221a51d0e7a2a9cdace2e6aac29cef6137310fa78df5f428",
     "87ff9af1a0a0b52a4a737194b83adbd95bf76ecfcb9ac655deba7de06936db1f",
     "88462f057c2e98a97923bbdccaf8e87793e49182a722e55c42951b503892a7ba",
+    "88543d499c892af3db8235f8b98d246e70c85a654bc74f76cf9257e8b78d4329",
     "88596189e1dc1e93eeec3e08daf10906895f94b10f1c0efe02954350390009df",
     "885a9aa9504595c34c5aead1556950198d2f06e6912eee1ebc01a562926b5d84",
     "88f35e7840e723dab63a91de28798ef059c7161bb5d4d076fb2e502f13fb4ebf",
