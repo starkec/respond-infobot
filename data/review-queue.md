@@ -4,16 +4,18 @@ Routine selection is autonomous: uncertain or disputed relevance is excluded aut
 Technical holds retry automatically, then expire after three unsuccessful attempts.
 Manual review remains an optional override in Actions > Infobot v2 > Run workflow > review.
 
-## Authorities seize 677 wild animals at airport in Peru. Two Chinese nationals arrested
+## Ugandan fishing communities wait for accountability over a conservation project that led to violence and killings
 
-Source: Mongabay
+Source: Global Voices
 
-Article: https://news.mongabay.com/short-article/2026/12/authorities-seize-677-wild-animals-at-airport-in-peru-two-chinese-nationals-arrested/
+Article: https://globalvoices.org/2026/12/02/ugandan-fishing-communities-wait-for-accountability-over-a-conservation-project-that-led-to-violence-and-killings/
 
 Status: automatic retry pending
 
-Classifier reason: LLM classification failed (HTTP 502, RequestFailed).
+Classifier reason: Classifier output was incomplete; automatic retry required.
 
 - abuse of entrusted power: unknown
 - private gain: unknown
 - substantive corruption coverage: unknown
+
+Next retry after: 2026-12-03T18:49:02Z
