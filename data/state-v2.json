@@ -5,90 +5,90 @@
       {
         "api_usage": {
           "input_tokens": 3970,
-          "output_tokens": 2190,
+          "output_tokens": 1632,
           "requests": 2,
-          "total_tokens": 6160
+          "total_tokens": 5602
         },
         "case": "public_kickbacks",
         "decision": "publish",
         "expected": "publish",
-        "reason": "The text reports prosecutors' allegations that a mayor used her procurement authority to steer contracts to a supplier in exchange for payments into her personal account via a shell company, clearly describing abuse of an entrusted role for private gain and centring on a corruption investigation.",
+        "reason": "The article reports prosecutors' allegations that a mayor abused her procurement authority to steer contracts to a supplier in exchange for payments traced to her personal account and a shell company; the text establishes entrusted-role abuse, private benefit (kickbacks) and the piece's main focus is the corruption investigation.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 3968,
-          "output_tokens": 2320,
+          "output_tokens": 3473,
           "requests": 2,
-          "total_tokens": 6288
+          "total_tokens": 7441
         },
         "case": "private_embezzlement",
         "decision": "publish",
         "expected": "publish",
-        "reason": "The text alleges a treasurer entrusted with staff pension assets secretly transferred those assets to his own investment company and concealed the transfers, indicating abuse of an entrusted role for private enrichment. The article's main focus is this alleged embezzlement.",
+        "reason": "Investigators allege a private company treasurer, entrusted with staff pension assets, secretly transferred those assets to his own investment company and concealed the transactions, diverting funds for personal enrichment. Passages 1\u20132 directly establish the entrusted role, alleged misuse and private gain, and the story's main focus is this alleged embezzlement.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 1854,
-          "output_tokens": 459,
+          "output_tokens": 335,
           "requests": 1,
-          "total_tokens": 2313
+          "total_tokens": 2189
         },
         "case": "foreign_disinformation",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article is about volunteers teaching media literacy to counter foreign disinformation; the text explicitly states there is no diverted resources, bribery, corrupt appointments, self-dealing or illicit financing. It does not treat corruption as the subject or allege misuse of entrusted power for private gain.",
+        "reason": "Article focuses on foreign disinformation and volunteer media-literacy training; it states explicitly there is no bribery, diversion, self-dealing or illicit financing. No entrusted-role abuse or private gain is alleged.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1857,
-          "output_tokens": 502,
+          "output_tokens": 516,
           "requests": 1,
-          "total_tokens": 2359
+          "total_tokens": 2373
         },
         "case": "industrial_subsidies",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article describes state bank financing as part of industrial policy and a competition probe into subsidies/preferential loans; it explicitly denies allegations of self-dealing or corrupt mechanisms. No abuse of an entrusted role for private gain is alleged.",
+        "reason": "Article describes state bank financing tied to industrial policy and a competition probe about market distortion; it explicitly denies self-dealing or other corrupt mechanisms. No abuse of an entrusted role for private gain is alleged.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1862,
-          "output_tokens": 435,
+          "output_tokens": 319,
           "requests": 1,
-          "total_tokens": 2297
+          "total_tokens": 2181
         },
         "case": "harmful_business",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article documents platform moderation failures and revenue from harmful content but explicitly states no bribery, embezzlement, self-dealing or corrupt misuse of delegated authority; it does not report an abuse of entrusted power for private gain.",
+        "reason": "Article reports a platform's moderation failures and revenue from harmful content but explicitly states no bribery, embezzlement, self-dealing or misuse of delegated authority is described, so it does not meet the corruption criteria.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1889,
-          "output_tokens": 650,
+          "output_tokens": 964,
           "requests": 1,
-          "total_tokens": 2539
+          "total_tokens": 2853
         },
         "case": "illustrative_anecdote",
         "decision": "skip",
         "expected": "skip",
-        "reason": "The piece is primarily an advocacy commentary urging funding for independent journalism; the mention of a past mayor convicted for kickbacks is illustrative, not the article's main focus, so substantive corruption coverage is not established.",
+        "reason": "The piece is an advocacy commentary arguing for journalism funding; it only cites a past corruption conviction as an illustrative example and does not primarily report or analyse a concrete corrupt practice or investigation.",
         "status": "passed",
         "verified": false
       }
     ],
     "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "prompt_delivery": [
       {
         "model": "gpt-5-mini",
@@ -731,6 +731,91 @@
       "source": "Mongabay",
       "title": "Plan to breed rare Asian golden cats for pets raises conservation concerns",
       "url": "https://news.mongabay.com/short-article/2026/11/plan-to-breed-rare-asian-golden-cats-for-pets-raises-conservation-concerns/"
+    },
+    "11c54a86b7ce87f5a288bc477fac391cb9e1b4d921981bcf53984297c1f2f0f8": {
+      "api_usage": {
+        "input_tokens": 3435,
+        "output_tokens": 455,
+        "requests": 1,
+        "total_tokens": 3890
+      },
+      "article_focus": "Conservation reporting on jaguarundi biology, distribution, threats and rescue efforts",
+      "article_input": {
+        "available_text_chars": 5274,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "fb2d39d2ee55b6fd7a70eb8dd62ca902b03336aa699d1f1e70cac53dff4171cd",
+        "text_chars": 5274,
+        "truncated": false
+      },
+      "author": "Mongabay Latam",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T09:48:01Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a conservation feature about jaguarundi threats (habitat loss, illegal trafficking, disease, rescues) and does not allege abuse of an entrusted role for private gain or any corrupt mechanism; no concrete corruption case is established.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3435,
+          "output_tokens": 455,
+          "requests": 1,
+          "total_tokens": 3890
+        },
+        "article_focus": "Conservation reporting on jaguarundi biology, distribution, threats and rescue efforts",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a conservation feature about jaguarundi threats (habitat loss, illegal trafficking, disease, rescues) and does not allege abuse of an entrusted role for private gain or any corrupt mechanism; no concrete corruption case is established.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Jaguarundi: Scientists race to protect a little-known Latin American wildcat",
+      "url": "https://news.mongabay.com/2026/12/jaguarundi-scientists-race-to-protect-a-little-known-latin-american-wildcat/"
     },
     "11fb5c3638158d110ca7d9ad50cf56b25b65922699809650f0f2595daf576042": {
       "api_usage": {
@@ -2022,6 +2107,91 @@
       "title": "Quechua community in Peru builds up Andean bear camera trap project on their own reserve",
       "url": "https://news.mongabay.com/2026/11/quechua-community-in-peru-builds-up-andean-bear-camera-trap-project-on-their-own-reserve/"
     },
+    "2391bc38ba09bc0ce3f848bf347a61d7372877b8cf00f63160bb319bc031a446": {
+      "api_usage": {
+        "input_tokens": 6036,
+        "output_tokens": 291,
+        "requests": 1,
+        "total_tokens": 6327
+      },
+      "article_focus": "Reporting on impacts of historic drought in El Salvador and community/NGO responses (rainwater harvesting, sustainable farming, reforestation)",
+      "article_input": {
+        "available_text_chars": 13893,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "ed4bb12b01ece0b28e798de2deb121bf95cd12095b60ecd74512a64856fc95d0",
+        "text_chars": 13893,
+        "truncated": false
+      },
+      "author": "Euan Wallace",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T09:48:04Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on drought impacts and nature-based responses for farmers; it does not allege misuse of entrusted power or any corrupt benefit.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6036,
+          "output_tokens": 291,
+          "requests": 1,
+          "total_tokens": 6327
+        },
+        "article_focus": "Reporting on impacts of historic drought in El Salvador and community/NGO responses (rainwater harvesting, sustainable farming, reforestation)",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on drought impacts and nature-based responses for farmers; it does not allege misuse of entrusted power or any corrupt benefit.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "El Salvador farmers seek solutions as historic drought takes its toll",
+      "url": "https://news.mongabay.com/2026/12/el-salvador-farmers-seek-solutions-as-historic-drought-takes-its-toll/"
+    },
     "263194541dc2a29e327157301415a626c585799c29bf57d38debb77f85f5b33e": {
       "api_usage": {
         "input_tokens": 4001,
@@ -2889,6 +3059,91 @@
       "source": "Mongabay",
       "title": "Fruit bats emerge as unlikely allies in the Atlantic Forest restoration",
       "url": "https://news.mongabay.com/2026/11/fruit-bats-emerge-as-unlikely-allies-in-the-atlantic-forest-restoration/"
+    },
+    "31c363318254347e52276989867de0a08e55f6d48e37201c0757176f1d69b561": {
+      "api_usage": {
+        "input_tokens": 6654,
+        "output_tokens": 315,
+        "requests": 1,
+        "total_tokens": 6969
+      },
+      "article_focus": "Describe how digital photography, AI and citizen science are enabling rapid photo-identification and monitoring of humpback whales off Rio de Janeiro and the species' recovery.",
+      "article_input": {
+        "available_text_chars": 16298,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "f558a15e1ce6215f78bd04c5a94be77b293469ae72b46f68e3079ad65ac773e4",
+        "text_chars": 16298,
+        "truncated": false
+      },
+      "author": "Karla Mendes",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T09:47:55Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports on humpback whale research using digital photography and AI; it documents ecological recovery, methods, and ecotourism concerns. It contains no allegations or descriptions of abuse of entrusted power for private gain or any corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6654,
+          "output_tokens": 315,
+          "requests": 1,
+          "total_tokens": 6969
+        },
+        "article_focus": "Describe how digital photography, AI and citizen science are enabling rapid photo-identification and monitoring of humpback whales off Rio de Janeiro and the species' recovery.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports on humpback whale research using digital photography and AI; it documents ecological recovery, methods, and ecotourism concerns. It contains no allegations or descriptions of abuse of entrusted power for private gain or any corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Digital photography and AI help researchers document humpback whales\u2019 comeback in Rio",
+      "url": "https://news.mongabay.com/2026/12/digital-photography-and-ai-help-researchers-document-humpback-whales-comeback-in-rio/"
     },
     "32acf5b502767c4af74dfe4ad39479afa89225633c38c0570f0d96595151e65b": {
       "api_usage": {
@@ -4010,6 +4265,91 @@
       "title": "Global clean energy transition demands millions of acres, threatening indigenous rights: Report",
       "url": "https://news.mongabay.com/short-article/2026/11/global-clean-energy-transition-demands-millions-of-acres-threatening-indigenous-rights-report-2/"
     },
+    "49604a5d46ecf2bd7044a6870a3c43c15a879f38465d7e5736e97d9e82adb1e7": {
+      "api_usage": {
+        "input_tokens": 3323,
+        "output_tokens": 561,
+        "requests": 1,
+        "total_tokens": 3884
+      },
+      "article_focus": "Report on confiscation and reintroduction of spider-tailed vipers and related conservation actions",
+      "article_input": {
+        "available_text_chars": 5141,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "643b5424ab1331a359fd16e44c3209fce907ab6cc36e760aab6b908d54d543db",
+        "text_chars": 5141,
+        "truncated": false
+      },
+      "author": "Shanna Hanbury",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T09:48:11Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on confiscation and reintroduction of trafficked vipers and conservation work; it documents illegal wildlife smuggling but contains no allegation of abuse of an entrusted role or misuse of public/fiduciary power for private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3323,
+          "output_tokens": 561,
+          "requests": 1,
+          "total_tokens": 3884
+        },
+        "article_focus": "Report on confiscation and reintroduction of spider-tailed vipers and related conservation actions",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on confiscation and reintroduction of trafficked vipers and conservation work; it documents illegal wildlife smuggling but contains no allegation of abuse of an entrusted role or misuse of public/fiduciary power for private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Spider-tailed vipers concealed by smugglers in sunflower seeds return to the wild in Iran",
+      "url": "https://news.mongabay.com/short-article/2026/12/spider-tailed-vipers-concealed-by-smugglers-in-sunflower-seeds-return-to-the-wild-in-iran/"
+    },
     "49ca48dfd7e50ea269bacf7ba48a2138947ae57c0d33ac2e3ecc67319c9b3168": {
       "api_usage": {
         "input_tokens": 3383,
@@ -4166,6 +4506,91 @@
       "source": "Mongabay",
       "title": "Central-north Amazonia has experienced an \u2018alarming\u2019 increase in temperatures: Study",
       "url": "https://news.mongabay.com/2026/11/central-north-amazonia-has-experienced-an-alarming-increase-in-temperatures-study/"
+    },
+    "4b606e171a7551dd0bb258f685ee9021466688600f7cadeab0cb5b4a6032bad9": {
+      "api_usage": {
+        "input_tokens": 5797,
+        "output_tokens": 329,
+        "requests": 1,
+        "total_tokens": 6126
+      },
+      "article_focus": "Analysis advocating coordinated population management, translocations, and succession planning to support cheetah recovery in Southern Africa and India.",
+      "article_input": {
+        "available_text_chars": 13907,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "027ce677158b9c0c29471327a8ae23c97037bef7a5d916ae0ea72df7ec6eea49",
+        "text_chars": 13907,
+        "truncated": false
+      },
+      "author": "Susan Yannetti",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T09:48:25Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is an ecological/conservation analysis about cheetah metapopulation management and succession planning; it contains no allegation or description of abuse of entrusted power for private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5797,
+          "output_tokens": 329,
+          "requests": 1,
+          "total_tokens": 6126
+        },
+        "article_focus": "Analysis advocating coordinated population management, translocations, and succession planning to support cheetah recovery in Southern Africa and India.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is an ecological/conservation analysis about cheetah metapopulation management and succession planning; it contains no allegation or description of abuse of entrusted power for private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Saving cheetahs requires shift in conservation thinking & succession planning (analysis)",
+      "url": "https://news.mongabay.com/2026/12/saving-cheetahs-requires-shift-in-conservation-thinking-succession-planning-analysis/"
     },
     "4c7b67df2094b0a5d30845a71e6d17d4a606e8ab3597fcb1594b11dc1390319d": {
       "api_usage": {
@@ -4495,19 +4920,161 @@
       "url": "https://correctiv.org/en/europe/2026/11/09/how-we-invented-the-pancake-index/"
     },
     "51975c8997028ddee9124c556cb93d8768d161824c9d56112822a8a60c0de21a": {
-      "checked_at": "2026-12-03T18:19:02Z",
+      "api_usage": {
+        "input_tokens": 9188,
+        "output_tokens": 8853,
+        "requests": 2,
+        "total_tokens": 18041
+      },
+      "article_focus": "Accountability for human-rights harms (violence, livelihood loss, gender-based violence and killings) caused by an AfDB-funded conservation project in Ugandan fishing communities.",
+      "article_input": {
+        "available_text_chars": 9682,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "b57e6763161ea4bfbe45718328cfeb2abb52e4c174149f9566821f50f54db864",
+        "text_chars": 9682,
+        "truncated": false
+      },
+      "author": "",
+      "autonomous_exclusion": true,
+      "benefit_type": "bribe_or_kickback",
+      "checked_at": "2026-12-04T09:47:21Z",
+      "checks": {
+        "abuse_of_entrusted_power": true,
+        "private_gain": true,
+        "substantive_corruption_coverage": false
+      },
       "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-      "decision": "review",
-      "evidence": [],
-      "id": "51975c8997028ddee9124c556cb93d8768d161824c9d56112822a8a60c0de21a",
-      "reason": "Classifier output was incomplete; automatic retry required.",
-      "retry_after": "2026-12-03T18:49:02Z",
-      "retry_kind": "classification",
-      "retryable": true,
+      "conduct_type": "bribery_or_kickbacks",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [
+          "beginning of LEAF II, the Ugandan president set up the Fisheries Protection Unit (FPU) under the command of the army ( UPDF ). This new unit started using the patrol boats purchased under the LEAF II project. And even",
+          "UPDF-FPU remained in charge of surveillance for the LEAF project and continued perpetrating violations using project-funded boats. According to the IRM report , the militarization of the area also contributed to",
+          "boats and equipment that were deemed \u201cillegal\u201d because they were not complying with new fishery regulations. Most fisherfolk who lost their gear could not afford to buy new equipment and did not receive any support to"
+        ],
+        "private_gain": [
+          "review, the Ugandan parliament ordered the suspension of FPU operations, following allegations of torture, arrests, extortion, rape, and killings across different lakes. This suspension was never really enforced and the",
+          "officials offered cash to some complainants in an attempt to persuade them to dispute TLC\u2019s legitimacy as their representatives. In early 2026, the Bank\u2019s management engaged with TLC and accepted the idea of hiring an"
+        ],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [
+        "beginning of LEAF II, the Ugandan president set up the Fisheries Protection Unit (FPU) under the command of the army ( UPDF ). This new unit started using the patrol boats purchased under the LEAF II project. And even",
+        "review, the Ugandan parliament ordered the suspension of FPU operations, following allegations of torture, arrests, extortion, rape, and killings across different lakes. This suspension was never really enforced and the",
+        "officials offered cash to some complainants in an attempt to persuade them to dispute TLC\u2019s legitimacy as their representatives. In early 2026, the Bank\u2019s management engaged with TLC and accepted the idea of hiring an"
+      ],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article documents human-rights abuses, violence and accountability failures tied to an AfDB-funded conservation project and cites alleged extortion and cash offers. However its main focus is on violence, livelihood loss and remediation rather than reporting or analysing corruption as the primary subject.",
+      "reasoning_effort": "high",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4466,
+          "output_tokens": 1025,
+          "requests": 1,
+          "total_tokens": 5491
+        },
+        "article_focus": "Accountability reporting on harms from an AfDB-funded conservation project (LEAF II), documenting how project-led enforcement and government actions caused violence, loss of livelihoods and included efforts to undermine complainants.",
+        "benefit_type": "bribe_or_kickback",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "self_dealing_or_illicit_enrichment",
+        "corruption_case": {
+          "actor": "Ugandan Fisheries Protection Unit (FPU) under the UPDF and certain Ugandan government officials/consultants connected to the LEAF II project",
+          "alleged_abuse": "Using project-funded patrols/boats to confiscate, burn and destroy fishermen's boats and gear, perpetrate arrests, extortion, sexual violence and killings; and government actors offering cash to complainants and producing a biased audit to undermine the civil society complainant (TLC).",
+          "beneficiary": "Some government actors/officials and semi-industrial fishing companies favored by project enforcement; individuals offered cash to influence complainants.",
+          "entrusted_role": "FPU as the surveillance/enforcement unit for the AfDB-funded LEAF II project and government officials/consultants overseeing remedial/audit processes",
+          "improper_benefit": "Cash payments offered to complainants to dispute TLC's legitimacy (bribe), and competitive advantage for semi-industrial fishing companies through enforcement that pushed small-scale/women fishmongers out of business."
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "safeguards \u2014 although the Bank\u2019s management had tried to shirk responsibility and denied its wrongdoings. Harm that could have been prevented During the patrolling missions, officers confiscated, burned and destroyed",
+            "boats and equipment that were deemed \u201cillegal\u201d because they were not complying with new fishery regulations. Most fisherfolk who lost their gear could not afford to buy new equipment and did not receive any support to",
+            "beginning of LEAF II, the Ugandan president set up the Fisheries Protection Unit (FPU) under the command of the army ( UPDF ). This new unit started using the patrol boats purchased under the LEAF II project. And even"
+          ],
+          "private_gain": [
+            "teams.\u201d Additionally, as the project favored semi-industrial fishing companies, women were largely pushed out of business or forced into trading fish illegally caught by the remaining fishermen. The truth emerged, but",
+            "resettlement plan audit. Ignoring IRM\u2019s recommendations, the consultant proposed inadequate compensation and livelihood restoration actions. His audit also included serious allegations against TLC, accusing it of",
+            "However, TLC had requested that the Bank share this information under its existing confidentiality safeguards, a request which the AfDB refused. Furthermore, during a field visit in December 2025, some government"
+          ],
+          "substantive_corruption_coverage": [
+            "justice is yet to be served In its report , the IRM recommended a series of remedial actions, setting a strong precedent for what development banks\u2019 accountability mechanisms can and should demand when non-compliance",
+            "the Bank released its Management Action Plan (MAP) , acknowledging the project had failed to comply with some of its safeguards. While maintaining that compensation was the government\u2019s responsibility, it included",
+            "officials offered cash to some complainants in an attempt to persuade them to dispute TLC\u2019s legitimacy as their representatives. In early 2026, the Bank\u2019s management engaged with TLC and accepted the idea of hiring an"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "safeguards \u2014 although the Bank\u2019s management had tried to shirk responsibility and denied its wrongdoings. Harm that could have been prevented During the patrolling missions, officers confiscated, burned and destroyed",
+          "beginning of LEAF II, the Ugandan president set up the Fisheries Protection Unit (FPU) under the command of the army ( UPDF ). This new unit started using the patrol boats purchased under the LEAF II project. And even",
+          "However, TLC had requested that the Bank share this information under its existing confidentiality safeguards, a request which the AfDB refused. Furthermore, during a field visit in December 2025, some government"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "The article documents abuse of project-entrusted surveillance powers (UPDF/FPU using project-funded boats, confiscating/destroying gear, and perpetrating violence) and describes concrete improper private benefits (cash offered by government officials to complainants and advantages for semi-industrial firms). The piece principally reports accountability for these abuses.",
+        "reasoning_effort": "low"
+      },
       "source": "Global Voices",
-      "technical_attempts": 1,
       "title": "Ugandan fishing communities wait for accountability over a conservation project that led to violence and killings",
-      "url": "https://globalvoices.org/2026/12/02/ugandan-fishing-communities-wait-for-accountability-over-a-conservation-project-that-led-to-violence-and-killings/"
+      "url": "https://globalvoices.org/2026/12/02/ugandan-fishing-communities-wait-for-accountability-over-a-conservation-project-that-led-to-violence-and-killings/",
+      "verification": {
+        "api_usage": {
+          "input_tokens": 4722,
+          "output_tokens": 7828,
+          "requests": 1,
+          "total_tokens": 12550
+        },
+        "article_focus": "Accountability for human-rights harms (violence, livelihood loss, gender-based violence and killings) caused by an AfDB-funded conservation project in Ugandan fishing communities.",
+        "benefit_type": "bribe_or_kickback",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "bribery_or_kickbacks",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "beginning of LEAF II, the Ugandan president set up the Fisheries Protection Unit (FPU) under the command of the army ( UPDF ). This new unit started using the patrol boats purchased under the LEAF II project. And even",
+            "UPDF-FPU remained in charge of surveillance for the LEAF project and continued perpetrating violations using project-funded boats. According to the IRM report , the militarization of the area also contributed to",
+            "boats and equipment that were deemed \u201cillegal\u201d because they were not complying with new fishery regulations. Most fisherfolk who lost their gear could not afford to buy new equipment and did not receive any support to"
+          ],
+          "private_gain": [
+            "review, the Ugandan parliament ordered the suspension of FPU operations, following allegations of torture, arrests, extortion, rape, and killings across different lakes. This suspension was never really enforced and the",
+            "officials offered cash to some complainants in an attempt to persuade them to dispute TLC\u2019s legitimacy as their representatives. In early 2026, the Bank\u2019s management engaged with TLC and accepted the idea of hiring an"
+          ],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [
+          "beginning of LEAF II, the Ugandan president set up the Fisheries Protection Unit (FPU) under the command of the army ( UPDF ). This new unit started using the patrol boats purchased under the LEAF II project. And even",
+          "review, the Ugandan parliament ordered the suspension of FPU operations, following allegations of torture, arrests, extortion, rape, and killings across different lakes. This suspension was never really enforced and the",
+          "officials offered cash to some complainants in an attempt to persuade them to dispute TLC\u2019s legitimacy as their representatives. In early 2026, the Bank\u2019s management engaged with TLC and accepted the idea of hiring an"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "The article documents human-rights abuses, violence and accountability failures tied to an AfDB-funded conservation project and cites alleged extortion and cash offers. However its main focus is on violence, livelihood loss and remediation rather than reporting or analysing corruption as the primary subject.",
+        "reasoning_effort": "high"
+      }
     },
     "52e6bd61c2486d3c208bceb4f3a2e26fdee3e9053c21da3662a09c6e3fbf48dd": {
       "api_usage": {
@@ -4532,6 +5099,91 @@
       "source": "Mongabay",
       "title": "This ocean liner was the world\u2019s fastest. It\u2019s being sunk to make the largest artificial reef",
       "url": "https://news.mongabay.com/short-article/2026/11/this-ocean-liner-was-the-worlds-fastest-its-being-sunk-to-make-the-largest-artificial-reef/"
+    },
+    "5444061ba823fe45d5d2cd6ecae9ec5c04a1aa0a035a173febfc58983949af40": {
+      "api_usage": {
+        "input_tokens": 4512,
+        "output_tokens": 357,
+        "requests": 1,
+        "total_tokens": 4869
+      },
+      "article_focus": "Report on IUCN assessment and conservation threats to snow leopards",
+      "article_input": {
+        "available_text_chars": 9218,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "a71b1d07079296068e76d0af42e696360728a09d5ba8d135e4671ec4150d858a",
+        "text_chars": 9218,
+        "truncated": false
+      },
+      "author": "Gloria Dickie",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T09:48:21Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article focuses on conservation status and threats to snow leopards (habitat loss, poaching, climate, human-wildlife conflict). It does not allege abuse of an entrusted role or describe a corrupt mechanism or improper private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4512,
+          "output_tokens": 357,
+          "requests": 1,
+          "total_tokens": 4869
+        },
+        "article_focus": "Report on IUCN assessment and conservation threats to snow leopards",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article focuses on conservation status and threats to snow leopards (habitat loss, poaching, climate, human-wildlife conflict). It does not allege abuse of an entrusted role or describe a corrupt mechanism or improper private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Snow leopards remain vulnerable to extinction, experts say",
+      "url": "https://news.mongabay.com/2026/12/snow-leopards-remain-vulnerable-to-extinction-experts-say/"
     },
     "548c34a7e21ee933e8d11de3b49a4d62d0161ea7df9772491fd381fbbc75066b": {
       "api_usage": {
@@ -4585,6 +5237,91 @@
       "title": "The power of the paddy: Japan looks to rice fields to help mitigate flooding",
       "url": "https://news.mongabay.com/2026/11/the-power-of-the-paddy-japan-looks-to-rice-fields-to-help-mitigate-flooding/"
     },
+    "567048c6690d7508eb65d905685dda2c27913debb6e77c73c4846620ca62f0a6": {
+      "api_usage": {
+        "input_tokens": 5997,
+        "output_tokens": 446,
+        "requests": 1,
+        "total_tokens": 6443
+      },
+      "article_focus": "Reporting on Indonesia's enforcement actions and debates over corporate accountability, deterrence and ecosystem restoration after the 2026 fires.",
+      "article_input": {
+        "available_text_chars": 15025,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "bb1fe67ade0e3e99adc41fd2fad83a85c3096a37925531b5723d66845cbc7f84",
+        "text_chars": 15025,
+        "truncated": false
+      },
+      "author": "Hans Nicholas Jong",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T09:47:34Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports on government enforcement of companies linked to widespread fires and debates over corporate accountability and deterrence. It documents environmental wrongdoing and regulatory action but does not allege or describe an abuse of an entrusted public or fiduciary role for private gain (the strict definition of corruption).",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5997,
+          "output_tokens": 446,
+          "requests": 1,
+          "total_tokens": 6443
+        },
+        "article_focus": "Reporting on Indonesia's enforcement actions and debates over corporate accountability, deterrence and ecosystem restoration after the 2026 fires.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports on government enforcement of companies linked to widespread fires and debates over corporate accountability and deterrence. It documents environmental wrongdoing and regulatory action but does not allege or describe an abuse of an entrusted public or fiduciary role for private gain (the strict definition of corruption).",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Indonesia\u2019s latest fire crackdown raises questions over corporate accountability",
+      "url": "https://news.mongabay.com/2026/12/indonesias-latest-fire-crackdown-raises-questions-over-corporate-accountability/"
+    },
     "570d9768184970e6b98f787920c5fa0f70ec6e93c2059d93c6e004b92d071287": {
       "api_usage": {
         "input_tokens": 1504,
@@ -4608,6 +5345,91 @@
       "source": "Mongabay",
       "title": "Greta Thunberg arrives at UN climate talks saying \u2018everything we love is at stake\u2019",
       "url": "https://news.mongabay.com/short-article/2026/11/greta-thunberg-arrives-at-un-climate-talks-saying-everything-we-love-is-at-stake/"
+    },
+    "57ecd8d088a91cfbe03f17650e2f962e04f95d0e5bf2b7ddbfcaf90cdf7c03b9": {
+      "api_usage": {
+        "input_tokens": 6773,
+        "output_tokens": 434,
+        "requests": 1,
+        "total_tokens": 7207
+      },
+      "article_focus": "Conservation reporting on rapid declines of vulture species in West Africa, causes of decline, and the ecological and cultural implications.",
+      "article_input": {
+        "available_text_chars": 15525,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "fae311231096c51ce527ef4b73027f94e0bc13f7ee95303f80dc26db214efa30",
+        "text_chars": 15525,
+        "truncated": false
+      },
+      "author": "Sean Mowbray",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T09:48:50Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports on ecological decline and drivers (belief-based use, poisoning, habitat loss) causing vulture population losses; it does not allege abuse of an entrusted role or corrupt mechanisms for private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6773,
+          "output_tokens": 434,
+          "requests": 1,
+          "total_tokens": 7207
+        },
+        "article_focus": "Conservation reporting on rapid declines of vulture species in West Africa, causes of decline, and the ecological and cultural implications.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports on ecological decline and drivers (belief-based use, poisoning, habitat loss) causing vulture population losses; it does not allege abuse of an entrusted role or corrupt mechanisms for private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Amid rapid decline, West Africa\u2019s vultures deserve protection",
+      "url": "https://news.mongabay.com/2026/12/amid-rapid-decline-west-africas-vultures-deserve-protection/"
     },
     "58360541cb8bc52dbb63cd3820311b1f047cbcc20d65e30407ef910b64b5b11b": {
       "api_usage": {
@@ -5851,6 +6673,91 @@
       "title": "Two more journalists murdered in Latin America, prompting press freedom concerns",
       "url": "https://www.icij.org/news/2026/11/two-more-journalists-murdered-in-latin-america-prompting-press-freedom-concerns/"
     },
+    "65764f637d9e028804b0387da5f6d5d2bd09a1e29c67f4f6972e441323b64a16": {
+      "api_usage": {
+        "input_tokens": 4656,
+        "output_tokens": 331,
+        "requests": 1,
+        "total_tokens": 4987
+      },
+      "article_focus": "Conservation success / seabird population recovery on Choros Island",
+      "article_input": {
+        "available_text_chars": 9342,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "11e0c6e7bb568a2285e20d25bffb8ec81f1a5fa402d41e0d7137bedf623a8b60",
+        "text_chars": 9342,
+        "truncated": false
+      },
+      "author": "Jeremy Hance",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T09:47:46Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is a conservation success story about recovery of Peruvian diving petrels following invasive rabbit eradication and protected-area measures. It presents no allegation or description of abuse of entrusted power, corrupt mechanism, or improper private benefit.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4656,
+          "output_tokens": 331,
+          "requests": 1,
+          "total_tokens": 4987
+        },
+        "article_focus": "Conservation success / seabird population recovery on Choros Island",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is a conservation success story about recovery of Peruvian diving petrels following invasive rabbit eradication and protected-area measures. It presents no allegation or description of abuse of entrusted power, corrupt mechanism, or improper private benefit.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Tiny Pacific seabird bounces back 300-fold on vital breeding island after nearly half a century",
+      "url": "https://news.mongabay.com/2026/12/tiny-pacific-seabird-bounces-back-300-fold-on-vital-breeding-island-after-nearly-half-a-century/"
+    },
     "65abf3143f3707d189ab77cb82585cbb55a6166be98965005ba9d6dbcc1359c0": {
       "api_usage": {
         "input_tokens": 3225,
@@ -6604,6 +7511,91 @@
       "source": "Mongabay",
       "title": "Otters raise hope for Kuala Lumpur\u2019s river",
       "url": "https://news.mongabay.com/short-article/2026/11/otters-raise-hope-for-kuala-lumpurs-river/"
+    },
+    "6e6e2665f8b20511697451fa216bdffcf27201d1fa92d1fb88bed3008f8ce998": {
+      "api_usage": {
+        "input_tokens": 3185,
+        "output_tokens": 357,
+        "requests": 1,
+        "total_tokens": 3542
+      },
+      "article_focus": "News report on passage and signing of BAAJA legislation to expedite energy permitting, and reactions from conservation and tribal groups.",
+      "article_input": {
+        "available_text_chars": 4808,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "aba93b5751bb6874fc9c3610492735f81f17235faf0a82a60630121baaf2eb0b",
+        "text_chars": 4808,
+        "truncated": false
+      },
+      "author": "Bobby Bascomb",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-04T09:48:39Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "industrial_policy_or_competition",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports that President Trump signed legislation (BAAJA) to speed energy permitting and summarizes supporters' and opponents' views; it does not allege abuse of an entrusted role for private benefit or describe bribery, embezzlement, self-dealing or similar corrupt mechanisms.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3185,
+          "output_tokens": 357,
+          "requests": 1,
+          "total_tokens": 3542
+        },
+        "article_focus": "News report on passage and signing of BAAJA legislation to expedite energy permitting, and reactions from conservation and tribal groups.",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "industrial_policy_or_competition",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports that President Trump signed legislation (BAAJA) to speed energy permitting and summarizes supporters' and opponents' views; it does not allege abuse of an entrusted role for private benefit or describe bribery, embezzlement, self-dealing or similar corrupt mechanisms.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Trump signs controversial BAAJA legislation to speed up energy permitting",
+      "url": "https://news.mongabay.com/short-article/2026/12/trump-signs-controversial-baaja-legislation-to-speed-up-energy-permitting/"
     },
     "6e85e3ab0d6dee7e5e852b672bef2a5eff9a4b8df14d2b297c57b5ecd71ad130": {
       "api_usage": {
@@ -9429,6 +10421,91 @@
       "title": "Could a short tail mean a new monkey species in Laos? Some scientists think so",
       "url": "https://news.mongabay.com/2026/11/could-a-short-tail-mean-a-new-monkey-species-in-laos-some-scientists-think-so/"
     },
+    "99d1011c35a84de2ae3a076c82d5c5c4278d9d2a88264f5ee13bbf7d36601827": {
+      "api_usage": {
+        "input_tokens": 3277,
+        "output_tokens": 301,
+        "requests": 1,
+        "total_tokens": 3578
+      },
+      "article_focus": "Reporting on a scientific study estimating the ecological and economic value of oyster reefs and identifying restoration opportunities.",
+      "article_input": {
+        "available_text_chars": 5090,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "daa81fc0d065c7af66727820440f55a11ad41e39b5e5cc5258ad7ae7bc656d69",
+        "text_chars": 5090,
+        "truncated": false
+      },
+      "author": "David Brown",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T09:47:42Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on ecological and economic valuation of oyster reefs and restoration potential; it does not allege misuse of entrusted power or identify any corrupt mechanism or improper private benefit.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3277,
+          "output_tokens": 301,
+          "requests": 1,
+          "total_tokens": 3578
+        },
+        "article_focus": "Reporting on a scientific study estimating the ecological and economic value of oyster reefs and identifying restoration opportunities.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on ecological and economic valuation of oyster reefs and restoration potential; it does not allege misuse of entrusted power or identify any corrupt mechanism or improper private benefit.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Often overlooked, oyster reefs offer $12 trillion in ecosystem benefits, study says",
+      "url": "https://news.mongabay.com/short-article/2026/12/often-overlooked-oyster-reefs-offer-12-trillion-in-ecosystem-benefits-study-says/"
+    },
     "9a36815d7f31bbfa795c63ac594cc77f3db3e49f9da59819b95fcae660c5b48e": {
       "api_usage": {
         "input_tokens": 3171,
@@ -9513,6 +10590,91 @@
       "source": "ICIJ",
       "title": "Medical device makers have gotten worse at disclosing when their products harm people, new study finds. The FDA let them.",
       "url": "https://www.icij.org/investigations/implant-files/medical-device-makers-have-gotten-worse-at-disclosing-when-their-products-harm-people-new-study-finds-the-fda-let-them/"
+    },
+    "9a63607b8ae3be55e7ed68943f3c006c69b1c70b7818ec4c5d047fffc21fb749": {
+      "api_usage": {
+        "input_tokens": 6175,
+        "output_tokens": 513,
+        "requests": 1,
+        "total_tokens": 6688
+      },
+      "article_focus": "Report/interview about COP31 climate negotiations, cover decision, fossil fuel transition, finance and adaptation",
+      "article_input": {
+        "available_text_chars": 14882,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "739f1b535554431cdaa12c004383ee163aed01c9b8a719fc6d7c5b4e8cec7ea8",
+        "text_chars": 14882,
+        "truncated": false
+      },
+      "author": "Malavika Vyawahare",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T09:47:51Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports on COP31 negotiations and an interview about fossil fuels, cover decisions and finance. It does not allege any abuse of an entrusted role for private gain, nor describe bribery, embezzlement, self-dealing or other corrupt mechanisms tied to an entrusted position.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6175,
+          "output_tokens": 513,
+          "requests": 1,
+          "total_tokens": 6688
+        },
+        "article_focus": "Report/interview about COP31 climate negotiations, cover decision, fossil fuel transition, finance and adaptation",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports on COP31 negotiations and an interview about fossil fuels, cover decisions and finance. It does not allege any abuse of an entrusted role for private gain, nor describe bribery, embezzlement, self-dealing or other corrupt mechanisms tied to an entrusted position.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Focus on fossil fuels a \u2018diversionary tactic\u2019 at COP 31, Climate Action Network\u2019s Janet Milongo",
+      "url": "https://news.mongabay.com/2026/12/focus-on-fossil-fuels-a-diversionary-tactic-at-cop-31-climate-action-networks-janet-milongo/"
     },
     "9cbb3aced155e6ed25fad231d04e02599b2954edd4ca73917616fce70b7283fc": {
       "api_usage": {
@@ -10087,6 +11249,91 @@
         "reason": "The article documents a CBC yearlong investigation finding suspected North Korean remote IT workers placed on a British Columbia government IT contract who used those trusted positions to steal/divert salaries and funnel funds to Pyongyang\u2019s weapons programs. That shows abuse of an entrusted role for illicit financial gain and is the piece\u2019s central subject.",
         "reasoning_effort": "high"
       }
+    },
+    "a475feb9df4e3a38b30f68acc88041b6f4754c7d3ef795e171173a03eb590f02": {
+      "api_usage": {
+        "input_tokens": 3414,
+        "output_tokens": 502,
+        "requests": 1,
+        "total_tokens": 3916
+      },
+      "article_focus": "Conservation reporting: awareness of cheetah status, population surveys, translocations and threats",
+      "article_input": {
+        "available_text_chars": 5215,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "bda54371bde259901ae0a63f967fbbe30283a87da58f774fe766411c5e27778a",
+        "text_chars": 5215,
+        "truncated": false
+      },
+      "author": "David Brown",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T09:48:45Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is conservation-focused about cheetah populations and threats; it does not allege abuse of entrusted power or private gain. No concrete corrupt conduct or improper benefit is described.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3414,
+          "output_tokens": 502,
+          "requests": 1,
+          "total_tokens": 3916
+        },
+        "article_focus": "Conservation reporting: awareness of cheetah status, population surveys, translocations and threats",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is conservation-focused about cheetah populations and threats; it does not allege abuse of entrusted power or private gain. No concrete corrupt conduct or improper benefit is described.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "International Cheetah Day spotlights cheetahs\u2019 fight for survival across Africa and Asia",
+      "url": "https://news.mongabay.com/short-article/2026/12/international-cheetah-day-spotlights-cheetahs-fight-for-survival-across-africa-and-asia/"
     },
     "a4f88eec5649e3bf5d4aec14de4e278d38e911bc7b1302ba0605887f003c6779": {
       "api_usage": {
@@ -11157,6 +12404,91 @@
       "title": "Floating wind is building \u2018A lot of momentum\u2019 toward commercialization",
       "url": "https://news.mongabay.com/2026/11/floating-wind-is-building-a-lot-of-momentum-toward-commercialization/"
     },
+    "c053b041c1da15e2d419cee29bdc662c6e03b4c1ab7e1b1eee2b3bf41a2e144d": {
+      "api_usage": {
+        "input_tokens": 6418,
+        "output_tokens": 360,
+        "requests": 1,
+        "total_tokens": 6778
+      },
+      "article_focus": "environmental reporting on invasive species (risks, control methods, program funding and scientific debate)",
+      "article_input": {
+        "available_text_chars": 15215,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "d700a7e351c1b9c1830e67bc87008f14b53eaddfb5f2a00b90f3038684babb32",
+        "text_chars": 15215,
+        "truncated": false
+      },
+      "author": "Paul Harvey",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T09:47:38Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article discusses invasive red imported fire ants, eradication methods, environmental and funding challenges. It does not allege abuse of an entrusted role for private gain or describe bribery, self-dealing, embezzlement or other corrupt mechanisms.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6418,
+          "output_tokens": 360,
+          "requests": 1,
+          "total_tokens": 6778
+        },
+        "article_focus": "environmental reporting on invasive species (risks, control methods, program funding and scientific debate)",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article discusses invasive red imported fire ants, eradication methods, environmental and funding challenges. It does not allege abuse of an entrusted role for private gain or describe bribery, self-dealing, embezzlement or other corrupt mechanisms.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Australia has an invasive fire ant problem. Here\u2019s what to know about the risks and challenges",
+      "url": "https://news.mongabay.com/2026/12/australia-has-an-invasive-fire-ant-problem-heres-what-to-know-about-the-risks-and-challenges/"
+    },
     "c1706af9d70156d4efb373aec00e26582e363e54c49316041570a2ab8494a920": {
       "api_usage": {
         "input_tokens": 1468,
@@ -11824,6 +13156,91 @@
       "title": "Peak El Ni\u00f1o is coming. Is Australia doing enough to protect the Great Barrier Reef?",
       "url": "https://news.mongabay.com/podcast/2026/12/peak-el-nino-is-coming-is-australia-doing-enough-to-protect-the-great-barrier-reef/"
     },
+    "cf819c85012c795261fe555056cc45f1154dad97a1cde772c0d639be82f40640": {
+      "api_usage": {
+        "input_tokens": 4422,
+        "output_tokens": 417,
+        "requests": 1,
+        "total_tokens": 4839
+      },
+      "article_focus": "Describing how AI deepfakes of trusted figures are used to promote unapproved medicines and the harms/response",
+      "article_input": {
+        "available_text_chars": 9005,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "99528366ea8268cb8ccfeb7871f6bc299d8d08e40d5115aa8d7c304e8201c11c",
+        "text_chars": 9005,
+        "truncated": false
+      },
+      "author": "Masudul Zarif",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T09:47:27Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports AI deepfakes used to impersonate trusted figures to promote unapproved medicines and resulting fraud arrests, but it does not describe abuse of an entrusted role by the perpetrators for private gain (they impersonated others rather than misusing their own entrusted power). Thus it does not meet the strict definition of corruption here.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4422,
+          "output_tokens": 417,
+          "requests": 1,
+          "total_tokens": 4839
+        },
+        "article_focus": "Describing how AI deepfakes of trusted figures are used to promote unapproved medicines and the harms/response",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports AI deepfakes used to impersonate trusted figures to promote unapproved medicines and resulting fraud arrests, but it does not describe abuse of an entrusted role by the perpetrators for private gain (they impersonated others rather than misusing their own entrusted power). Thus it does not meet the strict definition of corruption here.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "How AI deepfakes of trusted figures are being used to promote unapproved medicines in Bangladesh",
+      "url": "https://globalvoices.org/2026/12/04/how-ai-deepfakes-of-trusted-figures-are-being-used-to-promote-unapproved-medicines-in-bangladesh/"
+    },
     "cfffa6b159022e3f22295050abe3d48ebebb1f226db8a88075c762025633e087": {
       "api_usage": {
         "input_tokens": 1511,
@@ -12481,6 +13898,91 @@
       "source": "Global Voices",
       "title": "Albania\u2019s recent protests sparked misleading claims cross borders and screens",
       "url": "https://globalvoices.org/2026/12/03/albanias-recent-protests-sparked-misleading-claims-cross-borders-and-screens/"
+    },
+    "d5b7722f529c7ba67ecde628ef2e3b73d5fa782d70705e77c371d003b365b7a6": {
+      "api_usage": {
+        "input_tokens": 7423,
+        "output_tokens": 401,
+        "requests": 1,
+        "total_tokens": 7824
+      },
+      "article_focus": "Report on Cape fur seal entanglements, rescue efforts by an NGO, and calls for improved fisheries practices and waste management (wildlife conservation/reporting).",
+      "article_input": {
+        "available_text_chars": 18641,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "33b4a7b359393702c2d622d02da4fb414ee68b399a3a3435169b0e16bede4be8",
+        "text_chars": 18641,
+        "truncated": false
+      },
+      "author": "Carolyn Cowan",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T09:48:16Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports wildlife conservation, entanglement causes, and fisheries management gaps but contains no allegation of abuse of entrusted power for private gain or any corrupt mechanism. No concrete corruption case is established.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 7423,
+          "output_tokens": 401,
+          "requests": 1,
+          "total_tokens": 7824
+        },
+        "article_focus": "Report on Cape fur seal entanglements, rescue efforts by an NGO, and calls for improved fisheries practices and waste management (wildlife conservation/reporting).",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports wildlife conservation, entanglement causes, and fisheries management gaps but contains no allegation of abuse of entrusted power for private gain or any corrupt mechanism. No concrete corruption case is established.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Young fur seals are attracted to fishing gear: A Namibian NGO is racing to save them from deadly entanglements",
+      "url": "https://news.mongabay.com/2026/12/young-fur-seals-are-attracted-to-fishing-gear-a-namibian-ngo-is-racing-to-save-them-from-deadly-entanglements/"
     },
     "d5d04040527d6b170f46ef927374a3f3e250dd64d74977cefe5f75c66e156f97": {
       "api_usage": {
@@ -13927,6 +15429,91 @@
       "title": "And then there were no railway lines left",
       "url": "https://www.europeandatajournalism.eu/cp_data_news/and-then-there-were-no-railway-lines-left/"
     },
+    "e9b4a61357576b6cf0a2a537c78fc257338e373c70294fd4ff1e850288f8df4a": {
+      "api_usage": {
+        "input_tokens": 4619,
+        "output_tokens": 420,
+        "requests": 1,
+        "total_tokens": 5039
+      },
+      "article_focus": "Analysis of whether sacred forests could qualify as Other Effective Area-based Conservation Measures (OECMs) to help meet 30\u00d730 conservation targets, and the implications for Indigenous governance and rights.",
+      "article_input": {
+        "available_text_chars": 9713,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "d73eb0c8cbb9b8ae792f05b1cf4d0ddcd0bad2c198c1f1265a2df149ee55bf80",
+        "text_chars": 9713,
+        "truncated": false
+      },
+      "author": "Liz Kimbrough",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T09:48:30Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article examines whether sacred forests can count as OECMs for 30\u00d730 conservation goals and discusses Indigenous rights and governance; it contains no allegation, example or analysis of abuse of entrusted power for private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4619,
+          "output_tokens": 420,
+          "requests": 1,
+          "total_tokens": 5039
+        },
+        "article_focus": "Analysis of whether sacred forests could qualify as Other Effective Area-based Conservation Measures (OECMs) to help meet 30\u00d730 conservation targets, and the implications for Indigenous governance and rights.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article examines whether sacred forests can count as OECMs for 30\u00d730 conservation goals and discusses Indigenous rights and governance; it contains no allegation, example or analysis of abuse of entrusted power for private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Should sacred forests count toward 30\u00d730 global conservation goals?: Study",
+      "url": "https://news.mongabay.com/2026/12/should-sacred-forests-count-toward-30x30-global-conservation-goals-study/"
+    },
     "ea686289a6df11233af0dd5e3cc485017f39056f5951db9ead5b8363270ac6fd": {
       "api_usage": {
         "input_tokens": 1438,
@@ -14700,6 +16287,91 @@
       "title": "Indonesian Borneo\u2019s forests go quiet as smoke silences gibbons. Their singing matters",
       "url": "https://news.mongabay.com/2026/11/indonesian-borneos-forests-go-quiet-as-smoke-silences-gibbons-their-singing-matter/"
     },
+    "fc0c1e2a1ce5077a6a3669c975e440dda64688379b7ef4c0adaa68cc56bffc18": {
+      "api_usage": {
+        "input_tokens": 2665,
+        "output_tokens": 324,
+        "requests": 1,
+        "total_tokens": 2989
+      },
+      "article_focus": "Political/policy reporting on climate targets and investment strategy",
+      "article_input": {
+        "available_text_chars": 2845,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "5a5c4e32873dac37bdfb06c2087c551a6a8784a5c3f2f648a1bf16433369d208",
+        "text_chars": 2845,
+        "truncated": false
+      },
+      "author": "Associated Press",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T09:48:35Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on Prime Minister Mark Carney admitting Canada will miss climate targets and outlining an investment-led strategy; it does not allege misuse of an entrusted role, private enrichment, bribery, self-dealing, or any concrete corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2665,
+          "output_tokens": 324,
+          "requests": 1,
+          "total_tokens": 2989
+        },
+        "article_focus": "Political/policy reporting on climate targets and investment strategy",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on Prime Minister Mark Carney admitting Canada will miss climate targets and outlining an investment-led strategy; it does not allege misuse of an entrusted role, private enrichment, bribery, self-dealing, or any concrete corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Carney concedes Canada will miss climate targets, shifts to investment-led plan",
+      "url": "https://news.mongabay.com/short-article/2026/12/carney-concedes-canada-will-miss-climate-targets-shifts-to-investment-led-plan/"
+    },
     "fdda3fc0daf66cf9386657abbae287bab0ab70a74b551749faec8ffb62cf6b31": {
       "api_usage": {
         "input_tokens": 3285,
@@ -14782,7 +16454,7 @@
     "https://news.mongabay.com/feed/",
     "https://globalvoices.org/feed/"
   ],
-  "last_checked_date": "2026-12-03",
+  "last_checked_date": "2026-12-04",
   "posted": {
     "16e73a92b8a802615bd3d0ab9c516ba39414e9184fa260e4f35cae472af1f69b": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3httumewek2n3",
     "1ce0cdf4cdf5cef72f7b13cb40cfedc4e597e8dfb21e1792ba2a51b118bd0396": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3tsahynazfnrr",
@@ -14846,6 +16518,7 @@
     "117a41b85249be893ae2efcd02607c5fbac388e864ca276dbd7defc305ef98c3",
     "11a3d114f7c704f244437815ff03623ba9f25a08f6af91a6d4e3344f4f21dc86",
     "11a51e721df673ad174913b211225de0461ce3e6e94cfc41cfa7d328b733321c",
+    "11c54a86b7ce87f5a288bc477fac391cb9e1b4d921981bcf53984297c1f2f0f8",
     "11cbfe99c78a1626b5f07004611355c054cd85f923d27e9a35de004fd2ec34d0",
     "11fb5c3638158d110ca7d9ad50cf56b25b65922699809650f0f2595daf576042",
     "120863f7a08274db4eb05a59218465b0487abbc771a50ad847a217ae1fc86356",
@@ -14883,6 +16556,7 @@
     "224b48684b87d94500b08a0a6cfb39202ec64b8d06b2c46fa053770447100e6d",
     "22bb7bfae18c6894ffe909963039c961cb9a538875a1abd3c1e6237bc2ea2dca",
     "22bf9e388ecd4b17bac41f744204e3eae6cf438340a2713dfd33b00a7ecb1acb",
+    "2391bc38ba09bc0ce3f848bf347a61d7372877b8cf00f63160bb319bc031a446",
     "250b48593eb86ab206d04acafc0e70051ce5fd76ee47ec31881a195d2992e370",
     "252624f88b56db4d806c5090b1b5d4aeec533e8c23ae23574ff2ff99be4666fd",
     "263194541dc2a29e327157301415a626c585799c29bf57d38debb77f85f5b33e",
@@ -14914,6 +16588,7 @@
     "30804fa98bf9965a612a768607a843f70e2820597c503fefadf2f188c32bbad2",
     "3087e4ce7289364234d948ba0e8c812900234b497f3744d89afc4711627b2389",
     "319938c7a7d56a11948d8f8b6bb284b84e18b8741a0cbf508068042ac8bcef6f",
+    "31c363318254347e52276989867de0a08e55f6d48e37201c0757176f1d69b561",
     "3205e9b96345b7511cf0632973f27022798f72d965ff7c413910a89684814bb8",
     "32372d315d5d21da8f59e4686bc7c4c25bcc8d41cf61d4b0f6eace60f27c8965",
     "32acf5b502767c4af74dfe4ad39479afa89225633c38c0570f0d96595151e65b",
@@ -14962,10 +16637,12 @@
     "488cd5cf1f3110ea2888555d84cafa225dc189ddb39267f4399da9bf04308ddb",
     "490d63fb47530eabcb97b67da155a5794264c48e360aaf8e8d7cf3021efce5cc",
     "493f0dadcbd9a2c2bf4541c530b1b57724bdb6323e43e1cd62efdec03ea8244b",
+    "49604a5d46ecf2bd7044a6870a3c43c15a879f38465d7e5736e97d9e82adb1e7",
     "49ca48dfd7e50ea269bacf7ba48a2138947ae57c0d33ac2e3ecc67319c9b3168",
     "4a132d1169f022ec0362aa9ab1d77ff7dd978777fdf4988c9a4bd87368fb4f5c",
     "4b5820e35b60ab0eeff40fc88150309090db155b15634ccb61160e81c9cd546d",
     "4b5bf258ea2e93cf931d2e958313d72e076689ba8bcce8bb67bd4b9f5ad7734c",
+    "4b606e171a7551dd0bb258f685ee9021466688600f7cadeab0cb5b4a6032bad9",
     "4c7b67df2094b0a5d30845a71e6d17d4a606e8ab3597fcb1594b11dc1390319d",
     "4c8c54bffa8d3402b43a2cd4e375a94d8f7eb33322f994f476e10e7c839d10d7",
     "4d206a4d6516585e30a9a0b7754b75b6470ce7be29ee115e9471d35046ddf845",
@@ -14976,13 +16653,17 @@
     "514b06529cd742d2ad397e8c5343cec71126ba93e5ea0332d8eb3c73b56291d3",
     "514f7793f80048d694356ebb0bb158c75aaaebb437b761c65ae0fb56b672e9e7",
     "517345c3038162d346d016951e703091d2fde552f8d2fcbe8a4ea9f7fa45164d",
+    "51975c8997028ddee9124c556cb93d8768d161824c9d56112822a8a60c0de21a",
     "52680ab1aa8ef9ae86b6eaa23c46a49dad72dd7585200d4a0c1a900f2bf2481e",
     "52e6bd61c2486d3c208bceb4f3a2e26fdee3e9053c21da3662a09c6e3fbf48dd",
     "5366bddbbf744d8bd15e22755c0e7dabc0bd6a02957687b1d2c409014ea7d533",
+    "5444061ba823fe45d5d2cd6ecae9ec5c04a1aa0a035a173febfc58983949af40",
     "548c34a7e21ee933e8d11de3b49a4d62d0161ea7df9772491fd381fbbc75066b",
     "54e9eed7436c367cb920d5d6b8feea2b0f6d8ac897b5073bf6b15742ce351ad1",
     "5615c09ee016541a9ff354ffe2eafeac0ff7c1964b33cb8d5660378340feef4e",
+    "567048c6690d7508eb65d905685dda2c27913debb6e77c73c4846620ca62f0a6",
     "570d9768184970e6b98f787920c5fa0f70ec6e93c2059d93c6e004b92d071287",
+    "57ecd8d088a91cfbe03f17650e2f962e04f95d0e5bf2b7ddbfcaf90cdf7c03b9",
     "58360541cb8bc52dbb63cd3820311b1f047cbcc20d65e30407ef910b64b5b11b",
     "58675491d1eb8d8ef29c18613bddec2d8f0f3e1e333db6f749673f19b368d7c7",
     "5873c4ddd44a6c17aefab617691c86873c04d71ad96385412ad407a1b0748c57",
@@ -15012,6 +16693,7 @@
     "64300ada088b75b30af7237c9e0a61f08291f5379026aa6e26019c13b01480b1",
     "643aed1aa8dd93439450482b47c8aa701f4c92aef4e0bb294b0c6a9c907bf8cc",
     "6479e401f2a6d50d2af020ce91a59a6e3da07e9283cdfc94976ca18edd4a16c4",
+    "65764f637d9e028804b0387da5f6d5d2bd09a1e29c67f4f6972e441323b64a16",
     "6582788e60133dd65eb8afb62be19791f2d36c5fa58f9d27535bb17125fefc14",
     "65abf3143f3707d189ab77cb82585cbb55a6166be98965005ba9d6dbcc1359c0",
     "663c9c04405504d3d6aceca9c82353b079284ea0f00d4edee988efd852ab7e16",
@@ -15039,6 +16721,7 @@
     "6e447a4de0db00cbd5b5aed4b5b02f64f3b850283acd44f1bfe64c85fe35d183",
     "6e51fe1ebaa3d1b67e70b34a7436bf9ba1fc1c1def11303ca3f2ad7520edfc36",
     "6e6c4d096e5f342071f6cabc7bc93b3bda1021a6bba9dc24db99ce3264018a61",
+    "6e6e2665f8b20511697451fa216bdffcf27201d1fa92d1fb88bed3008f8ce998",
     "6e85e3ab0d6dee7e5e852b672bef2a5eff9a4b8df14d2b297c57b5ecd71ad130",
     "6f64491ec6d2550ed68ce58425e2eaeca53a74342e736b412b2d92c574c78e68",
     "70143b052a4b81a2d506de23b22dbc80be2ccca3155e70baf0a5d9d070d1a878",
@@ -15130,8 +16813,10 @@
     "9885b549041a3e8bcad2b8ffa71f8e1b795b494344314b0706faf0d6b9feb711",
     "994b6b3d9dc91f85b906e2e97692d7f817647c0471f00ad847ab55f5c81e5764",
     "995148b782a6e4c36851d26b8ff0ec9278bfb078897cac2610538fb9a36597dd",
+    "99d1011c35a84de2ae3a076c82d5c5c4278d9d2a88264f5ee13bbf7d36601827",
     "9a36815d7f31bbfa795c63ac594cc77f3db3e49f9da59819b95fcae660c5b48e",
     "9a3f1d31ca6d843e90c0d2b79ca3a486fe9cad0105826eb88ae664ce8e45293e",
+    "9a63607b8ae3be55e7ed68943f3c006c69b1c70b7818ec4c5d047fffc21fb749",
     "9bc3fe4a67a00351b3ae60a45aad7a790e8ff27d61b9d050e9d73d6d23b5fdcc",
     "9be84e6c81b114b5ff156932b1e53914da17d3670b1bb33064c93796d76c2901",
     "9cb8e8fe0d24271bca9832a934c6ea2f1bed498180a667968c652ed62e7b9e07",
@@ -15155,6 +16840,7 @@
     "a37f6a59e7ef68bddb31dfeae5606edfaf835d130b4b5c9941da403de6428582",
     "a3c169f3390afaf40edfceb96c44463ff249651681e607991c8c8ae3936e87c8",
     "a44866f1afe4f053a13bf6b9dc753c674b050ffbaf117ffc660ec5a899211dd2",
+    "a475feb9df4e3a38b30f68acc88041b6f4754c7d3ef795e171173a03eb590f02",
     "a4f88eec5649e3bf5d4aec14de4e278d38e911bc7b1302ba0605887f003c6779",
     "a502e639773a64842d6c8103f392c3f6de8cc5025c316d96dc173edea22c605c",
     "a5bf88b212fc0c64ac5895ef908236e75cd0ddf02b1ae18f19a7faf081a7892d",
@@ -15201,6 +16887,7 @@
     "bf55f7fbfd3e7bdd8ce96d5ac997f72fe2e06a82bf6e71054f301234a6984189",
     "c01b678f85dbff348cda14bb32244276a8cb56859d4f993365fe39fa1bfc60ac",
     "c05343c18689f647b281d1da429fc19d7059ec791f4854391f71411515cc46e0",
+    "c053b041c1da15e2d419cee29bdc662c6e03b4c1ab7e1b1eee2b3bf41a2e144d",
     "c056fce9d2fa72315ca3a196eab9acd6df91afbcbc0b91fbc9f756a0f75758ea",
     "c10ff0220dcd5c128ecaf1e8dcfce97eb179a32ac331aadc09d7ccd2676d2379",
     "c1706af9d70156d4efb373aec00e26582e363e54c49316041570a2ab8494a920",
@@ -15228,6 +16915,7 @@
     "cdf9ea3dee7a7d2fdab4882abcdb7b79db0f6cc100b110c9513dd789123f408d",
     "ce90d6ab9e3d1dc18fc8c3abbd43c8aaf1e03bd7a2684d69030c6ea722c2ab9d",
     "cef620d65138cd89c5713ddde03b13adecfd29deb30590414c65db968a3540bf",
+    "cf819c85012c795261fe555056cc45f1154dad97a1cde772c0d639be82f40640",
     "cfffa6b159022e3f22295050abe3d48ebebb1f226db8a88075c762025633e087",
     "d034542a293a39ed643c91b449ef5434498224562bc81a0fcba1e16d81506a80",
     "d07e18c9c694dea7be04bfc372b745120a12ee57392eeb18ec638389b20215e0",
@@ -15240,6 +16928,7 @@
     "d3f244a148b8f06dac2a017175c387af59e1fcd4b94ee626d2673216e2049a9c",
     "d4ce781fdd36226ef26db033d8fec4ceb69e784928a9450ec2580c6785d87daf",
     "d53d0c87821ba9e241378da3b4e91d191ec0abf36a3349a994745b54d809dfa7",
+    "d5b7722f529c7ba67ecde628ef2e3b73d5fa782d70705e77c371d003b365b7a6",
     "d5d04040527d6b170f46ef927374a3f3e250dd64d74977cefe5f75c66e156f97",
     "d677be0704b3638f836af29de55a739489b0a17de2c37cf9c9f09f95f810f92d",
     "d6a8e8b9e48241af4a8ed6b5ce14e5b03da872661a01554a3e92f32ea6591627",
@@ -15288,6 +16977,7 @@
     "e736fc7febbfc54e187992cfd79dabb1803f6a20fa4164b43aeee9db506833a7",
     "e83f386a00584013c89a5b33b4cdad96786f110307887194b5cfa5242d933ae3",
     "e93629b93a2b0cb382bd8a8f41a23dcb588c3ad384a36ccf4d660f158907593a",
+    "e9b4a61357576b6cf0a2a537c78fc257338e373c70294fd4ff1e850288f8df4a",
     "ea686289a6df11233af0dd5e3cc485017f39056f5951db9ead5b8363270ac6fd",
     "ea981252a38f353875500959ba2ee6c387c3b99e93528506fc195a0e19c38a51",
     "eb08beeccde18f32467b54fedf3d2ddc4fdab24f144a496b6e1e2f2511c4b4b1",
@@ -15320,6 +17010,7 @@
     "f952bc60b150bb192486b868ae33b3b26438d3ff7737ea562380c6001fb343ca",
     "f9e6766dcfeb57db7505aaf0fa3290296efddf3ac4dcc1253166237e0de18285",
     "f9e7945087c8311b747e788f328e027db7e6b33fa9cbef4e863169910a113c6c",
+    "fc0c1e2a1ce5077a6a3669c975e440dda64688379b7ef4c0adaa68cc56bffc18",
     "fdda3fc0daf66cf9386657abbae287bab0ab70a74b551749faec8ffb62cf6b31",
     "fe5760e7a201b7fa50467cacf7d1911010f28623ade90a6e480162152354a6a5",
     "fe909d966c3f055540291525bd9f57f5c583743f463853a2db39fb8274084de3"
