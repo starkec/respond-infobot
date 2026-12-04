@@ -256,6 +256,91 @@
       "title": "How Uttarakhand\u2019s women farmers are reviving endangered Himalayan medicinal plants",
       "url": "https://news.mongabay.com/2026/11/how-uttarakhands-women-farmers-are-reviving-endangered-himalayan-medicinal-plants/"
     },
+    "0563bc2588182c073112f0b679864c19a164ce9da64740fdd5ce0609ea55ff5a": {
+      "api_usage": {
+        "input_tokens": 2477,
+        "output_tokens": 318,
+        "requests": 1,
+        "total_tokens": 2795
+      },
+      "article_focus": "Report on breeding success of endangered secretary birds at a UK zoo",
+      "article_input": {
+        "available_text_chars": 2221,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "cc9b23a5e8223f7f5ebf53209ed89d248e4a4f961ae642c2ab5d15bdea5f412e",
+        "text_chars": 2221,
+        "truncated": false
+      },
+      "author": "Shanna Hanbury",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T18:26:47Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a short conservation news item about secretary bird chicks hatching at a UK zoo; it contains no allegations or descriptions of misuse of entrusted power or private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2477,
+          "output_tokens": 318,
+          "requests": 1,
+          "total_tokens": 2795
+        },
+        "article_focus": "Report on breeding success of endangered secretary birds at a UK zoo",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a short conservation news item about secretary bird chicks hatching at a UK zoo; it contains no allegations or descriptions of misuse of entrusted power or private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Africa\u2019s rarest birds just hatched in UK zoo",
+      "url": "https://news.mongabay.com/short-article/2026/12/africas-rarest-birds-just-hatched-in-uk-zoo/"
+    },
     "05a5449ad9837cde74f5cdc197f6081edc162ab609882989b981b5e494eef2f9": {
       "api_usage": {
         "input_tokens": 1323,
@@ -506,6 +591,21 @@
       "title": "Borneo Indigenous groups turn land rights victory into warning for future generations",
       "url": "https://news.mongabay.com/2026/11/borneo-indigenous-groups-turn-land-rights-victory-into-warning-for-future-generations/"
     },
+    "0c7564839fd0405bba813171a6007361f4f0c473a39865cc6c625679f7236a60": {
+      "checked_at": "2026-12-04T18:26:39Z",
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "decision": "review",
+      "evidence": [],
+      "id": "0c7564839fd0405bba813171a6007361f4f0c473a39865cc6c625679f7236a60",
+      "reason": "Insufficient article body; automatic retry required.",
+      "retry_after": "2026-12-04T18:56:39Z",
+      "retry_kind": "classification",
+      "retryable": true,
+      "source": "Mongabay",
+      "technical_attempts": 1,
+      "title": "Sri Lanka\u2019s wild elephants\u2019 social networks are fracturing. Researchers say it\u2019s a warning sign",
+      "url": "https://news.mongabay.com/2026/12/sri-lankas-wild-elephants-social-networks-are-fracturing-researchers-say-its-a-warning-sign/"
+    },
     "0ca7fcd535cee1ebb23db566740cf3519c31111b9e5dca6315157f5d4f29b50b": {
       "api_usage": {
         "input_tokens": 1492,
@@ -529,6 +629,91 @@
       "source": "Mongabay",
       "title": "Plans for a new marine protected area boost whale shark conservation in Indonesia\u2019s Saleh Bay",
       "url": "https://news.mongabay.com/2026/11/plans-for-a-new-marine-protected-area-boost-whale-shark-conservation-in-indonesias-saleh-bay/"
+    },
+    "0f09811be7433f08e39ed870737e678395378c402d9d2db65f6f6d177c27333e": {
+      "api_usage": {
+        "input_tokens": 4811,
+        "output_tokens": 478,
+        "requests": 1,
+        "total_tokens": 5289
+      },
+      "article_focus": "Legal reform to criminalize severe environmental harm (ecocide) in Latin America; debate over definition, feasibility and political prospects.",
+      "article_input": {
+        "available_text_chars": 10464,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "b063129ded5bb8ab2f31e4205ff4a15e4a7d9868a2f18535a4ce98ede0f7ea56",
+        "text_chars": 10464,
+        "truncated": false
+      },
+      "author": "Mark Hillsdon",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T18:26:28Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is about a proposed Model Ecocide Law and debate over its definition and political prospects; it does not allege abuse of entrusted power for private gain or describe a concrete corrupt scheme.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4811,
+          "output_tokens": 478,
+          "requests": 1,
+          "total_tokens": 5289
+        },
+        "article_focus": "Legal reform to criminalize severe environmental harm (ecocide) in Latin America; debate over definition, feasibility and political prospects.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is about a proposed Model Ecocide Law and debate over its definition and political prospects; it does not allege abuse of entrusted power for private gain or describe a concrete corrupt scheme.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "New legal model aims to get the crime of ecocide on the statute books in Latin America",
+      "url": "https://news.mongabay.com/2026/12/new-legal-model-aims-to-get-the-crime-of-ecocide-on-the-statute-books-in-latin-america/"
     },
     "0f5c8ac6fdd5b86f068569256b61335047be2dd1874f716d28609228cc42fb00": {
       "api_usage": {
@@ -1427,6 +1612,91 @@
       "title": "Five new frogs just dropped in the Indian Himalayas. And one of them eats snails whole",
       "url": "https://news.mongabay.com/short-article/2026/11/five-new-frogs-just-dropped-in-the-indian-himalayas-and-one-of-them-eats-snails-whole/"
     },
+    "17d7b89b4ddd34614bc7bbb4def089cf5463e5e41c4a41dfd0badf2645560e8b": {
+      "api_usage": {
+        "input_tokens": 7066,
+        "output_tokens": 460,
+        "requests": 1,
+        "total_tokens": 7526
+      },
+      "article_focus": "Feature on Asiatic cheetah conservation and the human dimension of conservation; author Ric Edelman\u2019s travels and novel inspired by community-based anti-poaching efforts.",
+      "article_input": {
+        "available_text_chars": 16927,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "dacea25511788d137200de883664bcd70a90bc69eddfe04855d0a71493c07dcc",
+        "text_chars": 16927,
+        "truncated": false
+      },
+      "author": "John Cannon",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T18:26:39Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is a conservation and book-feature about the Asiatic cheetah and community-based poacher-to-ranger programs. It does not allege misuse of an entrusted role for private gain or describe bribery, embezzlement, self-dealing or similar corrupt mechanisms.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 7066,
+          "output_tokens": 460,
+          "requests": 1,
+          "total_tokens": 7526
+        },
+        "article_focus": "Feature on Asiatic cheetah conservation and the human dimension of conservation; author Ric Edelman\u2019s travels and novel inspired by community-based anti-poaching efforts.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is a conservation and book-feature about the Asiatic cheetah and community-based poacher-to-ranger programs. It does not allege misuse of an entrusted role for private gain or describe bribery, embezzlement, self-dealing or similar corrupt mechanisms.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "In search of Iran\u2019s elusive cheetah, author Ric Edelman explores the human side of conservation",
+      "url": "https://news.mongabay.com/2026/12/in-search-of-irans-elusive-cheetah-author-ric-edelman-explores-the-human-side-of-conservation/"
+    },
     "188e708e4f83f2f1d8a41ab3afc2a1ef899cf50d146822d0b76f7e34a03da5ad": {
       "api_usage": {
         "input_tokens": 3255,
@@ -1450,6 +1720,97 @@
       "source": "Global Voices",
       "title": "Ecuadorian youth unite against neoliberal models and state violence",
       "url": "https://globalvoices.org/2026/11/12/ecuadorian-youth-unite-against-neoliberal-models-and-state-violence/"
+    },
+    "19099281d57821dedefe1feaf88edc1e233e458354658e8330b77cdf8f8bf0c0": {
+      "api_usage": {
+        "input_tokens": 3294,
+        "output_tokens": 604,
+        "requests": 1,
+        "total_tokens": 3898
+      },
+      "article_focus": "Report on record November fires and their health/environmental impacts in the Brazilian Amazon",
+      "article_input": {
+        "available_text_chars": 4951,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "05cf8a1f34b3f2a1ac5525bda791cb2f34407b365b3819e7b81b25c6b5e3d898",
+        "text_chars": 4951,
+        "truncated": false
+      },
+      "author": "Shanna Hanbury",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T18:26:34Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [
+        "172 cases of smoke inhalation until Nov. 28. Federal prosecutors wrote in a lawsuit filed on Nov. 30 that the vast majority of fires in Par\u00e1 were criminal and \u201cdirectly linked\u201d to illegal deforestation for land grabbing",
+        "in regions where the extractive economic frontier, such as beef and commodity agriculture, is expanding. In Amazonas state, authorities arrested 11 arson suspects in October. The fire-prone conditions in the Amazon have"
+      ],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports a surge in Amazon fires and notes criminality and arrests linked to illegal deforestation/land grabbing, but it does not allege misuse of an entrusted public or fiduciary role nor link that misuse to private gain through a corrupt mechanism. Therefore it does not meet the strict definition of corruption for publication.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3294,
+          "output_tokens": 604,
+          "requests": 1,
+          "total_tokens": 3898
+        },
+        "article_focus": "Report on record November fires and their health/environmental impacts in the Brazilian Amazon",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [
+          "172 cases of smoke inhalation until Nov. 28. Federal prosecutors wrote in a lawsuit filed on Nov. 30 that the vast majority of fires in Par\u00e1 were criminal and \u201cdirectly linked\u201d to illegal deforestation for land grabbing",
+          "in regions where the extractive economic frontier, such as beef and commodity agriculture, is expanding. In Amazonas state, authorities arrested 11 arson suspects in October. The fire-prone conditions in the Amazon have"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "Article reports a surge in Amazon fires and notes criminality and arrests linked to illegal deforestation/land grabbing, but it does not allege misuse of an entrusted public or fiduciary role nor link that misuse to private gain through a corrupt mechanism. Therefore it does not meet the strict definition of corruption for publication.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Smoke engulfs Brazilian Amazon as November fires reach two-decade high",
+      "url": "https://news.mongabay.com/short-article/2026/12/smoke-engulfs-brazilian-amazon-as-november-fires-reach-two-decade-high/"
     },
     "1935d472e8e701dce7c36888e3a1effef7b50ca8cbc9b6e63e34156303816671": {
       "api_usage": {
@@ -11720,6 +12081,91 @@
       "title": "Why conservation needs independent journalism (commentary)",
       "url": "https://news.mongabay.com/2026/11/why-conservation-needs-independent-journalism/"
     },
+    "aed5854514aaa9e1ccac3381a562aea0f4a87970a2267e42afa4b4b56b0e15b8": {
+      "api_usage": {
+        "input_tokens": 8127,
+        "output_tokens": 301,
+        "requests": 1,
+        "total_tokens": 8428
+      },
+      "article_focus": "reporting on environmental research and impacts of plastic pollution",
+      "article_input": {
+        "available_text_chars": 19970,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "e43fc226df5803596ff2efb8e7af78986a21fec44135b2273686e7460cd59430",
+        "text_chars": 19970,
+        "truncated": false
+      },
+      "author": "Ruth Kamnitzer",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T18:26:54Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports ecological research on seabirds ingesting plastic and global plastics treaty stalemate; it does not allege abuse of entrusted power for private gain or any corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 8127,
+          "output_tokens": 301,
+          "requests": 1,
+          "total_tokens": 8428
+        },
+        "article_focus": "reporting on environmental research and impacts of plastic pollution",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports ecological research on seabirds ingesting plastic and global plastics treaty stalemate; it does not allege abuse of entrusted power for private gain or any corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Lost: Seabird chicks that ingest plastic less likely to return to colony to breed",
+      "url": "https://news.mongabay.com/2026/12/lost-seabird-chicks-that-ingest-plastic-less-likely-to-return-to-colony-to-breed/"
+    },
     "af4f0acdb11b7fd630130f5d3338cbe47b8e552171cf0071eafc24e13ca4b2ee": {
       "api_usage": {
         "input_tokens": 1526,
@@ -14529,6 +14975,91 @@
       "title": "US brand StarKist suspends tuna sourcing from vessels accused of exploiting Indonesian fishers",
       "url": "https://news.mongabay.com/2026/11/us-brand-starkist-suspends-tuna-sourcing-from-vessels-accused-of-exploiting-indonesian-fishers/"
     },
+    "d926b0503b97e7e0fe9b069eb258d09bc7ada88efca65930fcbbe2e488fb9954": {
+      "api_usage": {
+        "input_tokens": 7524,
+        "output_tokens": 475,
+        "requests": 1,
+        "total_tokens": 7999
+      },
+      "article_focus": "Report on water scarcity and the growing water demand from data centers in Lagos, including regulatory gaps and community impacts.",
+      "article_input": {
+        "available_text_chars": 18907,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "e72b647794bd8febc22639ff0d148db793a47d465de88891326ed9176042397a",
+        "text_chars": 18907,
+        "truncated": false
+      },
+      "author": "Stefan Lovgren",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T18:26:43Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article documents data centers' groundwater use and weak regulation, but does not allege abuse of an entrusted role for private gain or any corrupt mechanism. No concrete corruption case is established.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 7524,
+          "output_tokens": 475,
+          "requests": 1,
+          "total_tokens": 7999
+        },
+        "article_focus": "Report on water scarcity and the growing water demand from data centers in Lagos, including regulatory gaps and community impacts.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article documents data centers' groundwater use and weak regulation, but does not allege abuse of an entrusted role for private gain or any corrupt mechanism. No concrete corruption case is established.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Lagos data centers tap strained aquifers as millions struggle for clean water",
+      "url": "https://news.mongabay.com/2026/12/lagos-data-centers-tap-strained-aquifers-as-millions-struggle-for-clean-water/"
+    },
     "d9afa58693c1dbe626d9937c0baef4282896f8661888695c8233200f425a852e": {
       "api_usage": {
         "input_tokens": 5859,
@@ -16372,6 +16903,91 @@
       "title": "Carney concedes Canada will miss climate targets, shifts to investment-led plan",
       "url": "https://news.mongabay.com/short-article/2026/12/carney-concedes-canada-will-miss-climate-targets-shifts-to-investment-led-plan/"
     },
+    "fc5b865412d7e15aaf562dff5cf90c9518cf638e00eb9fca99efcd3f59110750": {
+      "api_usage": {
+        "input_tokens": 4844,
+        "output_tokens": 405,
+        "requests": 1,
+        "total_tokens": 5249
+      },
+      "article_focus": "Report on Indigenous-led conservation and monitoring efforts to protect the great desert skink (tjakura).",
+      "article_input": {
+        "available_text_chars": 9777,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "cac31c05117e003b0514cbe900d3def04d05bfaa0f550585f991bfa408ce7f03",
+        "text_chars": 9777,
+        "truncated": false
+      },
+      "author": "Liz Kimbrough",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-04T18:26:51Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a conservation story about Indigenous-led recovery of the great desert skink; it does not allege or analyse misuse of entrusted power or private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4844,
+          "output_tokens": 405,
+          "requests": 1,
+          "total_tokens": 5249
+        },
+        "article_focus": "Report on Indigenous-led conservation and monitoring efforts to protect the great desert skink (tjakura).",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a conservation story about Indigenous-led recovery of the great desert skink; it does not allege or analyse misuse of entrusted power or private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "A family-loving desert lizard finds protection in Indigenous-led conservation",
+      "url": "https://news.mongabay.com/2026/12/a-family-loving-desert-lizard-finds-protection-in-indigenous-led-conservation/"
+    },
     "fdda3fc0daf66cf9386657abbae287bab0ab70a74b551749faec8ffb62cf6b31": {
       "api_usage": {
         "input_tokens": 3285,
@@ -16494,6 +17110,7 @@
     "0476b2d2d0e2706e296160eb4b24d8f1fa356bc6ae5e984b0f076d30e9611b0a",
     "049abc7380f4e76668ac9272c730034586e6300096ab4615c56ead8e2b783db9",
     "0504d4aa5e10bdaee7d279731a1dc45f35c180b9ac5fefe3074ef45c3974fad7",
+    "0563bc2588182c073112f0b679864c19a164ce9da64740fdd5ce0609ea55ff5a",
     "05a5449ad9837cde74f5cdc197f6081edc162ab609882989b981b5e494eef2f9",
     "05a6e702c25f95ecb7de9b839a9615716429e63413256614c6e820926cc97a0e",
     "05aeec60527815362c7676e0b50f3f4340a44274f4cbebd0a7e1342906ba0772",
@@ -16508,6 +17125,7 @@
     "0ca7fcd535cee1ebb23db566740cf3519c31111b9e5dca6315157f5d4f29b50b",
     "0e23ee23fcefa1a960d740e0b9c7d5c06ec38f1fc07d47fb6238c402791d7455",
     "0ec10dfec00a261169d57a7f7cd13b5345244a05b0201f7bd94d5cbae33fad06",
+    "0f09811be7433f08e39ed870737e678395378c402d9d2db65f6f6d177c27333e",
     "0f5c8ac6fdd5b86f068569256b61335047be2dd1874f716d28609228cc42fb00",
     "0f75511590469791aded30a5e408f04f519cbb1b81e2e83c75043c58628ff343",
     "0f97381b848f020e989af3bb68ac6b91dd7027fbbdfec103392989b937e946e1",
@@ -16533,7 +17151,9 @@
     "17075e2c26cbdb9730625976ea6bfd86b4ec5a1caff5c7912437d713ba9a3a53",
     "172b7f7d6a9866cf52ff061af6685074a152af4a496f479b3e24f138c102bcb3",
     "17a1c46ca13aacc2aab3de45249a36039b483be1a66427873da5831258fbfdc1",
+    "17d7b89b4ddd34614bc7bbb4def089cf5463e5e41c4a41dfd0badf2645560e8b",
     "188e708e4f83f2f1d8a41ab3afc2a1ef899cf50d146822d0b76f7e34a03da5ad",
+    "19099281d57821dedefe1feaf88edc1e233e458354658e8330b77cdf8f8bf0c0",
     "1935d472e8e701dce7c36888e3a1effef7b50ca8cbc9b6e63e34156303816671",
     "1973243d7d8bcc880564cc185677dd679bf1eb641396b0b8c3e865104ce999d6",
     "199f3c04f1b8ce915fd52f5088214a061bc42b3e19bfda51bbf23fa653898aa1",
@@ -16854,6 +17474,7 @@
     "adc2451de586a46718eaf4af0169adf82fed255748fa23a50122e84a7423dc1a",
     "adf900c37bc2ef345eeaded08e1d1ab80b5dadbfbbfd7a393c458e01346a6fd7",
     "ae0358698415e799d17c937c4e5604a443fd4ce7c614f547210219aa6d1e2f15",
+    "aed5854514aaa9e1ccac3381a562aea0f4a87970a2267e42afa4b4b56b0e15b8",
     "af4f0acdb11b7fd630130f5d3338cbe47b8e552171cf0071eafc24e13ca4b2ee",
     "af602226ea1fccefa3867a4e8254b132434a4c16ab17ad6d11c9b4ef0e1b2279",
     "af641c7c2570a5196954388e0bf6c05ac75ba5fc5af7d0abcee232c8fcf0d306",
@@ -16942,6 +17563,7 @@
     "d8d373dad3e2fc7d728b95c754214d902f0957e7f6b16d52807c8eb7984cdc32",
     "d8d8b095f3b58c07698ef228ed05b6a7405edf8093f6dfb52dbc3f78462afa13",
     "d91b555839c22525da0c4d16d12aa2a94ce1527931e92e0c5cb80fd1e6a21d35",
+    "d926b0503b97e7e0fe9b069eb258d09bc7ada88efca65930fcbbe2e488fb9954",
     "d9afa58693c1dbe626d9937c0baef4282896f8661888695c8233200f425a852e",
     "d9b3c01a3c179832813e18c12ff9562a0f6a03049fd6894d63b20adac0cb3bb8",
     "d9e8e89b59b94a3d76e3f1f80c1fc232a61c8f7d5c5ece47b069ac52b8a42128",
@@ -17011,6 +17633,7 @@
     "f9e6766dcfeb57db7505aaf0fa3290296efddf3ac4dcc1253166237e0de18285",
     "f9e7945087c8311b747e788f328e027db7e6b33fa9cbef4e863169910a113c6c",
     "fc0c1e2a1ce5077a6a3669c975e440dda64688379b7ef4c0adaa68cc56bffc18",
+    "fc5b865412d7e15aaf562dff5cf90c9518cf638e00eb9fca99efcd3f59110750",
     "fdda3fc0daf66cf9386657abbae287bab0ab70a74b551749faec8ffb62cf6b31",
     "fe5760e7a201b7fa50467cacf7d1911010f28623ade90a6e480162152354a6a5",
     "fe909d966c3f055540291525bd9f57f5c583743f463853a2db39fb8274084de3"
