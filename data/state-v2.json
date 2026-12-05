@@ -99,6 +99,91 @@
     "status": "passed"
   },
   "decisions": {
+    "00582e495160e853af997b82a6723a68c220db8d250ab90a3c13a66a7e8e91b2": {
+      "api_usage": {
+        "input_tokens": 5988,
+        "output_tokens": 397,
+        "requests": 1,
+        "total_tokens": 6385
+      },
+      "article_focus": "Investigative reporting on a new class of synthetic opioids (orphines): origins, spread, fatalities and markets",
+      "article_input": {
+        "available_text_chars": 14207,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "30c20522faa27b48812ef8a36c76281180b7c8517160fd83dcc0b7fc14c4eed7",
+        "text_chars": 14207,
+        "truncated": false
+      },
+      "author": "Jonathan Moens",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-05T18:48:12Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on the emergence and spread of novel synthetic opioids, their harms and markets; it does not allege abuse of an entrusted role or describe a corrupt mechanism or private gain tied to such abuse.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5988,
+          "output_tokens": 397,
+          "requests": 1,
+          "total_tokens": 6385
+        },
+        "article_focus": "Investigative reporting on a new class of synthetic opioids (orphines): origins, spread, fatalities and markets",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on the emergence and spread of novel synthetic opioids, their harms and markets; it does not allege abuse of an entrusted role or describe a corrupt mechanism or private gain tied to such abuse.",
+        "reasoning_effort": "low"
+      },
+      "source": "Bellingcat",
+      "title": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
+      "url": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/"
+    },
     "00e3fc8f729f3598d44e5083cca439c4621d34cbed293810b52101cabe1a8e1f": {
       "api_usage": {
         "input_tokens": 1471,
@@ -17772,6 +17857,7 @@
     "f72aaccca7fce8dbd98259f71656a219324146e806e7aa13685f25a026eb4c38": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/biepgtmnztuav"
   },
   "seen": [
+    "00582e495160e853af997b82a6723a68c220db8d250ab90a3c13a66a7e8e91b2",
     "00e3fc8f729f3598d44e5083cca439c4621d34cbed293810b52101cabe1a8e1f",
     "01a667cb1fd9cfcea2819986f0e5d6c0899b36f5e09c925023f7c07589524010",
     "01f3ceea2a743a1b31402a17f5cfa5632463aa3e71ca90dc0e7c9030f682e79f",
