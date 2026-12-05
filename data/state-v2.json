@@ -5,90 +5,90 @@
       {
         "api_usage": {
           "input_tokens": 3970,
-          "output_tokens": 1632,
+          "output_tokens": 2557,
           "requests": 2,
-          "total_tokens": 5602
+          "total_tokens": 6527
         },
         "case": "public_kickbacks",
         "decision": "publish",
         "expected": "publish",
-        "reason": "The article reports prosecutors' allegations that a mayor abused her procurement authority to steer contracts to a supplier in exchange for payments traced to her personal account and a shell company; the text establishes entrusted-role abuse, private benefit (kickbacks) and the piece's main focus is the corruption investigation.",
+        "reason": "Article reports prosecutors' investigation alleging a mayor abused her procurement authority to steer contracts in exchange for kickback payments into her personal account and a shell company she controls; passages 1\u20132 establish the entrusted role, alleged misuse and private gain.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 3968,
-          "output_tokens": 3473,
+          "output_tokens": 2632,
           "requests": 2,
-          "total_tokens": 7441
+          "total_tokens": 6600
         },
         "case": "private_embezzlement",
         "decision": "publish",
         "expected": "publish",
-        "reason": "Investigators allege a private company treasurer, entrusted with staff pension assets, secretly transferred those assets to his own investment company and concealed the transactions, diverting funds for personal enrichment. Passages 1\u20132 directly establish the entrusted role, alleged misuse and private gain, and the story's main focus is this alleged embezzlement.",
+        "reason": "The article's main purpose is to report a concrete private-sector embezzlement allegation: a company treasurer, entrusted with staff pension assets, is accused of diverting those assets to his own investment company for personal enrichment (passages 1-2).",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 1854,
-          "output_tokens": 335,
+          "output_tokens": 413,
           "requests": 1,
-          "total_tokens": 2189
+          "total_tokens": 2267
         },
         "case": "foreign_disinformation",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article focuses on foreign disinformation and volunteer media-literacy training; it states explicitly there is no bribery, diversion, self-dealing or illicit financing. No entrusted-role abuse or private gain is alleged.",
+        "reason": "Article is about volunteers teaching media literacy to counter foreign disinformation ahead of an election; it explicitly reports no bribery, diverted resources, self-dealing or illicit financing. No abuse of entrusted power or private gain is alleged.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1857,
-          "output_tokens": 516,
+          "output_tokens": 438,
           "requests": 1,
-          "total_tokens": 2373
+          "total_tokens": 2295
         },
         "case": "industrial_subsidies",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article describes state bank financing tied to industrial policy and a competition probe about market distortion; it explicitly denies self-dealing or other corrupt mechanisms. No abuse of an entrusted role for private gain is alleged.",
+        "reason": "Article describes state bank financing as part of industrial policy and notes competition probes into subsidies; it does not allege misuse of entrusted power or any improper private benefit (it explicitly denies self-dealing, kickbacks or diversion). Therefore it does not meet the definition of corruption required for publication.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1862,
-          "output_tokens": 319,
+          "output_tokens": 473,
           "requests": 1,
-          "total_tokens": 2181
+          "total_tokens": 2335
         },
         "case": "harmful_business",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article reports a platform's moderation failures and revenue from harmful content but explicitly states no bribery, embezzlement, self-dealing or misuse of delegated authority is described, so it does not meet the corruption criteria.",
+        "reason": "Article documents platform moderation failures and revenue from harmful content but explicitly states there is no bribery, embezzlement, self\u2011dealing or corrupt misuse of delegated authority; it does not establish abuse of entrusted power or private-gain corruption nor is corruption the article's main focus.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1889,
-          "output_tokens": 964,
+          "output_tokens": 981,
           "requests": 1,
-          "total_tokens": 2853
+          "total_tokens": 2870
         },
         "case": "illustrative_anecdote",
         "decision": "skip",
         "expected": "skip",
-        "reason": "The piece is an advocacy commentary arguing for journalism funding; it only cites a past corruption conviction as an illustrative example and does not primarily report or analyse a concrete corrupt practice or investigation.",
+        "reason": "The article is primarily an advocacy commentary about funding journalism (not focused on corruption). It references a past case where a mayor was convicted of taking kickbacks on a conservation contract, so bribery is described, but corruption is not the article's main informational purpose.",
         "status": "passed",
         "verified": false
       }
     ],
     "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-    "date": "2026-12-04",
+    "date": "2026-12-05",
     "prompt_delivery": [
       {
         "model": "gpt-5-mini",
@@ -592,17 +592,17 @@
       "url": "https://news.mongabay.com/2026/11/borneo-indigenous-groups-turn-land-rights-victory-into-warning-for-future-generations/"
     },
     "0c7564839fd0405bba813171a6007361f4f0c473a39865cc6c625679f7236a60": {
-      "checked_at": "2026-12-04T18:26:39Z",
+      "checked_at": "2026-12-05T01:25:53Z",
       "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
       "decision": "review",
       "evidence": [],
       "id": "0c7564839fd0405bba813171a6007361f4f0c473a39865cc6c625679f7236a60",
       "reason": "Insufficient article body; automatic retry required.",
-      "retry_after": "2026-12-04T18:56:39Z",
+      "retry_after": "2026-12-05T03:25:53Z",
       "retry_kind": "classification",
       "retryable": true,
       "source": "Mongabay",
-      "technical_attempts": 1,
+      "technical_attempts": 2,
       "title": "Sri Lanka\u2019s wild elephants\u2019 social networks are fracturing. Researchers say it\u2019s a warning sign",
       "url": "https://news.mongabay.com/2026/12/sri-lankas-wild-elephants-social-networks-are-fracturing-researchers-say-its-a-warning-sign/"
     },
@@ -2552,6 +2552,91 @@
       "source": "Mongabay",
       "title": "El Salvador farmers seek solutions as historic drought takes its toll",
       "url": "https://news.mongabay.com/2026/12/el-salvador-farmers-seek-solutions-as-historic-drought-takes-its-toll/"
+    },
+    "25d731cd0499af7adf267fd7c9f16dff92b8924f468d1c10a195162b7ea830b8": {
+      "api_usage": {
+        "input_tokens": 2682,
+        "output_tokens": 375,
+        "requests": 1,
+        "total_tokens": 3057
+      },
+      "article_focus": "Reporting on global growth of renewable energy and the context after UN climate talks",
+      "article_input": {
+        "available_text_chars": 2904,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "498aa1326928338d5609fad148a38546bade4873deaf181045934959e21cd04f",
+        "text_chars": 2904,
+        "truncated": false
+      },
+      "author": "Associated Press",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-05T01:26:13Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on growth of renewable energy and related developments; it does not allege or describe any abuse of entrusted power for private gain or a concrete corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2682,
+          "output_tokens": 375,
+          "requests": 1,
+          "total_tokens": 3057
+        },
+        "article_focus": "Reporting on global growth of renewable energy and the context after UN climate talks",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on growth of renewable energy and related developments; it does not allege or describe any abuse of entrusted power for private gain or a concrete corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Renewable energy is still growing globally, despite collapse of UN climate talks",
+      "url": "https://news.mongabay.com/short-article/2026/12/renewable-energy-is-still-growing-globally-despite-collapse-of-un-climate-talks/"
     },
     "263194541dc2a29e327157301415a626c585799c29bf57d38debb77f85f5b33e": {
       "api_usage": {
@@ -8382,6 +8467,91 @@
       "title": "\u2018He used Pornhub as the gun\u2019",
       "url": "https://www.icij.org/news/2026/11/he-used-pornhub-as-the-gun/"
     },
+    "76938da6ebf7b60b5aecbaf90a7440cdffc95e7463943fc5b20232aed899ef9a": {
+      "api_usage": {
+        "input_tokens": 7110,
+        "output_tokens": 474,
+        "requests": 1,
+        "total_tokens": 7584
+      },
+      "article_focus": "Coverage of rare-earth mining exploration and exploitation applications in southern Chile, local community impacts, environmental risks and regulatory status",
+      "article_input": {
+        "available_text_chars": 17786,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "45404f71bb8688848779c0afc7372558809debf731d98b1b65d64f9a9b8109df",
+        "text_chars": 17786,
+        "truncated": false
+      },
+      "author": "Cristi\u00e1n Ascencio",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-05T01:26:08Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on rare-earth mining expansion, community concerns and environmental/regulatory processes but does not allege or document any abuse of entrusted power tied to private gain (bribery, self\u2011dealing, diversion, nepotism or rigging). No concrete corrupt mechanism or improper benefit is identified in the text.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 7110,
+          "output_tokens": 474,
+          "requests": 1,
+          "total_tokens": 7584
+        },
+        "article_focus": "Coverage of rare-earth mining exploration and exploitation applications in southern Chile, local community impacts, environmental risks and regulatory status",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on rare-earth mining expansion, community concerns and environmental/regulatory processes but does not allege or document any abuse of entrusted power tied to private gain (bribery, self\u2011dealing, diversion, nepotism or rigging). No concrete corrupt mechanism or improper benefit is identified in the text.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "In Southern Chile, rare-earth mining companies target an area larger than Mexico City",
+      "url": "https://news.mongabay.com/2026/12/chile-rare-earth-mining-area-larger-than-mexico-city/"
+    },
     "76e65b49cd8a1420ad42b0a98f94cd939baef078cdd6ca52ef8352cd2505aa75": {
       "api_usage": {
         "input_tokens": 5404,
@@ -10539,6 +10709,91 @@
       "source": "Mongabay",
       "title": "Audit says Europe\u2019s marine protected areas failing as 2030 deadline looms",
       "url": "https://news.mongabay.com/2026/11/audit-says-europes-marine-protected-areas-failing-as-2030-deadline-looms/"
+    },
+    "97855d723ee65c4d1a2a1c4a9a23b3cea96783c16e239e847f9b5cda4c336217": {
+      "api_usage": {
+        "input_tokens": 4642,
+        "output_tokens": 454,
+        "requests": 1,
+        "total_tokens": 5096
+      },
+      "article_focus": "Describing how online and offline violence and harassment against LGBTQ+ people in Egypt are interconnected and shaped by social attitudes and state institutions",
+      "article_input": {
+        "available_text_chars": 10113,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "2dfbfdad23c562f9fafcae99d8f20a0b732c44b5299b506778a74ec515102574",
+        "text_chars": 10113,
+        "truncated": false
+      },
+      "author": "UntoldMag",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-05T01:25:59Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "disinformation_or_repression",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article documents social and state-driven harassment and threats against LGBTQ+ people and discusses repression and biased institutions, but it does not allege an abuse of entrusted power for private gain or identify a concrete corrupt benefit or mechanism required to meet the corruption definition.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4642,
+          "output_tokens": 454,
+          "requests": 1,
+          "total_tokens": 5096
+        },
+        "article_focus": "Describing how online and offline violence and harassment against LGBTQ+ people in Egypt are interconnected and shaped by social attitudes and state institutions",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "disinformation_or_repression",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article documents social and state-driven harassment and threats against LGBTQ+ people and discusses repression and biased institutions, but it does not allege an abuse of entrusted power for private gain or identify a concrete corrupt benefit or mechanism required to meet the corruption definition.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Online and offline violence are two sides of the same coin for LGBTQ+ people in Egypt",
+      "url": "https://globalvoices.org/2026/12/04/online-and-offline-violence-are-two-sides-of-the-same-coin-for-lgbtq-people-in-egypt/"
     },
     "980f7fe6640780fb8d32f7d18285dc408ad7ef3ddf4d446480aa818ba2d91b36": {
       "api_usage": {
@@ -15730,6 +15985,91 @@
       "title": "Brazil\u2019s President Lula moves to recognize Chief Raoni\u2019s Indigenous land",
       "url": "https://news.mongabay.com/short-article/2026/11/brazils-president-lula-moves-to-recognize-chief-raonis-indigenous-land/"
     },
+    "e665e5326c26ae7ea8377d54abba4f011e79e3da8f10540942db63174af663a5": {
+      "api_usage": {
+        "input_tokens": 4732,
+        "output_tokens": 290,
+        "requests": 1,
+        "total_tokens": 5022
+      },
+      "article_focus": "Commentary advocating collective, community-led climate solutions and greater direct funding for Indigenous and local communities; reflection on outcomes of COP31.",
+      "article_input": {
+        "available_text_chars": 10483,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "5ee7e8e48efe395ed5c84dd492a085eeb1e60c41322b828261855559c08c8e7c",
+        "text_chars": 10483,
+        "truncated": false
+      },
+      "author": "Gita SyahraniLeticia Doormann",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-05T01:26:03Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is an opinion piece about community-led climate action and funding gaps for Indigenous and local communities; it does not allege misuse of entrusted power or describe private improper benefit tied to an abuse of authority.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4732,
+          "output_tokens": 290,
+          "requests": 1,
+          "total_tokens": 5022
+        },
+        "article_focus": "Commentary advocating collective, community-led climate solutions and greater direct funding for Indigenous and local communities; reflection on outcomes of COP31.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is an opinion piece about community-led climate action and funding gaps for Indigenous and local communities; it does not allege misuse of entrusted power or describe private improper benefit tied to an abuse of authority.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "After COP31, what if the most powerful climate action tool is people? (commentary)",
+      "url": "https://news.mongabay.com/2026/12/after-cop31-what-if-the-most-powerful-climate-action-tool-is-people-commentary/"
+    },
     "e6bbdb5540fd96331a57e7811e6a5b4e72eafc0ea7bd77c7f6e7a03e26c92140": {
       "api_usage": {
         "input_tokens": 1494,
@@ -16201,6 +16541,91 @@
       "source": "Mongabay",
       "title": "Kiwi return to Wellington hills after 150 years in M\u0101ori-led conservation milestone",
       "url": "https://news.mongabay.com/short-article/2026/11/kiwi-return-to-wellington-hills-after-150-years-in-maori-led-conservation-milestone/"
+    },
+    "ec33d60f4946d7bba032c687d1d2d539abb4609590c6df0d0945136cf69467bb": {
+      "api_usage": {
+        "input_tokens": 3325,
+        "output_tokens": 270,
+        "requests": 1,
+        "total_tokens": 3595
+      },
+      "article_focus": "other",
+      "article_input": {
+        "available_text_chars": 5287,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "3dc75f75528a39d33cd3228744e03e5556c3351d65061e02ad18de98fa261751",
+        "text_chars": 5287,
+        "truncated": false
+      },
+      "author": "Mongabay.com",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-05T01:26:16Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a general environmental/soil-awareness piece about World Soil Day, soil research and farming practices; it contains no allegations or descriptions of abuse of entrusted power or private gain tied to an entrusted role.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3325,
+          "output_tokens": 270,
+          "requests": 1,
+          "total_tokens": 3595
+        },
+        "article_focus": "other",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a general environmental/soil-awareness piece about World Soil Day, soil research and farming practices; it contains no allegations or descriptions of abuse of entrusted power or private gain tied to an entrusted role.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "World Soil Day: Sustainability for the soil that sustains us",
+      "url": "https://news.mongabay.com/short-article/2026/12/world-soil-day-sustainability-for-the-soil-that-sustains-us/"
     },
     "ecddd3f6adf9b5e766a1fdb70f4ac8435fb5e37d84608b9498d89df48435855f": {
       "api_usage": {
@@ -17070,7 +17495,7 @@
     "https://news.mongabay.com/feed/",
     "https://globalvoices.org/feed/"
   ],
-  "last_checked_date": "2026-12-04",
+  "last_checked_date": "2026-12-05",
   "posted": {
     "16e73a92b8a802615bd3d0ab9c516ba39414e9184fa260e4f35cae472af1f69b": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3httumewek2n3",
     "1ce0cdf4cdf5cef72f7b13cb40cfedc4e597e8dfb21e1792ba2a51b118bd0396": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3tsahynazfnrr",
@@ -17179,6 +17604,7 @@
     "2391bc38ba09bc0ce3f848bf347a61d7372877b8cf00f63160bb319bc031a446",
     "250b48593eb86ab206d04acafc0e70051ce5fd76ee47ec31881a195d2992e370",
     "252624f88b56db4d806c5090b1b5d4aeec533e8c23ae23574ff2ff99be4666fd",
+    "25d731cd0499af7adf267fd7c9f16dff92b8924f468d1c10a195162b7ea830b8",
     "263194541dc2a29e327157301415a626c585799c29bf57d38debb77f85f5b33e",
     "2680a9c0b7f0af78f2d0e0b284d08c1426c33687e8972c8a4c925963a49bdfc6",
     "2709d7584e209fa604ced2796fc167589abc8402b491c1104ec6e0ef761ec347",
@@ -17357,6 +17783,7 @@
     "751c8e9d696ff2dd5860f63efd76bf92e69a8809fb0f51d1c97b3701878edf9c",
     "75439f5babebc3c23633bae23a97d6126993e07682d3359c9b6c0e6ee9723645",
     "76721ba4df3a18f5c7ef7da7b0c9ae0a8a68aaf3de07e7a48be3ed46c9320162",
+    "76938da6ebf7b60b5aecbaf90a7440cdffc95e7463943fc5b20232aed899ef9a",
     "76e65b49cd8a1420ad42b0a98f94cd939baef078cdd6ca52ef8352cd2505aa75",
     "7722b42a62aaedcb3ce4bbad40daafbaa32231a60fbb0b12faef618273075912",
     "775d4042fcf55132e00e9e83f0e35194e9e188f0c36923d3277d098aafcdd6f5",
@@ -17427,6 +17854,7 @@
     "96b37c9b71c024dc4f04fd78a3df8eb1688a1c992db10674a33ab58ac39cb791",
     "96fc5fea4175cdfdb36a167622dc552e693f06b4cefe86f0dacdd22fb9343b13",
     "97120f26cae028120e881d78ab4443c549a1dbef4cf1f8558fe30924c9e050a6",
+    "97855d723ee65c4d1a2a1c4a9a23b3cea96783c16e239e847f9b5cda4c336217",
     "980f7fe6640780fb8d32f7d18285dc408ad7ef3ddf4d446480aa818ba2d91b36",
     "981d86811afc547a72e76ae2fa18cd3f518c525d271e5e01a5c1849d3b455408",
     "9839f615dc45cdfb081fa94337a887a53f14afbc834902454537ad528f368dbc",
@@ -17594,6 +18022,7 @@
     "e5c08647d572e95a85f2417c092765588d031066a2d758137c8e4694a3117137",
     "e6121dc01ad67179ac43558f107e19916cc33d8b573db30d0fa3c52b381429c3",
     "e64217509b7a416959bbee28778ddb00d81b6eeef6f1069cf7b9b9c8ab96b933",
+    "e665e5326c26ae7ea8377d54abba4f011e79e3da8f10540942db63174af663a5",
     "e6bbdb5540fd96331a57e7811e6a5b4e72eafc0ea7bd77c7f6e7a03e26c92140",
     "e6d670bde16f2a9c69f5dd473c42a4850b36bfff3fd65ab32c54c03c05b1f442",
     "e736fc7febbfc54e187992cfd79dabb1803f6a20fa4164b43aeee9db506833a7",
@@ -17605,6 +18034,7 @@
     "eb08beeccde18f32467b54fedf3d2ddc4fdab24f144a496b6e1e2f2511c4b4b1",
     "eb556aa4090666f8ed4095e3b03a87feda84c862edd0671dc6e98b263efbdfb4",
     "ebc3399faa1ff2be0effd6b2cd1708298e63974231f354c127c21181ddd1a2cd",
+    "ec33d60f4946d7bba032c687d1d2d539abb4609590c6df0d0945136cf69467bb",
     "ec8e8dee0454417924be7160a7cb353f9bef50b2bc7bf9686bbfdb87b626aa10",
     "ecddd3f6adf9b5e766a1fdb70f4ac8435fb5e37d84608b9498d89df48435855f",
     "ee69c3cdff7ba3c8e7929e016b97f6945a9a62126dc2dab2b27c395ce4706ebe",
