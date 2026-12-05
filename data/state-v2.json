@@ -592,17 +592,17 @@
       "url": "https://news.mongabay.com/2026/11/borneo-indigenous-groups-turn-land-rights-victory-into-warning-for-future-generations/"
     },
     "0c7564839fd0405bba813171a6007361f4f0c473a39865cc6c625679f7236a60": {
-      "checked_at": "2026-12-05T01:25:53Z",
+      "autonomous_exclusion": true,
+      "checked_at": "2026-12-05T09:49:29Z",
       "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-      "decision": "review",
+      "decision": "skip",
       "evidence": [],
       "id": "0c7564839fd0405bba813171a6007361f4f0c473a39865cc6c625679f7236a60",
-      "reason": "Insufficient article body; automatic retry required.",
-      "retry_after": "2026-12-05T03:25:53Z",
+      "reason": "Automatically excluded after three technical attempts. Insufficient article body; automatic retry required.",
       "retry_kind": "classification",
-      "retryable": true,
+      "retryable": false,
       "source": "Mongabay",
-      "technical_attempts": 2,
+      "technical_attempts": 3,
       "title": "Sri Lanka\u2019s wild elephants\u2019 social networks are fracturing. Researchers say it\u2019s a warning sign",
       "url": "https://news.mongabay.com/2026/12/sri-lankas-wild-elephants-social-networks-are-fracturing-researchers-say-its-a-warning-sign/"
     },
@@ -14130,6 +14130,166 @@
         "reasoning_effort": "high"
       }
     },
+    "d1c9e0177eb1dbc617d1a9f99dc824d14d15495a2ec8a8cced9f4f4013c2bfb0": {
+      "api_usage": {
+        "input_tokens": 7536,
+        "output_tokens": 7181,
+        "requests": 2,
+        "total_tokens": 14717
+      },
+      "article_focus": "Opinion/analysis of Serbia\u2019s democratic transition, focusing on political capture, institutional failures and corruption as central drivers of recent events.",
+      "article_input": {
+        "available_text_chars": 6878,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "ce38d0abd62ec9a4ba387e4c1999a1ef30284393c7d9c528f0cc720642e3a467",
+        "text_chars": 6878,
+        "truncated": false
+      },
+      "author": "Istinomer",
+      "benefit_type": "self_dealing_or_corrupt_favour",
+      "checked_at": "2026-12-05T09:50:35Z",
+      "checks": {
+        "abuse_of_entrusted_power": true,
+        "private_gain": true,
+        "substantive_corruption_coverage": true
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "nepotism_or_cronyism",
+      "corruption_case": {
+        "actor": "Aleksandar Vu\u010di\u0107",
+        "alleged_abuse": "pardoned 49 people, including senior police and army officials, accused of attempted murder, physical attacks on protesters and corruption",
+        "beneficiary": "49 people, including senior police and army officials",
+        "entrusted_role": "holder of national executive/pardoning power",
+        "improper_benefit": "pardons shielding them from prosecution and conferring impunity"
+      },
+      "coverage_type": "corruption_analysis",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [
+          "transition, holds mandates until 2035 and is under serious political capture. Before leaving office, Aleksandar Vu\u010di\u0107 pardoned 49 people , including senior police and army officials, accused of attempted murder,",
+          "political capture. For years, we came to Brussels to describe a state in which institutions were subordinated to one man and one party. A judiciary deprived of independence, public institutions serving political"
+        ],
+        "private_gain": [
+          "transition, holds mandates until 2035 and is under serious political capture. Before leaving office, Aleksandar Vu\u010di\u0107 pardoned 49 people , including senior police and army officials, accused of attempted murder,",
+          "physical attacks on protesters and corruption. Four days ago, in a revote, the last seat in Parliament was secured through vote-buying . The propaganda machinery did not disappear , but rather looms \u2014 presenting all"
+        ],
+        "substantive_corruption_coverage": [
+          "unfolding on three different levels. The first change has already happened. It is the change in our society. For two years, hundreds of thousands of Serbian citizens mobilized across the country, in an unprecedented",
+          "political capture. For years, we came to Brussels to describe a state in which institutions were subordinated to one man and one party. A judiciary deprived of independence, public institutions serving political",
+          "interests, and a system built around impunity. Something remarkable happened after the elections. Even before a new government took office, institutions began to act differently. Investigations and arrests involving"
+        ]
+      },
+      "decision": "publish",
+      "evidence": [
+        "transition, holds mandates until 2035 and is under serious political capture. Before leaving office, Aleksandar Vu\u010di\u0107 pardoned 49 people , including senior police and army officials, accused of attempted murder,",
+        "physical attacks on protesters and corruption. Four days ago, in a revote, the last seat in Parliament was secured through vote-buying . The propaganda machinery did not disappear , but rather looms \u2014 presenting all",
+        "political capture. For years, we came to Brussels to describe a state in which institutions were subordinated to one man and one party. A judiciary deprived of independence, public institutions serving political"
+      ],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The piece analyses Serbia\u2019s political capture and cites concrete corrupt practices: the outgoing leader\u2019s pardons of 49 people including senior police/army officials (passage 5) and a parliamentary seat secured through vote\u2011buying (passage 6), set against systemic institutional capture (passage 13). These passages establish entrusted\u2011power abuse, linked private benefit, and substantive corruption analysis.",
+      "reasoning_effort": "high",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3640,
+          "output_tokens": 866,
+          "requests": 1,
+          "total_tokens": 4506
+        },
+        "article_focus": "Analysis of Serbia\u2019s democratic transition emphasising corruption, political capture, pardons of officials, vote-buying and the need to rebuild independent institutions.",
+        "benefit_type": "bribe_or_kickback",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "bribery_or_kickbacks",
+        "corruption_case": {
+          "actor": "Senior officials and elements of the old governing elite / former officials",
+          "alleged_abuse": "Use of official powers and political influence to secure impunity (pardons), engage in violence and manipulate elections (vote-buying); exercising control over institutions for partisan ends",
+          "beneficiary": "Those senior officials and members of the old system who profited from political capture",
+          "entrusted_role": "Public officials (senior police and army officials), and holders of political power influencing institutions",
+          "improper_benefit": "Impunity (pardons), retention of power/advantage in elections via vote-buying"
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "transition, holds mandates until 2035 and is under serious political capture. Before leaving office, Aleksandar Vu\u010di\u0107 pardoned 49 people , including senior police and army officials, accused of attempted murder,",
+            "interests, and a system built around impunity. Something remarkable happened after the elections. Even before a new government took office, institutions began to act differently. Investigations and arrests involving"
+          ],
+          "private_gain": [
+            "physical attacks on protesters and corruption. Four days ago, in a revote, the last seat in Parliament was secured through vote-buying . The propaganda machinery did not disappear , but rather looms \u2014 presenting all",
+            "post-election developments tackling corruptive affairs as \u201crevolutionary justice.\u201d Because of this, the power handover could face backlash from those who profited from the old system and have everything to lose from"
+          ],
+          "substantive_corruption_coverage": [
+            "on Human Rights on November 5, 2026, this piece by Ra\u0161a Nedeljkov , the program director of the independent Serbian watchdog organization, the Center for Research, Transparency and Accountability (CRTA), examines the",
+            "law, and institutions that serve citizens rather than those in power. In other words, Serbian citizens were demanding the very foundations of a democratic European society. The elections , with the highest turnout in",
+            "former officials and suspected electoral abuses have followed. Practices that CRTA [the Center for Research, Transparency and Accountability] had documented and warned about for years are now becoming the subject of"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "transition, holds mandates until 2035 and is under serious political capture. Before leaving office, Aleksandar Vu\u010di\u0107 pardoned 49 people , including senior police and army officials, accused of attempted murder,",
+          "physical attacks on protesters and corruption. Four days ago, in a revote, the last seat in Parliament was secured through vote-buying . The propaganda machinery did not disappear , but rather looms \u2014 presenting all",
+          "former officials and suspected electoral abuses have followed. Practices that CRTA [the Center for Research, Transparency and Accountability] had documented and warned about for years are now becoming the subject of"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "The article\u2019s main purpose is to analyse Serbia\u2019s democratic transition with corruption, political capture, pardons, vote-buying and related investigations presented as central causes and obstacles; it identifies entrusted officials, alleged misuse of power and concrete improper benefits.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Serbia has changed; now democracy must take root",
+      "url": "https://globalvoices.org/2026/12/05/serbia-has-changed-now-democracy-must-take-root/",
+      "verification": {
+        "api_usage": {
+          "input_tokens": 3896,
+          "output_tokens": 6315,
+          "requests": 1,
+          "total_tokens": 10211
+        },
+        "article_focus": "Opinion/analysis of Serbia\u2019s democratic transition, focusing on political capture, institutional failures and corruption as central drivers of recent events.",
+        "benefit_type": "self_dealing_or_corrupt_favour",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "nepotism_or_cronyism",
+        "corruption_case": {
+          "actor": "Aleksandar Vu\u010di\u0107",
+          "alleged_abuse": "pardoned 49 people, including senior police and army officials, accused of attempted murder, physical attacks on protesters and corruption",
+          "beneficiary": "49 people, including senior police and army officials",
+          "entrusted_role": "holder of national executive/pardoning power",
+          "improper_benefit": "pardons shielding them from prosecution and conferring impunity"
+        },
+        "coverage_type": "corruption_analysis",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "transition, holds mandates until 2035 and is under serious political capture. Before leaving office, Aleksandar Vu\u010di\u0107 pardoned 49 people , including senior police and army officials, accused of attempted murder,",
+            "political capture. For years, we came to Brussels to describe a state in which institutions were subordinated to one man and one party. A judiciary deprived of independence, public institutions serving political"
+          ],
+          "private_gain": [
+            "transition, holds mandates until 2035 and is under serious political capture. Before leaving office, Aleksandar Vu\u010di\u0107 pardoned 49 people , including senior police and army officials, accused of attempted murder,",
+            "physical attacks on protesters and corruption. Four days ago, in a revote, the last seat in Parliament was secured through vote-buying . The propaganda machinery did not disappear , but rather looms \u2014 presenting all"
+          ],
+          "substantive_corruption_coverage": [
+            "unfolding on three different levels. The first change has already happened. It is the change in our society. For two years, hundreds of thousands of Serbian citizens mobilized across the country, in an unprecedented",
+            "political capture. For years, we came to Brussels to describe a state in which institutions were subordinated to one man and one party. A judiciary deprived of independence, public institutions serving political",
+            "interests, and a system built around impunity. Something remarkable happened after the elections. Even before a new government took office, institutions began to act differently. Investigations and arrests involving"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "transition, holds mandates until 2035 and is under serious political capture. Before leaving office, Aleksandar Vu\u010di\u0107 pardoned 49 people , including senior police and army officials, accused of attempted murder,",
+          "physical attacks on protesters and corruption. Four days ago, in a revote, the last seat in Parliament was secured through vote-buying . The propaganda machinery did not disappear , but rather looms \u2014 presenting all",
+          "political capture. For years, we came to Brussels to describe a state in which institutions were subordinated to one man and one party. A judiciary deprived of independence, public institutions serving political"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "The piece analyses Serbia\u2019s political capture and cites concrete corrupt practices: the outgoing leader\u2019s pardons of 49 people including senior police/army officials (passage 5) and a parliamentary seat secured through vote\u2011buying (passage 6), set against systemic institutional capture (passage 13). These passages establish entrusted\u2011power abuse, linked private benefit, and substantive corruption analysis.",
+        "reasoning_effort": "high"
+      }
+    },
     "d1d7fc834e58046616e1ee7ee593d450908e6d190da02106edd402fbe748b3cd": {
       "api_usage": {
         "input_tokens": 5295,
@@ -15423,6 +15583,91 @@
       "source": "Mongabay",
       "title": "Taiwan\u2019s tea growers adapt to climate change by letting nature take control",
       "url": "https://news.mongabay.com/short-article/2026/11/taiwans-tea-growers-adapt-to-climate-change-by-letting-nature-take-control/"
+    },
+    "db845d337814ecd8966d7a4808c16b98b37b0684761e11f4f6cecc8917bbdf6e": {
+      "api_usage": {
+        "input_tokens": 4003,
+        "output_tokens": 889,
+        "requests": 1,
+        "total_tokens": 4892
+      },
+      "article_focus": "Commentary and human-rights reporting about how China\u2019s state media uses a football tournament to shape narratives about Xinjiang and which people and businesses are omitted from that portrayal.",
+      "article_input": {
+        "available_text_chars": 7589,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "1a926bb829b2efbd0492dbfd0d69aff736cfdf1def934d0ac263ed49d5084786",
+        "text_chars": 7589,
+        "truncated": false
+      },
+      "author": "Asiye Uyghur",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-05T09:49:38Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The piece is a commentary on state media narratives and human-rights omissions around a football tournament; it reports related allegations (e.g., OCCRP's probe of a trading company and seizures of Uyghur assets) but does not allege abuse of an entrusted role for private gain or identify a concrete corrupt mechanism linking officials to improper personal benefit.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4003,
+          "output_tokens": 889,
+          "requests": 1,
+          "total_tokens": 4892
+        },
+        "article_focus": "Commentary and human-rights reporting about how China\u2019s state media uses a football tournament to shape narratives about Xinjiang and which people and businesses are omitted from that portrayal.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The piece is a commentary on state media narratives and human-rights omissions around a football tournament; it reports related allegations (e.g., OCCRP's probe of a trading company and seizures of Uyghur assets) but does not allege abuse of an entrusted role for private gain or identify a concrete corrupt mechanism linking officials to improper personal benefit.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "What China\u2019s state media asks a football tournament to prove",
+      "url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove/"
     },
     "dc3e2fbbd0b8bb9a5fe147b1bbaf33f48a1c86826a46e9b3ba67dd0ff3e9b5f2": {
       "api_usage": {
@@ -17517,6 +17762,7 @@
     "c50075cedfde695cd7af73e2b5e26545d056d3a831c8f8c54f10cb16265db5da": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/6e25ptvjxwuew",
     "cdf9ea3dee7a7d2fdab4882abcdb7b79db0f6cc100b110c9513dd789123f408d": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/6vyjebrrbozdj",
     "d034542a293a39ed643c91b449ef5434498224562bc81a0fcba1e16d81506a80": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/72h4o7conoijh",
+    "d1c9e0177eb1dbc617d1a9f99dc824d14d15495a2ec8a8cced9f4f4013c2bfb0": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/75mj24xzf5qya",
     "d3f244a148b8f06dac2a017175c387af59e1fcd4b94ee626d2673216e2049a9c": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/7bwm6o76flw5h",
     "d7a71cfb9e4f8fbe7963398b2a05abdc83d2a49a3139c3a564a6c36ee99aac2e": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/7jdswzij6z5xy",
     "d87905132e507522ecbfc073813b7dde5e9bde4960621febfd9f68f1282bfceb": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/7kyc74gr72xd4",
@@ -17547,6 +17793,7 @@
     "080e5034c58cbf234a34be54f90563f6eb9a7245637c3c5893b02da3ddd95f5a",
     "082eaaed314a5b79813d3e503fc74b56b018979fe87a08c76e479c0578c2178b",
     "0c0b15b2b3989e9f9afe4d4d65e22abe7a57f05e204f6aca0b886718f298c5d6",
+    "0c7564839fd0405bba813171a6007361f4f0c473a39865cc6c625679f7236a60",
     "0ca7fcd535cee1ebb23db566740cf3519c31111b9e5dca6315157f5d4f29b50b",
     "0e23ee23fcefa1a960d740e0b9c7d5c06ec38f1fc07d47fb6238c402791d7455",
     "0ec10dfec00a261169d57a7f7cd13b5345244a05b0201f7bd94d5cbae33fad06",
@@ -17971,6 +18218,7 @@
     "d08d6c0a0b796c95181c318b74cd7163d5cfae904905cf652d16bd5359660a70",
     "d14cc2c4cd08967e112e0a1e5b0debb7a6b836264c13dc4f952795d95de3bce8",
     "d189043fe2fd6300a0449eaa95576f71a21c5b4011fbcf2234cb86c27b6011ea",
+    "d1c9e0177eb1dbc617d1a9f99dc824d14d15495a2ec8a8cced9f4f4013c2bfb0",
     "d1d7fc834e58046616e1ee7ee593d450908e6d190da02106edd402fbe748b3cd",
     "d21e342a81baca78c2e07ceab8c0a8c5d74d626d3974a5caed5a0faf5af7b69a",
     "d3aedc238ffe003b2aa3bcdc98865cec5009bb6c2cff532b3dd445cb8702de36",
@@ -17997,6 +18245,7 @@
     "d9e8e89b59b94a3d76e3f1f80c1fc232a61c8f7d5c5ece47b069ac52b8a42128",
     "da208b86985d64c4a1977f1f511507be5493a92d195591934466a1b2b241de99",
     "da9c59073d839dc41ca098efd7625967d8af62b5646e9aa069235d7c1c00889f",
+    "db845d337814ecd8966d7a4808c16b98b37b0684761e11f4f6cecc8917bbdf6e",
     "dc2ea624d2380288f14a144e902199025ded04d22599549a77f108b459ffa2de",
     "dc3e2fbbd0b8bb9a5fe147b1bbaf33f48a1c86826a46e9b3ba67dd0ff3e9b5f2",
     "dc3e5407d03be9132330b44c323f4f2bb281e63c57c3ee5da6f44072ff234cd2",
