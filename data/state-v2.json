@@ -9629,6 +9629,91 @@
       "title": "Venezuela\u2019s transition journey: A narrative on the crucial role of the judiciary",
       "url": "https://globalvoices.org/2026/11/30/venezuelas-transition-journey-a-narrative-on-the-crucial-role-of-the-judiciary/"
     },
+    "842a16a096ac220e28ddd2622d00c7ee26f87d1ba20f55a5ae6f7c9b97b4eb35": {
+      "api_usage": {
+        "input_tokens": 4545,
+        "output_tokens": 550,
+        "requests": 1,
+        "total_tokens": 5095
+      },
+      "article_focus": "barriers women fishers face obtaining official registration and access to government benefits",
+      "article_input": {
+        "available_text_chars": 9678,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "40cc36306055808dd84cf4f1c1ae35c0d1c46dfc9c12c85dacc1553c1e6859f6",
+        "text_chars": 9678,
+        "truncated": false
+      },
+      "author": "Maksuda Akter",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-06T08:56:16Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article documents patterns of exclusion from official registration and notes applicants 'submitted documents and money' and long delays, but it does not clearly establish that entrusted officials abused their roles to secure private benefit (payments linked to officials). Evidence is suggestive but insufficient to confirm all corruption criteria.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4545,
+          "output_tokens": 550,
+          "requests": 1,
+          "total_tokens": 5095
+        },
+        "article_focus": "barriers women fishers face obtaining official registration and access to government benefits",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "review",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article documents patterns of exclusion from official registration and notes applicants 'submitted documents and money' and long delays, but it does not clearly establish that entrusted officials abused their roles to secure private benefit (payments linked to officials). Evidence is suggestive but insufficient to confirm all corruption criteria.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "How Bangladesh\u2019s women fishers are left unprotected by the state",
+      "url": "https://globalvoices.org/2026/12/06/how-bangladeshs-women-fishers-are-left-unprotected-by-the-state/"
+    },
     "844318798f9f4c7a3b89c6ddefc83339d0cf2c1755c0288ea78f676cb6f7b90c": {
       "api_usage": {
         "input_tokens": 1495,
@@ -18150,6 +18235,7 @@
     "8262167c17ec1cc6dbef94050735f2b63b88be73c8bb52fbd07d219bb7d87abb",
     "8300262a1cd023e932348b602ab21bfd6f30a8f3b90e3088f745ecb8153cc902",
     "84065038687d9a853229bcf4223d03d9360ee044cba7ddd6d20ca94eba6c3f2e",
+    "842a16a096ac220e28ddd2622d00c7ee26f87d1ba20f55a5ae6f7c9b97b4eb35",
     "844318798f9f4c7a3b89c6ddefc83339d0cf2c1755c0288ea78f676cb6f7b90c",
     "878410766ce99015e93ab2f53b7a4fc5dcf26f0506f8c66bd7a96b12acefd096",
     "87e0d1ce728987a7221a51d0e7a2a9cdace2e6aac29cef6137310fa78df5f428",
