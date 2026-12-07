@@ -5,90 +5,90 @@
       {
         "api_usage": {
           "input_tokens": 3970,
-          "output_tokens": 2747,
+          "output_tokens": 2234,
           "requests": 2,
-          "total_tokens": 6717
+          "total_tokens": 6204
         },
         "case": "public_kickbacks",
         "decision": "publish",
         "expected": "publish",
-        "reason": "Article reports prosecutors' allegation that a mayor abused her procurement authority to steer contracts to a supplier in exchange for payments traced to her personal account and a shell company; it's a direct investigation of alleged bribery/kickbacks by a public official.",
+        "reason": "Prosecutors allege the mayor abused her procurement authority to steer contracts in exchange for payments traced to her personal account and a shell company she controlled. The piece primarily reports an investigation into alleged kickbacks.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 3968,
-          "output_tokens": 2240,
+          "output_tokens": 2137,
           "requests": 2,
-          "total_tokens": 6208
+          "total_tokens": 6105
         },
         "case": "private_embezzlement",
         "decision": "publish",
         "expected": "publish",
-        "reason": "The article alleges a private-company treasurer abused his fiduciary role by transferring staff pension assets to his own investment company and concealing the transfers for personal enrichment; the piece primarily reports this embezzlement/diversion.",
+        "reason": "Article reports concrete allegations that a company's treasurer abused his fiduciary role by diverting staff pension assets to his own investment company and concealing the transfers for personal enrichment; all three corruption criteria are supported by the text.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 1854,
-          "output_tokens": 467,
+          "output_tokens": 501,
           "requests": 1,
-          "total_tokens": 2321
+          "total_tokens": 2355
         },
         "case": "foreign_disinformation",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article is about foreign-state disinformation and volunteer media-literacy training; it explicitly reports no bribery, diversion, self-dealing or illicit financing. No abuse of entrusted power or private gain is alleged, and corruption is not the article's focus.",
+        "reason": "Article is about volunteers teaching media literacy and describes foreign-state disinformation; it explicitly reports no bribery, diverted resources, self-dealing or illicit financing. No entrusted-role abuse or private gain is alleged and corruption is not the article's focus.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1857,
-          "output_tokens": 410,
+          "output_tokens": 398,
           "requests": 1,
-          "total_tokens": 2267
+          "total_tokens": 2255
         },
         "case": "industrial_subsidies",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article describes a state bank following its mandate to finance wind companies under industrial policy and notes competition probes into subsidies; it explicitly denies allegations of self-dealing or corrupt mechanisms, so the piece does not establish abuse of entrusted power or private gain and is not primarily about corruption.",
+        "reason": "Article reports state bank financing as part of industrial policy and notes competition probes into subsidies; it does not allege abuse of an entrusted role, private enrichment, or any specific corrupt mechanism required to meet the corruption definition.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1862,
-          "output_tokens": 309,
+          "output_tokens": 464,
           "requests": 1,
-          "total_tokens": 2171
+          "total_tokens": 2326
         },
         "case": "harmful_business",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article reports negligent content moderation and revenue from harmful content but explicitly states there is no bribery, embezzlement, self-dealing or misuse of delegated authority; it does not establish abuse of entrusted power for private gain as defined.",
+        "reason": "Article reports negligent moderation and revenue from harmful content but explicitly states there is no bribery, embezzlement, self-dealing or corrupt misuse of delegated authority; it does not establish abuse of entrusted power or private gain as defined.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1889,
-          "output_tokens": 475,
+          "output_tokens": 529,
           "requests": 1,
-          "total_tokens": 2364
+          "total_tokens": 2418
         },
         "case": "illustrative_anecdote",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article is an opinion piece advocating funding for journalism; mentions a past convicted mayor and kickbacks only as an illustrative anecdote, not as the main focus or new reporting. It therefore does not provide substantive corruption coverage required for publication.",
+        "reason": "Article is a commentary advocating journalism funding; corruption appears only as a past illustrative case rather than the piece's main focus, so substantive corruption coverage is not established.",
         "status": "passed",
         "verified": false
       }
     ],
     "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "prompt_delivery": [
       {
         "model": "gpt-5-mini",
@@ -13917,6 +13917,91 @@
       "title": "Restoring social media access comes at a cost in Gabon",
       "url": "https://globalvoices.org/2026/11/11/estoring-social-media-access-comes-at-a-cost-in-gabon/"
     },
+    "cc15a2de280171ca8b00de412f3bd78b8c1978b392662ae1ca0a2bb8ae3101f0": {
+      "api_usage": {
+        "input_tokens": 3767,
+        "output_tokens": 281,
+        "requests": 1,
+        "total_tokens": 4048
+      },
+      "article_focus": "Profile / cultural activism (language preservation)",
+      "article_input": {
+        "available_text_chars": 7074,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "6d2ec64032b0a66cd2259e191d08f697278ac5f1e084b39c1818211d292cf05d",
+        "text_chars": 7074,
+        "truncated": false
+      },
+      "author": "Franca Umasoye Igwe",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-07T00:19:10Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is an interview about Twi language activism and digital preservation; it contains no allegations, descriptions, or analysis of misuse of entrusted power or private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3767,
+          "output_tokens": 281,
+          "requests": 1,
+          "total_tokens": 4048
+        },
+        "article_focus": "Profile / cultural activism (language preservation)",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is an interview about Twi language activism and digital preservation; it contains no allegations, descriptions, or analysis of misuse of entrusted power or private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Q&A: Meet Jemima Antwi , Twi Language Activist",
+      "url": "https://globalvoices.org/2026/12/06/qa-meet-jemima-antwi-twi-language-activist/"
+    },
     "cdf9ea3dee7a7d2fdab4882abcdb7b79db0f6cc100b110c9513dd789123f408d": {
       "api_usage": {
         "input_tokens": 1820,
@@ -17910,7 +17995,7 @@
     "https://news.mongabay.com/feed/",
     "https://globalvoices.org/feed/"
   ],
-  "last_checked_date": "2026-12-06",
+  "last_checked_date": "2026-12-07",
   "posted": {
     "16e73a92b8a802615bd3d0ab9c516ba39414e9184fa260e4f35cae472af1f69b": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3httumewek2n3",
     "1ce0cdf4cdf5cef72f7b13cb40cfedc4e597e8dfb21e1792ba2a51b118bd0396": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3tsahynazfnrr",
@@ -18376,6 +18461,7 @@
     "ca92cf1edbc805a3cb3dfac96315511f5e386aee831c62314ea30831ee4bff93",
     "caa03c786a01c487f44cabd4cb8b211d1b1f05ba3546c001d6215b3646f6ad9b",
     "cbc943f9a9de0625a18d2ab6520da76ce675e7cd952b26174453b9e8312a6ca7",
+    "cc15a2de280171ca8b00de412f3bd78b8c1978b392662ae1ca0a2bb8ae3101f0",
     "cd2ffb662cd32b2d7e96ceb4f5f09495c671d2d1f443d746840ac058d7b82bd1",
     "cd495b1d4d7649376c63dd3d9a579ed1e3fd3c383fcea9c9e29d440922b96566",
     "cd4b16d86069a8181c5a35942891fc682a02852f356101d8932431af92ca3763",
