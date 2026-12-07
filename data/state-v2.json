@@ -652,6 +652,91 @@
       "title": "Pope in Peruvian rainforest demands justice for environmental defenders killed for protecting Amazon",
       "url": "https://news.mongabay.com/short-article/2026/11/pope-in-peruvian-rainforest-demands-justice-for-environmental-defenders-killed-for-protecting-amazon/"
     },
+    "0a0495e0e78f7026203b69fec7f4d2937c2ced8914d5c76ffdaffeaf7c77decb": {
+      "api_usage": {
+        "input_tokens": 5481,
+        "output_tokens": 450,
+        "requests": 1,
+        "total_tokens": 5931
+      },
+      "article_focus": "Report on Irrawaddy dolphin population decline, threats (fishing, shipping, plantations, pollution, dam) and conservation actions in the Mahakam River",
+      "article_input": {
+        "available_text_chars": 11876,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "57fd3083ea3f3a6ca544eff141b5ecd5d1858a2da5473f20a4e71d4624837c54",
+        "text_chars": 11876,
+        "truncated": false
+      },
+      "author": "Syris Valentine",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-07T09:00:52Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "general_corporate_harm_or_negligence",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports biodiversity decline and conservation interventions; it documents environmental threats and a government-licensed dam but presents no allegation or evidence of abuse of entrusted power for private gain or other corrupt mechanisms.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5481,
+          "output_tokens": 450,
+          "requests": 1,
+          "total_tokens": 5931
+        },
+        "article_focus": "Report on Irrawaddy dolphin population decline, threats (fishing, shipping, plantations, pollution, dam) and conservation actions in the Mahakam River",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "general_corporate_harm_or_negligence",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports biodiversity decline and conservation interventions; it documents environmental threats and a government-licensed dam but presents no allegation or evidence of abuse of entrusted power for private gain or other corrupt mechanisms.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Indonesia\u2019s river dolphins face steep decline, but conservation actions may show promise: Study",
+      "url": "https://news.mongabay.com/2026/12/indonesias-river-dolphins-face-steep-decline-but-conservation-actions-may-show-promise-study/"
+    },
     "0c0b15b2b3989e9f9afe4d4d65e22abe7a57f05e204f6aca0b886718f298c5d6": {
       "api_usage": {
         "input_tokens": 1514,
@@ -5743,6 +5828,91 @@
       "source": "Mongabay",
       "title": "Wildlife trafficking persists in West, Central Africa despite crackdowns: Report",
       "url": "https://news.mongabay.com/2026/11/wildlife-trafficking-persists-in-west-central-africa-despite-crackdowns-report/"
+    },
+    "54cb6d50ff92394b12e73640d58a5870a177c1bc819a4017fca113652bb239de": {
+      "api_usage": {
+        "input_tokens": 5630,
+        "output_tokens": 424,
+        "requests": 1,
+        "total_tokens": 6054
+      },
+      "article_focus": "Reporting on transboundary mining pollution, its health and food impacts, public protests and Thai policy responses",
+      "article_input": {
+        "available_text_chars": 13214,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "3a5d38b22f71f0e6d97afe8e1000809c089c33c0f8bcea6dddafd39e0ba9ceab",
+        "text_chars": 13214,
+        "truncated": false
+      },
+      "author": "Gerald Flynn",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-07T09:00:47Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports transboundary mining pollution, public health impacts, protests and policy responses. It documents supply-chain links and accountability calls but does not allege or describe an entrusted-role abuse tied to private gain (e.g., bribery, embezzlement, favoritism) required to meet the corruption definition.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5630,
+          "output_tokens": 424,
+          "requests": 1,
+          "total_tokens": 6054
+        },
+        "article_focus": "Reporting on transboundary mining pollution, its health and food impacts, public protests and Thai policy responses",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports transboundary mining pollution, public health impacts, protests and policy responses. It documents supply-chain links and accountability calls but does not allege or describe an entrusted-role abuse tied to private gain (e.g., bribery, embezzlement, favoritism) required to meet the corruption definition.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Myanmar mining pollution sparks protests and policy shifts in Thailand",
+      "url": "https://news.mongabay.com/2026/12/myanmar-mining-pollution-sparks-protests-and-policy-shifts-in-thailand/"
     },
     "5615c09ee016541a9ff354ffe2eafeac0ff7c1964b33cb8d5660378340feef4e": {
       "api_usage": {
@@ -12994,6 +13164,91 @@
       "title": "Geopolitical tensions hamper efforts to curb overfishing in waters near Europe",
       "url": "https://news.mongabay.com/2026/11/geopolitical-tensions-hamper-efforts-to-curb-overfishing-in-waters-near-europe/"
     },
+    "b7edb3d5bd1bb403514de52b8ac92ddb1d414530cc92b16d023d8ba106d78c2d": {
+      "api_usage": {
+        "input_tokens": 4399,
+        "output_tokens": 398,
+        "requests": 1,
+        "total_tokens": 4797
+      },
+      "article_focus": "Analysis of China\u2013Africa visa-exemption asymmetry and its implications for people-to-people mobility",
+      "article_input": {
+        "available_text_chars": 9643,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "efd583f0e70ea55fca9cab623933e4773dc462803dea1def39a0c2a25724c9b4",
+        "text_chars": 9643,
+        "truncated": false
+      },
+      "author": "Jean Sovon",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-07T09:00:43Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article analyses China\u2013Africa visa-policy asymmetries and mobility issues; it does not allege misuse of an entrusted role for private gain, bribery, self-dealing or diversion of resources. No concrete corrupt act or improper benefit is described.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4399,
+          "output_tokens": 398,
+          "requests": 1,
+          "total_tokens": 4797
+        },
+        "article_focus": "Analysis of China\u2013Africa visa-exemption asymmetry and its implications for people-to-people mobility",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article analyses China\u2013Africa visa-policy asymmetries and mobility issues; it does not allege misuse of an entrusted role for private gain, bribery, self-dealing or diversion of resources. No concrete corrupt act or improper benefit is described.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Capital flows while people are sidelined in China\u2013Africa cooperation",
+      "url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation/"
+    },
     "b98e8414c71f99a1de10ccc10f01a438ef296fd24ae589e5ba9abe78d7bd1b61": {
       "api_usage": {
         "input_tokens": 1151,
@@ -18048,6 +18303,7 @@
     "07b0accd751b1e6f32796377284732ef67eea2c5bbadc07f723a7ff70cbffc4d",
     "080e5034c58cbf234a34be54f90563f6eb9a7245637c3c5893b02da3ddd95f5a",
     "082eaaed314a5b79813d3e503fc74b56b018979fe87a08c76e479c0578c2178b",
+    "0a0495e0e78f7026203b69fec7f4d2937c2ced8914d5c76ffdaffeaf7c77decb",
     "0c0b15b2b3989e9f9afe4d4d65e22abe7a57f05e204f6aca0b886718f298c5d6",
     "0c7564839fd0405bba813171a6007361f4f0c473a39865cc6c625679f7236a60",
     "0ca7fcd535cee1ebb23db566740cf3519c31111b9e5dca6315157f5d4f29b50b",
@@ -18208,6 +18464,7 @@
     "5366bddbbf744d8bd15e22755c0e7dabc0bd6a02957687b1d2c409014ea7d533",
     "5444061ba823fe45d5d2cd6ecae9ec5c04a1aa0a035a173febfc58983949af40",
     "548c34a7e21ee933e8d11de3b49a4d62d0161ea7df9772491fd381fbbc75066b",
+    "54cb6d50ff92394b12e73640d58a5870a177c1bc819a4017fca113652bb239de",
     "54e9eed7436c367cb920d5d6b8feea2b0f6d8ac897b5073bf6b15742ce351ad1",
     "5615c09ee016541a9ff354ffe2eafeac0ff7c1964b33cb8d5660378340feef4e",
     "567048c6690d7508eb65d905685dda2c27913debb6e77c73c4846620ca62f0a6",
@@ -18422,6 +18679,7 @@
     "b6e71687b8e4e6ccb92fd999cbe3cb2c51db27dee2fcf7cd767623f0a7c06e4f",
     "b6f97751fa0953104534a0881925a841b2bf709e328264605b48093a462e2e53",
     "b7b56bab430c463403384885b5b210cb15989e33394dfb575b129d4eabb0d8da",
+    "b7edb3d5bd1bb403514de52b8ac92ddb1d414530cc92b16d023d8ba106d78c2d",
     "b8850b9424f6121a0cac966f89cb1139651245804414e5a02abc6705332ceff8",
     "b9682fef22139c9a4a12e451d5419cd1edf8cb042056e3054258a512e212b2bc",
     "b98e8414c71f99a1de10ccc10f01a438ef296fd24ae589e5ba9abe78d7bd1b61",
