@@ -822,6 +822,91 @@
       "title": "Indonesia\u2019s river dolphins face steep decline, but conservation actions may show promise: Study",
       "url": "https://news.mongabay.com/2026/12/indonesias-river-dolphins-face-steep-decline-but-conservation-actions-may-show-promise-study/"
     },
+    "0b7b90aaee1ba5a3270c8ebe1b242897ec06aa92bd979d6d4eb0ca8426026e80": {
+      "api_usage": {
+        "input_tokens": 4368,
+        "output_tokens": 441,
+        "requests": 1,
+        "total_tokens": 4809
+      },
+      "article_focus": "Reporting and analysis of Mennonite-driven deforestation in the Amazon and its ecological and social impacts",
+      "article_input": {
+        "available_text_chars": 8515,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "45b8afb099bc00e965ead8f5b782bc47d1378162eda9b337b674714c76f544cd",
+        "text_chars": 8515,
+        "truncated": false
+      },
+      "author": "Maxwell Radwin",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-08T20:36:33Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "resource_or_rights_policy",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports environmental impacts and illegal deforestation by Mennonite colonies but does not allege abuse of an entrusted public/fiduciary role for private gain. It documents land clearing, charges for environmental damage, and deportations, but no misuse of entrusted power or corrupt mechanism is described.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4368,
+          "output_tokens": 441,
+          "requests": 1,
+          "total_tokens": 4809
+        },
+        "article_focus": "Reporting and analysis of Mennonite-driven deforestation in the Amazon and its ecological and social impacts",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "resource_or_rights_policy",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports environmental impacts and illegal deforestation by Mennonite colonies but does not allege abuse of an entrusted public/fiduciary role for private gain. It documents land clearing, charges for environmental damage, and deportations, but no misuse of entrusted power or corrupt mechanism is described.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "How much Amazon deforestation have Mennonites caused? New analysis tallies the damage",
+      "url": "https://news.mongabay.com/2026/12/how-much-amazon-deforestation-have-mennonites-caused-new-analysis-tallies-the-damage/"
+    },
     "0c0b15b2b3989e9f9afe4d4d65e22abe7a57f05e204f6aca0b886718f298c5d6": {
       "api_usage": {
         "input_tokens": 1514,
@@ -3774,6 +3859,91 @@
       "title": "The US is letting a convicted Bolsonaro spy chief stay in Florida. Brazil wants answers.",
       "url": "https://www.icij.org/news/2026/10/the-us-is-letting-a-convicted-bolsonaro-spy-chief-stay-in-florida-brazil-wants-answers/"
     },
+    "2a65c5623e45ce30babbcbfad439b0f83de76070eb2aa10b3ab5a7b78b8a280b": {
+      "api_usage": {
+        "input_tokens": 5512,
+        "output_tokens": 355,
+        "requests": 1,
+        "total_tokens": 5867
+      },
+      "article_focus": "Biographical profile / obituary and account of human-rights activism, repression, arrests and legacy",
+      "article_input": {
+        "available_text_chars": 12487,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "56021dc5afebcc94ac69bd980131b874463bbbd788ddd45e5daf2a43ecf036de",
+        "text_chars": 12487,
+        "truncated": false
+      },
+      "author": "Khalid Ibrahim",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-08T20:35:14Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a biographical/obituary piece about Nabeel Rajab\u2019s human-rights career, arrests, exile and legacy. It recounts repression and alleged abuse (detention, torture claims) but does not allege abuse of an entrusted role for private gain or describe a corrupt mechanism or improper private benefit. Not primarily about corruption.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5512,
+          "output_tokens": 355,
+          "requests": 1,
+          "total_tokens": 5867
+        },
+        "article_focus": "Biographical profile / obituary and account of human-rights activism, repression, arrests and legacy",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a biographical/obituary piece about Nabeel Rajab\u2019s human-rights career, arrests, exile and legacy. It recounts repression and alleged abuse (detention, torture claims) but does not allege abuse of an entrusted role for private gain or describe a corrupt mechanism or improper private benefit. Not primarily about corruption.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Bahrain\u2019s Nabeel Rajab: Milestones in a remarkable human rights career and a transnational legacy",
+      "url": "https://globalvoices.org/2026/12/08/bahrains-nabeel-rajab-milestones-in-a-remarkable-human-rights-career-and-a-transnational-legacy/"
+    },
     "2bf25838eae737264a88bcf47a1b675d7769bad9378d0e81cef00bb2987be75a": {
       "api_usage": {
         "input_tokens": 3142,
@@ -4277,6 +4447,91 @@
       "source": "Mongabay",
       "title": "In Sri Lanka, human actions are driving wild animals into cities and suburbs",
       "url": "https://news.mongabay.com/2026/11/in-sri-lanka-human-actions-are-driving-wild-animals-into-cities-and-suburbs/"
+    },
+    "356c8f1f9ad05bca685e974458c11c78be2da6edcc6ec3ce00413844c7ce44a8": {
+      "api_usage": {
+        "input_tokens": 4057,
+        "output_tokens": 451,
+        "requests": 1,
+        "total_tokens": 4508
+      },
+      "article_focus": "Advocacy/analysis urging that transboundary water allocation and accountability be central to Caspian conservation efforts",
+      "article_input": {
+        "available_text_chars": 7429,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "ffc2bec1568444cd3c77e744a40d420f243ba465f741527c2a44baef3d4b5e90",
+        "text_chars": 7429,
+        "truncated": false
+      },
+      "author": "Iman Ebrahimi",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-08T20:36:45Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "resource_or_rights_policy",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The piece is an environmental commentary about transboundary water management and species conservation; it does not allege misuse of an entrusted role for private gain or a concrete corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4057,
+          "output_tokens": 451,
+          "requests": 1,
+          "total_tokens": 4508
+        },
+        "article_focus": "Advocacy/analysis urging that transboundary water allocation and accountability be central to Caspian conservation efforts",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "resource_or_rights_policy",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The piece is an environmental commentary about transboundary water management and species conservation; it does not allege misuse of an entrusted role for private gain or a concrete corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "As the Caspian Sea shrinks, conservation alone won\u2019t save its seals (commentary)",
+      "url": "https://news.mongabay.com/2026/12/as-the-caspian-sea-shrinks-conservation-alone-wont-save-its-seals-commentary/"
     },
     "36d0c2e60ff4677ce714baef2e098c32f606c5f75535f616e738aa4a940885c5": {
       "api_usage": {
@@ -9426,6 +9681,91 @@
       "title": "Indonesia\u2019s domestic palm oil market carries the biggest deforestation footprint",
       "url": "https://news.mongabay.com/2026/11/indonesias-domestic-palm-oil-market-carries-the-biggest-deforestation-footprint/"
     },
+    "78b2d8891655796b8544a12b44b662fe76d4687b79aa92f950e892f071874fcf": {
+      "api_usage": {
+        "input_tokens": 5373,
+        "output_tokens": 588,
+        "requests": 1,
+        "total_tokens": 5961
+      },
+      "article_focus": "Environmental and social impacts of nickel mining on Kabaena Island, with emphasis on how pollution and concessions have harmed women\u2019s livelihoods and raised human-rights concerns.",
+      "article_input": {
+        "available_text_chars": 12079,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "292d785405fe2697c0c213ca14a0cbe30c2ae15435977642dc987fb63f01bfa5",
+        "text_chars": 12079,
+        "truncated": false
+      },
+      "author": "La Ode Muhlas",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-08T20:36:25Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article documents environmental harm, loss of livelihoods, and rights concerns from nickel mining and notes a legal loophole allowing mining on small islands, but it does not allege or show a specific abuse of an entrusted role for private gain (bribery, self-dealing, embezzlement or favoritism). Key elements of corruption (an entrusted-role misuse linked to a concrete improper private benefit) are not established in the text.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5373,
+          "output_tokens": 588,
+          "requests": 1,
+          "total_tokens": 5961
+        },
+        "article_focus": "Environmental and social impacts of nickel mining on Kabaena Island, with emphasis on how pollution and concessions have harmed women\u2019s livelihoods and raised human-rights concerns.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article documents environmental harm, loss of livelihoods, and rights concerns from nickel mining and notes a legal loophole allowing mining on small islands, but it does not allege or show a specific abuse of an entrusted role for private gain (bribery, self-dealing, embezzlement or favoritism). Key elements of corruption (an entrusted-role misuse linked to a concrete improper private benefit) are not established in the text.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "On Indonesia\u2019s Kabaena Island, women bear the cost of the global nickel boom",
+      "url": "https://news.mongabay.com/2026/12/on-indonesias-kabaena-island-women-bear-the-cost-of-the-global-nickel-boom/"
+    },
     "797a25b4578166cbd19e04b744020805468b791ca808e2423d0586bcd042fc2c": {
       "api_usage": {
         "input_tokens": 1514,
@@ -9824,6 +10164,91 @@
       "source": "Mongabay",
       "title": "\u2018We had to reinvent the system completely,\u2019 Brazilian philanthropy leader says",
       "url": "https://news.mongabay.com/2026/11/we-had-to-reinvent-the-system-completely-brazilian-philanthropy-leader-says/"
+    },
+    "8046eabcbef633f224a1d91cae88024986dcf447c781c897133f2797ebdb516a": {
+      "api_usage": {
+        "input_tokens": 3669,
+        "output_tokens": 345,
+        "requests": 1,
+        "total_tokens": 4014
+      },
+      "article_focus": "Analysis/reporting on digital duty-of-care legislation, online safety and free-speech debate",
+      "article_input": {
+        "available_text_chars": 6744,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "73cbc8c72d0cf8227788b50982e7d9000a6c2e318e0f2e894fb46b6c01d34d65",
+        "text_chars": 6744,
+        "truncated": false
+      },
+      "author": "Kevin Rennie",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-08T20:35:10Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article discusses Australia's digital duty-of-care law, online safety and censorship debates; it does not allege abuse of an entrusted role for private gain or describe bribery, embezzlement, self-dealing or other corrupt mechanisms.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3669,
+          "output_tokens": 345,
+          "requests": 1,
+          "total_tokens": 4014
+        },
+        "article_focus": "Analysis/reporting on digital duty-of-care legislation, online safety and free-speech debate",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article discusses Australia's digital duty-of-care law, online safety and censorship debates; it does not allege abuse of an entrusted role for private gain or describe bribery, embezzlement, self-dealing or other corrupt mechanisms.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Australia\u2019s digital duty of care laws: \u2018Censorship or safety?\u2019",
+      "url": "https://globalvoices.org/2026/12/08/australias-digital-duty-of-care-laws-censorship-or-safety/"
     },
     "804dd3e475584dcd370ab98ee0c7e13ce84b1bc69b7a841673a8ec6df21a9eb3": {
       "api_usage": {
@@ -11581,6 +12006,169 @@
       "title": "After years of speculation, Suriname evicts Mennonites farming in the Amazon",
       "url": "https://news.mongabay.com/short-article/2026/11/after-years-of-speculation-suriname-evicts-mennonites-farming-in-the-amazon/"
     },
+    "94b4fc2433a7fdbac43aec5be1aa051734b9c2256e6ed0fc2b8001b9708c67ca": {
+      "api_usage": {
+        "input_tokens": 6740,
+        "output_tokens": 8223,
+        "requests": 2,
+        "total_tokens": 14963
+      },
+      "article_focus": "Report on Ol Pejeta Conservancy appointing an interim head after CEO Justin Heath was arrested on suspicion of poaching and illegal possession of wildlife trophies.",
+      "article_input": {
+        "available_text_chars": 4796,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "0f0181c59df9ec64b46ca346811cbe85d96cf01f9b3a547f1f32fa040d810309",
+        "text_chars": 4796,
+        "truncated": false
+      },
+      "author": "Lynet Otieno",
+      "benefit_type": "other_explicit_corrupt_benefit",
+      "checked_at": "2026-12-08T20:36:19Z",
+      "checks": {
+        "abuse_of_entrusted_power": true,
+        "private_gain": true,
+        "substantive_corruption_coverage": true
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "Justin Heath",
+        "alleged_abuse": "Suspected involvement in poaching and illegal possession of wildlife trophies; firearms and ammunition recovered at his residence and a lion's skin and two elephant tusks seized at the conservancy's armory.",
+        "beneficiary": "Justin Heath (personal possession/benefit)",
+        "entrusted_role": "Chief Executive Officer, Ol Pejeta Conservancy",
+        "improper_benefit": "Dried lion\u2019s skin, two elephant tusks, and seven undeclared firearms and ammunition"
+      },
+      "coverage_type": "corruption_reporting",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [
+          "weeks after authorities arrested CEO Justin Heath on suspicion of poaching and illegal possession of animal trophies. Heath stepped aside as CEO after detectives from the Kenyan Wildlife Service (KWS) and Department of",
+          "Criminal Investigations detained him at his residence in Laikipia on Nov. 29. Kenyan authorities said they recovered seven undeclared firearms and ammunition from the trunk of a car at his residence, while a dried",
+          "lion\u2019s skin and two elephant tusks were seized at the Ol Pejeta\u2019s armory. Heath has not yet publicly commented on the allegations. His lawyer did not immediately respond to Mongabay\u2019s request for comment. \u201cI recognize"
+        ],
+        "private_gain": [
+          "weeks after authorities arrested CEO Justin Heath on suspicion of poaching and illegal possession of animal trophies. Heath stepped aside as CEO after detectives from the Kenyan Wildlife Service (KWS) and Department of",
+          "Criminal Investigations detained him at his residence in Laikipia on Nov. 29. Kenyan authorities said they recovered seven undeclared firearms and ammunition from the trunk of a car at his residence, while a dried",
+          "lion\u2019s skin and two elephant tusks were seized at the Ol Pejeta\u2019s armory. Heath has not yet publicly commented on the allegations. His lawyer did not immediately respond to Mongabay\u2019s request for comment. \u201cI recognize"
+        ],
+        "substantive_corruption_coverage": [
+          "weeks after authorities arrested CEO Justin Heath on suspicion of poaching and illegal possession of animal trophies. Heath stepped aside as CEO after detectives from the Kenyan Wildlife Service (KWS) and Department of",
+          "Criminal Investigations detained him at his residence in Laikipia on Nov. 29. Kenyan authorities said they recovered seven undeclared firearms and ammunition from the trunk of a car at his residence, while a dried"
+        ]
+      },
+      "decision": "publish",
+      "evidence": [
+        "weeks after authorities arrested CEO Justin Heath on suspicion of poaching and illegal possession of animal trophies. Heath stepped aside as CEO after detectives from the Kenyan Wildlife Service (KWS) and Department of",
+        "Criminal Investigations detained him at his residence in Laikipia on Nov. 29. Kenyan authorities said they recovered seven undeclared firearms and ammunition from the trunk of a car at his residence, while a dried",
+        "lion\u2019s skin and two elephant tusks were seized at the Ol Pejeta\u2019s armory. Heath has not yet publicly commented on the allegations. His lawyer did not immediately respond to Mongabay\u2019s request for comment. \u201cI recognize"
+      ],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports that Ol Pejeta CEO Justin Heath was arrested on suspicion of poaching and illegal possession of animal trophies; authorities recovered firearms from his residence and a lion skin and elephant tusks at the conservancy\u2019s armory, alleging misuse of his entrusted position for personal possession of trophies. Coverage centers on the arrest and investigation.",
+      "reasoning_effort": "high",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3242,
+          "output_tokens": 774,
+          "requests": 1,
+          "total_tokens": 4016
+        },
+        "article_focus": "Reporting on the arrest of Ol Pejeta\u2019s CEO for alleged poaching/illegal possession and the appointment of an interim head",
+        "benefit_type": "other_explicit_corrupt_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "Justin Heath",
+          "alleged_abuse": "Possession of undeclared firearms at his residence and seizure of a lion skin and two elephant tusks from Ol Pejeta\u2019s armory, indicating misuse of conservancy resources/access",
+          "beneficiary": "Justin Heath (personal possession)",
+          "entrusted_role": "Chief Executive Officer, Ol Pejeta Conservancy",
+          "improper_benefit": "Personal possession of illegal animal trophies and access to firearms sourced from conservancy holdings or exploited via his position"
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "Criminal Investigations detained him at his residence in Laikipia on Nov. 29. Kenyan authorities said they recovered seven undeclared firearms and ammunition from the trunk of a car at his residence, while a dried",
+            "lion\u2019s skin and two elephant tusks were seized at the Ol Pejeta\u2019s armory. Heath has not yet publicly commented on the allegations. His lawyer did not immediately respond to Mongabay\u2019s request for comment. \u201cI recognize"
+          ],
+          "private_gain": [
+            "Criminal Investigations detained him at his residence in Laikipia on Nov. 29. Kenyan authorities said they recovered seven undeclared firearms and ammunition from the trunk of a car at his residence, while a dried",
+            "lion\u2019s skin and two elephant tusks were seized at the Ol Pejeta\u2019s armory. Heath has not yet publicly commented on the allegations. His lawyer did not immediately respond to Mongabay\u2019s request for comment. \u201cI recognize",
+            "weeks after authorities arrested CEO Justin Heath on suspicion of poaching and illegal possession of animal trophies. Heath stepped aside as CEO after detectives from the Kenyan Wildlife Service (KWS) and Department of"
+          ],
+          "substantive_corruption_coverage": [
+            "weeks after authorities arrested CEO Justin Heath on suspicion of poaching and illegal possession of animal trophies. Heath stepped aside as CEO after detectives from the Kenyan Wildlife Service (KWS) and Department of",
+            "Criminal Investigations detained him at his residence in Laikipia on Nov. 29. Kenyan authorities said they recovered seven undeclared firearms and ammunition from the trunk of a car at his residence, while a dried",
+            "lion\u2019s skin and two elephant tusks were seized at the Ol Pejeta\u2019s armory. Heath has not yet publicly commented on the allegations. His lawyer did not immediately respond to Mongabay\u2019s request for comment. \u201cI recognize"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "weeks after authorities arrested CEO Justin Heath on suspicion of poaching and illegal possession of animal trophies. Heath stepped aside as CEO after detectives from the Kenyan Wildlife Service (KWS) and Department of",
+          "Criminal Investigations detained him at his residence in Laikipia on Nov. 29. Kenyan authorities said they recovered seven undeclared firearms and ammunition from the trunk of a car at his residence, while a dried",
+          "lion\u2019s skin and two elephant tusks were seized at the Ol Pejeta\u2019s armory. Heath has not yet publicly commented on the allegations. His lawyer did not immediately respond to Mongabay\u2019s request for comment. \u201cI recognize"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "Article reports the CEO of a conservancy arrested after authorities seized undeclared firearms and animal trophies, including items taken from the conservancy armory, alleging misuse of his entrusted role for personal possession of illegal trophies\u2014meeting the definition of abuse of entrusted power for private gain and the piece focuses on that allegation.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Kenyan conservancy Ol Pejeta names interim head following CEO\u2019s arrest",
+      "url": "https://news.mongabay.com/short-article/2026/12/kenyan-conservancy-ol-pejeta-names-interim-head-following-ceos-arrest/",
+      "verification": {
+        "api_usage": {
+          "input_tokens": 3498,
+          "output_tokens": 7449,
+          "requests": 1,
+          "total_tokens": 10947
+        },
+        "article_focus": "Report on Ol Pejeta Conservancy appointing an interim head after CEO Justin Heath was arrested on suspicion of poaching and illegal possession of wildlife trophies.",
+        "benefit_type": "other_explicit_corrupt_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "Justin Heath",
+          "alleged_abuse": "Suspected involvement in poaching and illegal possession of wildlife trophies; firearms and ammunition recovered at his residence and a lion's skin and two elephant tusks seized at the conservancy's armory.",
+          "beneficiary": "Justin Heath (personal possession/benefit)",
+          "entrusted_role": "Chief Executive Officer, Ol Pejeta Conservancy",
+          "improper_benefit": "Dried lion\u2019s skin, two elephant tusks, and seven undeclared firearms and ammunition"
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "weeks after authorities arrested CEO Justin Heath on suspicion of poaching and illegal possession of animal trophies. Heath stepped aside as CEO after detectives from the Kenyan Wildlife Service (KWS) and Department of",
+            "Criminal Investigations detained him at his residence in Laikipia on Nov. 29. Kenyan authorities said they recovered seven undeclared firearms and ammunition from the trunk of a car at his residence, while a dried",
+            "lion\u2019s skin and two elephant tusks were seized at the Ol Pejeta\u2019s armory. Heath has not yet publicly commented on the allegations. His lawyer did not immediately respond to Mongabay\u2019s request for comment. \u201cI recognize"
+          ],
+          "private_gain": [
+            "weeks after authorities arrested CEO Justin Heath on suspicion of poaching and illegal possession of animal trophies. Heath stepped aside as CEO after detectives from the Kenyan Wildlife Service (KWS) and Department of",
+            "Criminal Investigations detained him at his residence in Laikipia on Nov. 29. Kenyan authorities said they recovered seven undeclared firearms and ammunition from the trunk of a car at his residence, while a dried",
+            "lion\u2019s skin and two elephant tusks were seized at the Ol Pejeta\u2019s armory. Heath has not yet publicly commented on the allegations. His lawyer did not immediately respond to Mongabay\u2019s request for comment. \u201cI recognize"
+          ],
+          "substantive_corruption_coverage": [
+            "weeks after authorities arrested CEO Justin Heath on suspicion of poaching and illegal possession of animal trophies. Heath stepped aside as CEO after detectives from the Kenyan Wildlife Service (KWS) and Department of",
+            "Criminal Investigations detained him at his residence in Laikipia on Nov. 29. Kenyan authorities said they recovered seven undeclared firearms and ammunition from the trunk of a car at his residence, while a dried"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "weeks after authorities arrested CEO Justin Heath on suspicion of poaching and illegal possession of animal trophies. Heath stepped aside as CEO after detectives from the Kenyan Wildlife Service (KWS) and Department of",
+          "Criminal Investigations detained him at his residence in Laikipia on Nov. 29. Kenyan authorities said they recovered seven undeclared firearms and ammunition from the trunk of a car at his residence, while a dried",
+          "lion\u2019s skin and two elephant tusks were seized at the Ol Pejeta\u2019s armory. Heath has not yet publicly commented on the allegations. His lawyer did not immediately respond to Mongabay\u2019s request for comment. \u201cI recognize"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "The article reports that Ol Pejeta CEO Justin Heath was arrested on suspicion of poaching and illegal possession of animal trophies; authorities recovered firearms from his residence and a lion skin and elephant tusks at the conservancy\u2019s armory, alleging misuse of his entrusted position for personal possession of trophies. Coverage centers on the arrest and investigation.",
+        "reasoning_effort": "high"
+      }
+    },
     "95009299a854b4bef0f84181cf6c25261f7b6774861814d3e861595f9492a042": {
       "api_usage": {
         "input_tokens": 3278,
@@ -12319,6 +12907,91 @@
       "source": "Mongabay",
       "title": "Focus on fossil fuels a \u2018diversionary tactic\u2019 at COP 31, Climate Action Network\u2019s Janet Milongo",
       "url": "https://news.mongabay.com/2026/12/focus-on-fossil-fuels-a-diversionary-tactic-at-cop-31-climate-action-networks-janet-milongo/"
+    },
+    "9aaf2678117a41790f1fd4fb0c8c5c7d6e48de9ac46b503016b7077b69146550": {
+      "api_usage": {
+        "input_tokens": 5360,
+        "output_tokens": 452,
+        "requests": 1,
+        "total_tokens": 5812
+      },
+      "article_focus": "Report on trends in illegal jaguar trade in Latin America and effects of strengthened law enforcement",
+      "article_input": {
+        "available_text_chars": 12331,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "d22b0a3e4812087b9ffd4ed7935390e3308366dc1f159416812156b9b5b2f1eb",
+        "text_chars": 12331,
+        "truncated": false
+      },
+      "author": "Spoorthy Raman",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-08T20:36:29Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on illegal jaguar trade and law-enforcement impacts but contains no allegation that an entrusted official or manager abused their role for private gain. No concrete corrupt mechanism or improper benefit linked to misuse of entrusted power is described.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5360,
+          "output_tokens": 452,
+          "requests": 1,
+          "total_tokens": 5812
+        },
+        "article_focus": "Report on trends in illegal jaguar trade in Latin America and effects of strengthened law enforcement",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on illegal jaguar trade and law-enforcement impacts but contains no allegation that an entrusted official or manager abused their role for private gain. No concrete corrupt mechanism or improper benefit linked to misuse of entrusted power is described.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
+      "url": "https://news.mongabay.com/2026/12/jaguar-trade-goes-underground-as-law-enforcement-strengthens-in-latin-america/"
     },
     "9cbb3aced155e6ed25fad231d04e02599b2954edd4ca73917616fce70b7283fc": {
       "api_usage": {
@@ -14142,6 +14815,91 @@
       "title": "Prince William\u2019s presents Earthshot Prize winners with $1.3M each in Mumbai",
       "url": "https://news.mongabay.com/short-article/2026/11/prince-williams-presents-earthshot-prize-winners-with-1-3m-each-in-mumbai/"
     },
+    "bddb4f0d5ea77f057f17f612dee8f972552978ab2b7820345d5acaf7788f4fe0": {
+      "api_usage": {
+        "input_tokens": 3299,
+        "output_tokens": 421,
+        "requests": 1,
+        "total_tokens": 3720
+      },
+      "article_focus": "Announcement/profile of Mongabay reporter Tiago da Mota e Silva winning a UN correspondents\u2019 silver prize for a microplastics series in the Amazon",
+      "article_input": {
+        "available_text_chars": 4922,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "1da7d2b2ed72dba6ddb5bc707f6388857ccffb9a746d87610ab9cc5cf619f7ab",
+        "text_chars": 4922,
+        "truncated": false
+      },
+      "author": "Mongabay.com",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-08T20:35:18Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on a journalism award and the author\u2019s microplastics series; it does not allege or describe any abuse of entrusted power or private gain. No concrete corrupt conduct or improper benefit is present.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3299,
+          "output_tokens": 421,
+          "requests": 1,
+          "total_tokens": 3720
+        },
+        "article_focus": "Announcement/profile of Mongabay reporter Tiago da Mota e Silva winning a UN correspondents\u2019 silver prize for a microplastics series in the Amazon",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on a journalism award and the author\u2019s microplastics series; it does not allege or describe any abuse of entrusted power or private gain. No concrete corrupt conduct or improper benefit is present.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Mongabay\u2019s Amazon microplastics series wins UN correspondents\u2019 silver award",
+      "url": "https://news.mongabay.com/short-article/2026/12/mongabays-amazon-microplastics-series-wins-un-correspondents-silver-award/"
+    },
     "bee3c44f0370be6560544454cac95c0a99f28d9ccbe5c6cc68cacd9508594a9c": {
       "api_usage": {
         "input_tokens": 1481,
@@ -14920,6 +15678,91 @@
       "source": "Mongabay",
       "title": "US gains foothold in race for Africa\u2019s critical minerals in Kenya\u2019s Mrima Hill project",
       "url": "https://news.mongabay.com/short-article/2026/11/us-gains-foothold-in-race-for-africas-critical-minerals-in-kenyas-mrima-hill-project/"
+    },
+    "cab2231cee199baf5eee9e33aa73235481db1169bc39574bd1bec536904a6a86": {
+      "api_usage": {
+        "input_tokens": 3329,
+        "output_tokens": 271,
+        "requests": 1,
+        "total_tokens": 3600
+      },
+      "article_focus": "Report on ecological recovery and urban river cleanup (otters returning to Klang River)",
+      "article_input": {
+        "available_text_chars": 5033,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "51da9f0f3e058b41f61be3e349e135f3f3f13ac63c305a084ebd573a22bd11fd",
+        "text_chars": 5033,
+        "truncated": false
+      },
+      "author": "Mongabay.com",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-08T20:36:36Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on otter return and river cleanup efforts; it does not allege misuse of entrusted power or private gain. No concrete corrupt conduct or improper benefit is described.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3329,
+          "output_tokens": 271,
+          "requests": 1,
+          "total_tokens": 3600
+        },
+        "article_focus": "Report on ecological recovery and urban river cleanup (otters returning to Klang River)",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on otter return and river cleanup efforts; it does not allege misuse of entrusted power or private gain. No concrete corrupt conduct or improper benefit is described.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Return of otters to Kuala Lumpur\u2019s Klang River suggests urban cleanup progress",
+      "url": "https://news.mongabay.com/short-article/2026/12/return-of-otters-to-kuala-lumpurs-klang-river-suggests-urban-cleanup-progress/"
     },
     "cb25934f6534462f3bffab3bffd1660d037bf59f151f2a9d029098b646b4401e": {
       "api_usage": {
@@ -19233,6 +20076,91 @@
       "title": "DRC\u2019s Critical Minerals Moment",
       "url": "https://news.mongabay.com/specials/2026/11/drcs-critical-minerals-moment/"
     },
+    "f98d19c06f63cfbe160cbb961beca8c2859e3785d1d589412396d171674c1a51": {
+      "api_usage": {
+        "input_tokens": 2673,
+        "output_tokens": 535,
+        "requests": 1,
+        "total_tokens": 3208
+      },
+      "article_focus": "health and climate impacts of humid heat during India\u2019s monsoon",
+      "article_input": {
+        "available_text_chars": 2866,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "1bb0662f0d71897113e7f32cd13828cd2efeb17ff5cc99b04ba1d1c8c1c70a4e",
+        "text_chars": 2866,
+        "truncated": false
+      },
+      "author": "Associated Press",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-08T20:36:41Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports on a climate/health study about humid heat and monsoon impacts in India; it contains no allegations or descriptions of abuse of entrusted power, corrupt mechanisms, or improper private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2673,
+          "output_tokens": 535,
+          "requests": 1,
+          "total_tokens": 3208
+        },
+        "article_focus": "health and climate impacts of humid heat during India\u2019s monsoon",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports on a climate/health study about humid heat and monsoon impacts in India; it contains no allegations or descriptions of abuse of entrusted power, corrupt mechanisms, or improper private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Why India\u2019s monsoon heat can be dangerous even when temperatures fall",
+      "url": "https://news.mongabay.com/short-article/2026/12/why-indias-monsoon-heat-can-be-dangerous-even-when-temperatures-fall/"
+    },
     "f9e6766dcfeb57db7505aaf0fa3290296efddf3ac4dcc1253166237e0de18285": {
       "api_usage": {
         "input_tokens": 1549,
@@ -19545,6 +20473,7 @@
     "6b675f6ca7837402364ce0714bdfc4957454214060d097d7d8e5406e47ecdf88": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/aqtuzhmnsax24",
     "75439f5babebc3c23633bae23a97d6126993e07682d3359c9b6c0e6ee9723645": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/bekwzfipyrky4",
     "8ff6f2fbfcc730ed27b9dcb55e5572bdb584ab41503cd2c3a22f670f4f06bf99": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/2zxrmzjygigbh",
+    "94b4fc2433a7fdbac43aec5be1aa051734b9c2256e6ed0fc2b8001b9708c67ca": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3dhbw6ktujzhu",
     "a26e383d5e466f57111ac61c4b918ba5cc55b1e70ae4abab2ad741a47aa0a800": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/46vlsbpj6gvur",
     "a3c169f3390afaf40edfceb96c44463ff249651681e607991c8c8ae3936e87c8": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/4bkfdygwkpyro",
     "adf900c37bc2ef345eeaded08e1d1ab80b5dadbfbbfd7a393c458e01346a6fd7": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/4vyc2shxw7vto",
@@ -19588,6 +20517,7 @@
     "080e5034c58cbf234a34be54f90563f6eb9a7245637c3c5893b02da3ddd95f5a",
     "082eaaed314a5b79813d3e503fc74b56b018979fe87a08c76e479c0578c2178b",
     "0a0495e0e78f7026203b69fec7f4d2937c2ced8914d5c76ffdaffeaf7c77decb",
+    "0b7b90aaee1ba5a3270c8ebe1b242897ec06aa92bd979d6d4eb0ca8426026e80",
     "0c0b15b2b3989e9f9afe4d4d65e22abe7a57f05e204f6aca0b886718f298c5d6",
     "0c7564839fd0405bba813171a6007361f4f0c473a39865cc6c625679f7236a60",
     "0ca7fcd535cee1ebb23db566740cf3519c31111b9e5dca6315157f5d4f29b50b",
@@ -19669,6 +20599,7 @@
     "29afecaac4590fe0c96f52174603536cd71ebc84489d9f36fbd476793714b9fa",
     "29bdd0b07201a59c1273112758591e23cbfba3e9edba3808eb49157678a8ee43",
     "2a061958a56d79742820eac0c5672b42571eed316e0af973db351bc6235c708c",
+    "2a65c5623e45ce30babbcbfad439b0f83de76070eb2aa10b3ab5a7b78b8a280b",
     "2b9ff46a0d5193c1c5b98f826c26c7b0ff8c30cd6fac65137d8e1b233e0a0d3f",
     "2bf25838eae737264a88bcf47a1b675d7769bad9378d0e81cef00bb2987be75a",
     "2c6909ee8a217daca897f52c9989b3707f8d0f674905f60f7dd0e88ccc661395",
@@ -19690,6 +20621,7 @@
     "34c009dd5a197f4902be04450b4e3e976f00d87f32f37b9625c6bb0961abff77",
     "353d05e764c45d7a450be3ee870fbc0486b54434deb36c6400a43c62d4f9636c",
     "3560061b6e19676b419fb8a409056dc77128615a834e8e27543f0e1be29df1cb",
+    "356c8f1f9ad05bca685e974458c11c78be2da6edcc6ec3ce00413844c7ce44a8",
     "367597c4a93366c7db4fc448c33a40b726fd6da94c95c25fde4e6341f004784d",
     "36d0c2e60ff4677ce714baef2e098c32f606c5f75535f616e738aa4a940885c5",
     "36e62b61f7d4ed272e85bf963966107f56f39b4d8f1b489b83fd664c4602bfad",
@@ -19839,6 +20771,7 @@
     "776b4148d2c2cdf3ea107c8af51f0110b8a1f26760aa0cc60896d6f4a5977186",
     "77c9077e14bc68721659a82769f1de9d017fcaa0b1a68796dbd587059d61f54b",
     "78524d1ce41bc2124daa3c1720729f316832b66654307cb55889c6af7ff08436",
+    "78b2d8891655796b8544a12b44b662fe76d4687b79aa92f950e892f071874fcf",
     "79006c1053c8ac21f07139a92f01b09ba2bde226b31e592e60b3a53df0df78c0",
     "797a25b4578166cbd19e04b744020805468b791ca808e2423d0586bcd042fc2c",
     "7a4e232949ce130b31ea8aef31c6538ac496d2a9f34b081ae5aea3bc6fd767bb",
@@ -19853,6 +20786,7 @@
     "7e1ce069f2174428327bf16360908d942a05a66feeff737c375e273e1622c1f3",
     "7ec92fd0baccc57f4fa005fb4cb5938701b59a1d0af8aeb4942324630f515d61",
     "7fa3d586abded865a9738b153e864fa06d980c86026ed0efaf48746d8d325e56",
+    "8046eabcbef633f224a1d91cae88024986dcf447c781c897133f2797ebdb516a",
     "804dd3e475584dcd370ab98ee0c7e13ce84b1bc69b7a841673a8ec6df21a9eb3",
     "8057ceded3b172f5dadaa34cdc1b0378ac7261577accaab3d58708342d4ed040",
     "8063bf45a856d2b62e464992a163095f8447d360d2bca6afe882d77260eea176",
@@ -19900,6 +20834,7 @@
     "92315aad84b5cafc33ab8d0713eed8d12d77c1a341d5f33ab50cf220196f374d",
     "93842ee99e5b3fccdc0be32cee4325089a91a344934a37ff181f4d8a064fc700",
     "948401d17cd51c8ba62947c783afe6db9c1783c62f66cb6d203b04d601aab3d2",
+    "94b4fc2433a7fdbac43aec5be1aa051734b9c2256e6ed0fc2b8001b9708c67ca",
     "95009299a854b4bef0f84181cf6c25261f7b6774861814d3e861595f9492a042",
     "961deab99c06c297cff017fa28265bd751c990977c96254843485a5f0e551053",
     "966e7582248ffbc134ab07f7df0eaa8dc55afe97099364150b9119397ed3e382",
@@ -19917,6 +20852,7 @@
     "9a36815d7f31bbfa795c63ac594cc77f3db3e49f9da59819b95fcae660c5b48e",
     "9a3f1d31ca6d843e90c0d2b79ca3a486fe9cad0105826eb88ae664ce8e45293e",
     "9a63607b8ae3be55e7ed68943f3c006c69b1c70b7818ec4c5d047fffc21fb749",
+    "9aaf2678117a41790f1fd4fb0c8c5c7d6e48de9ac46b503016b7077b69146550",
     "9bc3fe4a67a00351b3ae60a45aad7a790e8ff27d61b9d050e9d73d6d23b5fdcc",
     "9be84e6c81b114b5ff156932b1e53914da17d3670b1bb33064c93796d76c2901",
     "9cb8e8fe0d24271bca9832a934c6ea2f1bed498180a667968c652ed62e7b9e07",
@@ -19982,6 +20918,7 @@
     "bcd8cd77ac37aceec78daca5d2c51d06593f995b7e3a532c2857da9d2fefa4bc",
     "bd1fe13cb999c4be165cc229a14be0070ec7f8765eecb760d1ab0afe35869bcd",
     "bd60cae9394a97e376ced6e619ebf2bd686a5e96babb1270d62c534c41d565c2",
+    "bddb4f0d5ea77f057f17f612dee8f972552978ab2b7820345d5acaf7788f4fe0",
     "bde37555f86293342febed08319bfcf81fdea04b30b20ffda3f1dbf8d290d880",
     "be1e4839c2610b94a6201ab0b1214d85efbf79fcb15a33d9acd51373eb613f82",
     "bee3c44f0370be6560544454cac95c0a99f28d9ccbe5c6cc68cacd9508594a9c",
@@ -20010,6 +20947,7 @@
     "ca73ff8adba562d46885af5e1d8128d117fb799fa287c1ae0922208f06c3792f",
     "ca92cf1edbc805a3cb3dfac96315511f5e386aee831c62314ea30831ee4bff93",
     "caa03c786a01c487f44cabd4cb8b211d1b1f05ba3546c001d6215b3646f6ad9b",
+    "cab2231cee199baf5eee9e33aa73235481db1169bc39574bd1bec536904a6a86",
     "cb25934f6534462f3bffab3bffd1660d037bf59f151f2a9d029098b646b4401e",
     "cbc943f9a9de0625a18d2ab6520da76ce675e7cd952b26174453b9e8312a6ca7",
     "cc15a2de280171ca8b00de412f3bd78b8c1978b392662ae1ca0a2bb8ae3101f0",
@@ -20123,6 +21061,7 @@
     "f7e2f710757f6aed83caa2562ca3ee827b22edc31005e764ad7bfbac54320802",
     "f7f4a3be81defe27f822c6d26ab6359e4832b598ab041a751f39b935cf48e04f",
     "f952bc60b150bb192486b868ae33b3b26438d3ff7737ea562380c6001fb343ca",
+    "f98d19c06f63cfbe160cbb961beca8c2859e3785d1d589412396d171674c1a51",
     "f9e6766dcfeb57db7505aaf0fa3290296efddf3ac4dcc1253166237e0de18285",
     "f9e7945087c8311b747e788f328e027db7e6b33fa9cbef4e863169910a113c6c",
     "fc0c1e2a1ce5077a6a3669c975e440dda64688379b7ef4c0adaa68cc56bffc18",
