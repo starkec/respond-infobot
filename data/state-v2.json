@@ -5973,6 +5973,91 @@
       "title": "Bajau return to traditional freediving",
       "url": "https://news.mongabay.com/short-article/2026/12/bajau-return-to-traditional-freediving/"
     },
+    "4d7253f0aa9f6dc9aae43b7e4a98d6fb4a47ab8b2dc809858e013b1763172e41": {
+      "api_usage": {
+        "input_tokens": 4828,
+        "output_tokens": 530,
+        "requests": 1,
+        "total_tokens": 5358
+      },
+      "article_focus": "Humanitarian and disaster recovery coverage: ongoing displacement, landslide risk and government resettlement/compensation efforts after Cyclone Ditwah.",
+      "article_input": {
+        "available_text_chars": 10178,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "7d091e1cc9a21a99e0ffe23f82ecdddb542516347c72761ecc63557e9a083a53",
+        "text_chars": 10178,
+        "truncated": false
+      },
+      "author": "Kamanthi Wickramasinghe",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-09T19:02:53Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports on post-cyclone displacement, landslide risk, resettlement delays and administrative problems (language barriers, slow clearances, staffing shortages). It does not allege misuse of an entrusted role to secure private benefit, nor describe bribery, embezzlement, self-dealing or other corrupt mechanisms.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4828,
+          "output_tokens": 530,
+          "requests": 1,
+          "total_tokens": 5358
+        },
+        "article_focus": "Humanitarian and disaster recovery coverage: ongoing displacement, landslide risk and government resettlement/compensation efforts after Cyclone Ditwah.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports on post-cyclone displacement, landslide risk, resettlement delays and administrative problems (language barriers, slow clearances, staffing shortages). It does not allege misuse of an entrusted role to secure private benefit, nor describe bribery, embezzlement, self-dealing or other corrupt mechanisms.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "A year after Cyclone Ditwah, thousands of Sri Lankans still live in landslide prone areas",
+      "url": "https://news.mongabay.com/2026/12/a-year-after-cyclone-ditwah-thousands-of-sri-lankans-still-live-in-landslide-prone-areas/"
+    },
     "4eb316218f39c81d614b298b38caa96943d35bba21596064fcb88ef9107f62fb": {
       "api_usage": {
         "input_tokens": 5225,
@@ -6726,6 +6811,91 @@
       "source": "Mongabay",
       "title": "Greta Thunberg arrives at UN climate talks saying \u2018everything we love is at stake\u2019",
       "url": "https://news.mongabay.com/short-article/2026/11/greta-thunberg-arrives-at-un-climate-talks-saying-everything-we-love-is-at-stake/"
+    },
+    "575363f772f18e74ca7548e3f396e74cf12a28cfd8d8843331647bc7b8b80615": {
+      "api_usage": {
+        "input_tokens": 2397,
+        "output_tokens": 444,
+        "requests": 1,
+        "total_tokens": 2841
+      },
+      "article_focus": "Mapping and analyzing primary forest intactness and threats on lands used by uncontacted peoples",
+      "article_input": {
+        "available_text_chars": 2176,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "acf893154cee2394cc43e3cc65fd475b89a3140234cad7a3f6647f9e47ffeef9",
+        "text_chars": 2176,
+        "truncated": false
+      },
+      "author": "Latoya Abulu",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-09T19:01:11Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is an environmental analysis mapping primary forests used by uncontacted peoples and assessing forest loss and threats. It does not allege misuse of entrusted power, corrupt mechanisms, or private gain tied to officials or fiduciaries.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2397,
+          "output_tokens": 444,
+          "requests": 1,
+          "total_tokens": 2841
+        },
+        "article_focus": "Mapping and analyzing primary forest intactness and threats on lands used by uncontacted peoples",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is an environmental analysis mapping primary forests used by uncontacted peoples and assessing forest loss and threats. It does not allege misuse of entrusted power, corrupt mechanisms, or private gain tied to officials or fiduciaries.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Analysis finds 10 lands used by uncontacted peoples with the most intact primary forests",
+      "url": "https://news.mongabay.com/custom-story/2026/12/analysis-finds-10-lands-used-by-uncontacted-peoples-with-the-most-intact-primary-forests/"
     },
     "57ecd8d088a91cfbe03f17650e2f962e04f95d0e5bf2b7ddbfcaf90cdf7c03b9": {
       "api_usage": {
@@ -8773,6 +8943,91 @@
       "title": "Canadian extractive firms displaced 300,000 in Africa since 1996, report says",
       "url": "https://news.mongabay.com/short-article/2026/11/canadian-extractive-firms-displaced-300000-in-africa-since-1996-report-says/"
     },
+    "6b7112b74dd85d29e20a5d1af3ae637c8521c71c1782d90dd2e9088d783e460f": {
+      "api_usage": {
+        "input_tokens": 3308,
+        "output_tokens": 430,
+        "requests": 1,
+        "total_tokens": 3738
+      },
+      "article_focus": "environmental/toxicology research (chemical exposure effects on zebrafish behaviour)",
+      "article_input": {
+        "available_text_chars": 5191,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "47f24742ac79997592e660ef01b53888b3327fe0e64c48aee37214ae5085cf41",
+        "text_chars": 5191,
+        "truncated": false
+      },
+      "author": "Bobby Bascomb",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-09T19:03:06Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports a toxicology study on chemical effects on zebrafish behaviour; it contains no allegations or description of abuse of entrusted power or private gain linked to that abuse, so it is not corruption reporting or analysis.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3308,
+          "output_tokens": 430,
+          "requests": 1,
+          "total_tokens": 3738
+        },
+        "article_focus": "environmental/toxicology research (chemical exposure effects on zebrafish behaviour)",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports a toxicology study on chemical effects on zebrafish behaviour; it contains no allegations or description of abuse of entrusted power or private gain linked to that abuse, so it is not corruption reporting or analysis.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Chemical exposure can change a zebrafish\u2019s personality, study finds",
+      "url": "https://news.mongabay.com/short-article/2026/12/chemical-exposure-can-change-a-zebrafishs-personality-study-finds/"
+    },
     "6bc12a38c71465dc4c380d4752488f46ae1260864930fe89ffbe948c7cbb1bed": {
       "api_usage": {
         "input_tokens": 1499,
@@ -9389,6 +9644,91 @@
       "source": "Mongabay",
       "title": "Army blows up bomb chemicals in Iowa despite fears a toxic plume could endanger residents",
       "url": "https://news.mongabay.com/short-article/2026/11/army-blows-up-bomb-chemicals-in-iowa-despite-fears-a-toxic-plume-could-endanger-residents/"
+    },
+    "726a94501ca86514134020b889b526b04cca1f9c8ea972286ae3cfa557487918": {
+      "api_usage": {
+        "input_tokens": 5114,
+        "output_tokens": 345,
+        "requests": 1,
+        "total_tokens": 5459
+      },
+      "article_focus": "Report of scientific studies estimating much longer lifespans for two sea cucumber species and the implications for fisheries management and conservation.",
+      "article_input": {
+        "available_text_chars": 10847,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "1849492b40b38e95701f1193e96e3068c7c1c0cfdbd4e8f7bea03a6a6b846252",
+        "text_chars": 10847,
+        "truncated": false
+      },
+      "author": "Tanvi Dutta Gupta",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-09T19:01:27Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports scientific studies on sea cucumber longevity and implications for fisheries management; it contains no allegations or descriptions of abuse of entrusted power or private gain linked to officials or managers.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5114,
+          "output_tokens": 345,
+          "requests": 1,
+          "total_tokens": 5459
+        },
+        "article_focus": "Report of scientific studies estimating much longer lifespans for two sea cucumber species and the implications for fisheries management and conservation.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports scientific studies on sea cucumber longevity and implications for fisheries management; it contains no allegations or descriptions of abuse of entrusted power or private gain linked to officials or managers.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Two sea cucumber species may live a lot longer than fisheries models assumed: Study",
+      "url": "https://news.mongabay.com/2026/12/two-sea-cucumber-species-may-live-a-lot-longer-than-fisheries-models-assumed-study/"
     },
     "7320a48302f8bcb0386acb7c7d83e83079047cd52105dbb951b6958dc6f39f8c": {
       "api_usage": {
@@ -10092,6 +10432,97 @@
       "source": "Mongabay",
       "title": "\u2018Developed nations are not honoring their commitments\u2019: DRC negotiator on biodiversity finance",
       "url": "https://news.mongabay.com/2026/11/developed-nations-are-not-honoring-their-commitments-drc-negotiator-on-biodiversity-finance/"
+    },
+    "7d01349c9e57fb593c1ef3466034549afb481bfc50059eab704d2b5fe2d2c725": {
+      "api_usage": {
+        "input_tokens": 2522,
+        "output_tokens": 318,
+        "requests": 1,
+        "total_tokens": 2840
+      },
+      "article_focus": "Explain/describe marine 'dark waves' (sudden underwater darkness) and their ecological impacts.",
+      "article_input": {
+        "available_text_chars": 2459,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "9fafd0e7cc4a6be8dcabec865b8201b1d500581065f1d5193c12af4ae6886722",
+        "text_chars": 2459,
+        "truncated": false
+      },
+      "author": "Abhishyant Kidangoor",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-09T19:01:35Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [
+        "Can blackouts happen underwater too? Abhishyant Kidangoor 9 Dec 2026 Global Scientists have identified a new threat to the oceans: dark waves. Marine dark waves are sudden, yet intense, bouts of underwater darkness.",
+        "They are caused by a wide array of reasons, exacerbated by global warming and are dangerous to marine ecosystems. Scientists have detected up to 80 such events along one coast in New Zealand since 2002. Watch this video"
+      ],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article explains the phenomenon of 'marine dark waves' and contains no allegation or description of abuse of entrusted power or private gain; it is unrelated to corruption.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2522,
+          "output_tokens": 318,
+          "requests": 1,
+          "total_tokens": 2840
+        },
+        "article_focus": "Explain/describe marine 'dark waves' (sudden underwater darkness) and their ecological impacts.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [
+          "Can blackouts happen underwater too? Abhishyant Kidangoor 9 Dec 2026 Global Scientists have identified a new threat to the oceans: dark waves. Marine dark waves are sudden, yet intense, bouts of underwater darkness.",
+          "They are caused by a wide array of reasons, exacerbated by global warming and are dangerous to marine ecosystems. Scientists have detected up to 80 such events along one coast in New Zealand since 2002. Watch this video"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "Article explains the phenomenon of 'marine dark waves' and contains no allegation or description of abuse of entrusted power or private gain; it is unrelated to corruption.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Can blackouts happen underwater too?",
+      "url": "https://news.mongabay.com/short-article/2026/12/can-blackouts-happen-underwater-too/"
     },
     "7d32d56b8063265c78ca9c889aa6a35330c81f28e3c53ab62cdb69a29013bcd7": {
       "api_usage": {
@@ -11332,6 +11763,91 @@
       "title": "Learning under trees in the era of AI: The paradox of education in Mozambique",
       "url": "https://globalvoices.org/2026/11/14/learning-under-trees-in-the-era-of-ai-the-paradox-of-education-in-mozambique/"
     },
+    "8aaa80f617dc91c19065c6c46d34a1767681f04d6ece75abac0ee3bf635f3641": {
+      "api_usage": {
+        "input_tokens": 5067,
+        "output_tokens": 544,
+        "requests": 1,
+        "total_tokens": 5611
+      },
+      "article_focus": "policy change and conservation risks (proposal to legalize commercial wildlife farming and its potential to increase poaching, laundering and zoonotic risks)",
+      "article_input": {
+        "available_text_chars": 10885,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "538cd6316d82843e10667f5830131e9c4a10b0fc010a8bdddfd036709c088573",
+        "text_chars": 10885,
+        "truncated": false
+      },
+      "author": "Sadiqur Rahman",
+      "autonomous_exclusion": true,
+      "benefit_type": "other_explicit_corrupt_benefit",
+      "checked_at": "2026-12-09T19:01:16Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports a proposed wildlife-farming law and conservation risks (poaching, laundering) but does not allege that entrusted officials abused their official powers for private gain. It describes regulatory conflict and potential opportunities for illegal actors, not a concrete corrupt act by a duty-holder benefiting privately.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5067,
+          "output_tokens": 544,
+          "requests": 1,
+          "total_tokens": 5611
+        },
+        "article_focus": "policy change and conservation risks (proposal to legalize commercial wildlife farming and its potential to increase poaching, laundering and zoonotic risks)",
+        "benefit_type": "other_explicit_corrupt_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports a proposed wildlife-farming law and conservation risks (poaching, laundering) but does not allege that entrusted officials abused their official powers for private gain. It describes regulatory conflict and potential opportunities for illegal actors, not a concrete corrupt act by a duty-holder benefiting privately.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Bangladesh\u2019s Livestock Ministry proposes wildlife farming law, raising concerns over conservation",
+      "url": "https://news.mongabay.com/2026/12/bangladeshs-livestock-ministry-proposes-wildlife-farming-law-raising-concerns-over-conservation/"
+    },
     "8ab2e38e412fee2e269363d1cc4a0217dcc59bbe05a78441fa267ef0b66e03c4": {
       "api_usage": {
         "input_tokens": 1495,
@@ -11464,6 +11980,21 @@
       "source": "Mongabay",
       "title": "A year after a wastewater spill in the Philippines, communities fight to save a dying sea",
       "url": "https://news.mongabay.com/2026/11/a-year-after-a-wastewater-spill-in-the-philippines-communities-fight-to-save-a-dying-sea/"
+    },
+    "8c72a63accdddc1a589b02ed3a6867b315f04aa845e6359650fe4e1745202441": {
+      "checked_at": "2026-12-09T19:02:48Z",
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "decision": "review",
+      "evidence": [],
+      "id": "8c72a63accdddc1a589b02ed3a6867b315f04aa845e6359650fe4e1745202441",
+      "reason": "Insufficient article body; automatic retry required.",
+      "retry_after": "2026-12-09T19:32:48Z",
+      "retry_kind": "classification",
+      "retryable": true,
+      "source": "Mongabay",
+      "technical_attempts": 1,
+      "title": "Women ranger units in Zimbabwe, South Africa partner to share experiences",
+      "url": "https://news.mongabay.com/short-article/2026/12/women-ranger-units-in-zimbabwe-south-africa-partner-to-share-experiences/"
     },
     "8cb4f958575d5f565dcc07c6b04e179a6d5d5ef72cbc345f0b9bb40967a5e06c": {
       "api_usage": {
@@ -12411,6 +12942,91 @@
       "title": "Audit says Europe\u2019s marine protected areas failing as 2030 deadline looms",
       "url": "https://news.mongabay.com/2026/11/audit-says-europes-marine-protected-areas-failing-as-2030-deadline-looms/"
     },
+    "970fa8cd1fc4a6bbb336349627d9c882bd6ca9cb9731c99bbeda415818712d0e": {
+      "api_usage": {
+        "input_tokens": 4503,
+        "output_tokens": 395,
+        "requests": 1,
+        "total_tokens": 4898
+      },
+      "article_focus": "analysis of coastal access, land rights and cultural/knowledge sovereignty in the Caribbean (policy and community rights focus)",
+      "article_input": {
+        "available_text_chars": 10139,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "99e824f746c21dcec660547fd0bf86e387d9f6e5b115c3329bbee5823412b70a",
+        "text_chars": 10139,
+        "truncated": false
+      },
+      "author": "Guest Contributor",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-09T19:01:02Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "resource_or_rights_policy",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article discusses coastal access, privatization and historical land laws but does not allege an entrusted actor misusing authority for private gain (no bribery, self-dealing, embezzlement or patronage is described). It is policy/rights analysis, not reporting on a concrete corrupt act.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4503,
+          "output_tokens": 395,
+          "requests": 1,
+          "total_tokens": 4898
+        },
+        "article_focus": "analysis of coastal access, land rights and cultural/knowledge sovereignty in the Caribbean (policy and community rights focus)",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "resource_or_rights_policy",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article discusses coastal access, privatization and historical land laws but does not allege an entrusted actor misusing authority for private gain (no bribery, self-dealing, embezzlement or patronage is described). It is policy/rights analysis, not reporting on a concrete corrupt act.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Our shores, our stories: Caribbean people\u2019s right to land, sea, knowledge and their own futures",
+      "url": "https://globalvoices.org/2026/12/09/our-shores-our-stories-caribbean-peoples-right-to-land-sea-knowledge-and-their-own-futures/"
+    },
     "97855d723ee65c4d1a2a1c4a9a23b3cea96783c16e239e847f9b5cda4c336217": {
       "api_usage": {
         "input_tokens": 4642,
@@ -12714,6 +13330,91 @@
       "title": "Americas\u2019 largest monkey faces sharp decline in the Brazilian mountains",
       "url": "https://news.mongabay.com/2026/12/americas-largest-monkey-faces-sharp-decline-in-the-brazilian-mountains/"
     },
+    "9927955642799566541029a095c5f7d19956d098a1f8aacd45bd96145af33e46": {
+      "api_usage": {
+        "input_tokens": 3922,
+        "output_tokens": 437,
+        "requests": 1,
+        "total_tokens": 4359
+      },
+      "article_focus": "Highlighting uneven recognition, support and memorialisation for survivors of wartime sexual violence in Bosnia and Herzegovina and advocating for a national, survivor-led memorial and improved long-term support.",
+      "article_input": {
+        "available_text_chars": 7628,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "25e5302b261a2eeaad3ccd3309f77df8a19c4e9b8c5ec555bebb220da6ba1f31",
+        "text_chars": 7628,
+        "truncated": false
+      },
+      "author": "Balkan Diskurs",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-09T19:00:55Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article discusses recognition, memorialisation, and unequal access to support for survivors of wartime sexual violence in Bosnia. It does not allege misuse of an entrusted role for private gain or describe bribery, embezzlement, nepotism, procurement rigging, or similar corrupt mechanisms.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3922,
+          "output_tokens": 437,
+          "requests": 1,
+          "total_tokens": 4359
+        },
+        "article_focus": "Highlighting uneven recognition, support and memorialisation for survivors of wartime sexual violence in Bosnia and Herzegovina and advocating for a national, survivor-led memorial and improved long-term support.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article discusses recognition, memorialisation, and unequal access to support for survivors of wartime sexual violence in Bosnia. It does not allege misuse of an entrusted role for private gain or describe bribery, embezzlement, nepotism, procurement rigging, or similar corrupt mechanisms.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Despite progress, recognition for survivors of wartime sexual violence in Bosnia remains uneven",
+      "url": "https://globalvoices.org/2026/12/09/despite-progress-recognition-for-survivors-of-wartime-sexual-violence-in-bosnia-remains-uneven/"
+    },
     "995148b782a6e4c36851d26b8ff0ec9278bfb078897cac2610538fb9a36597dd": {
       "api_usage": {
         "input_tokens": 1495,
@@ -12992,6 +13693,91 @@
       "source": "Mongabay",
       "title": "Focus on fossil fuels a \u2018diversionary tactic\u2019 at COP 31, Climate Action Network\u2019s Janet Milongo",
       "url": "https://news.mongabay.com/2026/12/focus-on-fossil-fuels-a-diversionary-tactic-at-cop-31-climate-action-networks-janet-milongo/"
+    },
+    "9a70538e8b574c862cd4486ae2139001dff4d71cd018ad53a9846d0feebf66c0": {
+      "api_usage": {
+        "input_tokens": 5579,
+        "output_tokens": 321,
+        "requests": 1,
+        "total_tokens": 5900
+      },
+      "article_focus": "Report on community-led mangrove and ecosystem restoration projects in Maranh\u00e3o and other Brazilian regions, and their social, ecological and monitoring aspects.",
+      "article_input": {
+        "available_text_chars": 13294,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "31b99ad40de76a1b2c202dce340dfee90246feeed0002d0c2d22448feae06c72",
+        "text_chars": 13294,
+        "truncated": false
+      },
+      "author": "Marina Martinez",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-09T19:02:48Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article describes community-led ecological restoration projects and their social and ecological benefits; it does not allege misuse of entrusted power or private gain tied to such misuse, so it does not meet the corruption criteria.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5579,
+          "output_tokens": 321,
+          "requests": 1,
+          "total_tokens": 5900
+        },
+        "article_focus": "Report on community-led mangrove and ecosystem restoration projects in Maranh\u00e3o and other Brazilian regions, and their social, ecological and monitoring aspects.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article describes community-led ecological restoration projects and their social and ecological benefits; it does not allege misuse of entrusted power or private gain tied to such misuse, so it does not meet the corruption criteria.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "In Brazil, restoration projects helps communities lead on conservation",
+      "url": "https://news.mongabay.com/2026/12/in-brazil-restoration-projects-helps-communities-lead-on-conservation/"
     },
     "9aaf2678117a41790f1fd4fb0c8c5c7d6e48de9ac46b503016b7077b69146550": {
       "api_usage": {
@@ -14913,6 +15699,91 @@
       "title": "Fossil of extinct giant bird discovered in Flores cave, Indonesia",
       "url": "https://news.mongabay.com/short-article/2026/11/fossil-of-extinct-giant-bird-discovered-in-flores-cave-indonesia/"
     },
+    "ba27c230c1ee122b9f3b242285b6a72e1de6b69766cbf871981df89f8a574dca": {
+      "api_usage": {
+        "input_tokens": 3173,
+        "output_tokens": 366,
+        "requests": 1,
+        "total_tokens": 3539
+      },
+      "article_focus": "Reporting on violent storms in Paraguay\u2019s capital, associated deaths, infrastructure damage and emergency response.",
+      "article_input": {
+        "available_text_chars": 4615,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "168b145f27457504ed67e37db381e19154bbc1f5f71f5532fa3b6cd27cacd132",
+        "text_chars": 4615,
+        "truncated": false
+      },
+      "author": "Associated Press",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-09T19:03:01Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports deadly storms and infrastructure damage in Paraguay; it contains no allegations or descriptions of abuse of entrusted power for private gain and does not treat corruption as an explanation.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3173,
+          "output_tokens": 366,
+          "requests": 1,
+          "total_tokens": 3539
+        },
+        "article_focus": "Reporting on violent storms in Paraguay\u2019s capital, associated deaths, infrastructure damage and emergency response.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports deadly storms and infrastructure damage in Paraguay; it contains no allegations or descriptions of abuse of entrusted power for private gain and does not treat corruption as an explanation.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Storms tear through Paraguay\u2019s capital, killing at least 8 and cutting power to most of the city",
+      "url": "https://news.mongabay.com/short-article/2026/12/storms-tear-through-paraguays-capital-killing-at-least-8-and-cutting-power-to-most-of-the-city/"
+    },
     "ba2c5537be419ede2417146dcee35157f447dec87c2e51ae3eb0e060c0428290": {
       "api_usage": {
         "input_tokens": 1490,
@@ -15425,6 +16296,91 @@
       "title": "Meet the few Liberian women rangers in a race to protect wildlife and forests",
       "url": "https://news.mongabay.com/2026/11/meet-the-few-liberian-women-rangers-in-a-race-to-protect-wildlife-and-forests/"
     },
+    "c1dfb7739f2b766eb780803364c7d1d9e1d53204e233202f5f71ddb965389911": {
+      "api_usage": {
+        "input_tokens": 5309,
+        "output_tokens": 336,
+        "requests": 1,
+        "total_tokens": 5645
+      },
+      "article_focus": "conservation_science",
+      "article_input": {
+        "available_text_chars": 12147,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "5fcff2987aec836b221d3b1d4dc0496c46fca6f840feb337592df3c3c0a76e8e",
+        "text_chars": 12147,
+        "truncated": false
+      },
+      "author": "Sean Mowbray",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-09T19:01:31Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on aerial mapping of forest canopies and implications for bird conservation and protected-area planning. It contains no allegations or descriptions of abuse of entrusted power, private gain, bribery, embezzlement, favoritism, or other corrupt mechanisms.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5309,
+          "output_tokens": 336,
+          "requests": 1,
+          "total_tokens": 5645
+        },
+        "article_focus": "conservation_science",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on aerial mapping of forest canopies and implications for bird conservation and protected-area planning. It contains no allegations or descriptions of abuse of entrusted power, private gain, bribery, embezzlement, favoritism, or other corrupt mechanisms.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Scanning forest canopy offers insights into gaps in Peruvian bird conservation",
+      "url": "https://news.mongabay.com/2026/12/scanning-forest-canopy-offers-insights-into-gaps-in-peruvian-bird-conservation/"
+    },
     "c2ad5f24cfa2197c80b4c7b45527527a64cdab7cb41ce16603651b6045eb3f15": {
       "api_usage": {
         "input_tokens": 1163,
@@ -15472,6 +16428,166 @@
       "source": "Mongabay",
       "title": "As new season starts, Antarctic krill-fishing vessels face urgent conservation decision (commentary)",
       "url": "https://news.mongabay.com/2026/11/as-new-season-starts-antarctic-krill-fishing-vessels-face-urgent-conservation-decision-commentary/"
+    },
+    "c3177a0bbc886a5afd1c136b0f3c4622da8a6ec265e2839a998b65783f429424": {
+      "api_usage": {
+        "input_tokens": 17326,
+        "output_tokens": 9355,
+        "requests": 2,
+        "total_tokens": 26681
+      },
+      "article_focus": "Investigative report on surge in exotic reptile sales and how regulatory loopholes and public wildlife centers may be enabling laundering into the legal market",
+      "article_input": {
+        "available_text_chars": 22424,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "040fb322738384e641f267e6a314c71c55306093ccffe81d0e490d818b62f19b",
+        "text_chars": 22424,
+        "truncated": false
+      },
+      "author": "Fernanda Wenzel",
+      "benefit_type": "diverted_entrusted_assets",
+      "checked_at": "2026-12-09T19:02:43Z",
+      "checks": {
+        "abuse_of_entrusted_power": true,
+        "private_gain": true,
+        "substantive_corruption_coverage": true
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "embezzlement_or_diversion",
+      "corruption_case": {
+        "actor": "IBAMA (federal environment agency) including its Wildlife Screening Centers (CETAS), and some state environmental agencies (e.g., Paran\u00e1, Alagoas)",
+        "alleged_abuse": "Transferring seized or surrendered exotic reptiles to commercial breeders and issuing state permits contrary to the federal import ban, creating a pathway to launder illegally imported animals",
+        "beneficiary": "Commercial breeders and pet stores (e.g., Animais Brasil, Criadouro Reptiliano) and state-authorized breeding facilities",
+        "entrusted_role": "Manage, rehabilitate and decide the disposition of seized or surrendered wild animals and enforce wildlife regulations",
+        "improper_benefit": "Ability to sell prohibited exotic animals for profit by converting seized/surrendered animals into saleable stock (diverted entrusted assets)"
+      },
+      "coverage_type": "corruption_reporting",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [
+          "Mongabay through FOIA show that the IBAMA-run Wildlife Screening Centers (CETAS), which take in and rehabilitate animals, made 77 such transfers to companies in Paran\u00e1 and Alagoas between 2020 and 2024. The total number",
+          "possession of the animal, or through seizures made during animal trafficking operations. Once in the hands of environmental agents, these animals become a problem. CETAS are primarily dedicated to the rehabilitation of"
+        ],
+        "private_gain": [
+          "possession of the animal, or through seizures made during animal trafficking operations. Once in the hands of environmental agents, these animals become a problem. CETAS are primarily dedicated to the rehabilitation of",
+          "sold as pets in the country by commercial breeders and stores authorized by IBAMA, Brazil\u2019s federal environment agency or by state agencies, according to data obtained by Mongabay through the Access to Information Act"
+        ],
+        "substantive_corruption_coverage": [
+          "accidents led IBAMA to suspend new permits for breeding facilities to sell reptiles \u2014 exotic or otherwise \u2014 as pets. The situation began to spiral out of control in December 2011, when a new law delegated responsibility",
+          "Mongabay through FOIA show that the IBAMA-run Wildlife Screening Centers (CETAS), which take in and rehabilitate animals, made 77 such transfers to companies in Paran\u00e1 and Alagoas between 2020 and 2024. The total number",
+          "possession of the animal, or through seizures made during animal trafficking operations. Once in the hands of environmental agents, these animals become a problem. CETAS are primarily dedicated to the rehabilitation of"
+        ]
+      },
+      "decision": "publish",
+      "evidence": [
+        "accidents led IBAMA to suspend new permits for breeding facilities to sell reptiles \u2014 exotic or otherwise \u2014 as pets. The situation began to spiral out of control in December 2011, when a new law delegated responsibility",
+        "Mongabay through FOIA show that the IBAMA-run Wildlife Screening Centers (CETAS), which take in and rehabilitate animals, made 77 such transfers to companies in Paran\u00e1 and Alagoas between 2020 and 2024. The total number",
+        "possession of the animal, or through seizures made during animal trafficking operations. Once in the hands of environmental agents, these animals become a problem. CETAS are primarily dedicated to the rehabilitation of"
+      ],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "FOIA data and reporting show IBAMA-run Wildlife Screening Centers and state environmental agencies transferring seized/surrendered exotic reptiles to commercial breeders and state permits contradicting a federal import ban. A technical report calls this an easy laundering mechanism that enables private sales \u2014 abuse of entrusted power for private gain and central to the story.",
+      "reasoning_effort": "high",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 8535,
+          "output_tokens": 1171,
+          "requests": 1,
+          "total_tokens": 9706
+        },
+        "article_focus": "Report on surge in exotic reptile pet sales driven by illegal trade, legal loopholes, and alleged laundering via government wildlife centers; environmental risks are central but the piece documents alleged misuse of public authority enabling the trade.",
+        "benefit_type": "self_dealing_or_corrupt_favour",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "embezzlement_or_diversion",
+        "corruption_case": {
+          "actor": "IBAMA (federal environment agency), IBAMA-run Wildlife Screening Centers (CETAS), and state environmental agencies / agency leadership (e.g., then-president Eduardo Bim) and commercial breeders",
+          "alleged_abuse": "Transferring exotic animals in CETAS custody to commercial breeders and state issuance/recognition of breeding permits in contradiction of federal import bans; cancellation of violation notices by IBAMA leadership, creating a loophole that allows illegal animals to be laundered into the market",
+          "beneficiary": "Commercial breeders and pet stores (e.g., Animais Brasil, breeders in Paran\u00e1 and Alagoas) and associated businesses",
+          "entrusted_role": "Management of seized and surrendered wildlife by IBAMA/CETAS and regulatory/enforcement authority of IBAMA leadership and state environmental agencies",
+          "improper_benefit": "Ability to obtain and sell exotic reptiles (including species whose import is prohibited), effectively laundering trafficked animals into legal sales and generating private commercial revenue"
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "Mongabay through FOIA show that the IBAMA-run Wildlife Screening Centers (CETAS), which take in and rehabilitate animals, made 77 such transfers to companies in Paran\u00e1 and Alagoas between 2020 and 2024. The total number",
+            "states should not have authorized the sale of exotic reptiles. The final decision rested with Eduardo Bim, then-president of IBAMA, appointed by former president Jair Bolsonaro. He canceled all violation notices. To"
+          ],
+          "private_gain": [
+            "hand over a specimen to the defendant\u2019s care and then have IBAMA fine it for having received the animal,\u201d the company said in the court case . IBAMA has given exotic reptiles to commercial breeders. Data obtained by",
+            "constitutes an effective mechanism for laundering animals obtained through trafficking, according to Cabral\u2019s technical report. \u201cToday, it has become very easy to launder illegal exotic reptiles,\u201d the environmental"
+          ],
+          "substantive_corruption_coverage": [
+            "hand over a specimen to the defendant\u2019s care and then have IBAMA fine it for having received the animal,\u201d the company said in the court case . IBAMA has given exotic reptiles to commercial breeders. Data obtained by",
+            "constitutes an effective mechanism for laundering animals obtained through trafficking, according to Cabral\u2019s technical report. \u201cToday, it has become very easy to launder illegal exotic reptiles,\u201d the environmental",
+            "to individual states for oversight of wildlife breeding facilities. While authorities were at odds over the interpretation of the law, some state governments began issuing environmental permits to breed and sell"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "Mongabay through FOIA show that the IBAMA-run Wildlife Screening Centers (CETAS), which take in and rehabilitate animals, made 77 such transfers to companies in Paran\u00e1 and Alagoas between 2020 and 2024. The total number",
+          "constitutes an effective mechanism for laundering animals obtained through trafficking, according to Cabral\u2019s technical report. \u201cToday, it has become very easy to launder illegal exotic reptiles,\u201d the environmental",
+          "states should not have authorized the sale of exotic reptiles. The final decision rested with Eduardo Bim, then-president of IBAMA, appointed by former president Jair Bolsonaro. He canceled all violation notices. To"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "The article reports concrete allegations that state wildlife units and agency leadership enabled laundering and legalisation of prohibited exotic reptiles by transferring seized/ surrendered animals to commercial breeders and cancelling enforcement \u2014 an abuse of entrusted public roles to benefit private breeders, and this is a central explanatory mechanism in the story.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Sales of exotic reptiles as pets skyrocket in Brazil. Experts warn of an \u2018environmental disaster\u2019",
+      "url": "https://news.mongabay.com/2026/12/sales-of-exotic-reptiles-as-pets-skyrocket-in-brazil-experts-warn-of-an-environmental-disaster/",
+      "verification": {
+        "api_usage": {
+          "input_tokens": 8791,
+          "output_tokens": 8184,
+          "requests": 1,
+          "total_tokens": 16975
+        },
+        "article_focus": "Investigative report on surge in exotic reptile sales and how regulatory loopholes and public wildlife centers may be enabling laundering into the legal market",
+        "benefit_type": "diverted_entrusted_assets",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "embezzlement_or_diversion",
+        "corruption_case": {
+          "actor": "IBAMA (federal environment agency) including its Wildlife Screening Centers (CETAS), and some state environmental agencies (e.g., Paran\u00e1, Alagoas)",
+          "alleged_abuse": "Transferring seized or surrendered exotic reptiles to commercial breeders and issuing state permits contrary to the federal import ban, creating a pathway to launder illegally imported animals",
+          "beneficiary": "Commercial breeders and pet stores (e.g., Animais Brasil, Criadouro Reptiliano) and state-authorized breeding facilities",
+          "entrusted_role": "Manage, rehabilitate and decide the disposition of seized or surrendered wild animals and enforce wildlife regulations",
+          "improper_benefit": "Ability to sell prohibited exotic animals for profit by converting seized/surrendered animals into saleable stock (diverted entrusted assets)"
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "Mongabay through FOIA show that the IBAMA-run Wildlife Screening Centers (CETAS), which take in and rehabilitate animals, made 77 such transfers to companies in Paran\u00e1 and Alagoas between 2020 and 2024. The total number",
+            "possession of the animal, or through seizures made during animal trafficking operations. Once in the hands of environmental agents, these animals become a problem. CETAS are primarily dedicated to the rehabilitation of"
+          ],
+          "private_gain": [
+            "possession of the animal, or through seizures made during animal trafficking operations. Once in the hands of environmental agents, these animals become a problem. CETAS are primarily dedicated to the rehabilitation of",
+            "sold as pets in the country by commercial breeders and stores authorized by IBAMA, Brazil\u2019s federal environment agency or by state agencies, according to data obtained by Mongabay through the Access to Information Act"
+          ],
+          "substantive_corruption_coverage": [
+            "accidents led IBAMA to suspend new permits for breeding facilities to sell reptiles \u2014 exotic or otherwise \u2014 as pets. The situation began to spiral out of control in December 2011, when a new law delegated responsibility",
+            "Mongabay through FOIA show that the IBAMA-run Wildlife Screening Centers (CETAS), which take in and rehabilitate animals, made 77 such transfers to companies in Paran\u00e1 and Alagoas between 2020 and 2024. The total number",
+            "possession of the animal, or through seizures made during animal trafficking operations. Once in the hands of environmental agents, these animals become a problem. CETAS are primarily dedicated to the rehabilitation of"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "accidents led IBAMA to suspend new permits for breeding facilities to sell reptiles \u2014 exotic or otherwise \u2014 as pets. The situation began to spiral out of control in December 2011, when a new law delegated responsibility",
+          "Mongabay through FOIA show that the IBAMA-run Wildlife Screening Centers (CETAS), which take in and rehabilitate animals, made 77 such transfers to companies in Paran\u00e1 and Alagoas between 2020 and 2024. The total number",
+          "possession of the animal, or through seizures made during animal trafficking operations. Once in the hands of environmental agents, these animals become a problem. CETAS are primarily dedicated to the rehabilitation of"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "FOIA data and reporting show IBAMA-run Wildlife Screening Centers and state environmental agencies transferring seized/surrendered exotic reptiles to commercial breeders and state permits contradicting a federal import ban. A technical report calls this an easy laundering mechanism that enables private sales \u2014 abuse of entrusted power for private gain and central to the story.",
+        "reasoning_effort": "high"
+      }
     },
     "c4e6055ff8aabf399e5b72e1f9a85831f071de786f456b92ff5c634e9b4cb0d7": {
       "api_usage": {
@@ -15630,6 +16746,91 @@
       "source": "Mongabay",
       "title": "Army: Entire U.S. stockpile of lead azide is at Iowa plant and set to be detonated Wednesday morning",
       "url": "https://news.mongabay.com/short-article/2026/11/army-entire-u-s-stockpile-of-lead-azide-is-at-iowa-plant-and-set-to-be-detonated-wednesday-morning/"
+    },
+    "ca232b73cfb3974a0b8a03dd43d4333e078db4c4db92c2fa4e59ec857f635abe": {
+      "api_usage": {
+        "input_tokens": 6845,
+        "output_tokens": 280,
+        "requests": 1,
+        "total_tokens": 7125
+      },
+      "article_focus": "Describe and analyze reef insurance payouts and restoration efforts after storms in Hawai\u2018i and globally",
+      "article_input": {
+        "available_text_chars": 17246,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "d41a4def624306a034dcbf6bae59edb1b3de517689f19712be1abea0b2fd3ccf",
+        "text_chars": 17246,
+        "truncated": false
+      },
+      "author": "Elizabeth Claire Alberts",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-09T19:02:57Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article describes reef insurance payouts and restoration after storms; it contains no allegations or evidence of abuse of entrusted power or private gain, and corruption is not the article's focus.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6845,
+          "output_tokens": 280,
+          "requests": 1,
+          "total_tokens": 7125
+        },
+        "article_focus": "Describe and analyze reef insurance payouts and restoration efforts after storms in Hawai\u2018i and globally",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article describes reef insurance payouts and restoration after storms; it contains no allegations or evidence of abuse of entrusted power or private gain, and corruption is not the article's focus.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Hawaiian coral reefs got big payouts this storm season as insurance gains momentum",
+      "url": "https://news.mongabay.com/2026/12/hawaiian-coral-reefs-got-big-payouts-this-storm-season-as-insurance-gains-momentum/"
     },
     "ca3b0c0126629d0d8f34ee258863a062b2a638ff4ecc2dbf3fe8ed90751c6c05": {
       "api_usage": {
@@ -16322,6 +17523,91 @@
       "source": "Mongabay",
       "title": "Peak El Ni\u00f1o is coming. Is Australia doing enough to protect the Great Barrier Reef?",
       "url": "https://news.mongabay.com/podcast/2026/12/peak-el-nino-is-coming-is-australia-doing-enough-to-protect-the-great-barrier-reef/"
+    },
+    "cf03c88f11edde1de4d26566a514251f376fc742418a596517b3bdd537510510": {
+      "api_usage": {
+        "input_tokens": 2457,
+        "output_tokens": 349,
+        "requests": 1,
+        "total_tokens": 2806
+      },
+      "article_focus": "Report and analysis of forest/tree-cover loss on lands used by uncontacted (voluntarily isolated) Indigenous peoples and the mapping methodology and findings.",
+      "article_input": {
+        "available_text_chars": 2385,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "ea51987b08d004454c30612e0849d5155cb24471b36b24e165858f84c858d0ab",
+        "text_chars": 2385,
+        "truncated": false
+      },
+      "author": "Aimee GabayLatoya Abulu",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-09T19:01:07Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports a conservation analysis of tree-cover loss on lands used by uncontacted peoples; it does not allege misuse of an entrusted role or identify an improper private benefit linked to such misuse.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2457,
+          "output_tokens": 349,
+          "requests": 1,
+          "total_tokens": 2806
+        },
+        "article_focus": "Report and analysis of forest/tree-cover loss on lands used by uncontacted (voluntarily isolated) Indigenous peoples and the mapping methodology and findings.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports a conservation analysis of tree-cover loss on lands used by uncontacted peoples; it does not allege misuse of an entrusted role or identify an improper private benefit linked to such misuse.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "New global analysis maps lands used by uncontacted peoples with the most forest loss",
+      "url": "https://news.mongabay.com/custom-story/2026/12/new-global-analysis-maps-lands-used-by-uncontacted-peoples-with-the-most-forest-loss/"
     },
     "cf819c85012c795261fe555056cc45f1154dad97a1cde772c0d639be82f40640": {
       "api_usage": {
@@ -19351,6 +20637,91 @@
       "title": "Should sacred forests count toward 30\u00d730 global conservation goals?: Study",
       "url": "https://news.mongabay.com/2026/12/should-sacred-forests-count-toward-30x30-global-conservation-goals-study/"
     },
+    "e9d7945395b4758c6fecff516f2fcba47edd58299a46a1d98bfb4fa2e679e551": {
+      "api_usage": {
+        "input_tokens": 4460,
+        "output_tokens": 703,
+        "requests": 1,
+        "total_tokens": 5163
+      },
+      "article_focus": "Report on online listings of Indonesian islands for sale, related investigations, and gaps in coastal oversight and zoning that may enable privatization.",
+      "article_input": {
+        "available_text_chars": 9185,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "b8bc770c1f06e0a85735380862faf173588493f96658ef49cc18d5a8576e1839",
+        "text_chars": 9185,
+        "truncated": false
+      },
+      "author": "Basten Gokkon",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-09T19:01:23Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "resource_or_rights_policy",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports illegal or questionable island sale listings and regulatory gaps, but does not establish an abuse of an entrusted role linked to private gain (no clear evidence of officials misusing authority, bribery, self-dealing or diverted resources). Key corruption elements are alleged but not proven in the text.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4460,
+          "output_tokens": 703,
+          "requests": 1,
+          "total_tokens": 5163
+        },
+        "article_focus": "Report on online listings of Indonesian islands for sale, related investigations, and gaps in coastal oversight and zoning that may enable privatization.",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "resource_or_rights_policy",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports illegal or questionable island sale listings and regulatory gaps, but does not establish an abuse of an entrusted role linked to private gain (no clear evidence of officials misusing authority, bribery, self-dealing or diverted resources). Key corruption elements are alleged but not proven in the text.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Repeated island sale listings raise questions over Indonesia\u2019s coastal oversight",
+      "url": "https://news.mongabay.com/2026/12/repeated-island-sale-listings-raise-questions-over-indonesias-coastal-oversight/"
+    },
     "ea686289a6df11233af0dd5e3cc485017f39056f5951db9ead5b8363270ac6fd": {
       "api_usage": {
         "input_tokens": 1438,
@@ -20736,6 +22107,7 @@
     "b462926530d19c3fbed01273189c237a19f36b6d030866b6596c63db3dcafdbf": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/5csomgosh5b3z",
     "bcd8cd77ac37aceec78daca5d2c51d06593f995b7e3a532c2857da9d2fefa4bc": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/5tqahiyq5jfbi",
     "c01b678f85dbff348cda14bb32244276a8cb56859d4f993365fe39fa1bfc60ac": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/62avbly4xrzto",
+    "c3177a0bbc886a5afd1c136b0f3c4622da8a6ec265e2839a998b65783f429424": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/6a7vu3iyckumu",
     "c50075cedfde695cd7af73e2b5e26545d056d3a831c8f8c54f10cb16265db5da": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/6e25ptvjxwuew",
     "cdf9ea3dee7a7d2fdab4882abcdb7b79db0f6cc100b110c9513dd789123f408d": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/6vyjebrrbozdj",
     "d034542a293a39ed643c91b449ef5434498224562bc81a0fcba1e16d81506a80": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/72h4o7conoijh",
@@ -20926,6 +22298,7 @@
     "4c7b67df2094b0a5d30845a71e6d17d4a606e8ab3597fcb1594b11dc1390319d",
     "4c8c54bffa8d3402b43a2cd4e375a94d8f7eb33322f994f476e10e7c839d10d7",
     "4d206a4d6516585e30a9a0b7754b75b6470ce7be29ee115e9471d35046ddf845",
+    "4d7253f0aa9f6dc9aae43b7e4a98d6fb4a47ab8b2dc809858e013b1763172e41",
     "4eb316218f39c81d614b298b38caa96943d35bba21596064fcb88ef9107f62fb",
     "4f4aeba905ded89aba4b630a5266836ee24e70638645251202f762641b260fb7",
     "4f8abe3e96ab31ad68ab990d43e01016caf8bafb4eb312997632dd615a9dc85b",
@@ -20944,6 +22317,7 @@
     "5615c09ee016541a9ff354ffe2eafeac0ff7c1964b33cb8d5660378340feef4e",
     "567048c6690d7508eb65d905685dda2c27913debb6e77c73c4846620ca62f0a6",
     "570d9768184970e6b98f787920c5fa0f70ec6e93c2059d93c6e004b92d071287",
+    "575363f772f18e74ca7548e3f396e74cf12a28cfd8d8843331647bc7b8b80615",
     "57ecd8d088a91cfbe03f17650e2f962e04f95d0e5bf2b7ddbfcaf90cdf7c03b9",
     "58360541cb8bc52dbb63cd3820311b1f047cbcc20d65e30407ef910b64b5b11b",
     "58675491d1eb8d8ef29c18613bddec2d8f0f3e1e333db6f749673f19b368d7c7",
@@ -20989,6 +22363,7 @@
     "68dcdcf5d8bfcac2122ad08ba5884c1fe403a147b718fe03cb07f1b8bd370046",
     "6b58309f0986114e8dad04e65ad99983626003eac7c07401f4f3fd5b9a52a148",
     "6b675f6ca7837402364ce0714bdfc4957454214060d097d7d8e5406e47ecdf88",
+    "6b7112b74dd85d29e20a5d1af3ae637c8521c71c1782d90dd2e9088d783e460f",
     "6bc12a38c71465dc4c380d4752488f46ae1260864930fe89ffbe948c7cbb1bed",
     "6beff2d8075cb9bd649b92c18193c21c585c42ae0cf65f18d29c585d35d1d041",
     "6c6dfc09f1902698490b6088a1d87e632605d5ab442f2057443a1fbce1138101",
@@ -21012,6 +22387,7 @@
     "71b5ee627a401655c28414450118be9984db1aa1d2a2803aa3ec4bf96735c59c",
     "71d6b19e04252a506608a733253e47d81b63d4d57b92a077ee6731eb46ceec97",
     "722d699c8dc178485cfe802882f45b2f0f53c7879fcee92e2eb671f6d8e59181",
+    "726a94501ca86514134020b889b526b04cca1f9c8ea972286ae3cfa557487918",
     "72857455d495984473a2a0700196ab1f9889f59088c452465f982c8853fc1736",
     "7320a48302f8bcb0386acb7c7d83e83079047cd52105dbb951b6958dc6f39f8c",
     "743af9b4f39e90fb8e679a31bdefd3338f3a95f7d4660762af6d70049a5075f5",
@@ -21035,6 +22411,7 @@
     "7c01bebb7b48a3fe7a89b171fe4c4b5fb416b763253722a7a17ecb133e38ebe4",
     "7c8b89d089ab262b47140fbbe1d562f113cd68b41b4e5145c977f5fe99d543e4",
     "7ca63eb503b7f2412a1a88318387b11f92ab87ad5b60fbc7d2674c97fd0a250f",
+    "7d01349c9e57fb593c1ef3466034549afb481bfc50059eab704d2b5fe2d2c725",
     "7d149e884630ea9f5d319ae6c7609bbac736709d7dbd439533e059013e8dd27a",
     "7d32d56b8063265c78ca9c889aa6a35330c81f28e3c53ab62cdb69a29013bcd7",
     "7db86dc389cdd80a8cae9a37b1ec918a1364266049bdfdab9d47f83be3775411",
@@ -21072,6 +22449,7 @@
     "8a2ff82ae85935354d70f2e41e7f9de511d659124813bc5029b21ac0b135968b",
     "8a79b70e79b0c61f5aeaa2e1f53bf36927cf0e0c6ff59854e565000a323cf981",
     "8a973ac7da5d37d5b69fe6bb45c0572b333e0458d3c583e5694928eb219cdc9f",
+    "8aaa80f617dc91c19065c6c46d34a1767681f04d6ece75abac0ee3bf635f3641",
     "8ab2e38e412fee2e269363d1cc4a0217dcc59bbe05a78441fa267ef0b66e03c4",
     "8ad50790f9ba266f54176eb591094f66c6320a6e6d75325930e04889e8d6e625",
     "8b6f258c6717808a0612fa1fb4ef9805ed4bf734603223f0999465079ac92259",
@@ -21096,18 +22474,21 @@
     "966e7582248ffbc134ab07f7df0eaa8dc55afe97099364150b9119397ed3e382",
     "96b37c9b71c024dc4f04fd78a3df8eb1688a1c992db10674a33ab58ac39cb791",
     "96fc5fea4175cdfdb36a167622dc552e693f06b4cefe86f0dacdd22fb9343b13",
+    "970fa8cd1fc4a6bbb336349627d9c882bd6ca9cb9731c99bbeda415818712d0e",
     "97120f26cae028120e881d78ab4443c549a1dbef4cf1f8558fe30924c9e050a6",
     "97855d723ee65c4d1a2a1c4a9a23b3cea96783c16e239e847f9b5cda4c336217",
     "980f7fe6640780fb8d32f7d18285dc408ad7ef3ddf4d446480aa818ba2d91b36",
     "981d86811afc547a72e76ae2fa18cd3f518c525d271e5e01a5c1849d3b455408",
     "9839f615dc45cdfb081fa94337a887a53f14afbc834902454537ad528f368dbc",
     "9885b549041a3e8bcad2b8ffa71f8e1b795b494344314b0706faf0d6b9feb711",
+    "9927955642799566541029a095c5f7d19956d098a1f8aacd45bd96145af33e46",
     "994b6b3d9dc91f85b906e2e97692d7f817647c0471f00ad847ab55f5c81e5764",
     "995148b782a6e4c36851d26b8ff0ec9278bfb078897cac2610538fb9a36597dd",
     "99d1011c35a84de2ae3a076c82d5c5c4278d9d2a88264f5ee13bbf7d36601827",
     "9a36815d7f31bbfa795c63ac594cc77f3db3e49f9da59819b95fcae660c5b48e",
     "9a3f1d31ca6d843e90c0d2b79ca3a486fe9cad0105826eb88ae664ce8e45293e",
     "9a63607b8ae3be55e7ed68943f3c006c69b1c70b7818ec4c5d047fffc21fb749",
+    "9a70538e8b574c862cd4486ae2139001dff4d71cd018ad53a9846d0feebf66c0",
     "9aaf2678117a41790f1fd4fb0c8c5c7d6e48de9ac46b503016b7077b69146550",
     "9bc3fe4a67a00351b3ae60a45aad7a790e8ff27d61b9d050e9d73d6d23b5fdcc",
     "9be84e6c81b114b5ff156932b1e53914da17d3670b1bb33064c93796d76c2901",
@@ -21169,6 +22550,7 @@
     "b9682fef22139c9a4a12e451d5419cd1edf8cb042056e3054258a512e212b2bc",
     "b98e8414c71f99a1de10ccc10f01a438ef296fd24ae589e5ba9abe78d7bd1b61",
     "b99938b14c0286f0e5eff63990b34cef3b75eba41f625df932d96841895a7c41",
+    "ba27c230c1ee122b9f3b242285b6a72e1de6b69766cbf871981df89f8a574dca",
     "ba2c5537be419ede2417146dcee35157f447dec87c2e51ae3eb0e060c0428290",
     "bc1b2cbae2aca30271f874edc4ebbcdd5a4dce6cb0c990e31454b300449ced0d",
     "bc1c5767fa50effee15933b9762c3fc0a4e6099e803c6a2a14b433295bfdf0e2",
@@ -21189,9 +22571,11 @@
     "c10ff0220dcd5c128ecaf1e8dcfce97eb179a32ac331aadc09d7ccd2676d2379",
     "c1706af9d70156d4efb373aec00e26582e363e54c49316041570a2ab8494a920",
     "c1c8d22b77d745aa7a6e7c9490e1da2a1547b2e93fb0271bb6e45bea6662c156",
+    "c1dfb7739f2b766eb780803364c7d1d9e1d53204e233202f5f71ddb965389911",
     "c210778bbcc58c75f37d9ef4758df1e53fa458fe7ceab03503ee120c49aebaa3",
     "c2ad5f24cfa2197c80b4c7b45527527a64cdab7cb41ce16603651b6045eb3f15",
     "c2c948cf8d93531ca3c5ad99c8c61d4e88c11caf3b30aa344f8d299d087cf83d",
+    "c3177a0bbc886a5afd1c136b0f3c4622da8a6ec265e2839a998b65783f429424",
     "c4e6055ff8aabf399e5b72e1f9a85831f071de786f456b92ff5c634e9b4cb0d7",
     "c50075cedfde695cd7af73e2b5e26545d056d3a831c8f8c54f10cb16265db5da",
     "c5be85373b075d7e55dbba834558df2f88fd94ee2dc36155b3a1583e6ee706eb",
@@ -21200,6 +22584,7 @@
     "c713f42f80056e9db262aabfd8f860e3f345f63188dd4de9fc22dea8e4bf4d81",
     "c80a0000e6716c98dab827b135871b15b6759599063e46a0277b2cd00e022f72",
     "c8fe4c75e56591fa7abea595010b7ad0f0a12165b82f3941a14811aca6517fc2",
+    "ca232b73cfb3974a0b8a03dd43d4333e078db4c4db92c2fa4e59ec857f635abe",
     "ca3b0c0126629d0d8f34ee258863a062b2a638ff4ecc2dbf3fe8ed90751c6c05",
     "ca73ff8adba562d46885af5e1d8128d117fb799fa287c1ae0922208f06c3792f",
     "ca92cf1edbc805a3cb3dfac96315511f5e386aee831c62314ea30831ee4bff93",
@@ -21216,6 +22601,7 @@
     "ce90d6ab9e3d1dc18fc8c3abbd43c8aaf1e03bd7a2684d69030c6ea722c2ab9d",
     "ce986e2e9ed6c060f9b400d60ceec6cf8fd15d76bc5eeed3eae56a7dfb93cded",
     "cef620d65138cd89c5713ddde03b13adecfd29deb30590414c65db968a3540bf",
+    "cf03c88f11edde1de4d26566a514251f376fc742418a596517b3bdd537510510",
     "cf819c85012c795261fe555056cc45f1154dad97a1cde772c0d639be82f40640",
     "cfffa6b159022e3f22295050abe3d48ebebb1f226db8a88075c762025633e087",
     "d034542a293a39ed643c91b449ef5434498224562bc81a0fcba1e16d81506a80",
@@ -21286,6 +22672,7 @@
     "e93629b93a2b0cb382bd8a8f41a23dcb588c3ad384a36ccf4d660f158907593a",
     "e99f155d16db74e86ecf04558fc0357d496b3926434add621d8c0d9bd3545ff0",
     "e9b4a61357576b6cf0a2a537c78fc257338e373c70294fd4ff1e850288f8df4a",
+    "e9d7945395b4758c6fecff516f2fcba47edd58299a46a1d98bfb4fa2e679e551",
     "ea686289a6df11233af0dd5e3cc485017f39056f5951db9ead5b8363270ac6fd",
     "ea981252a38f353875500959ba2ee6c387c3b99e93528506fc195a0e19c38a51",
     "eb08beeccde18f32467b54fedf3d2ddc4fdab24f144a496b6e1e2f2511c4b4b1",
