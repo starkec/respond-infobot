@@ -5,90 +5,90 @@
       {
         "api_usage": {
           "input_tokens": 3970,
-          "output_tokens": 2535,
+          "output_tokens": 2813,
           "requests": 2,
-          "total_tokens": 6505
+          "total_tokens": 6783
         },
         "case": "public_kickbacks",
         "decision": "publish",
         "expected": "publish",
-        "reason": "The article explicitly reports prosecutors' allegations that a mayor abused her procurement authority to steer contracts to a supplier in exchange for payments into her personal account and a shell company she controlled; it is substantive reporting of an alleged bribery/kickback scheme.",
+        "reason": "Article reports prosecutors' allegation that a mayor, who was responsible for awarding contracts, steered procurement to a supplier in exchange for payments into her account and investigators traced kickbacks to a shell company she controlled. This directly alleges abuse of entrusted power for private gain and is substantive corruption reporting.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 3968,
-          "output_tokens": 2491,
+          "output_tokens": 2129,
           "requests": 2,
-          "total_tokens": 6459
+          "total_tokens": 6097
         },
         "case": "private_embezzlement",
         "decision": "publish",
         "expected": "publish",
-        "reason": "The article's main purpose is reporting an alleged embezzlement: a company treasurer entrusted with staff pension assets is accused of diverting them to his own investment company and concealing the transfers for personal enrichment. The text names the entrusted role, the misuse and the private benefit.",
+        "reason": "The article reports a concrete allegation that a company treasurer abused his fiduciary role by diverting staff pension assets to his own investment company for personal enrichment. Passages explicitly describe the entrusted role, the secret transfers and personal enrichment, meeting all three criteria for corruption reporting.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 1854,
-          "output_tokens": 419,
+          "output_tokens": 434,
           "requests": 1,
-          "total_tokens": 2273
+          "total_tokens": 2288
         },
         "case": "foreign_disinformation",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article is about foreign disinformation and media-literacy volunteers; it explicitly states there is no bribery, diversion, self-dealing or illicit financing. No abuse of an entrusted role or private gain is alleged.",
+        "reason": "Article is about foreign disinformation and media-literacy training; the text explicitly states there is no diverted resources, bribery, corrupt appointments, self-dealing or illicit financing (passage 2). It does not report abuse of entrusted power for private gain.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1857,
-          "output_tokens": 601,
+          "output_tokens": 472,
           "requests": 1,
-          "total_tokens": 2458
+          "total_tokens": 2329
         },
         "case": "industrial_subsidies",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article describes a state bank implementing government industrial policy and possible competition-distorting subsidies/preferential loans; it does not allege abuse of an entrusted role for private gain (no bribery, self-dealing, diversion or illicit patronage). The piece is about industrial policy/competition, not corruption.",
+        "reason": "Article describes state bank financing as industrial policy and notes competition probes; it explicitly disclaims allegations of self-dealing or diversion. No entrusted-power abuse or private gain via corrupt mechanism is alleged, and corruption is not the article's main focus.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1862,
-          "output_tokens": 467,
+          "output_tokens": 390,
           "requests": 1,
-          "total_tokens": 2329
+          "total_tokens": 2252
         },
         "case": "harmful_business",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article documents moderation failures and civil claims about revenue from harmful content but explicitly states there is no bribery, embezzlement, self-dealing or corrupt misuse of delegated authority; does not meet the definition of corruption.",
+        "reason": "Article reports platform moderation failures and revenue from harmful content but contains no allegation of abuse of entrusted power for private gain or any specific corrupt mechanism; not a corruption story.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1889,
-          "output_tokens": 907,
+          "output_tokens": 605,
           "requests": 1,
-          "total_tokens": 2796
+          "total_tokens": 2494
         },
         "case": "illustrative_anecdote",
         "decision": "skip",
         "expected": "skip",
-        "reason": "The article is an advocacy commentary arguing for journalism funding; the mention of a past mayor convicted for kickbacks is an illustrative anecdote, not the article's main focus. Corruption is not the necessary main explanation of the piece.",
+        "reason": "The piece is an advocacy commentary about funding journalism; the cited corruption example is a past illustrative case, not the article's main focus. Therefore it does not meet the requirement that corruption be the substantive subject.",
         "status": "passed",
         "verified": false
       }
     ],
     "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "prompt_delivery": [
       {
         "model": "gpt-5-mini",
@@ -821,6 +821,91 @@
       "source": "Mongabay",
       "title": "Indonesia\u2019s river dolphins face steep decline, but conservation actions may show promise: Study",
       "url": "https://news.mongabay.com/2026/12/indonesias-river-dolphins-face-steep-decline-but-conservation-actions-may-show-promise-study/"
+    },
+    "0a1a259c0494e903623c072e3c61dc7c5717a426a0bad4c874517d2eaca5a29d": {
+      "api_usage": {
+        "input_tokens": 5866,
+        "output_tokens": 526,
+        "requests": 1,
+        "total_tokens": 6392
+      },
+      "article_focus": "Explain threats to the palla (Tenualosa ilisha) and measures to conserve/recover the species (ecological and fisheries management focus).",
+      "article_input": {
+        "available_text_chars": 13310,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "9bfb77bb929fc6c5f67c2526e96c77561f92f30e1e22c5a714714a3b301a7c0b",
+        "text_chars": 13310,
+        "truncated": false
+      },
+      "author": "Muhammad Talal",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-09T05:08:17Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is an ecological/fisheries interview focused on drivers of palla decline (barrages, flow reduction, destructive nets). It does not document abuse of an entrusted role or a linked private benefit; references to \u201cpowerful local actors\u201d controlling fishing territories are vague and don\u2019t establish corruption per the strict definition.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5866,
+          "output_tokens": 526,
+          "requests": 1,
+          "total_tokens": 6392
+        },
+        "article_focus": "Explain threats to the palla (Tenualosa ilisha) and measures to conserve/recover the species (ecological and fisheries management focus).",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is an ecological/fisheries interview focused on drivers of palla decline (barrages, flow reduction, destructive nets). It does not document abuse of an entrusted role or a linked private benefit; references to \u201cpowerful local actors\u201d controlling fishing territories are vague and don\u2019t establish corruption per the strict definition.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Pakistan\u2019s prized palla: A marine expert on threats to the fish and its future",
+      "url": "https://news.mongabay.com/2026/12/pakistans-prized-palla-a-marine-expert-on-threats-to-the-fish-and-its-future/"
     },
     "0b7b90aaee1ba5a3270c8ebe1b242897ec06aa92bd979d6d4eb0ca8426026e80": {
       "api_usage": {
@@ -13017,6 +13102,91 @@
       "title": "Justice is the infrastructure the world keeps forgetting",
       "url": "https://globalvoices.org/2026/11/11/justice-is-the-infrastructure-the-world-keeps-forgetting/"
     },
+    "9cedf0d05d423d4a84cc4f0d818b455edd3988c1b98d9cd9a80f42a8e1bcac94": {
+      "api_usage": {
+        "input_tokens": 4473,
+        "output_tokens": 580,
+        "requests": 1,
+        "total_tokens": 5053
+      },
+      "article_focus": "Describe a new species (Siphonops maria), its discovery, naming significance, and related biodiversity/collection issues",
+      "article_input": {
+        "available_text_chars": 8453,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "697ba2c5de98d9cb53e5910aad9e1cd04185f0555016c827a22b708f8f90308c",
+        "text_chars": 8453,
+        "truncated": false
+      },
+      "author": "Liz Kimbrough",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-09T05:08:06Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a biodiversity story about a newly described amphibian and historical specimen ownership; it does not allege abuse of an entrusted role for private gain or present a concrete corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4473,
+          "output_tokens": 580,
+          "requests": 1,
+          "total_tokens": 5053
+        },
+        "article_focus": "Describe a new species (Siphonops maria), its discovery, naming significance, and related biodiversity/collection issues",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a biodiversity story about a newly described amphibian and historical specimen ownership; it does not allege abuse of an entrusted role for private gain or present a concrete corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "New \u2018blind snake\u2019 species honors an enslaved woman who helped restore Rio\u2019s forest",
+      "url": "https://news.mongabay.com/2026/12/new-blind-snake-species-honors-an-enslaved-woman-who-helped-restore-rios-forest/"
+    },
     "9d59e6aaf9ede17880012c76f7ae55d8b3e54d67ef0714860bc95e14481b13ed": {
       "api_usage": {
         "input_tokens": 4223,
@@ -18260,6 +18430,91 @@
       "title": "South Pacific Ponzi Scam \u201cKing\u201d Noah Musingku Dies",
       "url": "https://www.occrp.org/en/news/south-pacific-ponzi-scam-king-noah-musingku-dies"
     },
+    "e25760de44e2c204cc3ff6846aa20c13205dfb68a58796601760fc48232b4d64": {
+      "api_usage": {
+        "input_tokens": 8806,
+        "output_tokens": 837,
+        "requests": 1,
+        "total_tokens": 9643
+      },
+      "article_focus": "Explaining Indigenous water governance, participation and rights at the UN Water Conference and how extractive projects and weak FPIC harm water and Indigenous peoples",
+      "article_input": {
+        "available_text_chars": 43987,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "075736e9c984a81662e06f074fba7d222e5745a3ba05d3a7106d5d32daa196a4",
+        "text_chars": 24000,
+        "truncated": true
+      },
+      "author": "Mike DiGirolamo",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-09T05:08:13Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "resource_or_rights_policy",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The piece is primarily about Indigenous water governance, rights and environmental policy; it documents harms from extractive activity and weak FPIC but does not allege a specific abuse of entrusted power carried out for private, corrupt gain (no explicit self\u2011dealing, bribery, embezzlement or quid pro quo is described).",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 8806,
+          "output_tokens": 837,
+          "requests": 1,
+          "total_tokens": 9643
+        },
+        "article_focus": "Explaining Indigenous water governance, participation and rights at the UN Water Conference and how extractive projects and weak FPIC harm water and Indigenous peoples",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "resource_or_rights_policy",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The piece is primarily about Indigenous water governance, rights and environmental policy; it documents harms from extractive activity and weak FPIC but does not allege a specific abuse of entrusted power carried out for private, corrupt gain (no explicit self\u2011dealing, bribery, embezzlement or quid pro quo is described).",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "At UN talks, Indigenous water management offers to bridge gaps in environmental policy",
+      "url": "https://news.mongabay.com/podcast/2026/12/at-un-talks-indigenous-water-management-offers-to-bridge-gaps-in-environmental-policy/"
+    },
     "e2a5fc68ea3bfea7c90a3f7a95ced2011df8e90d964af9224f9de590aeef561d": {
       "api_usage": {
         "input_tokens": 1497,
@@ -20461,7 +20716,7 @@
     "https://news.mongabay.com/feed/",
     "https://globalvoices.org/feed/"
   ],
-  "last_checked_date": "2026-12-08",
+  "last_checked_date": "2026-12-09",
   "posted": {
     "16e73a92b8a802615bd3d0ab9c516ba39414e9184fa260e4f35cae472af1f69b": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3httumewek2n3",
     "1ce0cdf4cdf5cef72f7b13cb40cfedc4e597e8dfb21e1792ba2a51b118bd0396": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3tsahynazfnrr",
@@ -20517,6 +20772,7 @@
     "080e5034c58cbf234a34be54f90563f6eb9a7245637c3c5893b02da3ddd95f5a",
     "082eaaed314a5b79813d3e503fc74b56b018979fe87a08c76e479c0578c2178b",
     "0a0495e0e78f7026203b69fec7f4d2937c2ced8914d5c76ffdaffeaf7c77decb",
+    "0a1a259c0494e903623c072e3c61dc7c5717a426a0bad4c874517d2eaca5a29d",
     "0b7b90aaee1ba5a3270c8ebe1b242897ec06aa92bd979d6d4eb0ca8426026e80",
     "0c0b15b2b3989e9f9afe4d4d65e22abe7a57f05e204f6aca0b886718f298c5d6",
     "0c7564839fd0405bba813171a6007361f4f0c473a39865cc6c625679f7236a60",
@@ -20857,6 +21113,7 @@
     "9be84e6c81b114b5ff156932b1e53914da17d3670b1bb33064c93796d76c2901",
     "9cb8e8fe0d24271bca9832a934c6ea2f1bed498180a667968c652ed62e7b9e07",
     "9cbb3aced155e6ed25fad231d04e02599b2954edd4ca73917616fce70b7283fc",
+    "9cedf0d05d423d4a84cc4f0d818b455edd3988c1b98d9cd9a80f42a8e1bcac94",
     "9d59e6aaf9ede17880012c76f7ae55d8b3e54d67ef0714860bc95e14481b13ed",
     "9dd957edcf3a8afb6036723390237f27629b73686e5f01e00a60d698ef12a446",
     "9e66b50629e3387029ecf3f7fa6f81920e62203992e39ef212f2763ed91395ee",
@@ -21010,6 +21267,7 @@
     "e0fa8a5c7916b70307f6b4461ba60cca8c24b748cc3990629b5c4da55ad77bef",
     "e146157b44a1e87e9fe41dba0dffbfbb271b5ef3a69a6a77baf2a8c670edeef5",
     "e1aae06a6c4326ebcca70f83433cd9cef28114ab91878f46dbbd0206b22dd02c",
+    "e25760de44e2c204cc3ff6846aa20c13205dfb68a58796601760fc48232b4d64",
     "e2a5fc68ea3bfea7c90a3f7a95ced2011df8e90d964af9224f9de590aeef561d",
     "e35279126a98042cd03d21273704629b7d5849904139cdc4868501cf605b9147",
     "e35ff155a7cedb0641bd3a8d3078c4983838858783d7df06b7a143c5fffeab47",
