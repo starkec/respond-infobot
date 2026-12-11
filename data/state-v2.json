@@ -5,90 +5,90 @@
       {
         "api_usage": {
           "input_tokens": 3970,
-          "output_tokens": 2315,
+          "output_tokens": 2386,
           "requests": 2,
-          "total_tokens": 6285
+          "total_tokens": 6356
         },
         "case": "public_kickbacks",
         "decision": "publish",
         "expected": "publish",
-        "reason": "Prosecutors allege a mayor used her procurement authority to steer contracts in return for payments/kickbacks traced to a shell company she controlled. The article\u2019s main purpose is reporting that investigation and it names the entrusted role, the alleged misuse and the improper personal payments.",
+        "reason": "Prosecutors allege a mayor steered public procurement contracts to a supplier in exchange for payments into her personal account; investigators traced kickbacks to a shell company she controlled. The piece reports a corruption investigation, showing entrusted-power abuse and private gain.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 3968,
-          "output_tokens": 2343,
+          "output_tokens": 3001,
           "requests": 2,
-          "total_tokens": 6311
+          "total_tokens": 6969
         },
         "case": "private_embezzlement",
         "decision": "publish",
         "expected": "publish",
-        "reason": "The article reports an alleged embezzlement: a private company treasurer entrusted with staff pension assets is accused of secretly transferring those assets to his own investment company and concealing the transfers. This shows entrusted-role abuse, private gain, and the piece primarily reports the diversion case.",
+        "reason": "Investigators allege a company treasurer, entrusted with staff pension assets, secretly transferred those assets to his own investment company and concealed the transfers for personal enrichment. The text explicitly establishes entrusted role, alleged misuse and private benefit, and the article\u2019s main purpose is to report this alleged embezzlement.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 1854,
-          "output_tokens": 355,
+          "output_tokens": 453,
           "requests": 1,
-          "total_tokens": 2209
+          "total_tokens": 2307
         },
         "case": "foreign_disinformation",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article is about foreign disinformation and media-literacy training; it explicitly states there is no bribery, diversion, self-dealing or illicit financing. No entrusted-role abuse or private gain is alleged and corruption is not the article's focus.",
+        "reason": "Article focuses on volunteers teaching media literacy to counter foreign disinformation; it explicitly reports no bribery, diverted resources, self-dealing or illicit financing. No abuse of an entrusted role or private gain is alleged.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1857,
-          "output_tokens": 369,
+          "output_tokens": 393,
           "requests": 1,
-          "total_tokens": 2226
+          "total_tokens": 2250
         },
         "case": "industrial_subsidies",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article describes state bank lending to support industrial policy and competition probes into state subsidies, but explicitly states no allegations of self-dealing, kickbacks or diversion. There is no established abuse of an entrusted role or private gain, and corruption is not the article's main focus.",
+        "reason": "Article reports state bank financing under an industrial policy mandate and competition authorities' probe of market distortion; it does not allege misuse of entrusted power or any private corrupt benefit (explicitly denies kickbacks/self-dealing). Thus it is not a corruption report under the strict definition.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1862,
-          "output_tokens": 334,
+          "output_tokens": 592,
           "requests": 1,
-          "total_tokens": 2196
+          "total_tokens": 2454
         },
         "case": "harmful_business",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article reports corporate moderation negligence and revenue from harmful content but explicitly states no bribery, embezzlement or misuse of entrusted authority; it does not substantiate corruption under the definition.",
+        "reason": "Article reports on a company\u2019s moderation failures and revenue from harmful content but explicitly states there is no bribery, embezzlement, self-dealing or misuse of delegated authority. No entrusted-role abuse or linked private corrupt benefit is alleged, and corruption is not the article\u2019s main focus.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1889,
-          "output_tokens": 928,
+          "output_tokens": 618,
           "requests": 1,
-          "total_tokens": 2817
+          "total_tokens": 2507
         },
         "case": "illustrative_anecdote",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article is an advocacy commentary about funding journalism; it only references an old convicted kickback case as an illustrative example, so substantive corruption coverage is not the article's main purpose.",
+        "reason": "Article is a commentary advocating journalism funding; corruption is only an illustrative past example, not the article's main focus, so it does not meet substantive-corruption-coverage.",
         "status": "passed",
         "verified": false
       }
     ],
     "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "prompt_delivery": [
       {
         "model": "gpt-5-mini",
@@ -643,6 +643,91 @@
       "source": "Mongabay",
       "title": "As Indonesia burns, communities look to fire-free agriculture for relief",
       "url": "https://news.mongabay.com/2026/11/as-indonesia-burns-communities-look-to-fire-free-agriculture-for-relief/"
+    },
+    "06e9e09474f3130d74bce6c5f18c88a152f91d21c1fae788ccf0047ca530ff07": {
+      "api_usage": {
+        "input_tokens": 4954,
+        "output_tokens": 316,
+        "requests": 1,
+        "total_tokens": 5270
+      },
+      "article_focus": "Analysis and reflection on digital rights communities, 'third spaces', inclusion and inequalities within global digital activism networks.",
+      "article_input": {
+        "available_text_chars": 11765,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "26746f9f6157b3a6e8de419d09ad95c8990c0b1f7d5ccfa0ea0fce601b6280e4",
+        "text_chars": 11765,
+        "truncated": false
+      },
+      "author": "Laura Vidal",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T02:04:57Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a personal essay about digital rights communities and 'third spaces' with no allegations or descriptions of abuse of entrusted power or private gain; it does not focus on corruption.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4954,
+          "output_tokens": 316,
+          "requests": 1,
+          "total_tokens": 5270
+        },
+        "article_focus": "Analysis and reflection on digital rights communities, 'third spaces', inclusion and inequalities within global digital activism networks.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a personal essay about digital rights communities and 'third spaces' with no allegations or descriptions of abuse of entrusted power or private gain; it does not focus on corruption.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Digital rights communities and the concept of third spaces: A personal journey through global interactions",
+      "url": "https://globalvoices.org/2026/12/10/digital-rights-communities-and-the-concept-of-third-spaces-a-personal-journey-through-global-interactions/"
     },
     "06ed5c0f5e2534c10facd764d219e153142722a03cc1f059cd22ccdb41a16c51": {
       "api_usage": {
@@ -1682,6 +1767,91 @@
       "title": "New-to-science deep-sea shark species found in Indian Ocean",
       "url": "https://news.mongabay.com/short-article/2026/11/new-to-science-deep-sea-shark-species-found-in-indian-ocean/"
     },
+    "133119192b63e44892249d20322306c8d8b1ca1fb5399437475772246843f98c": {
+      "api_usage": {
+        "input_tokens": 6232,
+        "output_tokens": 542,
+        "requests": 1,
+        "total_tokens": 6774
+      },
+      "article_focus": "Report on CITES registration of an Indonesian breeding facility for Asian golden cats and otters, related objections being withdrawn, conservation and process concerns, and potential risks of laundering and illegal trade.",
+      "article_input": {
+        "available_text_chars": 15318,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "308a6d9f398de5359e60b62a62fffd42245ebed2260d3c40c2948a02748f6d5c",
+        "text_chars": 15318,
+        "truncated": false
+      },
+      "author": "Fernanda WenzelSpoorthy Raman",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T02:05:30Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports on CITES registration and conservation concerns, including procedural questions and risks of wildlife laundering, but it does not establish an abuse of an entrusted role linked to a concrete private benefit (no allegation of bribery, self\u2011dealing, embezzlement or illicit enrichment). Evidence is insufficient to meet the strict corruption definition.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6232,
+          "output_tokens": 542,
+          "requests": 1,
+          "total_tokens": 6774
+        },
+        "article_focus": "Report on CITES registration of an Indonesian breeding facility for Asian golden cats and otters, related objections being withdrawn, conservation and process concerns, and potential risks of laundering and illegal trade.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports on CITES registration and conservation concerns, including procedural questions and risks of wildlife laundering, but it does not establish an abuse of an entrusted role linked to a concrete private benefit (no allegation of bribery, self\u2011dealing, embezzlement or illicit enrichment). Evidence is insufficient to meet the strict corruption definition.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Indonesian company cleared to breed rare golden cats for pet trade after lone objection dropped",
+      "url": "https://news.mongabay.com/2026/12/indonesian-company-cleared-to-breed-rare-golden-cats-for-pet-trade-after-lone-objection-dropped/"
+    },
     "1346b7e7b4e34091e937621c1f931f773449969deca891623f1f064d99d27d3c": {
       "api_usage": {
         "input_tokens": 4517,
@@ -1875,6 +2045,91 @@
       "source": "Mongabay",
       "title": "The scimitar-horned oryx is back in Chad",
       "url": "https://news.mongabay.com/short-article/2026/11/the-scimitar-horned-oryx-is-back-in-chad/"
+    },
+    "1474607e0685a52812007dd750cc3b8734c8c85b5f6153b985ae67cc178092c1": {
+      "api_usage": {
+        "input_tokens": 6151,
+        "output_tokens": 442,
+        "requests": 1,
+        "total_tokens": 6593
+      },
+      "article_focus": "Profile/report on Indigenous agroforestry (chakra), organic certification, livelihoods and conservation; mentions illegal mining expansion as a threat.",
+      "article_input": {
+        "available_text_chars": 14382,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "bfeeb5eac1973350a81f0cc1c072a235118e93fe0ec5ac092aa0536f8d72e6a5",
+        "text_chars": 14382,
+        "truncated": false
+      },
+      "author": "Alexis Serrano Carmona",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T02:05:34Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "resource_or_rights_policy",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article profiles Kichwa farmers\u2019 organic agroforestry and market activities and mentions illegal mining expansion but does not allege abuse of an entrusted role or a corrupt mechanism linking officials or trustees to private gain. Therefore key corruption elements are not established.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6151,
+          "output_tokens": 442,
+          "requests": 1,
+          "total_tokens": 6593
+        },
+        "article_focus": "Profile/report on Indigenous agroforestry (chakra), organic certification, livelihoods and conservation; mentions illegal mining expansion as a threat.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "resource_or_rights_policy",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article profiles Kichwa farmers\u2019 organic agroforestry and market activities and mentions illegal mining expansion but does not allege abuse of an entrusted role or a corrupt mechanism linking officials or trustees to private gain. Therefore key corruption elements are not established.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Kichwa farmers fight against agrochemicals in the Ecuadorian Amazon",
+      "url": "https://news.mongabay.com/2026/12/kichwa-farmers-agrochemicals-ecuadorian-amazon/"
     },
     "1598a200ac5e8e1ad032f32338cc408bcc5de67d904098c781035708b878cbcb": {
       "api_usage": {
@@ -2431,6 +2686,91 @@
       "title": "Rangers\u2019 role must be built into biodiversity conservation commitments (commentary)",
       "url": "https://news.mongabay.com/2026/11/rangers-role-must-be-built-into-biodiversity-conservation-commitments-commentary/"
     },
+    "198a43c630ba3be63da4f0f2f8912fb58bf2cba883f2d47b3dcd18d2d0f29259": {
+      "api_usage": {
+        "input_tokens": 6276,
+        "output_tokens": 590,
+        "requests": 1,
+        "total_tokens": 6866
+      },
+      "article_focus": "Explain the concept of 'transition sovereignty' and discuss policy options for how African countries can manage and benefit from critical minerals",
+      "article_input": {
+        "available_text_chars": 16191,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "aff9fa3867da9196ed1d0d0ab69d59fad998cab160689be8ea24904624b60096",
+        "text_chars": 16191,
+        "truncated": false
+      },
+      "author": "Victoria Schneider",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T02:05:02Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is an interview about the concept of 'transition sovereignty' and policy options for mineral governance. It mentions environmental regulatory violations by companies but does not allege a specific abuse of an entrusted role for private gain (bribery, self-dealing, embezzlement or patronage), so it does not meet the strict corruption criteria.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6276,
+          "output_tokens": 590,
+          "requests": 1,
+          "total_tokens": 6866
+        },
+        "article_focus": "Explain the concept of 'transition sovereignty' and discuss policy options for how African countries can manage and benefit from critical minerals",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is an interview about the concept of 'transition sovereignty' and policy options for mineral governance. It mentions environmental regulatory violations by companies but does not allege a specific abuse of an entrusted role for private gain (bribery, self-dealing, embezzlement or patronage), so it does not meet the strict corruption criteria.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "What \u2018transition sovereignty\u2019 means for Africa: Interview with sociologist Oludele Solaja",
+      "url": "https://news.mongabay.com/2026/12/what-transition-sovereignty-means-for-africa-interview-with-sociologist-oludele-solaja/"
+    },
     "199f3c04f1b8ce915fd52f5088214a061bc42b3e19bfda51bbf23fa653898aa1": {
       "api_usage": {
         "input_tokens": 1473,
@@ -2454,6 +2794,172 @@
       "source": "Mongabay",
       "title": "In South Africa\u2019s Limpopo, residents wonder what the next flood will bring",
       "url": "https://news.mongabay.com/2026/11/in-south-africas-limpopo-residents-wonder-what-the-next-flood-will-bring/"
+    },
+    "19a6405497ffa177fea960322890e021655b0a61a46ab792dbc15185248e59dd": {
+      "api_usage": {
+        "input_tokens": 7228,
+        "output_tokens": 7524,
+        "requests": 2,
+        "total_tokens": 14752
+      },
+      "article_focus": "Reporting on FATF\u2019s evaluation that U.S. anti-money-laundering defenses have major gaps, centering on a Treasury rule exempting most companies from beneficial-ownership reporting and plans to delete records.",
+      "article_input": {
+        "available_text_chars": 5851,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "f071b3b2b43b77e28d034c5e25c0c2d396b2ec887a9887588d6e56998ca0ca57",
+        "text_chars": 5851,
+        "truncated": false
+      },
+      "author": "Brenda Medina",
+      "benefit_type": "illicit_financing_or_enrichment",
+      "checked_at": "2026-12-11T02:04:01Z",
+      "checks": {
+        "abuse_of_entrusted_power": true,
+        "private_gain": true,
+        "substantive_corruption_coverage": true
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "U.S. Department of the Treasury (FinCEN)",
+        "alleged_abuse": "Issued a rule exempting most U.S. companies from ownership disclosure and preparing to delete millions of previously collected ownership records, undermining statutory transparency requirements",
+        "beneficiary": "Criminals and owners of anonymous shell companies",
+        "entrusted_role": "Implementing/enforcing the Corporate Transparency Act and maintaining beneficial ownership records to prevent money laundering",
+        "improper_benefit": "Ability to hide true ownership and facilitate money laundering/evade detection by law enforcement"
+      },
+      "coverage_type": "corruption_reporting",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [
+          "monitoring. The report cited a Department of the Treasury rule that exempts companies formed in the U.S. from the 2021 Corporate Transparency Act, which Congress passed to keep criminals from hiding behind anonymous",
+          "have reported. The finding comes as FinCEN prepares to delete millions of ownership records it has already collected \u2014 and as attorneys general from 20 states and the District of Columbia sue to stop it. \u201cThis is not",
+          "are suing the Department of the Treasury to restore the ownership reporting requirement and stop the deletion of records already collected. In a lawsuit filed in October, they argue the rule defies Congress and that"
+        ],
+        "private_gain": [
+          "shell companies by requiring businesses to disclose the real people behind them. Treasury\u2019s Financial Crimes Enforcement Network\u2019s own estimates show the exemption covers about 99.9% of companies that would otherwise",
+          "financial institutions filed with the Treasury; in half of them, the banks did not know who was behind one or more of the entities involved in the flagged transactions. In its recent 359-page report, FATF gave the U.S.",
+          "destroying the records would break federal law. In a statement, Washington Attorney General Nick Brown said the moves amounted to the administration \u201csending a loud message to financial criminals that the federal"
+        ],
+        "substantive_corruption_coverage": [
+          "Skip to content The main international watchdog on money laundering panned gaps in U.S. defenses against dirty money in an evaluation this month, pointing to the Trump administration\u2019s decision to stop requiring most",
+          "companies to disclose their true owners. The Paris-based Financial Action Task Force, which sets global standards against money laundering and terrorist financing, found in a report published Dec. 1 that the U.S. now",
+          "only \u201cpartially\u201d meets those standards on company ownership transparency. The country still earned high marks for prosecuting money laundering and seizing criminal assets, but the watchdog placed it under closer"
+        ]
+      },
+      "decision": "publish",
+      "evidence": [
+        "monitoring. The report cited a Department of the Treasury rule that exempts companies formed in the U.S. from the 2021 Corporate Transparency Act, which Congress passed to keep criminals from hiding behind anonymous",
+        "shell companies by requiring businesses to disclose the real people behind them. Treasury\u2019s Financial Crimes Enforcement Network\u2019s own estimates show the exemption covers about 99.9% of companies that would otherwise",
+        "have reported. The finding comes as FinCEN prepares to delete millions of ownership records it has already collected \u2014 and as attorneys general from 20 states and the District of Columbia sue to stop it. \u201cThis is not"
+      ],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports FATF\u2019s finding that a Department of the Treasury rule exempts most companies from the Corporate Transparency Act and that FinCEN plans to delete millions of ownership records \u2014 actions presented as undermining AML protections and enabling criminals to hide behind shell companies. The piece\u2019s main focus is these concrete AML/transparency failures.",
+      "reasoning_effort": "high",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3486,
+          "output_tokens": 761,
+          "requests": 1,
+          "total_tokens": 4247
+        },
+        "article_focus": "Analysis and reporting on weakened U.S. anti-money laundering rules and their implications following a FATF evaluation",
+        "benefit_type": "illicit_financing_or_enrichment",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "embezzlement_or_diversion",
+        "corruption_case": {
+          "actor": "U.S. Department of the Treasury / FinCEN (Financial Crimes Enforcement Network)",
+          "alleged_abuse": "Issuing a rule that exempts most U.S. companies from the Corporate Transparency Act reporting requirement and preparing to delete millions of ownership records already collected",
+          "beneficiary": "Criminals and anonymous company owners who can hide behind shell companies (financial criminals)",
+          "entrusted_role": "Federal regulator responsible for enforcing anti-money laundering rules and maintaining beneficial ownership records",
+          "improper_benefit": "Enabling anonymity that facilitates hiding illicit proceeds and impedes tracking/seizure of criminal assets, effectively allowing criminals to conceal funds and avoid enforcement"
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "monitoring. The report cited a Department of the Treasury rule that exempts companies formed in the U.S. from the 2021 Corporate Transparency Act, which Congress passed to keep criminals from hiding behind anonymous",
+            "have reported. The finding comes as FinCEN prepares to delete millions of ownership records it has already collected \u2014 and as attorneys general from 20 states and the District of Columbia sue to stop it. \u201cThis is not",
+            "advocacy group. \u201cIn that regard, the report shows some striking elements of retreat.\u201d When the Treasury made the exemption permanent in August, Secretary Scott Bessent said it eliminated a \u201cburdensome reporting"
+          ],
+          "private_gain": [
+            "shell companies by requiring businesses to disclose the real people behind them. Treasury\u2019s Financial Crimes Enforcement Network\u2019s own estimates show the exemption covers about 99.9% of companies that would otherwise",
+            "have reported. The finding comes as FinCEN prepares to delete millions of ownership records it has already collected \u2014 and as attorneys general from 20 states and the District of Columbia sue to stop it. \u201cThis is not",
+            "destroying the records would break federal law. In a statement, Washington Attorney General Nick Brown said the moves amounted to the administration \u201csending a loud message to financial criminals that the federal"
+          ],
+          "substantive_corruption_coverage": [
+            "companies to disclose their true owners. The Paris-based Financial Action Task Force, which sets global standards against money laundering and terrorist financing, found in a report published Dec. 1 that the U.S. now",
+            "financial institutions filed with the Treasury; in half of them, the banks did not know who was behind one or more of the entities involved in the flagged transactions. In its recent 359-page report, FATF gave the U.S.",
+            "only \u201cpartially\u201d meets those standards on company ownership transparency. The country still earned high marks for prosecuting money laundering and seizing criminal assets, but the watchdog placed it under closer"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "monitoring. The report cited a Department of the Treasury rule that exempts companies formed in the U.S. from the 2021 Corporate Transparency Act, which Congress passed to keep criminals from hiding behind anonymous",
+          "shell companies by requiring businesses to disclose the real people behind them. Treasury\u2019s Financial Crimes Enforcement Network\u2019s own estimates show the exemption covers about 99.9% of companies that would otherwise",
+          "have reported. The finding comes as FinCEN prepares to delete millions of ownership records it has already collected \u2014 and as attorneys general from 20 states and the District of Columbia sue to stop it. \u201cThis is not"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "The article's main purpose is to report on an international watchdog finding that U.S. regulatory changes by Treasury/FinCEN have weakened anti-money laundering safeguards, alleging misuse of regulatory authority that benefits criminals by enabling anonymity \u2014 meeting the definition of abuse of entrusted power for private gain and providing substantive corruption-focused coverage.",
+        "reasoning_effort": "low"
+      },
+      "source": "ICIJ",
+      "title": "International watchdog warns of major gap in US fight against money laundering",
+      "url": "https://www.icij.org/investigations/fincen-files/international-watchdog-warns-of-major-gap-in-u-s-fight-against-money-laundering/",
+      "verification": {
+        "api_usage": {
+          "input_tokens": 3742,
+          "output_tokens": 6763,
+          "requests": 1,
+          "total_tokens": 10505
+        },
+        "article_focus": "Reporting on FATF\u2019s evaluation that U.S. anti-money-laundering defenses have major gaps, centering on a Treasury rule exempting most companies from beneficial-ownership reporting and plans to delete records.",
+        "benefit_type": "illicit_financing_or_enrichment",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "U.S. Department of the Treasury (FinCEN)",
+          "alleged_abuse": "Issued a rule exempting most U.S. companies from ownership disclosure and preparing to delete millions of previously collected ownership records, undermining statutory transparency requirements",
+          "beneficiary": "Criminals and owners of anonymous shell companies",
+          "entrusted_role": "Implementing/enforcing the Corporate Transparency Act and maintaining beneficial ownership records to prevent money laundering",
+          "improper_benefit": "Ability to hide true ownership and facilitate money laundering/evade detection by law enforcement"
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "monitoring. The report cited a Department of the Treasury rule that exempts companies formed in the U.S. from the 2021 Corporate Transparency Act, which Congress passed to keep criminals from hiding behind anonymous",
+            "have reported. The finding comes as FinCEN prepares to delete millions of ownership records it has already collected \u2014 and as attorneys general from 20 states and the District of Columbia sue to stop it. \u201cThis is not",
+            "are suing the Department of the Treasury to restore the ownership reporting requirement and stop the deletion of records already collected. In a lawsuit filed in October, they argue the rule defies Congress and that"
+          ],
+          "private_gain": [
+            "shell companies by requiring businesses to disclose the real people behind them. Treasury\u2019s Financial Crimes Enforcement Network\u2019s own estimates show the exemption covers about 99.9% of companies that would otherwise",
+            "financial institutions filed with the Treasury; in half of them, the banks did not know who was behind one or more of the entities involved in the flagged transactions. In its recent 359-page report, FATF gave the U.S.",
+            "destroying the records would break federal law. In a statement, Washington Attorney General Nick Brown said the moves amounted to the administration \u201csending a loud message to financial criminals that the federal"
+          ],
+          "substantive_corruption_coverage": [
+            "Skip to content The main international watchdog on money laundering panned gaps in U.S. defenses against dirty money in an evaluation this month, pointing to the Trump administration\u2019s decision to stop requiring most",
+            "companies to disclose their true owners. The Paris-based Financial Action Task Force, which sets global standards against money laundering and terrorist financing, found in a report published Dec. 1 that the U.S. now",
+            "only \u201cpartially\u201d meets those standards on company ownership transparency. The country still earned high marks for prosecuting money laundering and seizing criminal assets, but the watchdog placed it under closer"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "monitoring. The report cited a Department of the Treasury rule that exempts companies formed in the U.S. from the 2021 Corporate Transparency Act, which Congress passed to keep criminals from hiding behind anonymous",
+          "shell companies by requiring businesses to disclose the real people behind them. Treasury\u2019s Financial Crimes Enforcement Network\u2019s own estimates show the exemption covers about 99.9% of companies that would otherwise",
+          "have reported. The finding comes as FinCEN prepares to delete millions of ownership records it has already collected \u2014 and as attorneys general from 20 states and the District of Columbia sue to stop it. \u201cThis is not"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "The article reports FATF\u2019s finding that a Department of the Treasury rule exempts most companies from the Corporate Transparency Act and that FinCEN plans to delete millions of ownership records \u2014 actions presented as undermining AML protections and enabling criminals to hide behind shell companies. The piece\u2019s main focus is these concrete AML/transparency failures.",
+        "reasoning_effort": "high"
+      }
     },
     "19f0422dbb9dbfc85ada2d667ae865a4d0d5e275076c922f6a4a9c6bd625aff9": {
       "api_usage": {
@@ -5117,6 +5623,91 @@
       "title": "Indigenous protesters board soy and oil barges on Brazilian Amazon river",
       "url": "https://news.mongabay.com/short-article/2026/11/indigenous-protesters-board-soy-and-oil-barges-on-brazilian-amazon-river/"
     },
+    "40cf22219a51098820cf366a183836d0aa5c4ee753044f30202c7d921740d26f": {
+      "api_usage": {
+        "input_tokens": 5479,
+        "output_tokens": 529,
+        "requests": 1,
+        "total_tokens": 6008
+      },
+      "article_focus": "Community-led wildfire detection, volunteering and critiques of government wildfire response in the Brazilian Amazon",
+      "article_input": {
+        "available_text_chars": 12615,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "5fd27226d5b0681937f739157d9f12619f4e0d47134a4ee2f5a0dd7d3fbd019d",
+        "text_chars": 12615,
+        "truncated": false
+      },
+      "author": "Carla Ruas",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T02:05:22Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports community wildfire response and government shortcomings; it mentions a civil suit alleging inaction after states received Amazon Fund payments and a past false accusation against volunteers, but it does not establish that any entrusted actors abused power to secure private benefit (no concrete mechanism, diversion, or beneficiary is shown).",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5479,
+          "output_tokens": 529,
+          "requests": 1,
+          "total_tokens": 6008
+        },
+        "article_focus": "Community-led wildfire detection, volunteering and critiques of government wildfire response in the Brazilian Amazon",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports community wildfire response and government shortcomings; it mentions a civil suit alleging inaction after states received Amazon Fund payments and a past false accusation against volunteers, but it does not establish that any entrusted actors abused power to secure private benefit (no concrete mechanism, diversion, or beneficiary is shown).",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "In Brazil\u2019s burning Amazon, residents take a growing role in fighting fires",
+      "url": "https://news.mongabay.com/2026/12/in-brazils-burning-amazon-residents-take-a-growing-role-in-fighting-fires/"
+    },
     "40ef8bfc039894121e1451a3d1f0b15cafa204a7a94fb31ef8dfb26142a8dcd8": {
       "api_usage": {
         "input_tokens": 1489,
@@ -5188,6 +5779,91 @@
       "source": "Bellingcat",
       "title": "How Online Maps Lay Bare the US Military Bases Targeted by Iran",
       "url": "https://www.bellingcat.com/news/2026/11/05/how-online-maps-lay-bare-the-us-military-bases-targeted-by-iran/"
+    },
+    "42876b3807d45f62f4035c68f9b60c51e6b82d33e59cdaf6830d30b0327a0188": {
+      "api_usage": {
+        "input_tokens": 4146,
+        "output_tokens": 316,
+        "requests": 1,
+        "total_tokens": 4462
+      },
+      "article_focus": "Report on a scientific study using environmental DNA and remote sensing to assess biodiversity recovery in restored Colombian rainforests.",
+      "article_input": {
+        "available_text_chars": 8008,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "2aa9a6a59c5f8c6dfabf81a900e884873d033a733a0720ff2c2c8764f2434afd",
+        "text_chars": 8008,
+        "truncated": false
+      },
+      "author": "Kelsey Woody",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T02:05:09Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on biodiversity recovery using eDNA and remote sensing in restored rainforests; it contains no allegations or descriptions of abuse of entrusted power or private gain tied to such abuse.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4146,
+          "output_tokens": 316,
+          "requests": 1,
+          "total_tokens": 4462
+        },
+        "article_focus": "Report on a scientific study using environmental DNA and remote sensing to assess biodiversity recovery in restored Colombian rainforests.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on biodiversity recovery using eDNA and remote sensing in restored rainforests; it contains no allegations or descriptions of abuse of entrusted power or private gain tied to such abuse.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "DNA from soil and streams reveals how life rebounds in a restored rainforest",
+      "url": "https://news.mongabay.com/2026/12/dna-from-soil-and-streams-reveals-how-life-rebounds-in-a-restored-rainforest/"
     },
     "42ac81d68e0aa018bb2c0f5c87a17f394d231bffe8a6aeb4b63d145ca47af4eb": {
       "api_usage": {
@@ -8649,6 +9325,91 @@
       "title": "Two more journalists murdered in Latin America, prompting press freedom concerns",
       "url": "https://www.icij.org/news/2026/11/two-more-journalists-murdered-in-latin-america-prompting-press-freedom-concerns/"
     },
+    "64fb539c4190d170cf3a2521cdcebf5dea36a7812d8e696db2805bd8f8087a45": {
+      "api_usage": {
+        "input_tokens": 5457,
+        "output_tokens": 389,
+        "requests": 1,
+        "total_tokens": 5846
+      },
+      "article_focus": "Reporting on a technological/industrial innovation (palm-derived coolant) and its environmental and supply-chain implications",
+      "article_input": {
+        "available_text_chars": 13188,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "6de6b3ed986f45e348731f06666645a0fe3c973d26ad6145512ea3d734a20de6",
+        "text_chars": 13188,
+        "truncated": false
+      },
+      "author": "Luqman Hakim",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T02:05:06Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article describes a palm-oil derived coolant developed by a government research agency and assesses environmental and supply implications. It contains no allegations or descriptions of abusing an entrusted role for private gain or any corrupt mechanism (bribe, self-dealing, embezzlement, favoritism). Thus it does not meet the strict corruption criteria.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5457,
+          "output_tokens": 389,
+          "requests": 1,
+          "total_tokens": 5846
+        },
+        "article_focus": "Reporting on a technological/industrial innovation (palm-derived coolant) and its environmental and supply-chain implications",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article describes a palm-oil derived coolant developed by a government research agency and assesses environmental and supply implications. It contains no allegations or descriptions of abusing an entrusted role for private gain or any corrupt mechanism (bribe, self-dealing, embezzlement, favoritism). Thus it does not meet the strict corruption criteria.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Malaysia touts palm oil-derived coolant that could help data centers cut water use",
+      "url": "https://news.mongabay.com/2026/12/malaysia-touts-palm-oil-derived-coolant-that-could-help-data-centers-cut-water-use/"
+    },
     "65764f637d9e028804b0387da5f6d5d2bd09a1e29c67f4f6972e441323b64a16": {
       "api_usage": {
         "input_tokens": 4656,
@@ -10640,6 +11401,91 @@
       "title": "Warming seas threaten South Korea\u2019s iconic squid fishery with collapse by 2040s",
       "url": "https://news.mongabay.com/short-article/2026/11/warming-seas-threaten-south-koreas-iconic-squid-fishery-with-collapse-by-2040s/"
     },
+    "7a3c7335c2f4f1120f458a4aba8fe408c13cb817b55c1958167d7c4198af43a6": {
+      "api_usage": {
+        "input_tokens": 6220,
+        "output_tokens": 250,
+        "requests": 1,
+        "total_tokens": 6470
+      },
+      "article_focus": "conservation reporting (wildlife corridors and human\u2013wildlife coexistence)",
+      "article_input": {
+        "available_text_chars": 15041,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "e3aaf0aff5b7d7449adab82761eadcc876414f706d94c2c5830037bfc38fc79e",
+        "text_chars": 15041,
+        "truncated": false
+      },
+      "author": "Marlowe Starling",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T02:04:53Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article focuses on wildlife corridors, tapir conservation and human\u2013wildlife coexistence; it contains no allegation or description of abuse of entrusted power for private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6220,
+          "output_tokens": 250,
+          "requests": 1,
+          "total_tokens": 6470
+        },
+        "article_focus": "conservation reporting (wildlife corridors and human\u2013wildlife coexistence)",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article focuses on wildlife corridors, tapir conservation and human\u2013wildlife coexistence; it contains no allegation or description of abuse of entrusted power for private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Costa Rican wildlife corridor provides safe passage for tapirs",
+      "url": "https://news.mongabay.com/2026/12/costa-rican-wildlife-corridor-provides-safe-passage-for-tapirs/"
+    },
     "7b62d32d09f0d492c0111a748c379d94f6d1050161dea82ff418f991c249e8c1": {
       "api_usage": {
         "input_tokens": 1518,
@@ -10663,6 +11509,91 @@
       "source": "Mongabay",
       "title": "Colombia president\u2019s move on mining, oil weakens country\u2019s Amazon protections, experts warn",
       "url": "https://news.mongabay.com/2026/11/colombia-presidents-move-on-mining-oil-weakens-countrys-amazon-protections-experts-warn/"
+    },
+    "7bfe758797a901063d42c0bf91a300cfcb9869e68c94b28fe5b298c5c2f36be2": {
+      "api_usage": {
+        "input_tokens": 1992,
+        "output_tokens": 332,
+        "requests": 1,
+        "total_tokens": 2324
+      },
+      "article_focus": "agricultural research / advice for farmers on planting times for bambara groundnuts",
+      "article_input": {
+        "available_text_chars": 604,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "68b93cd6a2ffe768017262a34dd746e5b0291b17354c2b963007689cb386583b",
+        "text_chars": 604,
+        "truncated": false
+      },
+      "author": "Charles Mpaka",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T02:05:41Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports agricultural research on planting bambara groundnuts and contains no allegations or descriptions of abuse of entrusted power or private gain; no corruption conduct or benefit is established.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 1992,
+          "output_tokens": 332,
+          "requests": 1,
+          "total_tokens": 2324
+        },
+        "article_focus": "agricultural research / advice for farmers on planting times for bambara groundnuts",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports agricultural research on planting bambara groundnuts and contains no allegations or descriptions of abuse of entrusted power or private gain; no corruption conduct or benefit is established.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Scientists predict when to plant native nuts in Southern Africa",
+      "url": "https://news.mongabay.com/short-article/2026/12/scientists-predict-when-to-plant-native-nuts-in-southern-africa/"
     },
     "7c01bebb7b48a3fe7a89b171fe4c4b5fb416b763253722a7a17ecb133e38ebe4": {
       "api_usage": {
@@ -12297,6 +13228,91 @@
       "title": "Funding shortages threaten search for critically endangered \u2018Asian unicorn\u2019",
       "url": "https://news.mongabay.com/short-article/2026/11/funding-shortages-threaten-search-for-critically-endangered-asian-unicorn/"
     },
+    "8ac8a0ac87a19ec4796c7c6feb2a49cc0d9b2bcf97bd8b8b1c8b412107c8086a": {
+      "api_usage": {
+        "input_tokens": 3106,
+        "output_tokens": 318,
+        "requests": 1,
+        "total_tokens": 3424
+      },
+      "article_focus": "Report on Cyclone Kaani, state of disaster declaration and preparedness measures in the Maldives",
+      "article_input": {
+        "available_text_chars": 4520,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "49248c0a1da2b4bc16a802ef1e95023defef302a92f5fe16cfd95b88b32c29ef",
+        "text_chars": 4520,
+        "truncated": false
+      },
+      "author": "Associated Press",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T02:05:37Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a weather/disaster report about Cyclone Kaani and preparedness; it contains no allegations or descriptions of abuse of entrusted power or private gain and does not focus on corruption.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3106,
+          "output_tokens": 318,
+          "requests": 1,
+          "total_tokens": 3424
+        },
+        "article_focus": "Report on Cyclone Kaani, state of disaster declaration and preparedness measures in the Maldives",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a weather/disaster report about Cyclone Kaani and preparedness; it contains no allegations or descriptions of abuse of entrusted power or private gain and does not focus on corruption.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Maldives president declares state of disaster as Cyclone Kaani approaches",
+      "url": "https://news.mongabay.com/short-article/2026/12/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches/"
+    },
     "8ad50790f9ba266f54176eb591094f66c6320a6e6d75325930e04889e8d6e625": {
       "api_usage": {
         "input_tokens": 3926,
@@ -12491,18 +13507,103 @@
       "title": "A year after a wastewater spill in the Philippines, communities fight to save a dying sea",
       "url": "https://news.mongabay.com/2026/11/a-year-after-a-wastewater-spill-in-the-philippines-communities-fight-to-save-a-dying-sea/"
     },
-    "8c72a63accdddc1a589b02ed3a6867b315f04aa845e6359650fe4e1745202441": {
-      "checked_at": "2026-12-10T08:20:25Z",
+    "8b890a2b11334998adfcaa3e524b31ef5d6f43e4e40a23ec5881aa845445622a": {
+      "api_usage": {
+        "input_tokens": 6064,
+        "output_tokens": 878,
+        "requests": 1,
+        "total_tokens": 6942
+      },
+      "article_focus": "Investigation of enforcement gaps and citizen mapping showing continued gas flaring despite a court-ordered ban in the Ecuadorian Amazon",
+      "article_input": {
+        "available_text_chars": 13952,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "f40ed13644b5ccbce6b4bc18c5f9a583a85085821d5415ed1287361ae911bb70",
+        "text_chars": 13952,
+        "truncated": false
+      },
+      "author": "Constance Malleret",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-11T02:05:50Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
       "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-      "decision": "review",
+      "conduct_type": "resource_or_rights_policy",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article documents enforcement failure of a court ban and suggests possible withholding of information, but it does not clearly establish that entrusted power was abused for private gain (no explicit mechanism like bribery, self-dealing or diverted public assets). Evidence is suggestive but insufficient to meet the strict corruption definition.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6064,
+          "output_tokens": 878,
+          "requests": 1,
+          "total_tokens": 6942
+        },
+        "article_focus": "Investigation of enforcement gaps and citizen mapping showing continued gas flaring despite a court-ordered ban in the Ecuadorian Amazon",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "resource_or_rights_policy",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "review",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article documents enforcement failure of a court ban and suggests possible withholding of information, but it does not clearly establish that entrusted power was abused for private gain (no explicit mechanism like bribery, self-dealing or diverted public assets). Evidence is suggestive but insufficient to meet the strict corruption definition.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Citizen mapping shows failure to enforce gas flaring ban in Ecuador",
+      "url": "https://news.mongabay.com/2026/12/citizen-mapping-shows-failure-to-enforce-gas-flaring-ban-in-ecuador/"
+    },
+    "8c72a63accdddc1a589b02ed3a6867b315f04aa845e6359650fe4e1745202441": {
+      "autonomous_exclusion": true,
+      "checked_at": "2026-12-11T02:03:12Z",
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "decision": "skip",
       "evidence": [],
       "id": "8c72a63accdddc1a589b02ed3a6867b315f04aa845e6359650fe4e1745202441",
-      "reason": "Insufficient article body; automatic retry required.",
-      "retry_after": "2026-12-10T10:20:25Z",
+      "reason": "Automatically excluded after three technical attempts. Insufficient article body; automatic retry required.",
       "retry_kind": "classification",
-      "retryable": true,
+      "retryable": false,
       "source": "Mongabay",
-      "technical_attempts": 2,
+      "technical_attempts": 3,
       "title": "Women ranger units in Zimbabwe, South Africa partner to share experiences",
       "url": "https://news.mongabay.com/short-article/2026/12/women-ranger-units-in-zimbabwe-south-africa-partner-to-share-experiences/"
     },
@@ -13107,6 +14208,91 @@
       "source": "Mongabay",
       "title": "In India, uncertain fish catch affects fisherwomen\u2019s identity and mental health",
       "url": "https://news.mongabay.com/short-article/2026/12/in-india-uncertain-fish-catch-affects-fisherwomens-identity-and-mental-health/"
+    },
+    "93dfe2b3fe5024e43eae6df2975163a5e3105dde8d2710883456864369ccbc61": {
+      "api_usage": {
+        "input_tokens": 3252,
+        "output_tokens": 328,
+        "requests": 1,
+        "total_tokens": 3580
+      },
+      "article_focus": "Report of a species sighting and its possible origins and implications for monitoring (natural history/invasive-species note).",
+      "article_input": {
+        "available_text_chars": 4979,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "24ac97ea7ca7e302856962f33a4f46fc087724c713126ed2a4cf87c6463d0973",
+        "text_chars": 4979,
+        "truncated": false
+      },
+      "author": "David Akana",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T02:05:44Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports a single occurrence of an Asian flying snake in Cameroon and discusses its origin and monitoring; it contains no allegation of abuse of entrusted power, private gain, or corruption-related mechanisms.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3252,
+          "output_tokens": 328,
+          "requests": 1,
+          "total_tokens": 3580
+        },
+        "article_focus": "Report of a species sighting and its possible origins and implications for monitoring (natural history/invasive-species note).",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports a single occurrence of an Asian flying snake in Cameroon and discusses its origin and monitoring; it contains no allegation of abuse of entrusted power, private gain, or corruption-related mechanisms.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "An Asian flying snake turns up in Cameroon, puzzling scientists",
+      "url": "https://news.mongabay.com/short-article/2026/12/an-asian-flying-snake-turns-up-in-cameroon-puzzling-scientists/"
     },
     "948401d17cd51c8ba62947c783afe6db9c1783c62f66cb6d203b04d601aab3d2": {
       "api_usage": {
@@ -14615,6 +15801,91 @@
       "source": "Mongabay",
       "title": "In north India, women protect native bees in traditional home walls",
       "url": "https://news.mongabay.com/short-article/2026/11/in-north-india-women-protect-native-bees-in-traditional-home-walls/"
+    },
+    "9e8a905f311ef4eb421eedae8c7606a35cec3fd86e2001cccfe3279c8459ea0a": {
+      "api_usage": {
+        "input_tokens": 4930,
+        "output_tokens": 357,
+        "requests": 1,
+        "total_tokens": 5287
+      },
+      "article_focus": "Health financing and sovereignty in Africa; reporting on CPHIA 2026 outcomes, budget commitments, and proposals to strengthen domestic funding and procurement.",
+      "article_input": {
+        "available_text_chars": 11281,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "04307b911586b339e4dbd372638443fc4e71e99275fa9d64c37a83169f1637e5",
+        "text_chars": 11281,
+        "truncated": false
+      },
+      "author": "Laura",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T02:04:06Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article discusses health financing, budget commitments, and international MOUs but does not allege misuse of an entrusted role or improper private gain. It focuses on policy, funding commitments and accountability mechanisms rather than a concrete corrupt practice.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4930,
+          "output_tokens": 357,
+          "requests": 1,
+          "total_tokens": 5287
+        },
+        "article_focus": "Health financing and sovereignty in Africa; reporting on CPHIA 2026 outcomes, budget commitments, and proposals to strengthen domestic funding and procurement.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article discusses health financing, budget commitments, and international MOUs but does not allege misuse of an entrusted role or improper private gain. It focuses on policy, funding commitments and accountability mechanisms rather than a concrete corrupt practice.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "CPHIA 2026: Budgets ultimately determine African health sovereignty",
+      "url": "https://globalvoices.org/2026/12/10/cphia-2026-budgets-ultimately-determine-african-health-sovereignty/"
     },
     "9ee569214ccfbfa2c7a1f5ff06b8d14fda5503e8061841d7a2b8faa46efcf91d": {
       "api_usage": {
@@ -16738,6 +18009,91 @@
       "title": "\u2018Vote for trees\u2019: Taiwan community pins hope on \u2018Forest Grandma\u2019 to save beloved woods",
       "url": "https://news.mongabay.com/2026/11/vote-for-trees-taiwan-community-pins-hope-on-forest-grandma-to-save-beloved-woods/"
     },
+    "c01747f0a64d0b437d4038e23a1618b5eb3ef73814d0cc582124ed5ef4b0c3d4": {
+      "api_usage": {
+        "input_tokens": 5930,
+        "output_tokens": 467,
+        "requests": 1,
+        "total_tokens": 6397
+      },
+      "article_focus": "Barriers to Armenia's national reforestation program, including weak institutions, limited capacity, legal/regulatory constraints and conflicts with mining and land-use interests.",
+      "article_input": {
+        "available_text_chars": 13655,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "d77f14a0fb2ca2768617987cba8dcdd0eb0572ccaa5c417490c5e3e8bf9c5976",
+        "text_chars": 13655,
+        "truncated": false
+      },
+      "author": "Mark Hilsdon",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T02:05:26Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "resource_or_rights_policy",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article discusses institutional weakness, land-use conflicts and mining pressures affecting reforestation but does not allege or document abuse of entrusted power for private gain (no bribery, self-dealing, embezzlement or favouritism tied to officials). Corruption elements are not established.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5930,
+          "output_tokens": 467,
+          "requests": 1,
+          "total_tokens": 6397
+        },
+        "article_focus": "Barriers to Armenia's national reforestation program, including weak institutions, limited capacity, legal/regulatory constraints and conflicts with mining and land-use interests.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "resource_or_rights_policy",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article discusses institutional weakness, land-use conflicts and mining pressures affecting reforestation but does not allege or document abuse of entrusted power for private gain (no bribery, self-dealing, embezzlement or favouritism tied to officials). Corruption elements are not established.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Armenia\u2019s drive to replant its forests faces hurdles from weak institutions, clashing land interests",
+      "url": "https://news.mongabay.com/2026/12/armenias-drive-to-replant-its-forests-faces-hurdles-from-weak-institutions-clashing-land-uses/"
+    },
     "c01b678f85dbff348cda14bb32244276a8cb56859d4f993365fe39fa1bfc60ac": {
       "api_usage": {
         "input_tokens": 6949,
@@ -18016,6 +19372,91 @@
       "source": "Global Voices",
       "title": "Q&A: Meet Jemima Antwi , Twi Language Activist",
       "url": "https://globalvoices.org/2026/12/06/qa-meet-jemima-antwi-twi-language-activist/"
+    },
+    "cdf632b3fbf1a862739bb7eaf7cf5a9222791fbf1376e47f2c02c1f1d9a219e9": {
+      "api_usage": {
+        "input_tokens": 5551,
+        "output_tokens": 384,
+        "requests": 1,
+        "total_tokens": 5935
+      },
+      "article_focus": "Profile/interview of a Mongabay podcast host and producer about his career, storytelling approach and environmental reporting",
+      "article_input": {
+        "available_text_chars": 12741,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "521505952685a05415a005f3db9a149e0f8e1be5c74ca0771fa72e69bfcfc45d",
+        "text_chars": 12741,
+        "truncated": false
+      },
+      "author": "Alejandro Prescott-Cornejo",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T02:05:18Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The piece is a profile/interview about a Mongabay podcast host and his work. It mentions 'corruption' in general as a driver of environmental destruction but does not describe any concrete alleged misuse of an entrusted role, corrupt mechanism, or improper private benefit required to meet the corruption criteria.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5551,
+          "output_tokens": 384,
+          "requests": 1,
+          "total_tokens": 5935
+        },
+        "article_focus": "Profile/interview of a Mongabay podcast host and producer about his career, storytelling approach and environmental reporting",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The piece is a profile/interview about a Mongabay podcast host and his work. It mentions 'corruption' in general as a driver of environmental destruction but does not describe any concrete alleged misuse of an entrusted role, corrupt mechanism, or improper private benefit required to meet the corruption criteria.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "From Shakespeare to sharks: Mike DiGirolamo\u2019s environmental podcast marathon",
+      "url": "https://news.mongabay.com/2026/12/from-shakespeare-to-sharks-mike-digirolamos-environmental-podcast-marathon/"
     },
     "cdf9ea3dee7a7d2fdab4882abcdb7b79db0f6cc100b110c9513dd789123f408d": {
       "api_usage": {
@@ -20489,6 +21930,91 @@
       "title": "At UN talks, Indigenous water management offers to bridge gaps in environmental policy",
       "url": "https://news.mongabay.com/podcast/2026/12/at-un-talks-indigenous-water-management-offers-to-bridge-gaps-in-environmental-policy/"
     },
+    "e2a435125806a49ed0696aabf399b4d09a00f36a525c45b1f15d9941c94f74fb": {
+      "api_usage": {
+        "input_tokens": 5520,
+        "output_tokens": 676,
+        "requests": 1,
+        "total_tokens": 6196
+      },
+      "article_focus": "Report on WCPFC meeting outcomes: adoption of a Pacific bluefin harvest strategy, failed measures on other species, and debate over high-seas transshipment rules and related IUU fishing/labour concerns.",
+      "article_input": {
+        "available_text_chars": 12582,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "6e3e5988977f9da6b702e0e49143cdefe33e119fda59ee1a122ecadfb7b15ade",
+        "text_chars": 12582,
+        "truncated": false
+      },
+      "author": "Francesco De Augustinis",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T02:05:14Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports on fisheries management decisions, harvest strategies and transshipment policy debate. It notes links between transshipment and illegal fishing/labour abuse but does not allege any abuse of an entrusted role for private gain (bribes, self-dealing, embezzlement or patronage). No concrete corrupt mechanism or improper benefit is established.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5520,
+          "output_tokens": 676,
+          "requests": 1,
+          "total_tokens": 6196
+        },
+        "article_focus": "Report on WCPFC meeting outcomes: adoption of a Pacific bluefin harvest strategy, failed measures on other species, and debate over high-seas transshipment rules and related IUU fishing/labour concerns.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports on fisheries management decisions, harvest strategies and transshipment policy debate. It notes links between transshipment and illegal fishing/labour abuse but does not allege any abuse of an entrusted role for private gain (bribes, self-dealing, embezzlement or patronage). No concrete corrupt mechanism or improper benefit is established.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "\u2018Landmark\u2019 agreement on managing bluefin tuna adopted at Pacific fisheries summit",
+      "url": "https://news.mongabay.com/2026/12/landmark-agreement-on-managing-bluefin-tuna-adopted-at-pacific-fisheries-summit/"
+    },
     "e2a5fc68ea3bfea7c90a3f7a95ced2011df8e90d964af9224f9de590aeef561d": {
       "api_usage": {
         "input_tokens": 1497,
@@ -21410,6 +22936,172 @@
       "title": "Repeated island sale listings raise questions over Indonesia\u2019s coastal oversight",
       "url": "https://news.mongabay.com/2026/12/repeated-island-sale-listings-raise-questions-over-indonesias-coastal-oversight/"
     },
+    "ea0623a6d8134f8d83571241ac5d85e232510be395b60bd3e4e84e26c77c1e6f": {
+      "api_usage": {
+        "input_tokens": 9060,
+        "output_tokens": 6894,
+        "requests": 2,
+        "total_tokens": 15954
+      },
+      "article_focus": "Reporting on an alleged scheme by Ueno Bank and Grupo V\u00e1zquez to collect and misappropriate depositor and public/pension funds, and on the political/regulatory ties (including President Santiago Pe\u00f1a and Central Bank officials) that enabled it and precipitated his downfall.",
+      "article_input": {
+        "available_text_chars": 8970,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "7705546ed97b445171184a599ac01e2c73d368b3c4b926341590f7bca2234892",
+        "text_chars": 8970,
+        "truncated": false
+      },
+      "author": "El Surti",
+      "benefit_type": "diverted_entrusted_assets",
+      "checked_at": "2026-12-11T02:04:50Z",
+      "checks": {
+        "abuse_of_entrusted_power": true,
+        "private_gain": true,
+        "substantive_corruption_coverage": true
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "embezzlement_or_diversion",
+      "corruption_case": {
+        "actor": "Federico Miguel V\u00e1zquez (Ueno\u2019s founder and majority shareholder) and Grupo V\u00e1zquez, along with implicated Ueno Bank executives; article also implicates President Santiago Pe\u00f1a and Central Bank officials.",
+        "alleged_abuse": "Using bank-management and regulatory/political positions and maneuvers to authorize operations, qualify for and receive large public and pension deposits, award government contracts, and run an alleged scheme to collect deposits and defraud customers.",
+        "beneficiary": "Federico Miguel V\u00e1zquez, Grupo V\u00e1zquez and associated executives; alleged collateral benefit to President Santiago Pe\u00f1a via shareholdings and favourable regulatory/treatment.",
+        "entrusted_role": "Ueno Bank executives entrusted with depositor funds; Central Bank and Social Security Institute (IPS) officials entrusted with oversight of the banking system and public/pension funds; the President as chief public official.",
+        "improper_benefit": "Diversion/misappropriation of public and pension funds (article cites USD 800 million in public funds and nearly USD 350 million from the Pension and Retirement Fund), plus receipt of government contracts (\u2248USD 40 million) and private enrichment through shareholdings and business growth."
+      },
+      "coverage_type": "corruption_reporting",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [
+          "at least 28 companies that are part of an alleged scheme involving the bank to collect deposits and defraud customers. By November 4, prosecutors formally charged 27 executives from the group, including the initial",
+          "board of the Social Security Institute (IPS) had lowered the requirements banks needed to meet to receive their funds, thereby allowing Ueno to qualify. A year later, the limit on the amount of the IPS\u2019s assets that",
+          "V\u00e1zquez served as CEO. When Pe\u00f1a took office in 2023, Carvallo Spalding became president of the Central Bank, and by November of that year, under his leadership, the BCP had authorized Ueno to begin operating as a bank."
+        ],
+        "private_gain": [
+          "was being taken over due to solvency problems. Thousands of families had their savings deposited there, along with USD 800 million in public funds. That same day, the Prosecutor\u2019s Office issued arrest warrants for eight",
+          "could be deposited in a single bank was also eliminated. Ueno ended up holding nearly USD 350 million from the Pension and Retirement Fund, equivalent to approximately nine percent of the money belonging to current and",
+          "V\u00e1zquez, director of Ueno Bank, has been detained preemtively. Photo by Elisa Marecos and Sandino Flecha, used with permission. Between August 2023 and August 2026, Grupo V\u00e1zquez was awarded 145 public contracts worth"
+        ],
+        "substantive_corruption_coverage": [
+          "\u2014 almost half the country's population \u2014 woke up unable to access their money. At 3:24 a.m. local time, the Central Bank of Paraguay (BCP) announced on X that Ueno Bank, a digital bank linked to President Santiago Pe\u00f1a,",
+          "at least 28 companies that are part of an alleged scheme involving the bank to collect deposits and defraud customers. By November 4, prosecutors formally charged 27 executives from the group, including the initial",
+          "opposition senators filed a complaint against Pe\u00f1a with the Prosecutor\u2019s Office \u2014 the same body investigating Ueno Bank\u2019s executives \u2014 for economic crimes. \u201cHe must be charged, and his assets seized. The money they"
+        ]
+      },
+      "decision": "publish",
+      "evidence": [
+        "\u2014 almost half the country's population \u2014 woke up unable to access their money. At 3:24 a.m. local time, the Central Bank of Paraguay (BCP) announced on X that Ueno Bank, a digital bank linked to President Santiago Pe\u00f1a,",
+        "at least 28 companies that are part of an alleged scheme involving the bank to collect deposits and defraud customers. By November 4, prosecutors formally charged 27 executives from the group, including the initial",
+        "could be deposited in a single bank was also eliminated. Ueno ended up holding nearly USD 350 million from the Pension and Retirement Fund, equivalent to approximately nine percent of the money belonging to current and"
+      ],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article\u2019s main focus is an alleged corruption scheme: it documents arrests and charges against Ueno Bank/Grupo V\u00e1zquez executives, details how public officials and regulatory changes enabled the group to hold large public/pension deposits, and ties the President and Central Bank officials to benefiting from those maneuvers.",
+      "reasoning_effort": "high",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4402,
+          "output_tokens": 766,
+          "requests": 1,
+          "total_tokens": 5168
+        },
+        "article_focus": "How a bank collapse tied to alleged fraud and political influence caused the fall of Paraguay\u2019s president",
+        "benefit_type": "diverted_entrusted_assets",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "embezzlement_or_diversion",
+        "corruption_case": {
+          "actor": "Federico Miguel V\u00e1zquez, Grupo V\u00e1zquez, and linked Ueno Bank executives (with implicated involvement of President Santiago Pe\u00f1a and BCP officials)",
+          "alleged_abuse": "Using regulatory and political influence to enable Ueno Bank to receive large public deposits, lower oversight and obtain favorable positions/contracts, and operating an alleged scheme to collect deposits and defraud customers",
+          "beneficiary": "Grupo V\u00e1zquez, its executives (including Federico Miguel V\u00e1zquez) and linked political actors including Santiago Pe\u00f1a",
+          "entrusted_role": "Bank executives (Ueno Bank/Grupo V\u00e1zquez), members of the Central Bank of Paraguay (BCP) board, and the president (former BCP board member/finance minister)",
+          "improper_benefit": "Diversion or control of substantial depositor funds including approximately USD 800 million in public funds (including ~USD 350 million from the Pension and Retirement Fund) and lucrative public contracts to Grupo V\u00e1zquez"
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "board of the Social Security Institute (IPS) had lowered the requirements banks needed to meet to receive their funds, thereby allowing Ueno to qualify. A year later, the limit on the amount of the IPS\u2019s assets that",
+            "for government contracts to be awarded to Grupo V\u00e1zquez, in which Pe\u00f1a held shares of its holding company . Pe\u00f1a himself is an example of the revolving door between the public and private sectors in Paraguay: he served",
+            "V\u00e1zquez served as CEO. When Pe\u00f1a took office in 2023, Carvallo Spalding became president of the Central Bank, and by November of that year, under his leadership, the BCP had authorized Ueno to begin operating as a bank."
+          ],
+          "private_gain": [
+            "\u2014 almost half the country's population \u2014 woke up unable to access their money. At 3:24 a.m. local time, the Central Bank of Paraguay (BCP) announced on X that Ueno Bank, a digital bank linked to President Santiago Pe\u00f1a,",
+            "could be deposited in a single bank was also eliminated. Ueno ended up holding nearly USD 350 million from the Pension and Retirement Fund, equivalent to approximately nine percent of the money belonging to current and",
+            "V\u00e1zquez, director of Ueno Bank, has been detained preemtively. Photo by Elisa Marecos and Sandino Flecha, used with permission. Between August 2023 and August 2026, Grupo V\u00e1zquez was awarded 145 public contracts worth"
+          ],
+          "substantive_corruption_coverage": [
+            "Valdez, first appeared in the El Surti newsletter on November 6, 2026. An edited version is being republished on Global Voices under a content partnership agreement. On November 3, 2026, nearly three million Paraguayans",
+            "\u2014 almost half the country's population \u2014 woke up unable to access their money. At 3:24 a.m. local time, the Central Bank of Paraguay (BCP) announced on X that Ueno Bank, a digital bank linked to President Santiago Pe\u00f1a,",
+            "There are growing fears that Paraguay\u2019s crisis could deepen into a broader social and economic emergency, with consequences extending into the medium and long term. The maneuvers that enabled an alleged fraud scheme"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "\u2014 almost half the country's population \u2014 woke up unable to access their money. At 3:24 a.m. local time, the Central Bank of Paraguay (BCP) announced on X that Ueno Bank, a digital bank linked to President Santiago Pe\u00f1a,",
+          "bank executives following a complaint filed by the BCP. The main individual implicated is Federico Miguel V\u00e1zquez , Ueno\u2019s first vice president and founder and majority shareholder of Grupo V\u00e1zquez , a conglomerate of",
+          "board of the Social Security Institute (IPS) had lowered the requirements banks needed to meet to receive their funds, thereby allowing Ueno to qualify. A year later, the limit on the amount of the IPS\u2019s assets that"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "Article centers on alleged misuse of public funds and political influence tied to Ueno Bank, presenting arrests, charges and mechanisms linking bank executives and government officials\u2014meeting all corruption criteria.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "How Ueno Bank\u2019s collapse triggered the downfall of Paraguay\u2019s Pe\u00f1a government",
+      "url": "https://globalvoices.org/2026/12/10/how-ueno-banks-collapse-triggered-the-downfall-of-paraguays-pena-government/",
+      "verification": {
+        "api_usage": {
+          "input_tokens": 4658,
+          "output_tokens": 6128,
+          "requests": 1,
+          "total_tokens": 10786
+        },
+        "article_focus": "Reporting on an alleged scheme by Ueno Bank and Grupo V\u00e1zquez to collect and misappropriate depositor and public/pension funds, and on the political/regulatory ties (including President Santiago Pe\u00f1a and Central Bank officials) that enabled it and precipitated his downfall.",
+        "benefit_type": "diverted_entrusted_assets",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "embezzlement_or_diversion",
+        "corruption_case": {
+          "actor": "Federico Miguel V\u00e1zquez (Ueno\u2019s founder and majority shareholder) and Grupo V\u00e1zquez, along with implicated Ueno Bank executives; article also implicates President Santiago Pe\u00f1a and Central Bank officials.",
+          "alleged_abuse": "Using bank-management and regulatory/political positions and maneuvers to authorize operations, qualify for and receive large public and pension deposits, award government contracts, and run an alleged scheme to collect deposits and defraud customers.",
+          "beneficiary": "Federico Miguel V\u00e1zquez, Grupo V\u00e1zquez and associated executives; alleged collateral benefit to President Santiago Pe\u00f1a via shareholdings and favourable regulatory/treatment.",
+          "entrusted_role": "Ueno Bank executives entrusted with depositor funds; Central Bank and Social Security Institute (IPS) officials entrusted with oversight of the banking system and public/pension funds; the President as chief public official.",
+          "improper_benefit": "Diversion/misappropriation of public and pension funds (article cites USD 800 million in public funds and nearly USD 350 million from the Pension and Retirement Fund), plus receipt of government contracts (\u2248USD 40 million) and private enrichment through shareholdings and business growth."
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "at least 28 companies that are part of an alleged scheme involving the bank to collect deposits and defraud customers. By November 4, prosecutors formally charged 27 executives from the group, including the initial",
+            "board of the Social Security Institute (IPS) had lowered the requirements banks needed to meet to receive their funds, thereby allowing Ueno to qualify. A year later, the limit on the amount of the IPS\u2019s assets that",
+            "V\u00e1zquez served as CEO. When Pe\u00f1a took office in 2023, Carvallo Spalding became president of the Central Bank, and by November of that year, under his leadership, the BCP had authorized Ueno to begin operating as a bank."
+          ],
+          "private_gain": [
+            "was being taken over due to solvency problems. Thousands of families had their savings deposited there, along with USD 800 million in public funds. That same day, the Prosecutor\u2019s Office issued arrest warrants for eight",
+            "could be deposited in a single bank was also eliminated. Ueno ended up holding nearly USD 350 million from the Pension and Retirement Fund, equivalent to approximately nine percent of the money belonging to current and",
+            "V\u00e1zquez, director of Ueno Bank, has been detained preemtively. Photo by Elisa Marecos and Sandino Flecha, used with permission. Between August 2023 and August 2026, Grupo V\u00e1zquez was awarded 145 public contracts worth"
+          ],
+          "substantive_corruption_coverage": [
+            "\u2014 almost half the country's population \u2014 woke up unable to access their money. At 3:24 a.m. local time, the Central Bank of Paraguay (BCP) announced on X that Ueno Bank, a digital bank linked to President Santiago Pe\u00f1a,",
+            "at least 28 companies that are part of an alleged scheme involving the bank to collect deposits and defraud customers. By November 4, prosecutors formally charged 27 executives from the group, including the initial",
+            "opposition senators filed a complaint against Pe\u00f1a with the Prosecutor\u2019s Office \u2014 the same body investigating Ueno Bank\u2019s executives \u2014 for economic crimes. \u201cHe must be charged, and his assets seized. The money they"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "\u2014 almost half the country's population \u2014 woke up unable to access their money. At 3:24 a.m. local time, the Central Bank of Paraguay (BCP) announced on X that Ueno Bank, a digital bank linked to President Santiago Pe\u00f1a,",
+          "at least 28 companies that are part of an alleged scheme involving the bank to collect deposits and defraud customers. By November 4, prosecutors formally charged 27 executives from the group, including the initial",
+          "could be deposited in a single bank was also eliminated. Ueno ended up holding nearly USD 350 million from the Pension and Retirement Fund, equivalent to approximately nine percent of the money belonging to current and"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "The article\u2019s main focus is an alleged corruption scheme: it documents arrests and charges against Ueno Bank/Grupo V\u00e1zquez executives, details how public officials and regulatory changes enabled the group to hold large public/pension deposits, and ties the President and Central Bank officials to benefiting from those maneuvers.",
+        "reasoning_effort": "high"
+      }
+    },
     "ea686289a6df11233af0dd5e3cc485017f39056f5951db9ead5b8363270ac6fd": {
       "api_usage": {
         "input_tokens": 1438,
@@ -22205,6 +23897,91 @@
       "title": "Peruvian officials reportedly increase tally to more than 12,000 tarantulas in recent seizure",
       "url": "https://news.mongabay.com/short-article/2026/11/peruvian-officials-reportedly-increase-tally-to-more-than-12000-tarantulas-in-recent-seizure/"
     },
+    "f5cfcc5fc7b7d737acd754d3ce868147e8c7f84998faf617379baa979d3e883e": {
+      "api_usage": {
+        "input_tokens": 3291,
+        "output_tokens": 394,
+        "requests": 1,
+        "total_tokens": 3685
+      },
+      "article_focus": "reporting on IUCN Red List plant assessments and conservation threats",
+      "article_input": {
+        "available_text_chars": 5106,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "40db6da9d0f70dd1b82f04d303303fb8559d441655971cdaccd5d63127150401",
+        "text_chars": 5106,
+        "truncated": false
+      },
+      "author": "David Brown",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T02:05:54Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "resource_or_rights_policy",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports conservation assessments and threats (illegal harvesting, habitat loss, illegal mining) but does not allege misuse of an entrusted role or a corrupt mechanism linking officials/managers to private gain; no concrete corruption case is established.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3291,
+          "output_tokens": 394,
+          "requests": 1,
+          "total_tokens": 3685
+        },
+        "article_focus": "reporting on IUCN Red List plant assessments and conservation threats",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "resource_or_rights_policy",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports conservation assessments and threats (illegal harvesting, habitat loss, illegal mining) but does not allege misuse of an entrusted role or a corrupt mechanism linking officials/managers to private gain; no concrete corruption case is established.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Red List assessment of plants reveals that many are threatened by conservation challenges",
+      "url": "https://news.mongabay.com/short-article/2026/12/red-list-assessment-of-plants-reveals-that-many-are-threatened-by-conservation-challenges/"
+    },
     "f67e25f5cf95b35d17b2022ce960c81af0dbef5591e5947e9cb44ddd2afe218b": {
       "api_usage": {
         "input_tokens": 3423,
@@ -22775,9 +24552,10 @@
     "https://news.mongabay.com/feed/",
     "https://globalvoices.org/feed/"
   ],
-  "last_checked_date": "2026-12-10",
+  "last_checked_date": "2026-12-11",
   "posted": {
     "16e73a92b8a802615bd3d0ab9c516ba39414e9184fa260e4f35cae472af1f69b": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3httumewek2n3",
+    "19a6405497ffa177fea960322890e021655b0a61a46ab792dbc15185248e59dd": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3ndm2emfzzcfr",
     "1ce0cdf4cdf5cef72f7b13cb40cfedc4e597e8dfb21e1792ba2a51b118bd0396": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3tsahynazfnrr",
     "2a061958a56d79742820eac0c5672b42571eed316e0af973db351bc6235c708c": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/4o3ktf4mquyfo",
     "3b9e0da62e79a3681d70dde82e0c601d14553103d8334cb8c448b0f27289b1f5": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/5rbkhosrbncvc",
@@ -22806,6 +24584,7 @@
     "dc3e2fbbd0b8bb9a5fe147b1bbaf33f48a1c86826a46e9b3ba67dd0ff3e9b5f2": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/7sjljrjcfliwu",
     "e0c844b0598cdea60be52e611ef5219cabdf649e82ac5528fa82bb23fcdb9725": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/a3m46q3gstrpa",
     "e83f386a00584013c89a5b33b4cdad96786f110307887194b5cfa5242d933ae3": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/akjtshc27kk2n",
+    "ea0623a6d8134f8d83571241ac5d85e232510be395b60bd3e4e84e26c77c1e6f": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/ao3l5ovg3anwh",
     "f72aaccca7fce8dbd98259f71656a219324146e806e7aa13685f25a026eb4c38": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/biepgtmnztuav"
   },
   "seen": [
@@ -22825,6 +24604,7 @@
     "05a6e702c25f95ecb7de9b839a9615716429e63413256614c6e820926cc97a0e",
     "05aeec60527815362c7676e0b50f3f4340a44274f4cbebd0a7e1342906ba0772",
     "0667447ac00a975c5c5f9ef37d2af11abbbfb64801dfb771c0f89213e6db84cf",
+    "06e9e09474f3130d74bce6c5f18c88a152f91d21c1fae788ccf0047ca530ff07",
     "06ed5c0f5e2534c10facd764d219e153142722a03cc1f059cd22ccdb41a16c51",
     "07991c32fd58e15ef3eaa6753097af0c3c794331238c7d438dfcf3955728499d",
     "07add2c9a68eb218db1af1ce02fccaccc3d1c02e443a3f6c9be0a84230f7817f",
@@ -22856,10 +24636,12 @@
     "11cbfe99c78a1626b5f07004611355c054cd85f923d27e9a35de004fd2ec34d0",
     "11fb5c3638158d110ca7d9ad50cf56b25b65922699809650f0f2595daf576042",
     "120863f7a08274db4eb05a59218465b0487abbc771a50ad847a217ae1fc86356",
+    "133119192b63e44892249d20322306c8d8b1ca1fb5399437475772246843f98c",
     "1346b7e7b4e34091e937621c1f931f773449969deca891623f1f064d99d27d3c",
     "136cc7bd9dbf5bb044e5dc9ec68dce7d3d28fb90231dbc6371be98180a13ac52",
     "13817e8aa0ab7a5efacac0a09b5b3148a6e9a063de7d64ac252f96140af3b57e",
     "13d200c5fb7d8ad05478bfe99bfda4d692316bc15ba56fbfb6cbf55153d0e148",
+    "1474607e0685a52812007dd750cc3b8734c8c85b5f6153b985ae67cc178092c1",
     "1598a200ac5e8e1ad032f32338cc408bcc5de67d904098c781035708b878cbcb",
     "1616a9fe44f6e110a20a18d3dc0ef3cd062020dc3f3f7b811c23f97f93753f24",
     "16e3c53d58d184923b8ae05d9fe18ee1ce804b240504f01e77545ef168676c7e",
@@ -22872,7 +24654,9 @@
     "19099281d57821dedefe1feaf88edc1e233e458354658e8330b77cdf8f8bf0c0",
     "1935d472e8e701dce7c36888e3a1effef7b50ca8cbc9b6e63e34156303816671",
     "1973243d7d8bcc880564cc185677dd679bf1eb641396b0b8c3e865104ce999d6",
+    "198a43c630ba3be63da4f0f2f8912fb58bf2cba883f2d47b3dcd18d2d0f29259",
     "199f3c04f1b8ce915fd52f5088214a061bc42b3e19bfda51bbf23fa653898aa1",
+    "19a6405497ffa177fea960322890e021655b0a61a46ab792dbc15185248e59dd",
     "19f0422dbb9dbfc85ada2d667ae865a4d0d5e275076c922f6a4a9c6bd625aff9",
     "1a3d46a29c460801d61e59fce717f62da994b4be9f42cab5947a394972799617",
     "1b0542aa6c8f6e33697329ac042a6ee28e411043bddbf581d3d14cb9d65730cd",
@@ -22959,9 +24743,11 @@
     "3e643ff83cf2fbe0791d8950dadfb9f9cfe6a708a0484156cc7dbdea9ecc6e02",
     "3f29401a5421f43d53dd722dfc7e24dcedb860eaa4d4c8ec662c2f08a77b6d00",
     "402c9aa041687475adc380f7fdd81ceeb736236d8d975994d53ad7edc2a20d63",
+    "40cf22219a51098820cf366a183836d0aa5c4ee753044f30202c7d921740d26f",
     "40ef8bfc039894121e1451a3d1f0b15cafa204a7a94fb31ef8dfb26142a8dcd8",
     "412a9ff2eed29efb0c2d3ed5ff55e1cc333c82a758d5ca0d8c617946fb707c12",
     "4280ff1c14f07a896f9e041e5269dc972a763339853c4d9526293661ff4fc990",
+    "42876b3807d45f62f4035c68f9b60c51e6b82d33e59cdaf6830d30b0327a0188",
     "42ac81d68e0aa018bb2c0f5c87a17f394d231bffe8a6aeb4b63d145ca47af4eb",
     "449348fb253f9f37a2478a46d88dce85bb7f992b630db93fd40cc71903463be0",
     "4493842e5eae29986b2315f28c2e30d8db29e09d5402865db6bd78be825c14bc",
@@ -23041,6 +24827,7 @@
     "64300ada088b75b30af7237c9e0a61f08291f5379026aa6e26019c13b01480b1",
     "643aed1aa8dd93439450482b47c8aa701f4c92aef4e0bb294b0c6a9c907bf8cc",
     "6479e401f2a6d50d2af020ce91a59a6e3da07e9283cdfc94976ca18edd4a16c4",
+    "64fb539c4190d170cf3a2521cdcebf5dea36a7812d8e696db2805bd8f8087a45",
     "65764f637d9e028804b0387da5f6d5d2bd09a1e29c67f4f6972e441323b64a16",
     "6582788e60133dd65eb8afb62be19791f2d36c5fa58f9d27535bb17125fefc14",
     "65abf3143f3707d189ab77cb82585cbb55a6166be98965005ba9d6dbcc1359c0",
@@ -23099,8 +24886,10 @@
     "78b2d8891655796b8544a12b44b662fe76d4687b79aa92f950e892f071874fcf",
     "79006c1053c8ac21f07139a92f01b09ba2bde226b31e592e60b3a53df0df78c0",
     "797a25b4578166cbd19e04b744020805468b791ca808e2423d0586bcd042fc2c",
+    "7a3c7335c2f4f1120f458a4aba8fe408c13cb817b55c1958167d7c4198af43a6",
     "7a4e232949ce130b31ea8aef31c6538ac496d2a9f34b081ae5aea3bc6fd767bb",
     "7b62d32d09f0d492c0111a748c379d94f6d1050161dea82ff418f991c249e8c1",
+    "7bfe758797a901063d42c0bf91a300cfcb9869e68c94b28fe5b298c5c2f36be2",
     "7c01bebb7b48a3fe7a89b171fe4c4b5fb416b763253722a7a17ecb133e38ebe4",
     "7c8b89d089ab262b47140fbbe1d562f113cd68b41b4e5145c977f5fe99d543e4",
     "7ca63eb503b7f2412a1a88318387b11f92ab87ad5b60fbc7d2674c97fd0a250f",
@@ -23144,9 +24933,12 @@
     "8a973ac7da5d37d5b69fe6bb45c0572b333e0458d3c583e5694928eb219cdc9f",
     "8aaa80f617dc91c19065c6c46d34a1767681f04d6ece75abac0ee3bf635f3641",
     "8ab2e38e412fee2e269363d1cc4a0217dcc59bbe05a78441fa267ef0b66e03c4",
+    "8ac8a0ac87a19ec4796c7c6feb2a49cc0d9b2bcf97bd8b8b1c8b412107c8086a",
     "8ad50790f9ba266f54176eb591094f66c6320a6e6d75325930e04889e8d6e625",
     "8af2c95f919253bb26a20c2cdedfd2c246b1b6514f0f28944cedc40546c34631",
     "8b6f258c6717808a0612fa1fb4ef9805ed4bf734603223f0999465079ac92259",
+    "8b890a2b11334998adfcaa3e524b31ef5d6f43e4e40a23ec5881aa845445622a",
+    "8c72a63accdddc1a589b02ed3a6867b315f04aa845e6359650fe4e1745202441",
     "8cb4f958575d5f565dcc07c6b04e179a6d5d5ef72cbc345f0b9bb40967a5e06c",
     "8cda957b533a3197ae23d4a1bab914a03be28f0efc67b5fe8175f6b13e0dd01e",
     "8dc334d37d28c6223b93bd0893c4d5b5f11631b90410b10e9bc5e0bfb073ae1f",
@@ -23161,6 +24953,7 @@
     "91addbfcf193f0f3c038ed3d765ff33c7edf190a10c1ea90e9a3e0e11beaf74c",
     "92315aad84b5cafc33ab8d0713eed8d12d77c1a341d5f33ab50cf220196f374d",
     "93842ee99e5b3fccdc0be32cee4325089a91a344934a37ff181f4d8a064fc700",
+    "93dfe2b3fe5024e43eae6df2975163a5e3105dde8d2710883456864369ccbc61",
     "948401d17cd51c8ba62947c783afe6db9c1783c62f66cb6d203b04d601aab3d2",
     "94b4fc2433a7fdbac43aec5be1aa051734b9c2256e6ed0fc2b8001b9708c67ca",
     "95009299a854b4bef0f84181cf6c25261f7b6774861814d3e861595f9492a042",
@@ -23192,6 +24985,7 @@
     "9d59e6aaf9ede17880012c76f7ae55d8b3e54d67ef0714860bc95e14481b13ed",
     "9dd957edcf3a8afb6036723390237f27629b73686e5f01e00a60d698ef12a446",
     "9e66b50629e3387029ecf3f7fa6f81920e62203992e39ef212f2763ed91395ee",
+    "9e8a905f311ef4eb421eedae8c7606a35cec3fd86e2001cccfe3279c8459ea0a",
     "9ee569214ccfbfa2c7a1f5ff06b8d14fda5503e8061841d7a2b8faa46efcf91d",
     "9efe7b86b4e57b072e6d2875d4a30a11e648dfa250390ff007436c6a1e2e98dd",
     "9f0b4938742be925e26213b827738b74a07f424b513a836b79f5945659fbb81b",
@@ -23260,6 +25054,7 @@
     "bf2f0b47723b0cff4b9f2b83b8583ee6c29a7cd5df635f0a9252e21fc92e30d7",
     "bf2fa7ae9d1faee61acfbbb94dc97876af33c20163461b9e66555f089e101879",
     "bf55f7fbfd3e7bdd8ce96d5ac997f72fe2e06a82bf6e71054f301234a6984189",
+    "c01747f0a64d0b437d4038e23a1618b5eb3ef73814d0cc582124ed5ef4b0c3d4",
     "c01b678f85dbff348cda14bb32244276a8cb56859d4f993365fe39fa1bfc60ac",
     "c05343c18689f647b281d1da429fc19d7059ec791f4854391f71411515cc46e0",
     "c053b041c1da15e2d419cee29bdc662c6e03b4c1ab7e1b1eee2b3bf41a2e144d",
@@ -23293,6 +25088,7 @@
     "cd495b1d4d7649376c63dd3d9a579ed1e3fd3c383fcea9c9e29d440922b96566",
     "cd4b16d86069a8181c5a35942891fc682a02852f356101d8932431af92ca3763",
     "cdb54425c9228617cd693f37b7d82d594ea0cf289b4d1809460f787ba946f467",
+    "cdf632b3fbf1a862739bb7eaf7cf5a9222791fbf1376e47f2c02c1f1d9a219e9",
     "cdf9ea3dee7a7d2fdab4882abcdb7b79db0f6cc100b110c9513dd789123f408d",
     "ce90d6ab9e3d1dc18fc8c3abbd43c8aaf1e03bd7a2684d69030c6ea722c2ab9d",
     "ce986e2e9ed6c060f9b400d60ceec6cf8fd15d76bc5eeed3eae56a7dfb93cded",
@@ -23350,6 +25146,7 @@
     "e146157b44a1e87e9fe41dba0dffbfbb271b5ef3a69a6a77baf2a8c670edeef5",
     "e1aae06a6c4326ebcca70f83433cd9cef28114ab91878f46dbbd0206b22dd02c",
     "e25760de44e2c204cc3ff6846aa20c13205dfb68a58796601760fc48232b4d64",
+    "e2a435125806a49ed0696aabf399b4d09a00f36a525c45b1f15d9941c94f74fb",
     "e2a5fc68ea3bfea7c90a3f7a95ced2011df8e90d964af9224f9de590aeef561d",
     "e35279126a98042cd03d21273704629b7d5849904139cdc4868501cf605b9147",
     "e35ff155a7cedb0641bd3a8d3078c4983838858783d7df06b7a143c5fffeab47",
@@ -23369,6 +25166,7 @@
     "e99f155d16db74e86ecf04558fc0357d496b3926434add621d8c0d9bd3545ff0",
     "e9b4a61357576b6cf0a2a537c78fc257338e373c70294fd4ff1e850288f8df4a",
     "e9d7945395b4758c6fecff516f2fcba47edd58299a46a1d98bfb4fa2e679e551",
+    "ea0623a6d8134f8d83571241ac5d85e232510be395b60bd3e4e84e26c77c1e6f",
     "ea686289a6df11233af0dd5e3cc485017f39056f5951db9ead5b8363270ac6fd",
     "ea981252a38f353875500959ba2ee6c387c3b99e93528506fc195a0e19c38a51",
     "eb08beeccde18f32467b54fedf3d2ddc4fdab24f144a496b6e1e2f2511c4b4b1",
@@ -23391,6 +25189,7 @@
     "f4112d64d50ca03da2e6df131b6d97381ec0623f1323b4acce19c334dc88cb01",
     "f4add6a1046785d23497b31873f5089736bdad64676749782a681d462b14d319",
     "f522985ab89ca730ceed793a1ed161464cce664afca869af94067ed0ba0cc052",
+    "f5cfcc5fc7b7d737acd754d3ce868147e8c7f84998faf617379baa979d3e883e",
     "f5d347b1cecaec1e949d925ff9baac9f15999259747c50ad708bd3f2cde4f428",
     "f67e25f5cf95b35d17b2022ce960c81af0dbef5591e5947e9cb44ddd2afe218b",
     "f6bc46f4875d1b3d6b9df97d1619a0467d3dea906bd75eb10d0faf5fc5508ac7",

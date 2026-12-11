@@ -4,18 +4,4 @@ Routine selection is autonomous: uncertain or disputed relevance is excluded aut
 Technical holds retry automatically, then expire after three unsuccessful attempts.
 Manual review remains an optional override in Actions > Infobot v2 > Run workflow > review.
 
-## Women ranger units in Zimbabwe, South Africa partner to share experiences
-
-Source: Mongabay
-
-Article: https://news.mongabay.com/short-article/2026/12/women-ranger-units-in-zimbabwe-south-africa-partner-to-share-experiences/
-
-Status: automatic retry pending
-
-Classifier reason: Insufficient article body; automatic retry required.
-
-- abuse of entrusted power: unknown
-- private gain: unknown
-- substantive corruption coverage: unknown
-
-Next retry after: 2026-12-10T10:20:25Z
+No articles are currently awaiting review or automatic retry.
