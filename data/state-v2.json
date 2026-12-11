@@ -1225,6 +1225,91 @@
       "title": "How one trafficked gorilla shows that wildlife crime is everyone\u2019s business (commentary)",
       "url": "https://news.mongabay.com/2026/12/how-one-trafficked-gorilla-shows-why-wildlife-crime-is-everyones-business-commentary/"
     },
+    "0d89e00e8ff8106615e840e9e360089c096e3f4fe65a2839d34cadd9643592e4": {
+      "api_usage": {
+        "input_tokens": 6999,
+        "output_tokens": 559,
+        "requests": 1,
+        "total_tokens": 7558
+      },
+      "article_focus": "Report on the mining industry\u2019s lobbying activity and the closure/weakening of Canada\u2019s corporate accountability watchdog (CORE) and resulting concerns about corporate accountability.",
+      "article_input": {
+        "available_text_chars": 18888,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "8d0eb35aef0315542c90c72a457cbd99d6c0c84799d2b2c2a9a7c71373cf67fd",
+        "text_chars": 18888,
+        "truncated": false
+      },
+      "author": "Annie Burns-Pieper",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T18:17:20Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article documents intensive industry lobbying and government decisions that aligned with the mining sector\u2019s preferences, but it does not allege or provide evidence that public officials abused entrusted power for private gain (no bribery, self-dealing, diverted public resources, or illicit enrichment is described). Key corruption elements are not established.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6999,
+          "output_tokens": 559,
+          "requests": 1,
+          "total_tokens": 7558
+        },
+        "article_focus": "Report on the mining industry\u2019s lobbying activity and the closure/weakening of Canada\u2019s corporate accountability watchdog (CORE) and resulting concerns about corporate accountability.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article documents intensive industry lobbying and government decisions that aligned with the mining sector\u2019s preferences, but it does not allege or provide evidence that public officials abused entrusted power for private gain (no bribery, self-dealing, diverted public resources, or illicit enrichment is described). Key corruption elements are not established.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Mining lobby pushed to weaken Canadian watchdog before government shut it down, records show",
+      "url": "https://news.mongabay.com/2026/12/mining-lobby-pushed-to-weaken-canadian-watchdog-before-government-shut-it-down-records-show/"
+    },
     "0f09811be7433f08e39ed870737e678395378c402d9d2db65f6f6d177c27333e": {
       "api_usage": {
         "input_tokens": 4811,
@@ -1418,6 +1503,91 @@
       "source": "Mongabay",
       "title": "There\u2019s no substitute for getting out of the classroom and into nature (analysis)",
       "url": "https://news.mongabay.com/2026/11/theres-no-substitute-for-getting-out-of-the-classroom-and-into-nature-analysis/"
+    },
+    "0f6ef09efb3ed9cc799b871c2d559fc8f2b593d4b102195a2a6a0e817bdb826f": {
+      "api_usage": {
+        "input_tokens": 3359,
+        "output_tokens": 395,
+        "requests": 1,
+        "total_tokens": 3754
+      },
+      "article_focus": "Report of confirmed sightings and monitoring efforts of critically endangered southern patas monkeys in the western Serengeti and conservation implications.",
+      "article_input": {
+        "available_text_chars": 5204,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "815544d7a4f28a095418a9f6b651e4355339f56f04bb29813a2fc850d18941d4",
+        "text_chars": 5204,
+        "truncated": false
+      },
+      "author": "Ryan Truscott",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T18:16:53Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports wildlife conservation sightings and monitoring of southern patas monkeys; it contains no allegations or descriptions of abuse of entrusted power or private gain linked to a misuse of authority.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3359,
+          "output_tokens": 395,
+          "requests": 1,
+          "total_tokens": 3754
+        },
+        "article_focus": "Report of confirmed sightings and monitoring efforts of critically endangered southern patas monkeys in the western Serengeti and conservation implications.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports wildlife conservation sightings and monitoring of southern patas monkeys; it contains no allegations or descriptions of abuse of entrusted power or private gain linked to a misuse of authority.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Feared nearly extinct, rare patas monkeys spotted again in western Serengeti",
+      "url": "https://news.mongabay.com/short-article/2026/12/feared-nearly-extinct-rare-patas-monkeys-spotted-again-in-western-serengeti/"
     },
     "0f97381b848f020e989af3bb68ac6b91dd7027fbbdfec103392989b937e946e1": {
       "api_usage": {
@@ -5599,6 +5769,91 @@
       "title": "El Ni\u00f1o\u2019s hidden toll on trees emerges years later in Papua New Guinea rainforest",
       "url": "https://news.mongabay.com/2026/11/el-ninos-hidden-toll-on-trees-emerges-years-later-in-papua-new-guinea-rainforest/"
     },
+    "40116eac261bf62e7414067bdd753747977360e78270835047ddc9d60f47d3cb": {
+      "api_usage": {
+        "input_tokens": 3364,
+        "output_tokens": 547,
+        "requests": 1,
+        "total_tokens": 3911
+      },
+      "article_focus": "Environmental impacts of unregulated rare earth mining and armed conflict on red panda conservation in Myanmar",
+      "article_input": {
+        "available_text_chars": 5350,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "340a290ad303354dac92dbe69b19180cfffe56dc213495e3e5a70e89194f82ac",
+        "text_chars": 5350,
+        "truncated": false
+      },
+      "author": "Mongabay.com",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-11T18:16:57Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "resource_or_rights_policy",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article documents environmental harm from unregulated mining and conflict and enforcement gaps, but does not allege that any entrusted official or manager misused their position to secure private gain or describe a corrupt mechanism (bribery, embezzlement, self-dealing, etc.).",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3364,
+          "output_tokens": 547,
+          "requests": 1,
+          "total_tokens": 3911
+        },
+        "article_focus": "Environmental impacts of unregulated rare earth mining and armed conflict on red panda conservation in Myanmar",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "resource_or_rights_policy",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article documents environmental harm from unregulated mining and conflict and enforcement gaps, but does not allege that any entrusted official or manager misused their position to secure private gain or describe a corrupt mechanism (bribery, embezzlement, self-dealing, etc.).",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Rare earth mining and conflict undermine red panda conservation in Myanmar",
+      "url": "https://news.mongabay.com/short-article/2026/12/rare-earth-mining-and-conflict-undermine-red-panda-conservation-in-myanmar/"
+    },
     "402c9aa041687475adc380f7fdd81ceeb736236d8d975994d53ad7edc2a20d63": {
       "api_usage": {
         "input_tokens": 1488,
@@ -8622,6 +8877,91 @@
       "title": "With the new shift in the U.S. Congress, time is running out on bills targeting drug patents",
       "url": "https://www.icij.org/investigations/cancer-calculus/with-the-new-shift-in-the-u-s-congress-time-is-running-out-on-bills-targeting-drug-patents/"
     },
+    "5c0cd04a5b8f019c0df88de2618e7aa8e17daeef17fe618f423ad84bab623508": {
+      "api_usage": {
+        "input_tokens": 3365,
+        "output_tokens": 347,
+        "requests": 1,
+        "total_tokens": 3712
+      },
+      "article_focus": "Community-led conservation efforts to protect endangered southern river terrapins and threats to their nesting habitat.",
+      "article_input": {
+        "available_text_chars": 5329,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "84e606c480e7e58dd008845b36572c779dd5eb71c917d5b194e256e663a67003",
+        "text_chars": 5329,
+        "truncated": false
+      },
+      "author": "Mongabay.com",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T18:17:14Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports on a community conservation initiative where former turtle egg collectors now patrol to protect endangered terrapins. It describes conservation activities, threats (egg harvesting, sand mining) and advocacy for habitat protection, but contains no allegation or evidence of abuse of an entrusted role for private gain or any corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3365,
+          "output_tokens": 347,
+          "requests": 1,
+          "total_tokens": 3712
+        },
+        "article_focus": "Community-led conservation efforts to protect endangered southern river terrapins and threats to their nesting habitat.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports on a community conservation initiative where former turtle egg collectors now patrol to protect endangered terrapins. It describes conservation activities, threats (egg harvesting, sand mining) and advocacy for habitat protection, but contains no allegation or evidence of abuse of an entrusted role for private gain or any corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Former egg collectors lead night patrols to save Malaysia\u2019s endangered river turtles",
+      "url": "https://news.mongabay.com/short-article/2026/12/former-egg-collectors-lead-night-patrols-to-save-malaysias-endangered-river-turtles/"
+    },
     "5cc417834a276f0ff0c674f27e57c89bd56174e0f811cdc192a827661a02b9c1": {
       "api_usage": {
         "input_tokens": 2243,
@@ -9665,6 +10005,91 @@
       "title": "Photos: Elephants maintain an essential role in conservation in Nepal despite shifting norms",
       "url": "https://news.mongabay.com/2026/11/photos-elephants-maintain-an-essential-role-in-conservation-in-nepal-despite-shifting-norms/"
     },
+    "66a87668e618ce251b91acfd3d83f65b5b7c2997ba3f5d147d4bafd7dfdd1149": {
+      "api_usage": {
+        "input_tokens": 5850,
+        "output_tokens": 482,
+        "requests": 1,
+        "total_tokens": 6332
+      },
+      "article_focus": "Examining how international climate finance mechanisms and procedural barriers are failing to deliver relocation funding to a Pacific island community",
+      "article_input": {
+        "available_text_chars": 13319,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "e0f39848125080c3d4c3c1b75c97dae42ce538b0834482849080fcfe6ab0fe9c",
+        "text_chars": 13319,
+        "truncated": false
+      },
+      "author": "Thibault Le Pivain",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T18:17:07Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article documents climate finance shortfalls, procedural barriers, and community hardship but does not allege or describe an abuse of an entrusted role for private gain (no bribery, embezzlement, self-dealing or diverted funds by officials). It discusses systemic access problems, not a concrete corrupt act or beneficiary.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5850,
+          "output_tokens": 482,
+          "requests": 1,
+          "total_tokens": 6332
+        },
+        "article_focus": "Examining how international climate finance mechanisms and procedural barriers are failing to deliver relocation funding to a Pacific island community",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article documents climate finance shortfalls, procedural barriers, and community hardship but does not allege or describe an abuse of an entrusted role for private gain (no bribery, embezzlement, self-dealing or diverted funds by officials). It discusses systemic access problems, not a concrete corrupt act or beneficiary.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "As seas rise, climate funds fail to reach Pacific islanders seeking to relocate",
+      "url": "https://news.mongabay.com/2026/12/hit-by-rising-seas-a-pacific-island-community-is-left-stranded-by-lack-of-climate-funds/"
+    },
     "6713611317142462cfbbb9d88c5f8f18c42d9060f00355d5fe969c0ad8557ac8": {
       "api_usage": {
         "input_tokens": 1529,
@@ -10309,6 +10734,91 @@
       "source": "Global Voices",
       "title": "Growing up displaced in Cameroon after ten years of conflict",
       "url": "https://globalvoices.org/2026/11/21/growing-up-displaced-in-cameroon-after-ten-years-of-conflict/"
+    },
+    "6d81cd617652ce6567e34d3330ce5d1c301bf3f376cb1eec18d7040b74ab2d3c": {
+      "api_usage": {
+        "input_tokens": 3328,
+        "output_tokens": 324,
+        "requests": 1,
+        "total_tokens": 3652
+      },
+      "article_focus": "celebrating mountains and summarizing related nature stories",
+      "article_input": {
+        "available_text_chars": 5183,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "b9bc3223e501fb47b8798aec01925d7828a18ebf78fe6382495d2f271d844ed1",
+        "text_chars": 5183,
+        "truncated": false
+      },
+      "author": "David Brown",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T18:17:01Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is a nature/awareness roundup for International Mountain Day and does not report or analyze any misuse of entrusted power or corrupt benefit.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3328,
+          "output_tokens": 324,
+          "requests": 1,
+          "total_tokens": 3652
+        },
+        "article_focus": "celebrating mountains and summarizing related nature stories",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is a nature/awareness roundup for International Mountain Day and does not report or analyze any misuse of entrusted power or corrupt benefit.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "International Mountain Day: Celebrating life in the world\u2019s highest places",
+      "url": "https://news.mongabay.com/short-article/2026/12/international-mountain-day-celebrating-life-in-the-worlds-highest-places/"
     },
     "6d8226aac7b911b508fcdb80bb61bd6e7cd614e49816bcd75c080c533a204888": {
       "api_usage": {
@@ -14100,6 +14610,91 @@
         "reasoning_effort": "high"
       }
     },
+    "91475f88e6ef75e11e5bf03f641b473a8d156b22ff6b0c7c8ee6deee0409f08b": {
+      "api_usage": {
+        "input_tokens": 5899,
+        "output_tokens": 523,
+        "requests": 1,
+        "total_tokens": 6422
+      },
+      "article_focus": "Documenting and analysing Tajikistan's transnational repression and risks for deported dissidents",
+      "article_input": {
+        "available_text_chars": 14239,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "7629067bbb377639349cfede7872391255e65a2c8ba0372e8e903926d697f422",
+        "text_chars": 14239,
+        "truncated": false
+      },
+      "author": "Viera Zuborova",
+      "autonomous_exclusion": true,
+      "benefit_type": "political_influence_without_corrupt_mechanism",
+      "checked_at": "2026-12-11T18:17:36Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "disinformation_or_repression",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article documents Tajikistan's transnational repression\u2014state efforts to intimidate/silence critics abroad. It describes misuse of state power for political repression, not abuse of entrusted power for private gain; no concrete private benefit, self-dealing, bribery or diverted assets are alleged.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5899,
+          "output_tokens": 523,
+          "requests": 1,
+          "total_tokens": 6422
+        },
+        "article_focus": "Documenting and analysing Tajikistan's transnational repression and risks for deported dissidents",
+        "benefit_type": "political_influence_without_corrupt_mechanism",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "disinformation_or_repression",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article documents Tajikistan's transnational repression\u2014state efforts to intimidate/silence critics abroad. It describes misuse of state power for political repression, not abuse of entrusted power for private gain; no concrete private benefit, self-dealing, bribery or diverted assets are alleged.",
+        "reasoning_effort": "low"
+      },
+      "source": "CORRECTIV",
+      "title": "A Small State with a Long Reach: Tajikistan\u2019s Transnational Repression",
+      "url": "https://correctiv.org/en/latest-stories/international-en/2026/12/10/a-small-state-with-a-long-reach-tajikistans-transnational-repression/"
+    },
     "91addbfcf193f0f3c038ed3d765ff33c7edf190a10c1ea90e9a3e0e11beaf74c": {
       "api_usage": {
         "input_tokens": 1525,
@@ -14807,6 +15402,91 @@
       "source": "Global Voices",
       "title": "Online and offline violence are two sides of the same coin for LGBTQ+ people in Egypt",
       "url": "https://globalvoices.org/2026/12/04/online-and-offline-violence-are-two-sides-of-the-same-coin-for-lgbtq-people-in-egypt/"
+    },
+    "9798071e78478e5ef6f56d12406accd934642b2af949c6ed3a81db4f468a605d": {
+      "api_usage": {
+        "input_tokens": 5191,
+        "output_tokens": 374,
+        "requests": 1,
+        "total_tokens": 5565
+      },
+      "article_focus": "Conservation reporting on evidence that the Bangka slow loris still exists, and announcement of a new dedicated rehabilitation facility and call for reassessment of its conservation status.",
+      "article_input": {
+        "available_text_chars": 11087,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "f0afbfe9ae3bbceecdc653d411240e3cd2c768877678207b53156af0b7f261dd",
+        "text_chars": 11087,
+        "truncated": false
+      },
+      "author": "Mongabay.com",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T18:16:49Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports conservation research and a rescue center opening for the Bangka slow loris and discusses threats (habitat loss, poaching) and need for genetic confirmation. It does not allege misuse of an entrusted role, private gain from such misuse, or analyse corruption as an explanatory mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5191,
+          "output_tokens": 374,
+          "requests": 1,
+          "total_tokens": 5565
+        },
+        "article_focus": "Conservation reporting on evidence that the Bangka slow loris still exists, and announcement of a new dedicated rehabilitation facility and call for reassessment of its conservation status.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports conservation research and a rescue center opening for the Bangka slow loris and discusses threats (habitat loss, poaching) and need for genetic confirmation. It does not allege misuse of an entrusted role, private gain from such misuse, or analyse corruption as an explanatory mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Indonesia rescue center to open new Bangka slow loris facility, urges review of \u2018possibly extinct\u2019 status",
+      "url": "https://news.mongabay.com/2026/12/indonesia-rescue-center-to-open-new-bangka-slow-loris-facility-urges-review-of-possibly-extinct-status/"
     },
     "980f7fe6640780fb8d32f7d18285dc408ad7ef3ddf4d446480aa818ba2d91b36": {
       "api_usage": {
@@ -17432,6 +18112,91 @@
       "title": "Geopolitical tensions hamper efforts to curb overfishing in waters near Europe",
       "url": "https://news.mongabay.com/2026/11/geopolitical-tensions-hamper-efforts-to-curb-overfishing-in-waters-near-europe/"
     },
+    "b76da1ee4af8be041336f5e2cedf25dbc079185a11eb94c82c79845066af1cb1": {
+      "api_usage": {
+        "input_tokens": 5817,
+        "output_tokens": 603,
+        "requests": 1,
+        "total_tokens": 6420
+      },
+      "article_focus": "Report on Indigenous and local community opposition to a large solar project, focusing on environmental, access, consent and benefit-sharing disputes.",
+      "article_input": {
+        "available_text_chars": 13745,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "e3a5cd5af2c6f0079fb80ac9deaa6678077c2e25b0c529d9d6b67f7799a9af18",
+        "text_chars": 13745,
+        "truncated": false
+      },
+      "author": "Keith Anthony Fabro",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T18:16:41Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article documents Indigenous opposition, contested consent processes, environmental and socioeconomic harms and unmet company promises, but it does not allege an entrusted actor abused their formal role for private gain (no bribery, self-dealing, embezzlement or favouritism is described). Corrupt conduct and an improper private benefit are not established in the text.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5817,
+          "output_tokens": 603,
+          "requests": 1,
+          "total_tokens": 6420
+        },
+        "article_focus": "Report on Indigenous and local community opposition to a large solar project, focusing on environmental, access, consent and benefit-sharing disputes.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article documents Indigenous opposition, contested consent processes, environmental and socioeconomic harms and unmet company promises, but it does not allege an entrusted actor abused their formal role for private gain (no bribery, self-dealing, embezzlement or favouritism is described). Corrupt conduct and an improper private benefit are not established in the text.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Indigenous villages turn against solar plant project in the Philippines, report finds",
+      "url": "https://news.mongabay.com/2026/12/indigenous-villages-turn-against-solar-plant-project-in-the-philippines-report-finds/"
+    },
     "b7edb3d5bd1bb403514de52b8ac92ddb1d414530cc92b16d023d8ba106d78c2d": {
       "api_usage": {
         "input_tokens": 4399,
@@ -17814,6 +18579,91 @@
       "source": "Mongabay",
       "title": "Prince William\u2019s presents Earthshot Prize winners with $1.3M each in Mumbai",
       "url": "https://news.mongabay.com/short-article/2026/11/prince-williams-presents-earthshot-prize-winners-with-1-3m-each-in-mumbai/"
+    },
+    "bd6d6b50f133b7b0f0c02b18ed5cb8d7071eccdcad0ecdbd31ee21d646e7a3b5": {
+      "api_usage": {
+        "input_tokens": 4501,
+        "output_tokens": 448,
+        "requests": 1,
+        "total_tokens": 4949
+      },
+      "article_focus": "Report on increased flood risks and disaster preparedness following widespread wildfires in Indonesia; analysis of ecological impacts, government responses and civil society critiques.",
+      "article_input": {
+        "available_text_chars": 9302,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "75830a4fe0d875722f51e274b52537400f351e6fa76629cd409c5a0f5c373b99",
+        "text_chars": 9302,
+        "truncated": false
+      },
+      "author": "Irfan Maulana",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T18:16:45Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article focuses on climate-driven wildfire and flood risks, disaster preparedness and ecological recovery; it does not allege abuse of entrusted power for private gain or describe a concrete corrupt mechanism or beneficiary.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4501,
+          "output_tokens": 448,
+          "requests": 1,
+          "total_tokens": 4949
+        },
+        "article_focus": "Report on increased flood risks and disaster preparedness following widespread wildfires in Indonesia; analysis of ecological impacts, government responses and civil society critiques.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article focuses on climate-driven wildfire and flood risks, disaster preparedness and ecological recovery; it does not allege abuse of entrusted power for private gain or describe a concrete corrupt mechanism or beneficiary.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Indonesia\u2019s burned-out landscapes now face flood risks as wildfires make way for monsoon",
+      "url": "https://news.mongabay.com/2026/12/indonesias-burned-out-landscapes-now-face-flood-risks-as-wildfires-make-way-for-monsoon/"
     },
     "bddb4f0d5ea77f057f17f612dee8f972552978ab2b7820345d5acaf7788f4fe0": {
       "api_usage": {
@@ -18424,6 +19274,91 @@
       "source": "Mongabay",
       "title": "Scanning forest canopy offers insights into gaps in Peruvian bird conservation",
       "url": "https://news.mongabay.com/2026/12/scanning-forest-canopy-offers-insights-into-gaps-in-peruvian-bird-conservation/"
+    },
+    "c22233f7528a802ea4d632dfa7af45fb616075b78178ee5e790cd9aea5708f48": {
+      "api_usage": {
+        "input_tokens": 5766,
+        "output_tokens": 335,
+        "requests": 1,
+        "total_tokens": 6101
+      },
+      "article_focus": "reporting on regenerative agriculture practices, challenges and benefits in Latin America",
+      "article_input": {
+        "available_text_chars": 13801,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "dc164406c4cd0651987aa98b46447bc8fd6e147ed64acc028acca81623a3cd77",
+        "text_chars": 13801,
+        "truncated": false
+      },
+      "author": "Daniela Quintero D\u00edaz",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T18:16:35Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article discusses regenerative agriculture, financing and market access challenges; it does not allege misuse of an entrusted role or private gain from such misuse, nor is corruption the article's main focus.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5766,
+          "output_tokens": 335,
+          "requests": 1,
+          "total_tokens": 6101
+        },
+        "article_focus": "reporting on regenerative agriculture practices, challenges and benefits in Latin America",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article discusses regenerative agriculture, financing and market access challenges; it does not allege misuse of an entrusted role or private gain from such misuse, nor is corruption the article's main focus.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Latin American communities bet on growing food without harming the soil",
+      "url": "https://news.mongabay.com/2026/12/latin-american-communities-food-without-harming-soil/"
     },
     "c2ad5f24cfa2197c80b4c7b45527527a64cdab7cb41ce16603651b6045eb3f15": {
       "api_usage": {
@@ -21820,6 +22755,91 @@
       "title": "Nations shelve landmark shipping climate deal and restart talks \u2018at square one\u2019",
       "url": "https://news.mongabay.com/2026/12/nations-shelve-landmark-shipping-climate-deal-and-restart-talks-at-square-one/"
     },
+    "dffdb211e4ef45ac0d946cc5ba745bf58da25aa7a7966272cd4f8a873d3e4a5f": {
+      "api_usage": {
+        "input_tokens": 4518,
+        "output_tokens": 358,
+        "requests": 1,
+        "total_tokens": 4876
+      },
+      "article_focus": "Analysis of Puma Shen\u2019s campaign strategy, election outcomes, and implications for Taiwan\u2019s democracy and local politics.",
+      "article_input": {
+        "available_text_chars": 9700,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "19e3de2951d58eb5dbdd1278112685c9802f75c37e4176d976ee3adb97e383d1",
+        "text_chars": 9700,
+        "truncated": false
+      },
+      "author": "Yanne C.",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T18:16:31Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is an analysis/commentary of Puma Shen\u2019s campaign and Taiwan local election results; it does not allege misuse of an entrusted role or any concrete corrupt benefit. No passages establish abuse of entrusted power or private gain tied to corruption.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4518,
+          "output_tokens": 358,
+          "requests": 1,
+          "total_tokens": 4876
+        },
+        "article_focus": "Analysis of Puma Shen\u2019s campaign strategy, election outcomes, and implications for Taiwan\u2019s democracy and local politics.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is an analysis/commentary of Puma Shen\u2019s campaign and Taiwan local election results; it does not allege misuse of an entrusted role or any concrete corrupt benefit. No passages establish abuse of entrusted power or private gain tied to corruption.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "The O\u2019Shen Wave and its implications for Taiwan\u2019s 2026 local elections",
+      "url": "https://globalvoices.org/2026/12/11/the-oshen-wave-and-its-implications-for-taiwans-2026-local-elections/"
+    },
     "e0c844b0598cdea60be52e611ef5219cabdf649e82ac5528fa82bb23fcdb9725": {
       "api_usage": {
         "input_tokens": 1430,
@@ -23259,6 +24279,91 @@
       "title": "Kiwi return to Wellington hills after 150 years in M\u0101ori-led conservation milestone",
       "url": "https://news.mongabay.com/short-article/2026/11/kiwi-return-to-wellington-hills-after-150-years-in-maori-led-conservation-milestone/"
     },
+    "ebb7cd26cc00624e0049c15062f0c367f89b3cfa4fcf3061d44a0b2cc48ffcb5": {
+      "api_usage": {
+        "input_tokens": 6238,
+        "output_tokens": 722,
+        "requests": 1,
+        "total_tokens": 6960
+      },
+      "article_focus": "Reporting on wildlife trafficking, investigative methods (AI, undercover teams), seizures and criminal network links",
+      "article_input": {
+        "available_text_chars": 15353,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "a794237a65a5596d50f0c06759e15dcfcf90195dd74a4941febf0c1d3df95301",
+        "text_chars": 15353,
+        "truncated": false
+      },
+      "author": "Suzana Camargo",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T18:17:26Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article documents wildlife trafficking, seizures and links to money laundering and other crimes, but it does not allege any abuse of an entrusted public, fiduciary or organisational role for private gain by officials or trusted agents. Therefore it does not meet the strict definition of corruption used here.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6238,
+          "output_tokens": 722,
+          "requests": 1,
+          "total_tokens": 6960
+        },
+        "article_focus": "Reporting on wildlife trafficking, investigative methods (AI, undercover teams), seizures and criminal network links",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article documents wildlife trafficking, seizures and links to money laundering and other crimes, but it does not allege any abuse of an entrusted public, fiduciary or organisational role for private gain by officials or trusted agents. Therefore it does not meet the strict definition of corruption used here.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Investigators deploy AI and covert teams to outsmart wildlife syndicates in Brazil",
+      "url": "https://news.mongabay.com/2026/12/investigators-deploy-ai-and-covert-teams-to-outsmart-wildlife-syndicates-in-brazil/"
+    },
     "ec33d60f4946d7bba032c687d1d2d539abb4609590c6df0d0945136cf69467bb": {
       "api_usage": {
         "input_tokens": 3325,
@@ -24300,6 +25405,91 @@
       "title": "Indonesian Borneo\u2019s forests go quiet as smoke silences gibbons. Their singing matters",
       "url": "https://news.mongabay.com/2026/11/indonesian-borneos-forests-go-quiet-as-smoke-silences-gibbons-their-singing-matter/"
     },
+    "fa290f8583c3b3449d56eebff7c571691052cb3e2f71c59fc2364ed6f5a23a4e": {
+      "api_usage": {
+        "input_tokens": 3941,
+        "output_tokens": 394,
+        "requests": 1,
+        "total_tokens": 4335
+      },
+      "article_focus": "Report on scientific research findings about urban heat spillover into protected forests and biodiversity impacts",
+      "article_input": {
+        "available_text_chars": 7437,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "e1bcc4e6e8f55ca4ca444032230f387d9e1844be14cc1103f8fcfa4bc9e38daf",
+        "text_chars": 7437,
+        "truncated": false
+      },
+      "author": "Tori Andrade",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T18:17:11Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports scientific research on urban heat spillover into protected forests and its ecological impacts. It contains no allegation, description, or analysis of abuse of entrusted power, corrupt mechanisms, or improper private benefits tied to an entrusted role.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3941,
+          "output_tokens": 394,
+          "requests": 1,
+          "total_tokens": 4335
+        },
+        "article_focus": "Report on scientific research findings about urban heat spillover into protected forests and biodiversity impacts",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports scientific research on urban heat spillover into protected forests and its ecological impacts. It contains no allegation, description, or analysis of abuse of entrusted power, corrupt mechanisms, or improper private benefits tied to an entrusted role.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Heat from cities is spilling into protected forests worldwide",
+      "url": "https://news.mongabay.com/2026/12/heat-from-cities-is-spilling-into-protected-forests-worldwide/"
+    },
     "fc0c1e2a1ce5077a6a3669c975e440dda64688379b7ef4c0adaa68cc56bffc18": {
       "api_usage": {
         "input_tokens": 2665,
@@ -24384,6 +25574,91 @@
       "source": "Mongabay",
       "title": "Carney concedes Canada will miss climate targets, shifts to investment-led plan",
       "url": "https://news.mongabay.com/short-article/2026/12/carney-concedes-canada-will-miss-climate-targets-shifts-to-investment-led-plan/"
+    },
+    "fc587199cd32908d0907280aff8e37549824f5a586c90340a4f016cf78315d57": {
+      "api_usage": {
+        "input_tokens": 2523,
+        "output_tokens": 360,
+        "requests": 1,
+        "total_tokens": 2883
+      },
+      "article_focus": "Report on paleoecological findings from 700,000-year-old ground-squirrel coprolites revealing ancient Arctic ecosystem",
+      "article_input": {
+        "available_text_chars": 2399,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "85c61adfe4c424e9b8f6c3e38e09625d097633d048a88f6d107b1dec9421c304",
+        "text_chars": 2399,
+        "truncated": false
+      },
+      "author": "Romi Castagnino",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-11T18:17:30Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports paleontological findings about 700,000-year-old ground-squirrel coprolites and Arctic ecosystems; it contains no allegation or description of abuse of entrusted power or private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2523,
+          "output_tokens": 360,
+          "requests": 1,
+          "total_tokens": 2883
+        },
+        "article_focus": "Report on paleoecological findings from 700,000-year-old ground-squirrel coprolites revealing ancient Arctic ecosystem",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports paleontological findings about 700,000-year-old ground-squirrel coprolites and Arctic ecosystems; it contains no allegation or description of abuse of entrusted power or private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "700,000-year-old poop reveals the Arctic\u2019s lost world",
+      "url": "https://news.mongabay.com/short-article/2026/12/700000-year-old-poop-reveals-the-arctics-lost-world/"
     },
     "fc5b865412d7e15aaf562dff5cf90c9518cf638e00eb9fca99efcd3f59110750": {
       "api_usage": {
@@ -24618,11 +25893,13 @@
     "0c7564839fd0405bba813171a6007361f4f0c473a39865cc6c625679f7236a60",
     "0ca7fcd535cee1ebb23db566740cf3519c31111b9e5dca6315157f5d4f29b50b",
     "0d7b1013642e5b04aea998d5b47c86e1f3af89adaabd4b81cd23e4cd9931e1af",
+    "0d89e00e8ff8106615e840e9e360089c096e3f4fe65a2839d34cadd9643592e4",
     "0e23ee23fcefa1a960d740e0b9c7d5c06ec38f1fc07d47fb6238c402791d7455",
     "0ec10dfec00a261169d57a7f7cd13b5345244a05b0201f7bd94d5cbae33fad06",
     "0f09811be7433f08e39ed870737e678395378c402d9d2db65f6f6d177c27333e",
     "0f18db6752e697bffb66b03a29e928d0cc38c0a62a60c3c0a67cb6c0726c71de",
     "0f5c8ac6fdd5b86f068569256b61335047be2dd1874f716d28609228cc42fb00",
+    "0f6ef09efb3ed9cc799b871c2d559fc8f2b593d4b102195a2a6a0e817bdb826f",
     "0f75511590469791aded30a5e408f04f519cbb1b81e2e83c75043c58628ff343",
     "0f97381b848f020e989af3bb68ac6b91dd7027fbbdfec103392989b937e946e1",
     "0fe33d20dee219f95c54cffa247db5233d3b1f3f33c2c79a88f2f5960e0c26e4",
@@ -24742,6 +26019,7 @@
     "3d11fb1cb1a53fa666d3d7f1c54ca407bc04aad6ff87345580e9ede5f8cd2aea",
     "3e643ff83cf2fbe0791d8950dadfb9f9cfe6a708a0484156cc7dbdea9ecc6e02",
     "3f29401a5421f43d53dd722dfc7e24dcedb860eaa4d4c8ec662c2f08a77b6d00",
+    "40116eac261bf62e7414067bdd753747977360e78270835047ddc9d60f47d3cb",
     "402c9aa041687475adc380f7fdd81ceeb736236d8d975994d53ad7edc2a20d63",
     "40cf22219a51098820cf366a183836d0aa5c4ee753044f30202c7d921740d26f",
     "40ef8bfc039894121e1451a3d1f0b15cafa204a7a94fb31ef8dfb26142a8dcd8",
@@ -24809,6 +26087,7 @@
     "5abfb9b774bee392e1e9262d8a4dc015d7514191ab3c7fb2dc4ce13f71b6cf07",
     "5ae502f99a8cb2e24dac520da79e25e6c95ba94dffd650770cdc7f279afa996d",
     "5b1df8d0f7df9ada3bc955d5b3b21cfbe359ae2de5cf655a103593e3ab9a9b80",
+    "5c0cd04a5b8f019c0df88de2618e7aa8e17daeef17fe618f423ad84bab623508",
     "5c8e56482e9e27d537a0ed3fbe488c0d65cc341f9a0815f2fa0cc53b519dde95",
     "5cc417834a276f0ff0c674f27e57c89bd56174e0f811cdc192a827661a02b9c1",
     "5d0192b218325a03196641c44c95c113c44a91448675e98faa81c6c7d73735c2",
@@ -24832,6 +26111,7 @@
     "6582788e60133dd65eb8afb62be19791f2d36c5fa58f9d27535bb17125fefc14",
     "65abf3143f3707d189ab77cb82585cbb55a6166be98965005ba9d6dbcc1359c0",
     "663c9c04405504d3d6aceca9c82353b079284ea0f00d4edee988efd852ab7e16",
+    "66a87668e618ce251b91acfd3d83f65b5b7c2997ba3f5d147d4bafd7dfdd1149",
     "6713611317142462cfbbb9d88c5f8f18c42d9060f00355d5fe969c0ad8557ac8",
     "67a2ea346c95de0d96d33384aa7002833d01b83d160afc3827ebac33b2509831",
     "67d5710e91d0af9ef1a00959266c4921a1a070ad63d014ffc189cce5a279bd4f",
@@ -24851,6 +26131,7 @@
     "6d047b0e5c130f511892afc11717de9fcddca27913f944eb8cfc0cc29b642a0f",
     "6d100a6de72de8d8f37a9a30093383206c17712b31123c8dfb738fb50eb02521",
     "6d2df1fe03d6087b21c0b8bfb6192dc4d73dc9d0757e6e1643a6ac9b00610be0",
+    "6d81cd617652ce6567e34d3330ce5d1c301bf3f376cb1eec18d7040b74ab2d3c",
     "6d8226aac7b911b508fcdb80bb61bd6e7cd614e49816bcd75c080c533a204888",
     "6dc968203959902fae48848709e285c770592c1aef8167ff876ae0d5b958fb99",
     "6ded87de6b6017b40bbc86bafee8d83436ab34fd14c419080e4769f4b5ad7483",
@@ -24950,6 +26231,7 @@
     "8ff6f2fbfcc730ed27b9dcb55e5572bdb584ab41503cd2c3a22f670f4f06bf99",
     "904d611897b8a0f1be427ca2fd92fec4f6bf9a650bd3c4aa904acc08b77e38dc",
     "90c8b82479b25f2a652a96e038e5bbb1c51130c4c07fe4f13d2ca53c7b351903",
+    "91475f88e6ef75e11e5bf03f641b473a8d156b22ff6b0c7c8ee6deee0409f08b",
     "91addbfcf193f0f3c038ed3d765ff33c7edf190a10c1ea90e9a3e0e11beaf74c",
     "92315aad84b5cafc33ab8d0713eed8d12d77c1a341d5f33ab50cf220196f374d",
     "93842ee99e5b3fccdc0be32cee4325089a91a344934a37ff181f4d8a064fc700",
@@ -24964,6 +26246,7 @@
     "970fa8cd1fc4a6bbb336349627d9c882bd6ca9cb9731c99bbeda415818712d0e",
     "97120f26cae028120e881d78ab4443c549a1dbef4cf1f8558fe30924c9e050a6",
     "97855d723ee65c4d1a2a1c4a9a23b3cea96783c16e239e847f9b5cda4c336217",
+    "9798071e78478e5ef6f56d12406accd934642b2af949c6ed3a81db4f468a605d",
     "980f7fe6640780fb8d32f7d18285dc408ad7ef3ddf4d446480aa818ba2d91b36",
     "981d86811afc547a72e76ae2fa18cd3f518c525d271e5e01a5c1849d3b455408",
     "9839f615dc45cdfb081fa94337a887a53f14afbc834902454537ad528f368dbc",
@@ -25033,6 +26316,7 @@
     "b5bdbd885c73b3da78f8b7db7b6cfcabab4553283e4f43767d9f8fe3e30bd237",
     "b6e71687b8e4e6ccb92fd999cbe3cb2c51db27dee2fcf7cd767623f0a7c06e4f",
     "b6f97751fa0953104534a0881925a841b2bf709e328264605b48093a462e2e53",
+    "b76da1ee4af8be041336f5e2cedf25dbc079185a11eb94c82c79845066af1cb1",
     "b7b56bab430c463403384885b5b210cb15989e33394dfb575b129d4eabb0d8da",
     "b7edb3d5bd1bb403514de52b8ac92ddb1d414530cc92b16d023d8ba106d78c2d",
     "b8850b9424f6121a0cac966f89cb1139651245804414e5a02abc6705332ceff8",
@@ -25047,6 +26331,7 @@
     "bcd8cd77ac37aceec78daca5d2c51d06593f995b7e3a532c2857da9d2fefa4bc",
     "bd1fe13cb999c4be165cc229a14be0070ec7f8765eecb760d1ab0afe35869bcd",
     "bd60cae9394a97e376ced6e619ebf2bd686a5e96babb1270d62c534c41d565c2",
+    "bd6d6b50f133b7b0f0c02b18ed5cb8d7071eccdcad0ecdbd31ee21d646e7a3b5",
     "bddb4f0d5ea77f057f17f612dee8f972552978ab2b7820345d5acaf7788f4fe0",
     "bde37555f86293342febed08319bfcf81fdea04b30b20ffda3f1dbf8d290d880",
     "be1e4839c2610b94a6201ab0b1214d85efbf79fcb15a33d9acd51373eb613f82",
@@ -25064,6 +26349,7 @@
     "c1c8d22b77d745aa7a6e7c9490e1da2a1547b2e93fb0271bb6e45bea6662c156",
     "c1dfb7739f2b766eb780803364c7d1d9e1d53204e233202f5f71ddb965389911",
     "c210778bbcc58c75f37d9ef4758df1e53fa458fe7ceab03503ee120c49aebaa3",
+    "c22233f7528a802ea4d632dfa7af45fb616075b78178ee5e790cd9aea5708f48",
     "c2ad5f24cfa2197c80b4c7b45527527a64cdab7cb41ce16603651b6045eb3f15",
     "c2c948cf8d93531ca3c5ad99c8c61d4e88c11caf3b30aa344f8d299d087cf83d",
     "c3177a0bbc886a5afd1c136b0f3c4622da8a6ec265e2839a998b65783f429424",
@@ -25139,6 +26425,7 @@
     "decbbfa10e0cbb2d2ceac50209a6e813eaa58a7aff86c75fda1acb69ba491b49",
     "df14889c774790d53c7f5bce40cbed403e2480d8f672adcb3e8883ad515928a6",
     "df192183f462439a7f1af7b976f69cf540cdad83391767df69eb6498c2d35a74",
+    "dffdb211e4ef45ac0d946cc5ba745bf58da25aa7a7966272cd4f8a873d3e4a5f",
     "e03a94b28db3d7eb42b1907564a937cb9f3bc799c34a48dfd0a46d0c2fb85659",
     "e07429d72368e8550c8ba412ee3fe55e3b300096b07a257b0a5ad3268f6e2651",
     "e0c844b0598cdea60be52e611ef5219cabdf649e82ac5528fa82bb23fcdb9725",
@@ -25171,6 +26458,7 @@
     "ea981252a38f353875500959ba2ee6c387c3b99e93528506fc195a0e19c38a51",
     "eb08beeccde18f32467b54fedf3d2ddc4fdab24f144a496b6e1e2f2511c4b4b1",
     "eb556aa4090666f8ed4095e3b03a87feda84c862edd0671dc6e98b263efbdfb4",
+    "ebb7cd26cc00624e0049c15062f0c367f89b3cfa4fcf3061d44a0b2cc48ffcb5",
     "ebc3399faa1ff2be0effd6b2cd1708298e63974231f354c127c21181ddd1a2cd",
     "ec33d60f4946d7bba032c687d1d2d539abb4609590c6df0d0945136cf69467bb",
     "ec8e8dee0454417924be7160a7cb353f9bef50b2bc7bf9686bbfdb87b626aa10",
@@ -25204,7 +26492,9 @@
     "f98d19c06f63cfbe160cbb961beca8c2859e3785d1d589412396d171674c1a51",
     "f9e6766dcfeb57db7505aaf0fa3290296efddf3ac4dcc1253166237e0de18285",
     "f9e7945087c8311b747e788f328e027db7e6b33fa9cbef4e863169910a113c6c",
+    "fa290f8583c3b3449d56eebff7c571691052cb3e2f71c59fc2364ed6f5a23a4e",
     "fc0c1e2a1ce5077a6a3669c975e440dda64688379b7ef4c0adaa68cc56bffc18",
+    "fc587199cd32908d0907280aff8e37549824f5a586c90340a4f016cf78315d57",
     "fc5b865412d7e15aaf562dff5cf90c9518cf638e00eb9fca99efcd3f59110750",
     "fdda3fc0daf66cf9386657abbae287bab0ab70a74b551749faec8ffb62cf6b31",
     "fe5760e7a201b7fa50467cacf7d1911010f28623ade90a6e480162152354a6a5",
