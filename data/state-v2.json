@@ -5,90 +5,90 @@
       {
         "api_usage": {
           "input_tokens": 3970,
-          "output_tokens": 2386,
+          "output_tokens": 2476,
           "requests": 2,
-          "total_tokens": 6356
+          "total_tokens": 6446
         },
         "case": "public_kickbacks",
         "decision": "publish",
         "expected": "publish",
-        "reason": "Prosecutors allege a mayor steered public procurement contracts to a supplier in exchange for payments into her personal account; investigators traced kickbacks to a shell company she controlled. The piece reports a corruption investigation, showing entrusted-power abuse and private gain.",
+        "reason": "Prosecutors allege the mayor used her procurement authority to steer contracts to a supplier in exchange for payments into her personal account and a shell company she controlled. The piece reports an active investigation of alleged kickbacks\u2014an explicit charge of abuse of entrusted power for private gain\u2014so it meets publication criteria.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 3968,
-          "output_tokens": 3001,
+          "output_tokens": 2101,
           "requests": 2,
-          "total_tokens": 6969
+          "total_tokens": 6069
         },
         "case": "private_embezzlement",
         "decision": "publish",
         "expected": "publish",
-        "reason": "Investigators allege a company treasurer, entrusted with staff pension assets, secretly transferred those assets to his own investment company and concealed the transfers for personal enrichment. The text explicitly establishes entrusted role, alleged misuse and private benefit, and the article\u2019s main purpose is to report this alleged embezzlement.",
+        "reason": "Article reports investigators' allegation that a company's treasurer, entrusted with managing staff pension assets, secretly transferred those assets to his own investment company and concealed the transfers to enrich himself. This is an alleged abuse of an entrusted fiduciary role for private gain and the piece focuses on the embezzlement/diversion case.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 1854,
-          "output_tokens": 453,
+          "output_tokens": 454,
           "requests": 1,
-          "total_tokens": 2307
+          "total_tokens": 2308
         },
         "case": "foreign_disinformation",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article focuses on volunteers teaching media literacy to counter foreign disinformation; it explicitly reports no bribery, diverted resources, self-dealing or illicit financing. No abuse of an entrusted role or private gain is alleged.",
+        "reason": "Article focuses on combating foreign disinformation and media literacy training; it states explicitly there are no instances of diverted resources, bribery, corrupt appointments, self-dealing or illicit financing. No abuse of entrusted power or private gain is alleged.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1857,
-          "output_tokens": 393,
+          "output_tokens": 494,
           "requests": 1,
-          "total_tokens": 2250
+          "total_tokens": 2351
         },
         "case": "industrial_subsidies",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article reports state bank financing under an industrial policy mandate and competition authorities' probe of market distortion; it does not allege misuse of entrusted power or any private corrupt benefit (explicitly denies kickbacks/self-dealing). Thus it is not a corruption report under the strict definition.",
+        "reason": "Article reports state bank lending as industrial policy and competition investigation but explicitly denies allegations of self-dealing or diversion; no abuse of entrusted power for private gain is alleged or supported, so it does not meet the corruption criteria.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1862,
-          "output_tokens": 592,
+          "output_tokens": 325,
           "requests": 1,
-          "total_tokens": 2454
+          "total_tokens": 2187
         },
         "case": "harmful_business",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article reports on a company\u2019s moderation failures and revenue from harmful content but explicitly states there is no bribery, embezzlement, self-dealing or misuse of delegated authority. No entrusted-role abuse or linked private corrupt benefit is alleged, and corruption is not the article\u2019s main focus.",
+        "reason": "Article documents a company's negligent content moderation and revenue from harmful content but explicitly states there is no bribery, embezzlement, self-dealing or misuse of delegated authority. It does not allege abuse of entrusted power for private gain, so it is not a corruption report.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1889,
-          "output_tokens": 618,
+          "output_tokens": 886,
           "requests": 1,
-          "total_tokens": 2507
+          "total_tokens": 2775
         },
         "case": "illustrative_anecdote",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article is a commentary advocating journalism funding; corruption is only an illustrative past example, not the article's main focus, so it does not meet substantive-corruption-coverage.",
+        "reason": "The article is primarily an opinion piece advocating funding for journalism; corruption appears only as an illustrative past case, so corruption is not the article's main informational purpose.",
         "status": "passed",
         "verified": false
       }
     ],
     "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "prompt_delivery": [
       {
         "model": "gpt-5-mini",
@@ -7377,6 +7377,91 @@
       "title": "Kuala Lumpur otters raise river revival hopes",
       "url": "https://news.mongabay.com/2026/11/kuala-lumpur-otters-raise-river-clean-up-hopes/"
     },
+    "50383df571faed352bb52a1be4a9b2c5c6f23d8393a59d2f11a7a98ed1b831c3": {
+      "api_usage": {
+        "input_tokens": 3040,
+        "output_tokens": 300,
+        "requests": 1,
+        "total_tokens": 3340
+      },
+      "article_focus": "profile/feature about shark discovery and research methods",
+      "article_input": {
+        "available_text_chars": 4226,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "8d8c6395d23a223f0b2bb64ca4d4afe10ec523f9d899df5e846303a33ab7c2a7",
+        "text_chars": 4226,
+        "truncated": false
+      },
+      "author": "Rhett Ayers Butler",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-12T09:47:53Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a natural-history/feature piece about shark discovery and research methods; it does not report or analyse any abuse of entrusted power or improper private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3040,
+          "output_tokens": 300,
+          "requests": 1,
+          "total_tokens": 3340
+        },
+        "article_focus": "profile/feature about shark discovery and research methods",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a natural-history/feature piece about shark discovery and research methods; it does not report or analyse any abuse of entrusted power or improper private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Finding sharks unknown to science but familiar to fishers",
+      "url": "https://news.mongabay.com/short-article/2026/12/finding-sharks-unknown-to-science-but-familiar-to-fishers-3/"
+    },
     "514b06529cd742d2ad397e8c5343cec71126ba93e5ea0332d8eb3c73b56291d3": {
       "api_usage": {
         "input_tokens": 2323,
@@ -12546,6 +12631,91 @@
       "source": "Mongabay",
       "title": "\u2018We had to reinvent the system completely,\u2019 Brazilian philanthropy leader says",
       "url": "https://news.mongabay.com/2026/11/we-had-to-reinvent-the-system-completely-brazilian-philanthropy-leader-says/"
+    },
+    "7e8c0d1ca7eb6cb8dc9b0ed0ff1d6f5d11090b92ef7661040bfbf40e94818bc5": {
+      "api_usage": {
+        "input_tokens": 3949,
+        "output_tokens": 333,
+        "requests": 1,
+        "total_tokens": 4282
+      },
+      "article_focus": "Profile/interview about Kambai Akau\u2019s work promoting and documenting the Tyap language and related digital activism initiatives.",
+      "article_input": {
+        "available_text_chars": 7525,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "c7809e05658f5533d57ea27cbd744b5fdaac5969bbeb5777688160e559156795",
+        "text_chars": 7525,
+        "truncated": false
+      },
+      "author": "Franca Umasoye Igwe",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-12T09:47:46Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is an interview about language activism and digital preservation with no allegations or descriptions of abuse of entrusted power or private gain; no corruption mechanism is present.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3949,
+          "output_tokens": 333,
+          "requests": 1,
+          "total_tokens": 4282
+        },
+        "article_focus": "Profile/interview about Kambai Akau\u2019s work promoting and documenting the Tyap language and related digital activism initiatives.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is an interview about language activism and digital preservation with no allegations or descriptions of abuse of entrusted power or private gain; no corruption mechanism is present.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Q&A: Meet Kambai Akau, Tyap Language Activist",
+      "url": "https://globalvoices.org/2026/12/12/qa-meet-kambai-akau-tyap-language-activist/"
     },
     "8046eabcbef633f224a1d91cae88024986dcf447c781c897133f2797ebdb516a": {
       "api_usage": {
@@ -17842,6 +18012,91 @@
       "title": "In Moldova, teens are learning about democracy and elections through an app",
       "url": "https://globalvoices.org/2026/11/19/in-moldova-teens-are-learning-about-democracy-and-elections-through-an-app/"
     },
+    "b1ccdbee0bd013167625f319dd658daa481aeea643bf63265a01fef1f31c5ee8": {
+      "api_usage": {
+        "input_tokens": 4748,
+        "output_tokens": 412,
+        "requests": 1,
+        "total_tokens": 5160
+      },
+      "article_focus": "Report on environmental damage (abandoned GRP pipes) and the legal/justice action that led to their removal",
+      "article_input": {
+        "available_text_chars": 9552,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "730b0906865bc3ca8f7d116e921a4a69c54a57b37dc880ced8dee36e79799541",
+        "text_chars": 9552,
+        "truncated": false
+      },
+      "author": "GV Contributor",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-12T09:47:40Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "general_corporate_harm_or_negligence",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article documents environmental damage and a successful legal action to remove dumped GRP pipes; it reports municipal/contractor negligence and regulatory enforcement, but does not allege abuse of an entrusted role for private gain or any corrupt mechanism. Corruption is not the article\u2019s main explanatory focus.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4748,
+          "output_tokens": 412,
+          "requests": 1,
+          "total_tokens": 5160
+        },
+        "article_focus": "Report on environmental damage (abandoned GRP pipes) and the legal/justice action that led to their removal",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "general_corporate_harm_or_negligence",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article documents environmental damage and a successful legal action to remove dumped GRP pipes; it reports municipal/contractor negligence and regulatory enforcement, but does not allege abuse of an entrusted role for private gain or any corrupt mechanism. Corruption is not the article\u2019s main explanatory focus.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Conservation and justice in an Indian jungle: The pipes outside Bahubali\u2019s forest",
+      "url": "https://globalvoices.org/2026/12/11/conservation-and-justice-in-an-indian-jungle-the-pipes-outside-bahubalis-forest/"
+    },
     "b2630c6c7fc2b35ce8a2fb8d4371ae6020234b077059af7be6a26265ff3627e4": {
       "api_usage": {
         "input_tokens": 6322,
@@ -19080,6 +19335,91 @@
       "source": "Mongabay",
       "title": "Australia has an invasive fire ant problem. Here\u2019s what to know about the risks and challenges",
       "url": "https://news.mongabay.com/2026/12/australia-has-an-invasive-fire-ant-problem-heres-what-to-know-about-the-risks-and-challenges/"
+    },
+    "c156e88ec5640bb95cbb586c2438fb6236388d231f49822fe163dfc81d4f2a2d": {
+      "api_usage": {
+        "input_tokens": 4431,
+        "output_tokens": 416,
+        "requests": 1,
+        "total_tokens": 4847
+      },
+      "article_focus": "Report on the new Nature Relationship Index and country rankings, emphasizing Benin\u2019s performance and methodological context.",
+      "article_input": {
+        "available_text_chars": 9021,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "fb8d7a446e0f983b99ba461a128023ca4cd5e23920c5bada6cc0ea169e659ae0",
+        "text_chars": 9021,
+        "truncated": false
+      },
+      "author": "Malavika Vyawahare",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-12T09:47:59Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article describes a new Nature Relationship Index and Benin\u2019s ranking; it contains no allegation or description of abuse of entrusted power or private gain. Corruption is not the article\u2019s subject.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4431,
+          "output_tokens": 416,
+          "requests": 1,
+          "total_tokens": 4847
+        },
+        "article_focus": "Report on the new Nature Relationship Index and country rankings, emphasizing Benin\u2019s performance and methodological context.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article describes a new Nature Relationship Index and Benin\u2019s ranking; it contains no allegation or description of abuse of entrusted power or private gain. Corruption is not the article\u2019s subject.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Benin outperforms nearly all industrialized nations on new Nature Index",
+      "url": "https://news.mongabay.com/2026/12/benin-outperforms-nearly-all-industrialized-nations-on-new-nature-index/"
     },
     "c1706af9d70156d4efb373aec00e26582e363e54c49316041570a2ab8494a920": {
       "api_usage": {
@@ -24170,6 +24510,91 @@
       "title": "There is no going back \u2018to the way it was before\u2019 the Iran war\u2019s energy shock, IEA says",
       "url": "https://news.mongabay.com/short-article/2026/11/there-is-no-going-back-to-the-way-it-was-before-the-iran-wars-energy-shock-iea-says/"
     },
+    "eac99368c67d65b9d1cd61e3930725675e482d615bf3202b6aff54a9150f905e": {
+      "api_usage": {
+        "input_tokens": 2694,
+        "output_tokens": 277,
+        "requests": 1,
+        "total_tokens": 2971
+      },
+      "article_focus": "news report about an escaped tiger and search/capture efforts",
+      "article_input": {
+        "available_text_chars": 2983,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "cda1f84fa9fb8c898b0d6089a23970b5705b2f8553f6c321ab9f364ea8981cc5",
+        "text_chars": 2983,
+        "truncated": false
+      },
+      "author": "Associated Press",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-12T09:47:50Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on an escaped tiger and capture efforts; it does not allege misuse of entrusted power, private gain, or any corrupt practice.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2694,
+          "output_tokens": 277,
+          "requests": 1,
+          "total_tokens": 2971
+        },
+        "article_focus": "news report about an escaped tiger and search/capture efforts",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on an escaped tiger and capture efforts; it does not allege misuse of entrusted power, private gain, or any corrupt practice.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Wildlife officials dart an escaped tiger in India but it evades capture again",
+      "url": "https://news.mongabay.com/short-article/2026/12/wildlife-officials-dart-an-escaped-tiger-in-india-but-it-evades-capture-again/"
+    },
     "eb08beeccde18f32467b54fedf3d2ddc4fdab24f144a496b6e1e2f2511c4b4b1": {
       "api_usage": {
         "input_tokens": 5159,
@@ -25827,7 +26252,7 @@
     "https://news.mongabay.com/feed/",
     "https://globalvoices.org/feed/"
   ],
-  "last_checked_date": "2026-12-11",
+  "last_checked_date": "2026-12-12",
   "posted": {
     "16e73a92b8a802615bd3d0ab9c516ba39414e9184fa260e4f35cae472af1f69b": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3httumewek2n3",
     "19a6405497ffa177fea960322890e021655b0a61a46ab792dbc15185248e59dd": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3ndm2emfzzcfr",
@@ -26057,6 +26482,7 @@
     "4eb316218f39c81d614b298b38caa96943d35bba21596064fcb88ef9107f62fb",
     "4f4aeba905ded89aba4b630a5266836ee24e70638645251202f762641b260fb7",
     "4f8abe3e96ab31ad68ab990d43e01016caf8bafb4eb312997632dd615a9dc85b",
+    "50383df571faed352bb52a1be4a9b2c5c6f23d8393a59d2f11a7a98ed1b831c3",
     "50e81e4e4ba9ddfc7d0c35564e74dbd89381da7290bd13dea606bbab8a7b0679",
     "514b06529cd742d2ad397e8c5343cec71126ba93e5ea0332d8eb3c73b56291d3",
     "514f7793f80048d694356ebb0bb158c75aaaebb437b761c65ae0fb56b672e9e7",
@@ -26180,6 +26606,7 @@
     "7db86dc389cdd80a8cae9a37b1ec918a1364266049bdfdab9d47f83be3775411",
     "7e04c5ab2c3142ce18641b80132b3ec4b6560e63f3bbdb0784bacfd07299304a",
     "7e1ce069f2174428327bf16360908d942a05a66feeff737c375e273e1622c1f3",
+    "7e8c0d1ca7eb6cb8dc9b0ed0ff1d6f5d11090b92ef7661040bfbf40e94818bc5",
     "7ec92fd0baccc57f4fa005fb4cb5938701b59a1d0af8aeb4942324630f515d61",
     "7fa3d586abded865a9738b153e864fa06d980c86026ed0efaf48746d8d325e56",
     "8046eabcbef633f224a1d91cae88024986dcf447c781c897133f2797ebdb516a",
@@ -26307,6 +26734,7 @@
     "af641c7c2570a5196954388e0bf6c05ac75ba5fc5af7d0abcee232c8fcf0d306",
     "b065b0e9a9c9524a2651a402911386b02d9588e658f8b69f53d29bc653047791",
     "b1857d4ba9390038c999ba18b4047d1cf6995884a66209f6f439167ba7347a64",
+    "b1ccdbee0bd013167625f319dd658daa481aeea643bf63265a01fef1f31c5ee8",
     "b2630c6c7fc2b35ce8a2fb8d4371ae6020234b077059af7be6a26265ff3627e4",
     "b2a995b333e04194386fa0240cbfb5268844723642cc7aad353352083afb7ab7",
     "b3956a7cfd547bf33818603860d618c8ff00fad204feb46c0aabee2201a6b9b6",
@@ -26345,6 +26773,7 @@
     "c053b041c1da15e2d419cee29bdc662c6e03b4c1ab7e1b1eee2b3bf41a2e144d",
     "c056fce9d2fa72315ca3a196eab9acd6df91afbcbc0b91fbc9f756a0f75758ea",
     "c10ff0220dcd5c128ecaf1e8dcfce97eb179a32ac331aadc09d7ccd2676d2379",
+    "c156e88ec5640bb95cbb586c2438fb6236388d231f49822fe163dfc81d4f2a2d",
     "c1706af9d70156d4efb373aec00e26582e363e54c49316041570a2ab8494a920",
     "c1c8d22b77d745aa7a6e7c9490e1da2a1547b2e93fb0271bb6e45bea6662c156",
     "c1dfb7739f2b766eb780803364c7d1d9e1d53204e233202f5f71ddb965389911",
@@ -26456,6 +26885,7 @@
     "ea0623a6d8134f8d83571241ac5d85e232510be395b60bd3e4e84e26c77c1e6f",
     "ea686289a6df11233af0dd5e3cc485017f39056f5951db9ead5b8363270ac6fd",
     "ea981252a38f353875500959ba2ee6c387c3b99e93528506fc195a0e19c38a51",
+    "eac99368c67d65b9d1cd61e3930725675e482d615bf3202b6aff54a9150f905e",
     "eb08beeccde18f32467b54fedf3d2ddc4fdab24f144a496b6e1e2f2511c4b4b1",
     "eb556aa4090666f8ed4095e3b03a87feda84c862edd0671dc6e98b263efbdfb4",
     "ebb7cd26cc00624e0049c15062f0c367f89b3cfa4fcf3061d44a0b2cc48ffcb5",
