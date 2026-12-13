@@ -7728,6 +7728,91 @@
         "reasoning_effort": "high"
       }
     },
+    "51989c799b149321724451c6c3bbc5f131d3a092dba3b4d23aca86bfab16b31d": {
+      "api_usage": {
+        "input_tokens": 5396,
+        "output_tokens": 542,
+        "requests": 1,
+        "total_tokens": 5938
+      },
+      "article_focus": "How authorities constrained mourning, media coverage and civic organising after the Tai Po (Wang Fuk Court) fire; censorship, national security enforcement and related arrests.",
+      "article_input": {
+        "available_text_chars": 12687,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "d205b006a2c5c02d36f2490d1ef71e0d83862b2d600969651a6fb12671ff39ce",
+        "text_chars": 12687,
+        "truncated": false
+      },
+      "author": "Hong Kong Free Press",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-13T15:04:17Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The piece documents censorship, policing and prosecutions around remembrance of the Tai Po fire and mentions calls for probes, but it does not substantiate an abuse of an entrusted role committed for private gain or a concrete corrupt benefit. Corruption is not the article's main explanatory focus.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5396,
+          "output_tokens": 542,
+          "requests": 1,
+          "total_tokens": 5938
+        },
+        "article_focus": "How authorities constrained mourning, media coverage and civic organising after the Tai Po (Wang Fuk Court) fire; censorship, national security enforcement and related arrests.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The piece documents censorship, policing and prosecutions around remembrance of the Tai Po fire and mentions calls for probes, but it does not substantiate an abuse of an entrusted role committed for private gain or a concrete corrupt benefit. Corruption is not the article's main explanatory focus.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "How remembering Hong Kong\u2019s deadly Tai Po fire became a \u2018national security matter\u2019",
+      "url": "https://globalvoices.org/2026/12/13/how-remembering-hong-kongs-deadly-tai-po-fire-became-a-national-security-matter/"
+    },
     "52e6bd61c2486d3c208bceb4f3a2e26fdee3e9053c21da3662a09c6e3fbf48dd": {
       "api_usage": {
         "input_tokens": 1329,
@@ -26488,6 +26573,7 @@
     "514f7793f80048d694356ebb0bb158c75aaaebb437b761c65ae0fb56b672e9e7",
     "517345c3038162d346d016951e703091d2fde552f8d2fcbe8a4ea9f7fa45164d",
     "51975c8997028ddee9124c556cb93d8768d161824c9d56112822a8a60c0de21a",
+    "51989c799b149321724451c6c3bbc5f131d3a092dba3b4d23aca86bfab16b31d",
     "52680ab1aa8ef9ae86b6eaa23c46a49dad72dd7585200d4a0c1a900f2bf2481e",
     "52e6bd61c2486d3c208bceb4f3a2e26fdee3e9053c21da3662a09c6e3fbf48dd",
     "5366bddbbf744d8bd15e22755c0e7dabc0bd6a02957687b1d2c409014ea7d533",
