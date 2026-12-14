@@ -1783,6 +1783,91 @@
       "title": "The night watchmen guarding Malaysia\u2019s critically endangered river terrapins",
       "url": "https://news.mongabay.com/2026/11/the-night-watchmen-guarding-malaysias-critically-endangered-river-terrapins/"
     },
+    "101658e83cbc015a03028661381754d15a95fc2a0311235cdf0ac852243d780b": {
+      "api_usage": {
+        "input_tokens": 3372,
+        "output_tokens": 272,
+        "requests": 1,
+        "total_tokens": 3644
+      },
+      "article_focus": "conservation and species discoveries (monkeys)",
+      "article_input": {
+        "available_text_chars": 5155,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "c2ebb41e8e1df77072e44532b7fd2214d26e17cc7c30572fca667920fc74d202",
+        "text_chars": 5155,
+        "truncated": false
+      },
+      "author": "Mongabay.com",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-14T23:32:41Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article focuses on monkey conservation, species discoveries and community conservation successes; it contains no allegation or description of abuse of entrusted power for private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3372,
+          "output_tokens": 272,
+          "requests": 1,
+          "total_tokens": 3644
+        },
+        "article_focus": "conservation and species discoveries (monkeys)",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article focuses on monkey conservation, species discoveries and community conservation successes; it contains no allegation or description of abuse of entrusted power for private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Monkey Day: New species discoveries and hopeful signs for rare monkeys",
+      "url": "https://news.mongabay.com/short-article/2026/12/monkey-day-new-species-discoveries-and-hopeful-signs-for-rare-monkeys/"
+    },
     "117a41b85249be893ae2efcd02607c5fbac388e864ca276dbd7defc305ef98c3": {
       "api_usage": {
         "input_tokens": 959,
@@ -3909,6 +3994,91 @@
       "title": "Quechua community in Peru builds up Andean bear camera trap project on their own reserve",
       "url": "https://news.mongabay.com/2026/11/quechua-community-in-peru-builds-up-andean-bear-camera-trap-project-on-their-own-reserve/"
     },
+    "231c4c9704ab18b3125182f4b6a06e27445163e4041373deac212e342bd8a3a4": {
+      "api_usage": {
+        "input_tokens": 6339,
+        "output_tokens": 392,
+        "requests": 1,
+        "total_tokens": 6731
+      },
+      "article_focus": "Reporting on endangered species conservation impacts from development and hazardous electrical infrastructure, and legal/mitigation responses",
+      "article_input": {
+        "available_text_chars": 15640,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "a3ba89e58d343427a394df4702a88fac4e368757f057470867ec90150e6b96d3",
+        "text_chars": 15640,
+        "truncated": false
+      },
+      "author": "Elizabeth Oliveira",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-14T23:32:23Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports on sloth deaths from habitat loss, development and hazardous power grid infrastructure and legal/mitigation actions. It does not allege misuse of an entrusted role for private gain or any corrupt mechanism (bribery, self-dealing, embezzlement, patronage).",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6339,
+          "output_tokens": 392,
+          "requests": 1,
+          "total_tokens": 6731
+        },
+        "article_focus": "Reporting on endangered species conservation impacts from development and hazardous electrical infrastructure, and legal/mitigation responses",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports on sloth deaths from habitat loss, development and hazardous power grid infrastructure and legal/mitigation actions. It does not allege misuse of an entrusted role for private gain or any corrupt mechanism (bribery, self-dealing, embezzlement, patronage).",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Endangered sloths are being electrocuted in a Brazilian beach town",
+      "url": "https://news.mongabay.com/2026/12/endangered-sloths-are-being-electrocuted-in-a-brazilian-beach-town/"
+    },
     "2391bc38ba09bc0ce3f848bf347a61d7372877b8cf00f63160bb319bc031a446": {
       "api_usage": {
         "input_tokens": 6036,
@@ -5068,6 +5238,184 @@
       "source": "Global Voices",
       "title": "An AI chatbot can explain your rights. But can it get you justice?",
       "url": "https://globalvoices.org/2026/11/18/an-ai-chatbot-can-explain-your-rights-but-can-it-get-you-justice/"
+    },
+    "2d000a3d11f648d9c01d225100e24f39d3994ed512a0e619998f88da73ed4e5b": {
+      "api_usage": {
+        "input_tokens": 3376,
+        "output_tokens": 291,
+        "requests": 1,
+        "total_tokens": 3667
+      },
+      "article_focus": "Obituary/profile celebrating Raoni Metuktire\u2019s life and activism defending the Amazon",
+      "article_input": {
+        "available_text_chars": 5256,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "4a045c68c71923150467e2410eb45773925c390f0b91b43fa3aa5b2922f89661",
+        "text_chars": 5256,
+        "truncated": false
+      },
+      "author": "Rhett Ayers Butler",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-14T23:32:35Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is an obituary/profile of Indigenous leader Raoni Metuktire focused on conservation and activism; it does not allege misuse of an entrusted role or identify any corrupt mechanism or improper private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3376,
+          "output_tokens": 291,
+          "requests": 1,
+          "total_tokens": 3667
+        },
+        "article_focus": "Obituary/profile celebrating Raoni Metuktire\u2019s life and activism defending the Amazon",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is an obituary/profile of Indigenous leader Raoni Metuktire focused on conservation and activism; it does not allege misuse of an entrusted role or identify any corrupt mechanism or improper private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Chief Raoni Metuktire spent his life defending the Amazon",
+      "url": "https://news.mongabay.com/short-article/2026/12/chief-raoni-metuktire-spent-his-life-defending-the-amazon/"
+    },
+    "2de8fd2eb1336ba35b03d1f327113f19d931049e12b44428fbe79749fd261bd9": {
+      "api_usage": {
+        "input_tokens": 2440,
+        "output_tokens": 471,
+        "requests": 1,
+        "total_tokens": 2911
+      },
+      "article_focus": "Report that a Russian-language AI-powered automated hacking system was used in attacks on the Kyiv Independent and dozens of other organisations.",
+      "article_input": {
+        "available_text_chars": 2206,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "9077a4fa24a378ea26c61e14ea38273ca691a96da67554e7cb0bac4e1bd7145c",
+        "text_chars": 2206,
+        "truncated": false
+      },
+      "author": "Max Bernhard",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-14T23:32:46Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [
+        "Skip to content DE A Russian-language AI-powered hacking system was used in the attack on the Ukrainian newspaper Kyiv Independent in early November, according to reporting by CORRECTIV and an analysis by the Swedish",
+        "NGO Qurium. According to the Qurium analysis , which CORRECTIV was able to review in advance, the attackers also targeted dozens of organisations in Ukraine and other countries within a short period of time. Digital",
+        "control panel for AI-powered automated hacking on a server used in the attack on the Kyiv Independent. According to its report, the AI system targeted 118 organisations in a single week. The majority of the targets were"
+      ],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports cyberattacks by an AI-powered hacking system; it does not allege abuse of an entrusted role for private gain or describe a corrupt mechanism. The piece is cybercrime reporting, not corruption reporting.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2440,
+          "output_tokens": 471,
+          "requests": 1,
+          "total_tokens": 2911
+        },
+        "article_focus": "Report that a Russian-language AI-powered automated hacking system was used in attacks on the Kyiv Independent and dozens of other organisations.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [
+          "Skip to content DE A Russian-language AI-powered hacking system was used in the attack on the Ukrainian newspaper Kyiv Independent in early November, according to reporting by CORRECTIV and an analysis by the Swedish",
+          "NGO Qurium. According to the Qurium analysis , which CORRECTIV was able to review in advance, the attackers also targeted dozens of organisations in Ukraine and other countries within a short period of time. Digital",
+          "control panel for AI-powered automated hacking on a server used in the attack on the Kyiv Independent. According to its report, the AI system targeted 118 organisations in a single week. The majority of the targets were"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "Article reports cyberattacks by an AI-powered hacking system; it does not allege abuse of an entrusted role for private gain or describe a corrupt mechanism. The piece is cybercrime reporting, not corruption reporting.",
+        "reasoning_effort": "low"
+      },
+      "source": "CORRECTIV",
+      "title": "Russian hackers used an AI system to attack the Kyiv Independent and others",
+      "url": "https://correctiv.org/en/latest-stories/2026/12/14/russian-hackers-used-an-ai-system-to-attack-the-kyiv-independent-and-others/"
     },
     "2e7e6073134ed9c71c91f3e5910c428704b747dc7e6796bb491e77c28f656444": {
       "api_usage": {
@@ -6941,6 +7289,91 @@
       "title": "A plan to save Bali\u2019s vanishing fireflies takes root in organic farming",
       "url": "https://news.mongabay.com/short-article/2026/11/a-plan-to-save-balis-vanishing-fireflies-takes-root-in-organic-farming/"
     },
+    "4a4956fdbffba27c0bbfa4bbf96e5796ff966ac1623c4e8274a3a9e70dfe7e4d": {
+      "api_usage": {
+        "input_tokens": 5312,
+        "output_tokens": 292,
+        "requests": 1,
+        "total_tokens": 5604
+      },
+      "article_focus": "Reporting on scientific research into vulture diets, ecological role and conservation implications",
+      "article_input": {
+        "available_text_chars": 11184,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "02073a84647497dd5ebbed7cf8c83600e716650c6dcb54e7dbf03b2fb8db890b",
+        "text_chars": 11184,
+        "truncated": false
+      },
+      "author": "Liz Kimbrough",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-14T23:32:38Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports scientific research on vulture diets, ecology and conservation. It contains no allegations or descriptions of abuse of entrusted power or private-gain corruption mechanisms.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5312,
+          "output_tokens": 292,
+          "requests": 1,
+          "total_tokens": 5604
+        },
+        "article_focus": "Reporting on scientific research into vulture diets, ecological role and conservation implications",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports scientific research on vulture diets, ecology and conservation. It contains no allegations or descriptions of abuse of entrusted power or private-gain corruption mechanisms.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "DNA swabs reveal vultures\u2019 mysterious eating habits, and whales are on the menu",
+      "url": "https://news.mongabay.com/2026/12/dna-swabs-reveal-vultures-mysterious-eating-habits-and-whales-are-on-the-menu/"
+    },
     "4b5820e35b60ab0eeff40fc88150309090db155b15634ccb61160e81c9cd546d": {
       "api_usage": {
         "input_tokens": 1484,
@@ -7546,6 +7979,91 @@
       "source": "Mongabay",
       "title": "Finding sharks unknown to science but familiar to fishers",
       "url": "https://news.mongabay.com/short-article/2026/12/finding-sharks-unknown-to-science-but-familiar-to-fishers-3/"
+    },
+    "50a6f459fb65eed75f486af331ac9da3278ce980e9837195aa371441a8addb64": {
+      "api_usage": {
+        "input_tokens": 5229,
+        "output_tokens": 388,
+        "requests": 1,
+        "total_tokens": 5617
+      },
+      "article_focus": "Report on survey results and conservation implications for erect-crested penguin populations",
+      "article_input": {
+        "available_text_chars": 10985,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "5d08773810c9b0a2e67e6401368cfa33eb5211c68301fa274128f697f818f8de",
+        "text_chars": 10985,
+        "truncated": false
+      },
+      "author": "Jeremy Hance",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-14T23:32:19Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is a scientific/natural-history report on erect-crested penguin population surveys and drivers of decline (climate change, predation, landslides). It contains no allegation or description of abuse of an entrusted role or an improper private benefit.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5229,
+          "output_tokens": 388,
+          "requests": 1,
+          "total_tokens": 5617
+        },
+        "article_focus": "Report on survey results and conservation implications for erect-crested penguin populations",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is a scientific/natural-history report on erect-crested penguin population surveys and drivers of decline (climate change, predation, landslides). It contains no allegation or description of abuse of an entrusted role or an improper private benefit.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Survey of world\u2019s least-known penguin finds boom and bust in the sub-Antarctic Pacific",
+      "url": "https://news.mongabay.com/2026/12/survey-of-worlds-least-known-penguin-finds-boom-and-bust-in-the-sub-antarctic-pacific/"
     },
     "514b06529cd742d2ad397e8c5343cec71126ba93e5ea0332d8eb3c73b56291d3": {
       "api_usage": {
@@ -8228,6 +8746,91 @@
       "source": "Mongabay",
       "title": "Indonesia\u2019s latest fire crackdown raises questions over corporate accountability",
       "url": "https://news.mongabay.com/2026/12/indonesias-latest-fire-crackdown-raises-questions-over-corporate-accountability/"
+    },
+    "56e77d79948e5c1a5e37fd266fe09fac327a0e2816fc7e6647fdf08a7941dcb0": {
+      "api_usage": {
+        "input_tokens": 4766,
+        "output_tokens": 282,
+        "requests": 1,
+        "total_tokens": 5048
+      },
+      "article_focus": "environmental reporting on mangrove restoration and species rediscovery",
+      "article_input": {
+        "available_text_chars": 9671,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "380356450fd432ea62b373aef6c63b26555a43085849a6723d9a1fe6a3a6e645",
+        "text_chars": 9671,
+        "truncated": false
+      },
+      "author": "Anna Weekes",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-14T23:32:12Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on mangrove restoration and wildlife (rediscovery of a crab). It contains no allegation or depiction of abuse of entrusted power or private gain linked to that abuse; corruption is not a subject or explanation in the text.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4766,
+          "output_tokens": 282,
+          "requests": 1,
+          "total_tokens": 5048
+        },
+        "article_focus": "environmental reporting on mangrove restoration and species rediscovery",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on mangrove restoration and wildlife (rediscovery of a crab). It contains no allegation or depiction of abuse of entrusted power or private gain linked to that abuse; corruption is not a subject or explanation in the text.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "In South Africa, sighting of long-lost crab highlights a new way to assess mangrove restoration",
+      "url": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/"
     },
     "570d9768184970e6b98f787920c5fa0f70ec6e93c2059d93c6e004b92d071287": {
       "api_usage": {
@@ -11430,6 +12033,91 @@
       "title": "Trump signs controversial BAAJA legislation to speed up energy permitting",
       "url": "https://news.mongabay.com/short-article/2026/12/trump-signs-controversial-baaja-legislation-to-speed-up-energy-permitting/"
     },
+    "6e7311bc7b2c275a4ee9fdabbfb27268f3e59d7e7fbb97b4242287d99ecf1c11": {
+      "api_usage": {
+        "input_tokens": 3812,
+        "output_tokens": 459,
+        "requests": 1,
+        "total_tokens": 4271
+      },
+      "article_focus": "How corporate control of seeds threatens farmers\u2019 autonomy, seed sovereignty and impacts of seed industry regulation and corporate power",
+      "article_input": {
+        "available_text_chars": 7721,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "164f2efc5111fd17d8300339ef06094a553c2c3bd43b1c7d2cfc381788f71606",
+        "text_chars": 7721,
+        "truncated": false
+      },
+      "author": "Carlos E. Flores",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-14T23:32:09Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "industrial_policy_or_competition",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article discusses corporate influence over seed regulation and the economic/political power of the seed industry, but it does not allege a concrete abuse of an entrusted public or fiduciary role (e.g., bribery, embezzlement, self-dealing by officials) nor identify a specific improper private gain tied to misuse of entrusted power. Thus it does not meet the strict corruption criteria.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3812,
+          "output_tokens": 459,
+          "requests": 1,
+          "total_tokens": 4271
+        },
+        "article_focus": "How corporate control of seeds threatens farmers\u2019 autonomy, seed sovereignty and impacts of seed industry regulation and corporate power",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "industrial_policy_or_competition",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article discusses corporate influence over seed regulation and the economic/political power of the seed industry, but it does not allege a concrete abuse of an entrusted public or fiduciary role (e.g., bribery, embezzlement, self-dealing by officials) nor identify a specific improper private gain tied to misuse of entrusted power. Thus it does not meet the strict corruption criteria.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "How corporate control of seeds threatens farmers\u2019 autonomy in Bolivia",
+      "url": "https://globalvoices.org/2026/12/14/how-corporate-control-of-seeds-threatens-farmers-autonomy-in-bolivia/"
+    },
     "6e85e3ab0d6dee7e5e852b672bef2a5eff9a4b8df14d2b297c57b5ecd71ad130": {
       "api_usage": {
         "input_tokens": 1542,
@@ -12805,6 +13493,91 @@
       "source": "Mongabay",
       "title": "Can blackouts happen underwater too?",
       "url": "https://news.mongabay.com/short-article/2026/12/can-blackouts-happen-underwater-too/"
+    },
+    "7d317ac6fe9b585317be4cc670addf78b42fc0bf91bed0eafab2fbe82d0a4471": {
+      "api_usage": {
+        "input_tokens": 4493,
+        "output_tokens": 488,
+        "requests": 1,
+        "total_tokens": 4981
+      },
+      "article_focus": "Call for transparency and scientific, legal safeguards before relocating critically endangered Javan rhinos; concerns that relocation could enable extractive uses of protected land.",
+      "article_input": {
+        "available_text_chars": 9419,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "0ae2b70f7265b7439cc1ff07a847682dd973b1b5679b685eec18fd9156c34562",
+        "text_chars": 9419,
+        "truncated": false
+      },
+      "author": "Ahmad Novindri Aji SukmaR. Bayu Perdana",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-14T23:32:31Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The piece is an opinion on conservation and transparency around a proposed rhino translocation. It raises concerns and potential risks that relocation could be used to justify extractive uses, but does not allege or document misuse of an entrusted role or a concrete private benefit tied to such misuse.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4493,
+          "output_tokens": 488,
+          "requests": 1,
+          "total_tokens": 4981
+        },
+        "article_focus": "Call for transparency and scientific, legal safeguards before relocating critically endangered Javan rhinos; concerns that relocation could enable extractive uses of protected land.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The piece is an opinion on conservation and transparency around a proposed rhino translocation. It raises concerns and potential risks that relocation could be used to justify extractive uses, but does not allege or document misuse of an entrusted role or a concrete private benefit tied to such misuse.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Indonesia must provide more information before moving Javan rhinos (commentary)",
+      "url": "https://news.mongabay.com/2026/12/indonesia-must-provide-more-information-before-moving-javan-rhinos-commentary/"
     },
     "7d32d56b8063265c78ca9c889aa6a35330c81f28e3c53ab62cdb69a29013bcd7": {
       "api_usage": {
@@ -24251,6 +25024,91 @@
       "title": "Study reveals rising \u2018double threat\u2019 of wildfire smoke and heatwaves in Indonesia",
       "url": "https://news.mongabay.com/2026/11/study-reveals-rising-double-threat-of-wildfire-smoke-and-heatwaves-in-indonesia/"
     },
+    "e6bd82ecbfe5e4a38deb337f3019969029f626cfd1d99fff96cee9ae2a3bc05f": {
+      "api_usage": {
+        "input_tokens": 4215,
+        "output_tokens": 400,
+        "requests": 1,
+        "total_tokens": 4615
+      },
+      "article_focus": "Report on the discovery and scientific documentation of rhodolith beds (a marine ecosystem) near Rio de Janeiro, including ecological importance and threats.",
+      "article_input": {
+        "available_text_chars": 7468,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "a812522d8328351dadcc01c8f5e6bf1180b1e7d49b091ff064f28fa5d540a3a1",
+        "text_chars": 7468,
+        "truncated": false
+      },
+      "author": "Luiza Franco",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-14T23:32:27Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article describes the discovery and documentation of rhodolith beds near Rio de Janeiro and related ecological research and threats (oil extraction, trawling, algae mining). It does not allege abuse of an entrusted role, self-dealing, bribery, diversion of public resources, or any concrete corrupt mechanism or improper private benefit tied to misuse of authority.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4215,
+          "output_tokens": 400,
+          "requests": 1,
+          "total_tokens": 4615
+        },
+        "article_focus": "Report on the discovery and scientific documentation of rhodolith beds (a marine ecosystem) near Rio de Janeiro, including ecological importance and threats.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article describes the discovery and documentation of rhodolith beds near Rio de Janeiro and related ecological research and threats (oil extraction, trawling, algae mining). It does not allege abuse of an entrusted role, self-dealing, bribery, diversion of public resources, or any concrete corrupt mechanism or improper private benefit tied to misuse of authority.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Rio\u2019s \u2018pink Amazon\u2019: Fishermen and a biologist team up to document a hidden reef",
+      "url": "https://news.mongabay.com/2026/12/rios-pink-amazon-fishermen-and-a-biologist-team-up-to-document-a-hidden-reef/"
+    },
     "e6d670bde16f2a9c69f5dd473c42a4850b36bfff3fd65ab32c54c03c05b1f442": {
       "api_usage": {
         "input_tokens": 3346,
@@ -24371,6 +25229,91 @@
       "source": "ICIJ",
       "title": "Anatomy of a Chinese loanbook",
       "url": "https://www.icij.org/investigations/china-capital/anatomy-of-a-chinese-loanbook/"
+    },
+    "e9134299ff2d0ac61525b25c07def8de19fed1357eafbb008d78726180749817": {
+      "api_usage": {
+        "input_tokens": 6945,
+        "output_tokens": 357,
+        "requests": 1,
+        "total_tokens": 7302
+      },
+      "article_focus": "wildlife conservation/conflict reporting (wolf comeback, livestock attacks, poaching, social media incitement)",
+      "article_input": {
+        "available_text_chars": 17542,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "4f54a7adf0559260e7da3a666a876ca305d8216a707f709b0b9d8544a1f9ff41",
+        "text_chars": 17542,
+        "truncated": false
+      },
+      "author": "Laurel Neme",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-14T23:32:16Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports wildlife comeback, illegal poaching and social-media-driven hostility toward wolves; it does not allege abuse of an entrusted role for private gain or any corrupt mechanism linking entrusted power to improper benefit.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6945,
+          "output_tokens": 357,
+          "requests": 1,
+          "total_tokens": 7302
+        },
+        "article_focus": "wildlife conservation/conflict reporting (wolf comeback, livestock attacks, poaching, social media incitement)",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports wildlife comeback, illegal poaching and social-media-driven hostility toward wolves; it does not allege abuse of an entrusted role for private gain or any corrupt mechanism linking entrusted power to improper benefit.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Wolves in the Netherlands: Comeback, contempt and coexistence",
+      "url": "https://news.mongabay.com/2026/12/wolves-in-the-netherlands-comeback-contempt-and-coexistence/"
     },
     "e93629b93a2b0cb382bd8a8f41a23dcb588c3ad384a36ccf4d660f158907593a": {
       "api_usage": {
@@ -26747,6 +27690,7 @@
     "0f97381b848f020e989af3bb68ac6b91dd7027fbbdfec103392989b937e946e1",
     "0fe33d20dee219f95c54cffa247db5233d3b1f3f33c2c79a88f2f5960e0c26e4",
     "101573aa09b177a1f82cff3f2c62e587a839f6bb16c985ff2a91289f0d55182d",
+    "101658e83cbc015a03028661381754d15a95fc2a0311235cdf0ac852243d780b",
     "10c8fc9521036b1c3a749ead05643a959e363bb7a3a9e91c752433bf836cf821",
     "10fdbfd9e020b7a28d7dca9e94e7edb50ab1703b1bafe60b77f8cd9701e4411b",
     "117a41b85249be893ae2efcd02607c5fbac388e864ca276dbd7defc305ef98c3",
@@ -26797,6 +27741,7 @@
     "224b48684b87d94500b08a0a6cfb39202ec64b8d06b2c46fa053770447100e6d",
     "22bb7bfae18c6894ffe909963039c961cb9a538875a1abd3c1e6237bc2ea2dca",
     "22bf9e388ecd4b17bac41f744204e3eae6cf438340a2713dfd33b00a7ecb1acb",
+    "231c4c9704ab18b3125182f4b6a06e27445163e4041373deac212e342bd8a3a4",
     "2391bc38ba09bc0ce3f848bf347a61d7372877b8cf00f63160bb319bc031a446",
     "250b48593eb86ab206d04acafc0e70051ce5fd76ee47ec31881a195d2992e370",
     "252624f88b56db4d806c5090b1b5d4aeec533e8c23ae23574ff2ff99be4666fd",
@@ -26825,8 +27770,10 @@
     "2b9ff46a0d5193c1c5b98f826c26c7b0ff8c30cd6fac65137d8e1b233e0a0d3f",
     "2bf25838eae737264a88bcf47a1b675d7769bad9378d0e81cef00bb2987be75a",
     "2c6909ee8a217daca897f52c9989b3707f8d0f674905f60f7dd0e88ccc661395",
+    "2d000a3d11f648d9c01d225100e24f39d3994ed512a0e619998f88da73ed4e5b",
     "2d6e89728dba8ad52ff6b340e567284def611bd07f4e8868436b56ed8cf4a5c0",
     "2dce151e180e653c918188e0bd7fb5e67b06efac8b264a23994b5be32f24d28d",
+    "2de8fd2eb1336ba35b03d1f327113f19d931049e12b44428fbe79749fd261bd9",
     "2e7e6073134ed9c71c91f3e5910c428704b747dc7e6796bb491e77c28f656444",
     "2eed5c5afd63e5f5d765615bd54b45c23332925106fcc5ce4585ca49e3b569ac",
     "2f9035c46468d5014dac7192fee61c88a2f5c1d5e4b790a06f40e126b3e72dd7",
@@ -26889,6 +27836,7 @@
     "49604a5d46ecf2bd7044a6870a3c43c15a879f38465d7e5736e97d9e82adb1e7",
     "49ca48dfd7e50ea269bacf7ba48a2138947ae57c0d33ac2e3ecc67319c9b3168",
     "4a132d1169f022ec0362aa9ab1d77ff7dd978777fdf4988c9a4bd87368fb4f5c",
+    "4a4956fdbffba27c0bbfa4bbf96e5796ff966ac1623c4e8274a3a9e70dfe7e4d",
     "4b5820e35b60ab0eeff40fc88150309090db155b15634ccb61160e81c9cd546d",
     "4b5bf258ea2e93cf931d2e958313d72e076689ba8bcce8bb67bd4b9f5ad7734c",
     "4b606e171a7551dd0bb258f685ee9021466688600f7cadeab0cb5b4a6032bad9",
@@ -26901,6 +27849,7 @@
     "4f4aeba905ded89aba4b630a5266836ee24e70638645251202f762641b260fb7",
     "4f8abe3e96ab31ad68ab990d43e01016caf8bafb4eb312997632dd615a9dc85b",
     "50383df571faed352bb52a1be4a9b2c5c6f23d8393a59d2f11a7a98ed1b831c3",
+    "50a6f459fb65eed75f486af331ac9da3278ce980e9837195aa371441a8addb64",
     "50e81e4e4ba9ddfc7d0c35564e74dbd89381da7290bd13dea606bbab8a7b0679",
     "514b06529cd742d2ad397e8c5343cec71126ba93e5ea0332d8eb3c73b56291d3",
     "514f7793f80048d694356ebb0bb158c75aaaebb437b761c65ae0fb56b672e9e7",
@@ -26916,6 +27865,7 @@
     "54e9eed7436c367cb920d5d6b8feea2b0f6d8ac897b5073bf6b15742ce351ad1",
     "5615c09ee016541a9ff354ffe2eafeac0ff7c1964b33cb8d5660378340feef4e",
     "567048c6690d7508eb65d905685dda2c27913debb6e77c73c4846620ca62f0a6",
+    "56e77d79948e5c1a5e37fd266fe09fac327a0e2816fc7e6647fdf08a7941dcb0",
     "570d9768184970e6b98f787920c5fa0f70ec6e93c2059d93c6e004b92d071287",
     "575363f772f18e74ca7548e3f396e74cf12a28cfd8d8843331647bc7b8b80615",
     "57ecd8d088a91cfbe03f17650e2f962e04f95d0e5bf2b7ddbfcaf90cdf7c03b9",
@@ -26986,6 +27936,7 @@
     "6e51fe1ebaa3d1b67e70b34a7436bf9ba1fc1c1def11303ca3f2ad7520edfc36",
     "6e6c4d096e5f342071f6cabc7bc93b3bda1021a6bba9dc24db99ce3264018a61",
     "6e6e2665f8b20511697451fa216bdffcf27201d1fa92d1fb88bed3008f8ce998",
+    "6e7311bc7b2c275a4ee9fdabbfb27268f3e59d7e7fbb97b4242287d99ecf1c11",
     "6e85e3ab0d6dee7e5e852b672bef2a5eff9a4b8df14d2b297c57b5ecd71ad130",
     "6f64491ec6d2550ed68ce58425e2eaeca53a74342e736b412b2d92c574c78e68",
     "70143b052a4b81a2d506de23b22dbc80be2ccca3155e70baf0a5d9d070d1a878",
@@ -27022,6 +27973,7 @@
     "7ca63eb503b7f2412a1a88318387b11f92ab87ad5b60fbc7d2674c97fd0a250f",
     "7d01349c9e57fb593c1ef3466034549afb481bfc50059eab704d2b5fe2d2c725",
     "7d149e884630ea9f5d319ae6c7609bbac736709d7dbd439533e059013e8dd27a",
+    "7d317ac6fe9b585317be4cc670addf78b42fc0bf91bed0eafab2fbe82d0a4471",
     "7d32d56b8063265c78ca9c889aa6a35330c81f28e3c53ab62cdb69a29013bcd7",
     "7db86dc389cdd80a8cae9a37b1ec918a1364266049bdfdab9d47f83be3775411",
     "7e04c5ab2c3142ce18641b80132b3ec4b6560e63f3bbdb0784bacfd07299304a",
@@ -27296,9 +28248,11 @@
     "e64217509b7a416959bbee28778ddb00d81b6eeef6f1069cf7b9b9c8ab96b933",
     "e665e5326c26ae7ea8377d54abba4f011e79e3da8f10540942db63174af663a5",
     "e6bbdb5540fd96331a57e7811e6a5b4e72eafc0ea7bd77c7f6e7a03e26c92140",
+    "e6bd82ecbfe5e4a38deb337f3019969029f626cfd1d99fff96cee9ae2a3bc05f",
     "e6d670bde16f2a9c69f5dd473c42a4850b36bfff3fd65ab32c54c03c05b1f442",
     "e736fc7febbfc54e187992cfd79dabb1803f6a20fa4164b43aeee9db506833a7",
     "e83f386a00584013c89a5b33b4cdad96786f110307887194b5cfa5242d933ae3",
+    "e9134299ff2d0ac61525b25c07def8de19fed1357eafbb008d78726180749817",
     "e93629b93a2b0cb382bd8a8f41a23dcb588c3ad384a36ccf4d660f158907593a",
     "e99f155d16db74e86ecf04558fc0357d496b3926434add621d8c0d9bd3545ff0",
     "e9b4a61357576b6cf0a2a537c78fc257338e373c70294fd4ff1e850288f8df4a",
