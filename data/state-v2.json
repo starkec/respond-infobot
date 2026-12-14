@@ -5,90 +5,90 @@
       {
         "api_usage": {
           "input_tokens": 3970,
-          "output_tokens": 2342,
+          "output_tokens": 2050,
           "requests": 2,
-          "total_tokens": 6312
+          "total_tokens": 6020
         },
         "case": "public_kickbacks",
         "decision": "publish",
         "expected": "publish",
-        "reason": "The article's main subject is a prosecutors' investigation alleging the mayor abused her procurement authority to steer contracts in exchange for payments to her personal account and a shell company, which meets the definition of corruption (abuse of entrusted power for private gain).",
+        "reason": "The article reports prosecutors' allegation that a mayor, who was responsible for awarding public contracts, steered procurement to a supplier in exchange for payments traced to her personal account and a shell company she controlled \u2014 a clear alleged abuse of entrusted power for private gain and the main subject is corruption reporting.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 3968,
-          "output_tokens": 2940,
+          "output_tokens": 2832,
           "requests": 2,
-          "total_tokens": 6908
+          "total_tokens": 6800
         },
         "case": "private_embezzlement",
         "decision": "publish",
         "expected": "publish",
-        "reason": "The article reports investigators' allegation that a private company's treasurer, entrusted with staff pension assets, secretly transferred those assets to his own investment company and concealed the transfers for personal enrichment. This establishes abuse of an entrusted role, private gain, and the article's primary focus is the alleged embezzlement.",
+        "reason": "The article alleges a private company treasurer, entrusted with staff pension assets, secretly transferred those assets to his own investment company and concealed the transfers for personal enrichment. This is direct reporting of private-sector embezzlement (abuse of entrusted power for private gain).",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 1854,
-          "output_tokens": 450,
+          "output_tokens": 541,
           "requests": 1,
-          "total_tokens": 2304
+          "total_tokens": 2395
         },
         "case": "foreign_disinformation",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article is about foreign-state disinformation and volunteer media-literacy efforts; it explicitly reports no bribery, diverted resources, self-dealing or illicit financing. No abuse of an entrusted role or private gain is alleged, so it does not meet the corruption definition.",
+        "reason": "Article focuses on combating foreign disinformation and media literacy; it explicitly reports no bribery, diverted resources, self-dealing or illicit financing. No abuse of an entrusted role or private gain is alleged, so it does not meet the corruption criteria.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1857,
-          "output_tokens": 599,
+          "output_tokens": 531,
           "requests": 1,
-          "total_tokens": 2456
+          "total_tokens": 2388
         },
         "case": "industrial_subsidies",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article describes state bank financing under industrial policy and a competition probe about subsidies; it explicitly states there are no allegations of self-dealing, kickbacks or diversion. The piece is about industrial policy/competition, not abuse of entrusted power for private gain.",
+        "reason": "Article describes state-bank financing under industrial policy and competition concerns about subsidies/preferential loans; it explicitly denies allegations of self-dealing or diversion. No entrusted-power abuse for private gain is alleged and corruption is not the article's main focus.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1862,
-          "output_tokens": 447,
+          "output_tokens": 382,
           "requests": 1,
-          "total_tokens": 2309
+          "total_tokens": 2244
         },
         "case": "harmful_business",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article documents platform moderation failures and revenue from harmful content but explicitly states no bribery, embezzlement, self-dealing or misuse of delegated authority; it does not allege abuse of entrusted power for private gain.",
+        "reason": "Article reports platform moderation failures and harm; it explicitly states there is no bribery, embezzlement, self-dealing or corrupt misuse of delegated authority, so it does not meet the corruption definition.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1889,
-          "output_tokens": 662,
+          "output_tokens": 492,
           "requests": 1,
-          "total_tokens": 2551
+          "total_tokens": 2381
         },
         "case": "illustrative_anecdote",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article is advocacy for journalism funding that only cites a past corruption conviction illustratively; corruption is not the article's main focus (so it fails the substantive_corruption_coverage criterion).",
+        "reason": "Article is an advocacy commentary arguing for journalism funding; corruption is mentioned only as an illustrative past case. The piece\u2019s main focus is not reporting or analysis of corruption, so it fails the substantive_corruption_coverage criterion.",
         "status": "passed",
         "verified": false
       }
     ],
     "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-    "date": "2026-12-13",
+    "date": "2026-12-14",
     "prompt_delivery": [
       {
         "model": "gpt-5-mini",
@@ -340,6 +340,91 @@
       "source": "Mongabay",
       "title": "Philippine corn farmers investigate links between chemical farming and soil erosion",
       "url": "https://news.mongabay.com/2026/11/philippine-corn-farmers-investigate-links-between-chemical-farming-and-soil-erosion/"
+    },
+    "043f1f106b9c8038e726296a9ad6933bb745899cb5215e2597a21adf74e49d92": {
+      "api_usage": {
+        "input_tokens": 5440,
+        "output_tokens": 391,
+        "requests": 1,
+        "total_tokens": 5831
+      },
+      "article_focus": "How young Bangladeshi climate advocates engaged at COP31, their priorities (finance, fossil fuel phase-out, participation), and the conference outcomes for Bangladesh",
+      "article_input": {
+        "available_text_chars": 12431,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "67e40ba3e3d0aff8f8eddc95c5095ee3153526fae02a590db2c1eaebb783469b",
+        "text_chars": 12431,
+        "truncated": false
+      },
+      "author": "Usraat Fahmidah",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-14T05:43:25Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports on youth climate advocacy and COP31 outcomes and climate finance pledges. It does not allege or describe misuse of an entrusted role for private gain, nor a concrete corrupt benefit or corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5440,
+          "output_tokens": 391,
+          "requests": 1,
+          "total_tokens": 5831
+        },
+        "article_focus": "How young Bangladeshi climate advocates engaged at COP31, their priorities (finance, fossil fuel phase-out, participation), and the conference outcomes for Bangladesh",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports on youth climate advocacy and COP31 outcomes and climate finance pledges. It does not allege or describe misuse of an entrusted role for private gain, nor a concrete corrupt benefit or corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "What COP31 did (and didn\u2019t) deliver for young Bangladesh climate advocates",
+      "url": "https://news.mongabay.com/2026/12/what-cop31-did-and-didnt-deliver-for-young-bangladesh-climate-advocates/"
     },
     "0504d4aa5e10bdaee7d279731a1dc45f35c180b9ac5fefe3074ef45c3974fad7": {
       "api_usage": {
@@ -10771,6 +10856,167 @@
       "source": "Mongabay",
       "title": "Renovated BUGarium in the US aims to connect people and insects",
       "url": "https://news.mongabay.com/short-article/2026/11/renovated-bugarium-in-the-us-aims-to-connect-people-and-insects/"
+    },
+    "6c2b5fae3b25a23ae57bd3818718e9893871f6707a8beed3e3cd980275d44304": {
+      "api_usage": {
+        "input_tokens": 12702,
+        "output_tokens": 7289,
+        "requests": 2,
+        "total_tokens": 19991
+      },
+      "article_focus": "Investigation linking U.S. RV industry plywood suppliers to deforestation and alleged illegal logging in Indonesian Borneo and related supply-chain laundering.",
+      "article_input": {
+        "available_text_chars": 15312,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "d297e9415ef20bc53cda7a1a1b76ee24add62278774bfef1e3d7abe337252f40",
+        "text_chars": 15312,
+        "truncated": false
+      },
+      "author": "Hans Nicholas Jong",
+      "benefit_type": "diverted_entrusted_assets",
+      "checked_at": "2026-12-14T05:44:08Z",
+      "checks": {
+        "abuse_of_entrusted_power": true,
+        "private_gain": true,
+        "substantive_corruption_coverage": true
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "embezzlement_or_diversion",
+      "corruption_case": {
+        "actor": "PT Tanjung Redeb Hutani (TRH)",
+        "alleged_abuse": "Logging at least 2,684 hectares of forest inside the area it had designated as protected and selling the resulting timber while recording it as plantation clearing",
+        "beneficiary": "TRH and downstream timber processors/exporters (e.g., Basirih Industrial and exporters supplying the U.S. RV market)",
+        "entrusted_role": "Concession holder responsible for managing and protecting the Suaran area (designated as protected in its 2023 work plan)",
+        "improper_benefit": "Proceeds from sale of at least 66,158 cubic meters of natural-forest logs (commercial profit from illegally logged timber)"
+      },
+      "coverage_type": "corruption_reporting",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [
+          "than we had previously imagined.\u201d The three mills had bought timber from at least six companies holding permits to clear natural forest in their concessions in Indonesian Borneo, according to the investigation. One",
+          "remaining forest blocks, Suaran, lies inside TRH\u2019s concession. According to the report, the company\u2019s 2023 annual work plan explicitly designated Suaran as a protected area ( kawasan lindung ). Nevertheless, satellite"
+        ],
+        "private_gain": [
+          "imagery analyzed by Earthsight and Auriga showed that TRH logged at least 2,684 hectares (6,632 acres) of protected forest between October 2022 and July 2024. In 2024 alone, TRH sold at least 66,158 cubic meters (2.3",
+          "million cubic feet) of natural-forest logs, nearly all of which the investigators say came from the protected area. Yet buyers recorded the timber in official documents as originating from land clearing or preparation"
+        ],
+        "substantive_corruption_coverage": [
+          "JAKARTA \u2014 American recreational vehicle (RV) makers sell the promise of getting closer to nature. But a new investigation by two environmental groups suggests that the plywood used in their vehicles may be contributing",
+          "remaining forest blocks, Suaran, lies inside TRH\u2019s concession. According to the report, the company\u2019s 2023 annual work plan explicitly designated Suaran as a protected area ( kawasan lindung ). Nevertheless, satellite",
+          "harvested in violation of the laws of the country where the trees were cut. The investigators say TRH\u2019s logging violated Indonesian forestry rules because the company had designated Suaran as a protected area in its own"
+        ]
+      },
+      "decision": "publish",
+      "evidence": [
+        "remaining forest blocks, Suaran, lies inside TRH\u2019s concession. According to the report, the company\u2019s 2023 annual work plan explicitly designated Suaran as a protected area ( kawasan lindung ). Nevertheless, satellite",
+        "imagery analyzed by Earthsight and Auriga showed that TRH logged at least 2,684 hectares (6,632 acres) of protected forest between October 2022 and July 2024. In 2024 alone, TRH sold at least 66,158 cubic meters (2.3",
+        "million cubic feet) of natural-forest logs, nearly all of which the investigators say came from the protected area. Yet buyers recorded the timber in official documents as originating from land clearing or preparation"
+      ],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article documents companies logging areas they were contractually/legally obliged to protect, selling the timber (mislabelled as plantation clearing) into supply chains serving U.S. RV makers, and it centers on an investigation and calls for legal probes.",
+      "reasoning_effort": "high",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6223,
+          "output_tokens": 913,
+          "requests": 1,
+          "total_tokens": 7136
+        },
+        "article_focus": "investigative reporting linking illegal/deforestation timber supply chains to major RV industry buyers",
+        "benefit_type": "diverted_entrusted_assets",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "embezzlement_or_diversion",
+        "corruption_case": {
+          "actor": "PT Tanjung Redeb Hutani (TRH)",
+          "alleged_abuse": "logging of the Suaran protected forest block despite listing it as protected in TRH\u2019s 2023 work plan",
+          "beneficiary": "TRH (and downstream timber buyers/processors and plywood exporters supplying the RV industry)",
+          "entrusted_role": "holder/manager of a timber concession with an annual work plan designating a protected area (kawasan lindung)",
+          "improper_benefit": "sales of natural-forest logs (timber) and subsequent profits from timber sold and processed into lauan plywood for export"
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "remaining forest blocks, Suaran, lies inside TRH\u2019s concession. According to the report, the company\u2019s 2023 annual work plan explicitly designated Suaran as a protected area ( kawasan lindung ). Nevertheless, satellite",
+            "imagery analyzed by Earthsight and Auriga showed that TRH logged at least 2,684 hectares (6,632 acres) of protected forest between October 2022 and July 2024. In 2024 alone, TRH sold at least 66,158 cubic meters (2.3"
+          ],
+          "private_gain": [
+            "imagery analyzed by Earthsight and Auriga showed that TRH logged at least 2,684 hectares (6,632 acres) of protected forest between October 2022 and July 2024. In 2024 alone, TRH sold at least 66,158 cubic meters (2.3",
+            "in a timber plantation concession. Eleven Indonesian timber processors bought logs from TRH in 2024. Two exported lauan plywood to the U.S. One of them, Basirih Industrial, bought 10,981 cubic meters (387,790 cubic",
+            "feet) of TRH timber and sold plywood to three companies serving the RV industry: Northwest Hardwoods, Affiliated Resources and Canusa Wood Products. Calls for action The U.S. Lacey Act prohibits trade in timber products"
+          ],
+          "substantive_corruption_coverage": [
+            "JAKARTA \u2014 American recreational vehicle (RV) makers sell the promise of getting closer to nature. But a new investigation by two environmental groups suggests that the plywood used in their vehicles may be contributing",
+            "Borneo, including one accused of illegally logging an area it was required to protect. The report , published Nov. 30 by U.K.-based nonprofit Earthsight and Indonesian environmental group Auriga Nusantara, expands on",
+            "feet) of TRH timber and sold plywood to three companies serving the RV industry: Northwest Hardwoods, Affiliated Resources and Canusa Wood Products. Calls for action The U.S. Lacey Act prohibits trade in timber products"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "Borneo, including one accused of illegally logging an area it was required to protect. The report , published Nov. 30 by U.K.-based nonprofit Earthsight and Indonesian environmental group Auriga Nusantara, expands on",
+          "remaining forest blocks, Suaran, lies inside TRH\u2019s concession. According to the report, the company\u2019s 2023 annual work plan explicitly designated Suaran as a protected area ( kawasan lindung ). Nevertheless, satellite",
+          "imagery analyzed by Earthsight and Auriga showed that TRH logged at least 2,684 hectares (6,632 acres) of protected forest between October 2022 and July 2024. In 2024 alone, TRH sold at least 66,158 cubic meters (2.3"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "The article reports an investigation alleging timber concession holders logged protected/high-conservation forest despite responsibilities in their management plans, and that the timber was sold into supply chains serving U.S. RV makers \u2014 showing entrusted-role misuse and private benefit from that misuse; corruption is a main explanatory mechanism of the harms described.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "America\u2019s RV industry linked to deforestation in Indonesian Borneo, investigation finds",
+      "url": "https://news.mongabay.com/2026/12/americas-rv-industry-linked-to-deforestation-in-indonesian-borneo-investigation-finds/",
+      "verification": {
+        "api_usage": {
+          "input_tokens": 6479,
+          "output_tokens": 6376,
+          "requests": 1,
+          "total_tokens": 12855
+        },
+        "article_focus": "Investigation linking U.S. RV industry plywood suppliers to deforestation and alleged illegal logging in Indonesian Borneo and related supply-chain laundering.",
+        "benefit_type": "diverted_entrusted_assets",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "embezzlement_or_diversion",
+        "corruption_case": {
+          "actor": "PT Tanjung Redeb Hutani (TRH)",
+          "alleged_abuse": "Logging at least 2,684 hectares of forest inside the area it had designated as protected and selling the resulting timber while recording it as plantation clearing",
+          "beneficiary": "TRH and downstream timber processors/exporters (e.g., Basirih Industrial and exporters supplying the U.S. RV market)",
+          "entrusted_role": "Concession holder responsible for managing and protecting the Suaran area (designated as protected in its 2023 work plan)",
+          "improper_benefit": "Proceeds from sale of at least 66,158 cubic meters of natural-forest logs (commercial profit from illegally logged timber)"
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "than we had previously imagined.\u201d The three mills had bought timber from at least six companies holding permits to clear natural forest in their concessions in Indonesian Borneo, according to the investigation. One",
+            "remaining forest blocks, Suaran, lies inside TRH\u2019s concession. According to the report, the company\u2019s 2023 annual work plan explicitly designated Suaran as a protected area ( kawasan lindung ). Nevertheless, satellite"
+          ],
+          "private_gain": [
+            "imagery analyzed by Earthsight and Auriga showed that TRH logged at least 2,684 hectares (6,632 acres) of protected forest between October 2022 and July 2024. In 2024 alone, TRH sold at least 66,158 cubic meters (2.3",
+            "million cubic feet) of natural-forest logs, nearly all of which the investigators say came from the protected area. Yet buyers recorded the timber in official documents as originating from land clearing or preparation"
+          ],
+          "substantive_corruption_coverage": [
+            "JAKARTA \u2014 American recreational vehicle (RV) makers sell the promise of getting closer to nature. But a new investigation by two environmental groups suggests that the plywood used in their vehicles may be contributing",
+            "remaining forest blocks, Suaran, lies inside TRH\u2019s concession. According to the report, the company\u2019s 2023 annual work plan explicitly designated Suaran as a protected area ( kawasan lindung ). Nevertheless, satellite",
+            "harvested in violation of the laws of the country where the trees were cut. The investigators say TRH\u2019s logging violated Indonesian forestry rules because the company had designated Suaran as a protected area in its own"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "remaining forest blocks, Suaran, lies inside TRH\u2019s concession. According to the report, the company\u2019s 2023 annual work plan explicitly designated Suaran as a protected area ( kawasan lindung ). Nevertheless, satellite",
+          "imagery analyzed by Earthsight and Auriga showed that TRH logged at least 2,684 hectares (6,632 acres) of protected forest between October 2022 and July 2024. In 2024 alone, TRH sold at least 66,158 cubic meters (2.3",
+          "million cubic feet) of natural-forest logs, nearly all of which the investigators say came from the protected area. Yet buyers recorded the timber in official documents as originating from land clearing or preparation"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "The article documents companies logging areas they were contractually/legally obliged to protect, selling the timber (mislabelled as plantation clearing) into supply chains serving U.S. RV makers, and it centers on an investigation and calls for legal probes.",
+        "reasoning_effort": "high"
+      }
     },
     "6c6dfc09f1902698490b6088a1d87e632605d5ab442f2057443a1fbce1138101": {
       "api_usage": {
@@ -23180,6 +23426,91 @@
       "title": "Nations shelve landmark shipping climate deal and restart talks \u2018at square one\u2019",
       "url": "https://news.mongabay.com/2026/12/nations-shelve-landmark-shipping-climate-deal-and-restart-talks-at-square-one/"
     },
+    "df8f9b3c859cf0904bb1c615275999c05f9e6a1445012bb0363ed655c2c073a7": {
+      "api_usage": {
+        "input_tokens": 3344,
+        "output_tokens": 504,
+        "requests": 1,
+        "total_tokens": 3848
+      },
+      "article_focus": "Rediscovery of a Himalayan frog and related conservation threats and recommendations",
+      "article_input": {
+        "available_text_chars": 5205,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "dfda3fc367d618614e79fbd049b90c560a410456bad261861325bdb50c54f439",
+        "text_chars": 5205,
+        "truncated": false
+      },
+      "author": "Mongabay.com",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-14T05:44:13Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports a species rediscovery and conservation threats; it does not allege or describe any abuse of entrusted power or private gain linked to corrupt mechanisms.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3344,
+          "output_tokens": 504,
+          "requests": 1,
+          "total_tokens": 3848
+        },
+        "article_focus": "Rediscovery of a Himalayan frog and related conservation threats and recommendations",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports a species rediscovery and conservation threats; it does not allege or describe any abuse of entrusted power or private gain linked to corrupt mechanisms.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "A Himalayan frog last seen in 1985 makes an unexpected reappearance",
+      "url": "https://news.mongabay.com/short-article/2026/12/a-himalayan-frog-last-seen-in-1985-makes-an-unexpected-reappearance/"
+    },
     "dffdb211e4ef45ac0d946cc5ba745bf58da25aa7a7966272cd4f8a873d3e4a5f": {
       "api_usage": {
         "input_tokens": 4518,
@@ -26337,7 +26668,7 @@
     "https://news.mongabay.com/feed/",
     "https://globalvoices.org/feed/"
   ],
-  "last_checked_date": "2026-12-13",
+  "last_checked_date": "2026-12-14",
   "posted": {
     "16e73a92b8a802615bd3d0ab9c516ba39414e9184fa260e4f35cae472af1f69b": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3httumewek2n3",
     "19a6405497ffa177fea960322890e021655b0a61a46ab792dbc15185248e59dd": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3ndm2emfzzcfr",
@@ -26348,6 +26679,7 @@
     "58360541cb8bc52dbb63cd3820311b1f047cbcc20d65e30407ef910b64b5b11b": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/7khk7cb7srldh",
     "5cc417834a276f0ff0c674f27e57c89bd56174e0f811cdc192a827661a02b9c1": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/7tl2rkh74ivsj",
     "6b675f6ca7837402364ce0714bdfc4957454214060d097d7d8e5406e47ecdf88": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/aqtuzhmnsax24",
+    "6c2b5fae3b25a23ae57bd3818718e9893871f6707a8beed3e3cd980275d44304": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/aseuzpsxmfclu",
     "75439f5babebc3c23633bae23a97d6126993e07682d3359c9b6c0e6ee9723645": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/bekwzfipyrky4",
     "8ff6f2fbfcc730ed27b9dcb55e5572bdb584ab41503cd2c3a22f670f4f06bf99": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/2zxrmzjygigbh",
     "94b4fc2433a7fdbac43aec5be1aa051734b9c2256e6ed0fc2b8001b9708c67ca": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3dhbw6ktujzhu",
@@ -26381,6 +26713,7 @@
     "0253322edf9859751fb374929fbfca13f17b3fa10a7e7ed1e3e3ccbfc11b0d32",
     "025de3588076defb17ef8d257ef238b524e55e64c5fc0622bfe8e183ea6ef8b2",
     "03fe4a1f14be2af2dd8caea190b0d943de172489be0592a11d8e0571b827792b",
+    "043f1f106b9c8038e726296a9ad6933bb745899cb5215e2597a21adf74e49d92",
     "0476b2d2d0e2706e296160eb4b24d8f1fa356bc6ae5e984b0f076d30e9611b0a",
     "049abc7380f4e76668ac9272c730034586e6300096ab4615c56ead8e2b783db9",
     "0504d4aa5e10bdaee7d279731a1dc45f35c180b9ac5fefe3074ef45c3974fad7",
@@ -26637,6 +26970,7 @@
     "6b7112b74dd85d29e20a5d1af3ae637c8521c71c1782d90dd2e9088d783e460f",
     "6bc12a38c71465dc4c380d4752488f46ae1260864930fe89ffbe948c7cbb1bed",
     "6beff2d8075cb9bd649b92c18193c21c585c42ae0cf65f18d29c585d35d1d041",
+    "6c2b5fae3b25a23ae57bd3818718e9893871f6707a8beed3e3cd980275d44304",
     "6c6dfc09f1902698490b6088a1d87e632605d5ab442f2057443a1fbce1138101",
     "6cbb82d8d9758f61dc4711050702c406c3f1c89debf4fbd42b76ca7747a0983c",
     "6cdb2e8fdadaecdbb7431f55473999d64413c64d12e0ff4e21e8aa3f33d74ef8",
@@ -26940,6 +27274,7 @@
     "decbbfa10e0cbb2d2ceac50209a6e813eaa58a7aff86c75fda1acb69ba491b49",
     "df14889c774790d53c7f5bce40cbed403e2480d8f672adcb3e8883ad515928a6",
     "df192183f462439a7f1af7b976f69cf540cdad83391767df69eb6498c2d35a74",
+    "df8f9b3c859cf0904bb1c615275999c05f9e6a1445012bb0363ed655c2c073a7",
     "dffdb211e4ef45ac0d946cc5ba745bf58da25aa7a7966272cd4f8a873d3e4a5f",
     "e03a94b28db3d7eb42b1907564a937cb9f3bc799c34a48dfd0a46d0c2fb85659",
     "e07429d72368e8550c8ba412ee3fe55e3b300096b07a257b0a5ad3268f6e2651",
