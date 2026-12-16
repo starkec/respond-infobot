@@ -5,90 +5,90 @@
       {
         "api_usage": {
           "input_tokens": 3970,
-          "output_tokens": 2288,
+          "output_tokens": 2219,
           "requests": 2,
-          "total_tokens": 6258
+          "total_tokens": 6189
         },
         "case": "public_kickbacks",
         "decision": "publish",
         "expected": "publish",
-        "reason": "The article directly reports prosecutors' allegations that a mayor abused her procurement authority by steering contracts in exchange for payments to her personal account and a shell company; it is substantive corruption reporting of alleged procurement kickbacks.",
+        "reason": "Prosecutors allege a mayor used her procurement authority to steer contracts to a supplier in exchange for payments into her personal account and a shell company she controls. The piece directly reports an active corruption inquiry showing entrusted-power abuse for private gain, meeting publication criteria.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 3968,
-          "output_tokens": 1812,
+          "output_tokens": 2041,
           "requests": 2,
-          "total_tokens": 5780
+          "total_tokens": 6009
         },
         "case": "private_embezzlement",
         "decision": "publish",
         "expected": "publish",
-        "reason": "The article reports investigators' allegations that a private company's treasurer, entrusted with staff pension assets, secretly transferred those assets to his own investment company and concealed the transfers via false ledger entries, diverting funds for personal enrichment. This establishes abuse of entrusted power, private gain, and the story is focused on a concrete corruption allegation.",
+        "reason": "The article reports investigators' allegations that a private company treasurer, entrusted with staff pension assets, secretly transferred those assets to his own investment company and concealed the transfers for personal enrichment. This establishes abuse of an entrusted role, an improper private benefit, and the piece's main focus is the alleged embezzlement.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 1854,
-          "output_tokens": 351,
+          "output_tokens": 431,
           "requests": 1,
-          "total_tokens": 2205
+          "total_tokens": 2285
         },
         "case": "foreign_disinformation",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article is about foreign disinformation and volunteers teaching media literacy; it explicitly reports no bribery, embezzlement, self-dealing or diverted entrusted resources. No corruption conduct or improper private gain is described.",
+        "reason": "Article focuses on foreign disinformation and media-literacy training; it explicitly states there are no diverted resources, bribery, self-dealing or illicit financing, so it does not report corruption as defined.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1857,
-          "output_tokens": 583,
+          "output_tokens": 385,
           "requests": 1,
-          "total_tokens": 2440
+          "total_tokens": 2242
         },
         "case": "industrial_subsidies",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article describes state bank financing under industrial policy and an investigation into competition distortion, but explicitly states no allegations of bribery, self-dealing or diversion. It does not allege abuse of entrusted power for private gain; therefore it is not corruption reporting.",
+        "reason": "Article describes state bank support and competition concerns about subsidies, but explicitly denies allegations of self-dealing or corrupt acts and does not identify misuse of entrusted power or private gain. Coverage is about industrial policy/competition, not corruption.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1862,
-          "output_tokens": 365,
+          "output_tokens": 317,
           "requests": 1,
-          "total_tokens": 2227
+          "total_tokens": 2179
         },
         "case": "harmful_business",
         "decision": "skip",
         "expected": "skip",
-        "reason": "The article discusses platform moderation failures and revenue from harmful content but explicitly states there is no bribery, embezzlement, self-dealing or misuse of entrusted authority; it does not treat corruption as the main subject or identify a corrupt mechanism or improper private gain tied to an entrusted role.",
+        "reason": "Article reports corporate moderation failures and revenue from harmful content but explicitly states there is no bribery, embezzlement, self-dealing or misuse of delegated authority; it therefore does not establish abuse of entrusted power for private gain as defined.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1889,
-          "output_tokens": 786,
+          "output_tokens": 444,
           "requests": 1,
-          "total_tokens": 2675
+          "total_tokens": 2333
         },
         "case": "illustrative_anecdote",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article is an advocacy commentary about funding journalism; the corruption example is an illustrative past case, not the article's main focus, so it fails substantive_corruption_coverage.",
+        "reason": "Article is an advocacy commentary about funding journalism; corruption is mentioned only as an illustrative historical example (no new findings) and is not the article's main focus, so it does not meet substantive corruption-coverage criteria for publication.",
         "status": "passed",
         "verified": false
       }
     ],
     "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "prompt_delivery": [
       {
         "model": "gpt-5-mini",
@@ -1394,6 +1394,91 @@
       "source": "Mongabay",
       "title": "Mining lobby pushed to weaken Canadian watchdog before government shut it down, records show",
       "url": "https://news.mongabay.com/2026/12/mining-lobby-pushed-to-weaken-canadian-watchdog-before-government-shut-it-down-records-show/"
+    },
+    "0e39361d69e5264a78035cfd2b1f217395b963baf4ee01bd2dd6bdc081b127ad": {
+      "api_usage": {
+        "input_tokens": 6313,
+        "output_tokens": 808,
+        "requests": 1,
+        "total_tokens": 7121
+      },
+      "article_focus": "Report the government-announced route for a proposed Peru\u2013Brazil bioceanic railway and analyse its likely socio-environmental impacts and procedural shortcomings.",
+      "article_input": {
+        "available_text_chars": 15197,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "7e5c155f17e9f24aa06bfbad664cb26fa37b28ad9577a36312461bb8ad92d628",
+        "text_chars": 15197,
+        "truncated": false
+      },
+      "author": "Karen de la Torre",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-16T08:08:50Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "procurement_or_appointment_rigging",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article\u2019s main focus is the route and socio-environmental impacts of a proposed bioceanic railway; corruption is discussed as background and risk (past scandals and procedural concerns) but the piece does not primarily report or analyse a concrete, attributable abuse of entrusted power tied to a clearly identified private gain in the current project.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6313,
+          "output_tokens": 808,
+          "requests": 1,
+          "total_tokens": 7121
+        },
+        "article_focus": "Report the government-announced route for a proposed Peru\u2013Brazil bioceanic railway and analyse its likely socio-environmental impacts and procedural shortcomings.",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "procurement_or_appointment_rigging",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article\u2019s main focus is the route and socio-environmental impacts of a proposed bioceanic railway; corruption is discussed as background and risk (past scandals and procedural concerns) but the piece does not primarily report or analyse a concrete, attributable abuse of entrusted power tied to a clearly identified private gain in the current project.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Peru reveals route for bioceanic railway to Brazil through the Amazon",
+      "url": "https://news.mongabay.com/2026/12/peru-bioceanic-railway-brazil-amazon/"
     },
     "0f09811be7433f08e39ed870737e678395378c402d9d2db65f6f6d177c27333e": {
       "api_usage": {
@@ -3556,6 +3641,91 @@
       "title": "In Myanmar\u2019s Kachin state, local red panda conservation faces trials and tribulations",
       "url": "https://news.mongabay.com/2026/11/in-myanmars-kachin-state-local-red-panda-conservation-faces-trials-and-tribulations/"
     },
+    "1ae5b6eb983516c7bc542de93e8572b80eaf4963a05c0ba166b0d67f596065c4": {
+      "api_usage": {
+        "input_tokens": 6230,
+        "output_tokens": 402,
+        "requests": 1,
+        "total_tokens": 6632
+      },
+      "article_focus": "Report on converting traditional shrimp ponds (gei wai) into sensor-linked smart wetlands to mitigate flooding and enhance climate resilience in Hong Kong",
+      "article_input": {
+        "available_text_chars": 14801,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "c1396a5e4a5e4d34fa96c424996847235a20702fa199b51bb0fdcf856b1a51dc",
+        "text_chars": 14801,
+        "truncated": false
+      },
+      "author": "Alex Howlett",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-16T08:09:10Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article describes nature-based flood mitigation using upgraded shrimp ponds (gei wai). It contains no allegations, descriptions or analysis of abuse of entrusted power or private gain; corruption is not the article's focus.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6230,
+          "output_tokens": 402,
+          "requests": 1,
+          "total_tokens": 6632
+        },
+        "article_focus": "Report on converting traditional shrimp ponds (gei wai) into sensor-linked smart wetlands to mitigate flooding and enhance climate resilience in Hong Kong",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article describes nature-based flood mitigation using upgraded shrimp ponds (gei wai). It contains no allegations, descriptions or analysis of abuse of entrusted power or private gain; corruption is not the article's focus.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Hong Kong turns traditional shrimp ponds into smart wetlands to curb flooding",
+      "url": "https://news.mongabay.com/2026/12/hong-kong-turns-traditional-shrimp-ponds-into-smart-wetlands-to-curb-flooding/"
+    },
     "1b0542aa6c8f6e33697329ac042a6ee28e411043bddbf581d3d14cb9d65730cd": {
       "api_usage": {
         "input_tokens": 1502,
@@ -5214,6 +5384,91 @@
       "source": "Mongabay",
       "title": "Brazil\u2019s Patax\u00f3 Indigenous people face continued violence as encroachment advances on their Bahia land",
       "url": "https://news.mongabay.com/2026/12/brazils-pataxo-indigenous-people-face-continued-violence-as-encroachment-advances-on-their-bahia-land/"
+    },
+    "2b4cc6a93ebb10d0046b92d5ea6cb20c0671910528ce847e70803327d4f132ab": {
+      "api_usage": {
+        "input_tokens": 3164,
+        "output_tokens": 327,
+        "requests": 1,
+        "total_tokens": 3491
+      },
+      "article_focus": "Obituary / funeral reporting for Indigenous leader Raoni Metuktire",
+      "article_input": {
+        "available_text_chars": 4579,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "b6923b525c82a83788968e1f84b7059b96b88796e19f4d15abc74422cf9e2d15",
+        "text_chars": 4579,
+        "truncated": false
+      },
+      "author": "Associated Press",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-16T08:07:39Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is an obituary reporting the transport and burial rites for Indigenous leader Raoni Metuktire; it does not report or analyse any alleged misuse of entrusted power or private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3164,
+          "output_tokens": 327,
+          "requests": 1,
+          "total_tokens": 3491
+        },
+        "article_focus": "Obituary / funeral reporting for Indigenous leader Raoni Metuktire",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is an obituary reporting the transport and burial rites for Indigenous leader Raoni Metuktire; it does not report or analyse any alleged misuse of entrusted power or private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Indigenous leader Chief Raoni\u2019s body transported to Amazon village for traditional burial",
+      "url": "https://news.mongabay.com/short-article/2026/12/indigenous-leader-chief-raonis-body-transported-to-amazon-village-for-traditional-burial/"
     },
     "2bf25838eae737264a88bcf47a1b675d7769bad9378d0e81cef00bb2987be75a": {
       "api_usage": {
@@ -7240,6 +7495,91 @@
       "source": "Mongabay",
       "title": "Antarctic krill fishery receives sustainability certification despite concerns",
       "url": "https://news.mongabay.com/short-article/2026/12/antarctic-krill-fishery-receives-sustainability-certification-despite-concerns/"
+    },
+    "4823ff72cbafa45bd138f24427ee2394e818b08ef73a900301e3ac65e8bcd245": {
+      "api_usage": {
+        "input_tokens": 8735,
+        "output_tokens": 429,
+        "requests": 1,
+        "total_tokens": 9164
+      },
+      "article_focus": "Explanation and advocacy for granting legal personhood to Antarctica and the Southern Ocean, describing a 100-year plan and legal strategies to enable lawsuits against polluters.",
+      "article_input": {
+        "available_text_chars": 47382,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "a31461435d871d422cd0781c1e5e2f55e05a89488544a5a52acd0883b8fb1786",
+        "text_chars": 24000,
+        "truncated": true
+      },
+      "author": "Mike DiGirolamo",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-16T08:07:48Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article discusses legal personhood for Antarctica and suing polluters as a strategic, long-term rights-of-nature effort, but does not describe any abuse of an entrusted role, specific corrupt mechanism, or private illicit benefit tied to misuse of entrusted power.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 8735,
+          "output_tokens": 429,
+          "requests": 1,
+          "total_tokens": 9164
+        },
+        "article_focus": "Explanation and advocacy for granting legal personhood to Antarctica and the Southern Ocean, describing a 100-year plan and legal strategies to enable lawsuits against polluters.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article discusses legal personhood for Antarctica and suing polluters as a strategic, long-term rights-of-nature effort, but does not describe any abuse of an entrusted role, specific corrupt mechanism, or private illicit benefit tied to misuse of entrusted power.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Could Antarctica one day sue polluters? Activists are laying the legal groundwork",
+      "url": "https://news.mongabay.com/podcast/2026/12/could-antarctica-one-day-sue-polluters-activists-are-laying-the-legal-groundwork/"
     },
     "488cd5cf1f3110ea2888555d84cafa225dc189ddb39267f4399da9bf04308ddb": {
       "api_usage": {
@@ -10475,20 +10815,254 @@
       "title": "US stakes competing claims to Pacific seabed mining areas, challenging UN authority",
       "url": "https://news.mongabay.com/podcast/2026/11/us-stakes-competing-claims-to-pacific-seabed-mining-areas-challenging-un-authority/"
     },
-    "61d55efa8457a574fd53282737fe928330b4426c574633237980997c86f97511": {
-      "checked_at": "2026-12-15T17:06:47Z",
+    "60ea46c15d55908753f51c5a1ac20e6f7809393ca8deffb56d705c028c0011ce": {
+      "api_usage": {
+        "input_tokens": 4287,
+        "output_tokens": 296,
+        "requests": 1,
+        "total_tokens": 4583
+      },
+      "article_focus": "Profile/interview about language revitalization, Indigenous knowledge and community activism",
+      "article_input": {
+        "available_text_chars": 9057,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "5b730763c8f354ffed09084854f319c1d41e4922903575f5f9f6afcd1d5bc3ce",
+        "text_chars": 9057,
+        "truncated": false
+      },
+      "author": "Franca Umasoye Igwe",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-16T08:07:35Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
       "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-      "decision": "review",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
       "evidence": [],
-      "id": "61d55efa8457a574fd53282737fe928330b4426c574633237980997c86f97511",
-      "reason": "Classifier output was incomplete; automatic retry required.",
-      "retry_after": "2026-12-15T17:36:47Z",
-      "retry_kind": "classification",
-      "retryable": true,
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is a Q&A profile about a Yaakunte language activist and documents language revitalization and Indigenous knowledge; it contains no allegations or descriptions of misuse of entrusted power or private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4287,
+          "output_tokens": 296,
+          "requests": 1,
+          "total_tokens": 4583
+        },
+        "article_focus": "Profile/interview about language revitalization, Indigenous knowledge and community activism",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is a Q&A profile about a Yaakunte language activist and documents language revitalization and Indigenous knowledge; it contains no allegations or descriptions of misuse of entrusted power or private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Q&A: Meet Juliana Kageni, Yaakunte Language Activist",
+      "url": "https://globalvoices.org/2026/12/16/qa-meet-juliana-kageni-yaakunte-language-activist/"
+    },
+    "61d55efa8457a574fd53282737fe928330b4426c574633237980997c86f97511": {
+      "api_usage": {
+        "input_tokens": 17832,
+        "output_tokens": 8579,
+        "requests": 2,
+        "total_tokens": 26411
+      },
+      "article_focus": "Investigative report tracing Myanmar tin supply chains: Thai companies\u2019 role in reexporting \u2018conflict\u2019 tin to China, environmental impacts, and allegations that armed actors/military profit via control/sale of mining permits.",
+      "article_input": {
+        "available_text_chars": 27066,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "29c62ce509c08d96b8f8394aca701c581d14324b8a5622eb6a584d1a338eb095",
+        "text_chars": 24000,
+        "truncated": true
+      },
+      "author": "Isabel Esterman",
+      "benefit_type": "self_dealing_or_corrupt_favour",
+      "checked_at": "2026-12-16T08:07:19Z",
+      "checks": {
+        "abuse_of_entrusted_power": true,
+        "private_gain": true,
+        "substantive_corruption_coverage": true
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "self_dealing_or_illicit_enrichment",
+      "corruption_case": {
+        "actor": "KNU battalion commanders (local commanders of the Karen National Union)",
+        "alleged_abuse": "Selling or transferring artisanal mining permits and allowing/business-operating unlicensed tin mines (\"close their eyes\" to operations)",
+        "beneficiary": "The battalion commanders themselves (personal enrichment) and businesses that buy the permits",
+        "entrusted_role": "Local KNU battalion commanders entrusted with authority over territory and artisanal mining permits",
+        "improper_benefit": "Private financial gain from sale/transfer of permits and revenue streams from illicit tin mining (personal enrichment/conflict financing)"
+      },
+      "coverage_type": "corruption_reporting",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [
+          "deputy head of the KNU\u2019s economic secretariat, said that no tin mining licenses had been granted by the KNU, but that some local residents were given artisanal mining permits. \u201cWe later learned some of them sold or",
+          "contested areas, sometimes [our] battalion commanders, they might find their own personal interest, close their eyes and let those businessmen operate mines,\u201d Thara said. While KNU commanders caught engaging in illicit",
+          "85 Mine, which she alleged is controlled by the Myanmar military \u2014 an allegation that matches estimated territories of armed factions in Myanmar . Pung added that 85 Mine has no license, no legal registration or"
+        ],
+        "private_gain": [
+          "deputy head of the KNU\u2019s economic secretariat, said that no tin mining licenses had been granted by the KNU, but that some local residents were given artisanal mining permits. \u201cWe later learned some of them sold or",
+          "contested areas, sometimes [our] battalion commanders, they might find their own personal interest, close their eyes and let those businessmen operate mines,\u201d Thara said. While KNU commanders caught engaging in illicit",
+          "according to Thai government policies reportedly under consideration . \u201cIt\u2019s very hard to do everything legally in this business,\u201d Pung said. \u201cThe only reason I don\u2019t quit altogether is because the profit margins on tin"
+        ],
+        "substantive_corruption_coverage": [
+          "Mongabay, Lighthouse Reports, and Dawei Watch has tracked tin mined in southern Myanmar through a network of Thai businesses that resell the ore to companies in China. A tin mining boom has gripped Myanmar\u2019s Tanintharyi",
+          "officials, people involved in the trade and processing of tin, and extractives industry experts across Tanintharyi and five Thai provinces. We found that Thai companies play a key role in facilitating the movement of",
+          "deputy head of the KNU\u2019s economic secretariat, said that no tin mining licenses had been granted by the KNU, but that some local residents were given artisanal mining permits. \u201cWe later learned some of them sold or"
+        ]
+      },
+      "decision": "publish",
+      "evidence": [
+        "officials, people involved in the trade and processing of tin, and extractives industry experts across Tanintharyi and five Thai provinces. We found that Thai companies play a key role in facilitating the movement of",
+        "deputy head of the KNU\u2019s economic secretariat, said that no tin mining licenses had been granted by the KNU, but that some local residents were given artisanal mining permits. \u201cWe later learned some of them sold or",
+        "contested areas, sometimes [our] battalion commanders, they might find their own personal interest, close their eyes and let those businessmen operate mines,\u201d Thara said. While KNU commanders caught engaging in illicit"
+      ],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Investigative reporting documents Thai firms facilitating exports of Myanmar 'conflict' tin and includes direct allegations that Myanmar armed actors (KNU battalion commanders and the military) control mines, sell/transfer artisanal permits and \u2018close their eyes\u2019 for personal interest \u2014 i.e. abuse of entrusted power for private financial gain (passages 13, 107, 109).",
+      "reasoning_effort": "high",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 8788,
+          "output_tokens": 997,
+          "requests": 1,
+          "total_tokens": 9785
+        },
+        "article_focus": "Investigative reporting on cross-border tin trade linking Myanmar mines, Thai intermediaries and Chinese refiners, focusing on environmental harm and how illicit trade is facilitated",
+        "benefit_type": "self_dealing_or_corrupt_favour",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "self_dealing_or_illicit_enrichment",
+        "corruption_case": {
+          "actor": "KNU battalion commanders (local armed commanders)",
+          "alleged_abuse": "Turning a blind eye to, and allowing businessmen to operate mines in contested areas; permitting sale or transfer of artisanal mining permits for private benefit",
+          "beneficiary": "The battalion commanders (and associated businessmen) who sell/allow mining operations",
+          "entrusted_role": "Commanders entrusted with control/oversight of territory and artisanal mining permits in parts of Tanintharyi",
+          "improper_benefit": "Personal financial gain from allowing or profiting from illicit mining and permit sales"
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "contested areas, sometimes [our] battalion commanders, they might find their own personal interest, close their eyes and let those businessmen operate mines,\u201d Thara said. While KNU commanders caught engaging in illicit",
+            "deputy head of the KNU\u2019s economic secretariat, said that no tin mining licenses had been granted by the KNU, but that some local residents were given artisanal mining permits. \u201cWe later learned some of them sold or"
+          ],
+          "private_gain": [
+            "according to Thai government policies reportedly under consideration . \u201cIt\u2019s very hard to do everything legally in this business,\u201d Pung said. \u201cThe only reason I don\u2019t quit altogether is because the profit margins on tin",
+            "contested areas, sometimes [our] battalion commanders, they might find their own personal interest, close their eyes and let those businessmen operate mines,\u201d Thara said. While KNU commanders caught engaging in illicit"
+          ],
+          "substantive_corruption_coverage": [
+            "Mongabay, Lighthouse Reports, and Dawei Watch has tracked tin mined in southern Myanmar through a network of Thai businesses that resell the ore to companies in China. A tin mining boom has gripped Myanmar\u2019s Tanintharyi",
+            "officials, people involved in the trade and processing of tin, and extractives industry experts across Tanintharyi and five Thai provinces. We found that Thai companies play a key role in facilitating the movement of",
+            "regulations affecting them. Resource scramble Soaring tin p rices have set off a resource scramble, resulting in a tin mining explosion across Tanintharyi in a bid to meet global demand linked to artificial"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "contested areas, sometimes [our] battalion commanders, they might find their own personal interest, close their eyes and let those businessmen operate mines,\u201d Thara said. While KNU commanders caught engaging in illicit",
+          "85 Mine, which she alleged is controlled by the Myanmar military \u2014 an allegation that matches estimated territories of armed factions in Myanmar . Pung added that 85 Mine has no license, no legal registration or",
+          "according to Thai government policies reportedly under consideration . \u201cIt\u2019s very hard to do everything legally in this business,\u201d Pung said. \u201cThe only reason I don\u2019t quit altogether is because the profit margins on tin"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "The article is an investigative report showing how tin from conflict-affected Myanmar is channeled via Thai companies, and it documents concrete allegations of entrusted actors (local armed commanders) enabling or selling access to mining for personal gain. The pieces cited establish misuse of entrusted roles, linked private benefit, and the article\u2019s primary focus on this corrupt supply-chain mechanism.",
+        "reasoning_effort": "low"
+      },
       "source": "Mongabay",
-      "technical_attempts": 1,
       "title": "Thai companies help funnel Myanmar\u2019s conflict tin to China despite mounting environmental costs",
-      "url": "https://news.mongabay.com/2026/12/thai-companies-help-funnel-myanmars-conflict-tin-to-china-despite-mounting-environmental-costs/"
+      "url": "https://news.mongabay.com/2026/12/thai-companies-help-funnel-myanmars-conflict-tin-to-china-despite-mounting-environmental-costs/",
+      "verification": {
+        "api_usage": {
+          "input_tokens": 9044,
+          "output_tokens": 7582,
+          "requests": 1,
+          "total_tokens": 16626
+        },
+        "article_focus": "Investigative report tracing Myanmar tin supply chains: Thai companies\u2019 role in reexporting \u2018conflict\u2019 tin to China, environmental impacts, and allegations that armed actors/military profit via control/sale of mining permits.",
+        "benefit_type": "self_dealing_or_corrupt_favour",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "self_dealing_or_illicit_enrichment",
+        "corruption_case": {
+          "actor": "KNU battalion commanders (local commanders of the Karen National Union)",
+          "alleged_abuse": "Selling or transferring artisanal mining permits and allowing/business-operating unlicensed tin mines (\"close their eyes\" to operations)",
+          "beneficiary": "The battalion commanders themselves (personal enrichment) and businesses that buy the permits",
+          "entrusted_role": "Local KNU battalion commanders entrusted with authority over territory and artisanal mining permits",
+          "improper_benefit": "Private financial gain from sale/transfer of permits and revenue streams from illicit tin mining (personal enrichment/conflict financing)"
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "deputy head of the KNU\u2019s economic secretariat, said that no tin mining licenses had been granted by the KNU, but that some local residents were given artisanal mining permits. \u201cWe later learned some of them sold or",
+            "contested areas, sometimes [our] battalion commanders, they might find their own personal interest, close their eyes and let those businessmen operate mines,\u201d Thara said. While KNU commanders caught engaging in illicit",
+            "85 Mine, which she alleged is controlled by the Myanmar military \u2014 an allegation that matches estimated territories of armed factions in Myanmar . Pung added that 85 Mine has no license, no legal registration or"
+          ],
+          "private_gain": [
+            "deputy head of the KNU\u2019s economic secretariat, said that no tin mining licenses had been granted by the KNU, but that some local residents were given artisanal mining permits. \u201cWe later learned some of them sold or",
+            "contested areas, sometimes [our] battalion commanders, they might find their own personal interest, close their eyes and let those businessmen operate mines,\u201d Thara said. While KNU commanders caught engaging in illicit",
+            "according to Thai government policies reportedly under consideration . \u201cIt\u2019s very hard to do everything legally in this business,\u201d Pung said. \u201cThe only reason I don\u2019t quit altogether is because the profit margins on tin"
+          ],
+          "substantive_corruption_coverage": [
+            "Mongabay, Lighthouse Reports, and Dawei Watch has tracked tin mined in southern Myanmar through a network of Thai businesses that resell the ore to companies in China. A tin mining boom has gripped Myanmar\u2019s Tanintharyi",
+            "officials, people involved in the trade and processing of tin, and extractives industry experts across Tanintharyi and five Thai provinces. We found that Thai companies play a key role in facilitating the movement of",
+            "deputy head of the KNU\u2019s economic secretariat, said that no tin mining licenses had been granted by the KNU, but that some local residents were given artisanal mining permits. \u201cWe later learned some of them sold or"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "officials, people involved in the trade and processing of tin, and extractives industry experts across Tanintharyi and five Thai provinces. We found that Thai companies play a key role in facilitating the movement of",
+          "deputy head of the KNU\u2019s economic secretariat, said that no tin mining licenses had been granted by the KNU, but that some local residents were given artisanal mining permits. \u201cWe later learned some of them sold or",
+          "contested areas, sometimes [our] battalion commanders, they might find their own personal interest, close their eyes and let those businessmen operate mines,\u201d Thara said. While KNU commanders caught engaging in illicit"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "Investigative reporting documents Thai firms facilitating exports of Myanmar 'conflict' tin and includes direct allegations that Myanmar armed actors (KNU battalion commanders and the military) control mines, sell/transfer artisanal permits and \u2018close their eyes\u2019 for personal interest \u2014 i.e. abuse of entrusted power for private financial gain (passages 13, 107, 109).",
+        "reasoning_effort": "high"
+      }
     },
     "62b5d88a70778541be986ba38ba7254f727c96cb8ec29d480ac081daef089580": {
       "api_usage": {
@@ -12048,6 +12622,91 @@
       "title": "Rare encounter with isolated Indigenous Aw\u00e1 people in Brazil exposes vulnerability",
       "url": "https://news.mongabay.com/short-article/2026/11/rare-encounter-with-isolated-indigenous-awa-people-in-brazil-exposes-vulnerability/"
     },
+    "6e1156352a49ac03891c07da6f0dee0e3d4a7c72a30d1974b7ce582d53eff107": {
+      "api_usage": {
+        "input_tokens": 6667,
+        "output_tokens": 327,
+        "requests": 1,
+        "total_tokens": 6994
+      },
+      "article_focus": "Reporting on local efforts, innovations and challenges in recycling plastic waste in Nigeria, DRC and Sierra Leone",
+      "article_input": {
+        "available_text_chars": 16815,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "0b982468f64fe8fff29bc9cdaba8a0fa5c02c9931d3ad4172779813533dc2527",
+        "text_chars": 16815,
+        "truncated": false
+      },
+      "author": "Dan YessaKingsley CharlesPatricia Sia Ngevao",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-16T08:08:43Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports on grassroots plastic recycling initiatives and challenges in Nigeria, DRC and Sierra Leone; it does not allege or describe abuse of an entrusted role for private gain or any specific corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6667,
+          "output_tokens": 327,
+          "requests": 1,
+          "total_tokens": 6994
+        },
+        "article_focus": "Reporting on local efforts, innovations and challenges in recycling plastic waste in Nigeria, DRC and Sierra Leone",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports on grassroots plastic recycling initiatives and challenges in Nigeria, DRC and Sierra Leone; it does not allege or describe abuse of an entrusted role for private gain or any specific corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "How three African countries tackle plastic waste: Focus on Nigeria, DRC and Sierra Leone",
+      "url": "https://news.mongabay.com/2026/12/how-three-african-countries-tackle-plastic-waste-focus-on-nigeria-drc-and-sierra-leone/"
+    },
     "6e2d27f875b60caf22d8d1777f0f0b6b47c88b39f57ddac9c83955a275621dff": {
       "api_usage": {
         "input_tokens": 2579,
@@ -12738,6 +13397,91 @@
       "source": "Mongabay",
       "title": "In Chile\u2019s volcanic highlands, a tiny scorpion emerges as a new species",
       "url": "https://news.mongabay.com/short-article/2026/12/in-chiles-volcanic-highlands-a-tiny-scorpion-emerges-as-a-new-species/"
+    },
+    "737a28fdd8407a4525700b60f79039678cc96f81515cac10bf9eddb1fa19f2a7": {
+      "api_usage": {
+        "input_tokens": 4582,
+        "output_tokens": 541,
+        "requests": 1,
+        "total_tokens": 5123
+      },
+      "article_focus": "Reporting on a fatal confrontation between local farmers and police amid a decades-long land dispute with a palm oil company",
+      "article_input": {
+        "available_text_chars": 9045,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "8847f76bd64c5588de057ff8d843d23d56ab47621712d9b4fd0a1f7bf0a357c3",
+        "text_chars": 9045,
+        "truncated": false
+      },
+      "author": "Junaidi Hanafiah",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-16T08:08:56Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports a fatal clash and a long-running land dispute involving a palm oil company and police use of force. It documents possible misuse of police power but does not establish an entrusted-role misuse linked to private gain (no explicit bribery, self-dealing, diversion of public assets or benefit to officials is alleged), so the corruption definition is not met.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4582,
+          "output_tokens": 541,
+          "requests": 1,
+          "total_tokens": 5123
+        },
+        "article_focus": "Reporting on a fatal confrontation between local farmers and police amid a decades-long land dispute with a palm oil company",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports a fatal clash and a long-running land dispute involving a palm oil company and police use of force. It documents possible misuse of police power but does not establish an entrusted-role misuse linked to private gain (no explicit bribery, self-dealing, diversion of public assets or benefit to officials is alleged), so the corruption definition is not met.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Fatal clash in Indonesia as decades-long conflict flares at Aceh palm oil plantation",
+      "url": "https://news.mongabay.com/2026/12/fatal-clash-in-indonesia-as-decades-long-conflict-flares-at-aceh-palm-oil-plantation/"
     },
     "743af9b4f39e90fb8e679a31bdefd3338f3a95f7d4660762af6d70049a5075f5": {
       "api_usage": {
@@ -16838,6 +17582,91 @@
       "title": "Another Sri Lankan leopard caught in a snare. These big cats need protecting, experts say",
       "url": "https://news.mongabay.com/2026/11/another-sri-lankan-leopard-caught-in-a-snare-these-big-cats-need-protecting-experts-say/"
     },
+    "96b825d0bba0f58e835dc47b9e412749ddcc52b81badd34062bf1841d1afacdf": {
+      "api_usage": {
+        "input_tokens": 6595,
+        "output_tokens": 438,
+        "requests": 1,
+        "total_tokens": 7033
+      },
+      "article_focus": "Report on environmental and humanitarian impacts of a record El Ni\u00f1o across Pacific Island countries and their responses",
+      "article_input": {
+        "available_text_chars": 16914,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "1176434c70fa260bafb2a2d965e26aabf88193c78b45e9194afa19479ab7fe13",
+        "text_chars": 16914,
+        "truncated": false
+      },
+      "author": "Lagipoiva Cherelle Jackson",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-16T08:09:05Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports on the impacts of a record El Ni\u00f1o\u2014droughts, wildfires, water shortages and ecological effects\u2014and emergency responses. It contains no allegations or descriptions of abuse of entrusted power, corrupt mechanisms, or private improper gain linked to public or fiduciary roles.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6595,
+          "output_tokens": 438,
+          "requests": 1,
+          "total_tokens": 7033
+        },
+        "article_focus": "Report on environmental and humanitarian impacts of a record El Ni\u00f1o across Pacific Island countries and their responses",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports on the impacts of a record El Ni\u00f1o\u2014droughts, wildfires, water shortages and ecological effects\u2014and emergency responses. It contains no allegations or descriptions of abuse of entrusted power, corrupt mechanisms, or private improper gain linked to public or fiduciary roles.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Amplified by ocean warming, record El Ni\u00f1o pushes Pacific Islands into region-wide emergency",
+      "url": "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/"
+    },
     "96fc5fea4175cdfdb36a167622dc552e693f06b4cefe86f0dacdd22fb9343b13": {
       "api_usage": {
         "input_tokens": 1507,
@@ -18897,6 +19726,91 @@
       "title": "Mongabay shark meat investigation shortlisted for two journalism awards in Brazil",
       "url": "https://news.mongabay.com/short-article/2026/11/mongabay-shark-meat-investigation-shortlisted-for-two-journalism-awards-in-brazil/"
     },
+    "a61331864aa43f47f441928889de2927742edfed7e1d8962b594f30d85a17fd5": {
+      "api_usage": {
+        "input_tokens": 6292,
+        "output_tokens": 407,
+        "requests": 1,
+        "total_tokens": 6699
+      },
+      "article_focus": "Conservation-through-tourism initiative (Katien Safari) in C\u00e1t Ti\u00ean National Park and its potential to reduce illegal hunting and support local livelihoods",
+      "article_input": {
+        "available_text_chars": 14943,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "29d7de44cfc4c5fa8ba97e377e554125f20a06d0f1d2add9736db06aae2f90b9",
+        "text_chars": 14943,
+        "truncated": false
+      },
+      "author": "Joshua Zukas",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-16T08:09:01Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article focuses on conservation-through-tourism and biodiversity recovery; it reports illegal poaching and livelihood changes but does not allege abuse of an entrusted role for private gain or a corrupt mechanism. No concrete misuse by officials, embezzlement, bribery, procurement rigging or self-dealing is described.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6292,
+          "output_tokens": 407,
+          "requests": 1,
+          "total_tokens": 6699
+        },
+        "article_focus": "Conservation-through-tourism initiative (Katien Safari) in C\u00e1t Ti\u00ean National Park and its potential to reduce illegal hunting and support local livelihoods",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article focuses on conservation-through-tourism and biodiversity recovery; it reports illegal poaching and livelihood changes but does not allege abuse of an entrusted role for private gain or a corrupt mechanism. No concrete misuse by officials, embezzlement, bribery, procurement rigging or self-dealing is described.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Where Vietnam lost its last rhino, tourism offers a new path to conservation",
+      "url": "https://news.mongabay.com/2026/12/where-vietnam-lost-its-last-rhino-tourism-offers-a-new-path-to-conservation/"
+    },
     "a6aa128b712cdfe8c77266431d875075ed07d360b85675cec317974cbd5550e4": {
       "api_usage": {
         "input_tokens": 1460,
@@ -19029,6 +19943,91 @@
       "source": "Mongabay",
       "title": "To boost conservation of kelp forests, start by naming them (commentary)",
       "url": "https://news.mongabay.com/2026/11/to-boost-conservation-of-kelp-forests-start-by-naming-them-commentary/"
+    },
+    "ab1bf948698a950b5b6c8e494febbd43ebc9f27bd286ebc1d9e5a281567830bf": {
+      "api_usage": {
+        "input_tokens": 5179,
+        "output_tokens": 491,
+        "requests": 1,
+        "total_tokens": 5670
+      },
+      "article_focus": "Report on the governor's veto of a proposed ban on tropical rainforest hardwood procurement and the policy, environmental and industry context",
+      "article_input": {
+        "available_text_chars": 11771,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "aa05e1cacbb2f3ce54e7782ff0ae0dd9f3a9f8479faaf1f33444f5c8e2c0196f",
+        "text_chars": 11771,
+        "truncated": false
+      },
+      "author": "Annika McGinnis",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-16T08:07:53Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on an environmental procurement policy veto and lobbying but does not allege misuse of entrusted power for private gain or any explicit corrupt mechanism; insufficient to classify as a corruption case.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5179,
+          "output_tokens": 491,
+          "requests": 1,
+          "total_tokens": 5670
+        },
+        "article_focus": "Report on the governor's veto of a proposed ban on tropical rainforest hardwood procurement and the policy, environmental and industry context",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on an environmental procurement policy veto and lobbying but does not allege misuse of entrusted power for private gain or any explicit corrupt mechanism; insufficient to classify as a corruption case.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "New York governor rejects proposed ban on tropical rainforest wood for public projects",
+      "url": "https://news.mongabay.com/2026/12/new-york-governor-rejects-proposed-ban-on-tropical-rainforest-wood-for-public-projects/"
     },
     "acb631e584693264d6df3ef22ecc8fe6a59af00b8a27aaa5b3823097b2bd8f4a": {
       "api_usage": {
@@ -20464,6 +21463,91 @@
       "title": "Mongabay\u2019s Amazon microplastics series wins UN correspondents\u2019 silver award",
       "url": "https://news.mongabay.com/short-article/2026/12/mongabays-amazon-microplastics-series-wins-un-correspondents-silver-award/"
     },
+    "bedca9d431aa6677e3d02cee4700bee0df076d4f22b0348e039ec15f095828f2": {
+      "api_usage": {
+        "input_tokens": 3113,
+        "output_tokens": 608,
+        "requests": 1,
+        "total_tokens": 3721
+      },
+      "article_focus": "Implementation and enforcement failures around EU rules to provide journalists and NGOs access to beneficial ownership registries (anti-money-laundering transparency).",
+      "article_input": {
+        "available_text_chars": 4844,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "f57de9404c6505100eac8233142599d2ac684fb99e93c581c439f6bfb7439dbc",
+        "text_chars": 4844,
+        "truncated": false
+      },
+      "author": "David Kenner",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-16T08:07:26Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "corruption_reporting",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports EU members failing to implement access to beneficial ownership registries and discusses transparency/AML policy, but it does not allege a specific abuse of an entrusted role or a concrete improper private benefit tied to such an abuse. No concrete corruption case is identified in the text.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3113,
+          "output_tokens": 608,
+          "requests": 1,
+          "total_tokens": 3721
+        },
+        "article_focus": "Implementation and enforcement failures around EU rules to provide journalists and NGOs access to beneficial ownership registries (anti-money-laundering transparency).",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports EU members failing to implement access to beneficial ownership registries and discusses transparency/AML policy, but it does not allege a specific abuse of an entrusted role or a concrete improper private benefit tied to such an abuse. No concrete corruption case is identified in the text.",
+        "reasoning_effort": "low"
+      },
+      "source": "ICIJ",
+      "title": "EU states are shirking requirements to bolster access to beneficial ownership registries",
+      "url": "https://www.icij.org/news/2026/12/eu-states-are-shirking-requirements-to-bolster-access-to-beneficial-ownership-registries/"
+    },
     "bee3c44f0370be6560544454cac95c0a99f28d9ccbe5c6cc68cacd9508594a9c": {
       "api_usage": {
         "input_tokens": 1481,
@@ -21657,6 +22741,166 @@
       "source": "Mongabay",
       "title": "Spicy ping-pong balls and flaming dung keep elephants at bay in Zimbabwe",
       "url": "https://news.mongabay.com/short-article/2026/11/spicy-ping-pong-balls-and-flaming-dung-keep-elephants-at-bay-in-zimbabwe/"
+    },
+    "ca8625caf5a6293e214499c6ef438c4b1f64d0e83fa5ffab62168c3094994ecf": {
+      "api_usage": {
+        "input_tokens": 11186,
+        "output_tokens": 5301,
+        "requests": 2,
+        "total_tokens": 16487
+      },
+      "article_focus": "Investigative report exposing how illegal cattle raised in Colombia\u2019s protected areas are laundered into legal supply chains and the role of armed groups, ranchers, auction houses, exporters and corrupt government officials in falsifying paperwork and using bribery.",
+      "article_input": {
+        "available_text_chars": 12994,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "de78354349d11cff36ba98be37be16413f454e5d7b472db6090609275e4db239",
+        "text_chars": 12994,
+        "truncated": false
+      },
+      "author": "Aimee Gabay",
+      "benefit_type": "illicit_financing_or_enrichment",
+      "checked_at": "2026-12-16T08:08:38Z",
+      "checks": {
+        "abuse_of_entrusted_power": true,
+        "private_gain": true,
+        "substantive_corruption_coverage": true
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "bribery_or_kickbacks",
+      "corruption_case": {
+        "actor": "Government officials (with alleged complicity from ranchers/auction operators)",
+        "alleged_abuse": "Complicity in falsifying origin documents and allowing/bypassing traceability requirements (including via bribery) so cattle raised illegally in protected areas enter legal supply chains",
+        "beneficiary": "Armed groups (FARC dissidents), ranch owners, auction houses and exporters who buy and sell the cattle",
+        "entrusted_role": "Officials responsible for verifying cattle origins, enforcing traceability rules and protecting park lands",
+        "improper_benefit": "Millions of dollars in illicit profits/month from sale and laundering of illegally raised cattle and enrichment of the criminal network and complicit businesses"
+      },
+      "coverage_type": "corruption_reporting",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [
+          "illegal cattle to registered ranches, where ranchers, with alleged complicity of government officials, falsify documents to conceal the animals\u2019 origins before selling them through commercial auction houses to exporters",
+          "diligence requirements for auction houses, slaughterhouses, traders and live cattle exporters. ELI says that based on its findings, which show that comparable requirements today are routinely bypassed through bribery"
+        ],
+        "private_gain": [
+          "illicit economies ranging from cocaine production to land grabbing and illegal cattle ranching. Cattle ranching provides a means of laundering illicit profits from other criminal activities into legal supply chains.",
+          "provided by its sources, estimated that a single auction house generated between $3.6 and $5.2 million in monthly profits from the sale of approximately 500 illegally raised cattle. The investigation linked the"
+        ],
+        "substantive_corruption_coverage": [
+          "How illegal cattle from Colombia\u2019s national parks reach international markets Aimee Gabay 15 Dec 2026 Colombia A new investigation by Earth League International has exposed how cattle raised illegally in protected areas",
+          "of the Colombian Amazon are laundered into legal supply chains through a network of armed groups, ranchers, auction houses, government officials and exporters that supply international markets. The investigation"
+        ]
+      },
+      "decision": "publish",
+      "evidence": [
+        "illegal cattle to registered ranches, where ranchers, with alleged complicity of government officials, falsify documents to conceal the animals\u2019 origins before selling them through commercial auction houses to exporters",
+        "provided by its sources, estimated that a single auction house generated between $3.6 and $5.2 million in monthly profits from the sale of approximately 500 illegally raised cattle. The investigation linked the",
+        "diligence requirements for auction houses, slaughterhouses, traders and live cattle exporters. ELI says that based on its findings, which show that comparable requirements today are routinely bypassed through bribery"
+      ],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article documents an investigation showing government officials complicit in falsifying cattle origin documents and the use of bribery to launder illegally raised cattle into legal supply chains, producing clear illicit profits. Passages cite bribery/falsified paperwork (8,45) and quantified illicit profits (26,39), and the story\u2019s main purpose is to report this corrupt practice.",
+      "reasoning_effort": "high",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5465,
+          "output_tokens": 815,
+          "requests": 1,
+          "total_tokens": 6280
+        },
+        "article_focus": "investigative reporting on illegal cattle laundering and associated corruption in Colombia\u2019s protected areas",
+        "benefit_type": "illicit_financing_or_enrichment",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "bribery_or_kickbacks",
+        "corruption_case": {
+          "actor": "Ranchers, auction houses, exporters, and corrupt government officials (with involvement of FARC dissidents and intermediaries)",
+          "alleged_abuse": "Falsifying origin records and bypassing due diligence requirements, and accepting/bribing to conceal cattle origins so illegally raised animals enter legal supply chains",
+          "beneficiary": "Ranch owners, auction operators, exporters and FARC dissident groups",
+          "entrusted_role": "Government officials responsible for cattle registration/traceability and regulatory enforcement (and operators of auction houses acting as trusted market intermediaries)",
+          "improper_benefit": "Illicit profits from sale and export of illegally raised cattle and laundering of proceeds into legal markets"
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "illegal cattle to registered ranches, where ranchers, with alleged complicity of government officials, falsify documents to conceal the animals\u2019 origins before selling them through commercial auction houses to exporters",
+            "animal. From the protected areas, the cattle are moved into registered farms elsewhere in the region where they typically spend around a year gaining weight. Meanwhile, the owners falsify origin records to state that",
+            "diligence requirements for auction houses, slaughterhouses, traders and live cattle exporters. ELI says that based on its findings, which show that comparable requirements today are routinely bypassed through bribery"
+          ],
+          "private_gain": [
+            "profiting from the illegal cattle operations within the Chiribiquete, Nukak and La Macarena protected areas, the report found. It identified 12 entities involved in the cattle laundering and, based on information",
+            "provided by its sources, estimated that a single auction house generated between $3.6 and $5.2 million in monthly profits from the sale of approximately 500 illegally raised cattle. The investigation linked the",
+            "of ELI\u2019s sources, approximately 500 illegally raised cattle were auctioned each month, which the researchers estimated would mean a combined monthly gross profit of $3.6 to $5.2 million. The report said these animals"
+          ],
+          "substantive_corruption_coverage": [
+            "of the Colombian Amazon are laundered into legal supply chains through a network of armed groups, ranchers, auction houses, government officials and exporters that supply international markets. The investigation",
+            "reveals a new investigation by Earth League International (ELI). Ranchers, auction houses, exporters and corrupt officials are complicit in helping the trade, the organization tells Mongabay. Intermediaries move the",
+            "How it works ELI\u2019s report lays out the process through which illegal cattle products end up in international markets. It all begins in the protected Amazon, where forests are cleared by armed groups and converted into"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "of the Colombian Amazon are laundered into legal supply chains through a network of armed groups, ranchers, auction houses, government officials and exporters that supply international markets. The investigation",
+          "illegal cattle to registered ranches, where ranchers, with alleged complicity of government officials, falsify documents to conceal the animals\u2019 origins before selling them through commercial auction houses to exporters",
+          "animal. From the protected areas, the cattle are moved into registered farms elsewhere in the region where they typically spend around a year gaining weight. Meanwhile, the owners falsify origin records to state that"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "Article\u2019s main purpose is to report an investigation exposing systematic laundering of illegally raised cattle via falsified paperwork and corrupt intermediaries; it identifies entrusted roles abused and concrete private enrichment. Evidence cites document falsification, bribery, profits, and recommendations to sanction corrupt officials.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "How illegal cattle from Colombia\u2019s national parks reach international markets",
+      "url": "https://news.mongabay.com/2026/12/how-illegal-cattle-from-colombias-national-parks-reach-international-markets/",
+      "verification": {
+        "api_usage": {
+          "input_tokens": 5721,
+          "output_tokens": 4486,
+          "requests": 1,
+          "total_tokens": 10207
+        },
+        "article_focus": "Investigative report exposing how illegal cattle raised in Colombia\u2019s protected areas are laundered into legal supply chains and the role of armed groups, ranchers, auction houses, exporters and corrupt government officials in falsifying paperwork and using bribery.",
+        "benefit_type": "illicit_financing_or_enrichment",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "bribery_or_kickbacks",
+        "corruption_case": {
+          "actor": "Government officials (with alleged complicity from ranchers/auction operators)",
+          "alleged_abuse": "Complicity in falsifying origin documents and allowing/bypassing traceability requirements (including via bribery) so cattle raised illegally in protected areas enter legal supply chains",
+          "beneficiary": "Armed groups (FARC dissidents), ranch owners, auction houses and exporters who buy and sell the cattle",
+          "entrusted_role": "Officials responsible for verifying cattle origins, enforcing traceability rules and protecting park lands",
+          "improper_benefit": "Millions of dollars in illicit profits/month from sale and laundering of illegally raised cattle and enrichment of the criminal network and complicit businesses"
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "illegal cattle to registered ranches, where ranchers, with alleged complicity of government officials, falsify documents to conceal the animals\u2019 origins before selling them through commercial auction houses to exporters",
+            "diligence requirements for auction houses, slaughterhouses, traders and live cattle exporters. ELI says that based on its findings, which show that comparable requirements today are routinely bypassed through bribery"
+          ],
+          "private_gain": [
+            "illicit economies ranging from cocaine production to land grabbing and illegal cattle ranching. Cattle ranching provides a means of laundering illicit profits from other criminal activities into legal supply chains.",
+            "provided by its sources, estimated that a single auction house generated between $3.6 and $5.2 million in monthly profits from the sale of approximately 500 illegally raised cattle. The investigation linked the"
+          ],
+          "substantive_corruption_coverage": [
+            "How illegal cattle from Colombia\u2019s national parks reach international markets Aimee Gabay 15 Dec 2026 Colombia A new investigation by Earth League International has exposed how cattle raised illegally in protected areas",
+            "of the Colombian Amazon are laundered into legal supply chains through a network of armed groups, ranchers, auction houses, government officials and exporters that supply international markets. The investigation"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "illegal cattle to registered ranches, where ranchers, with alleged complicity of government officials, falsify documents to conceal the animals\u2019 origins before selling them through commercial auction houses to exporters",
+          "provided by its sources, estimated that a single auction house generated between $3.6 and $5.2 million in monthly profits from the sale of approximately 500 illegally raised cattle. The investigation linked the",
+          "diligence requirements for auction houses, slaughterhouses, traders and live cattle exporters. ELI says that based on its findings, which show that comparable requirements today are routinely bypassed through bribery"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "The article documents an investigation showing government officials complicit in falsifying cattle origin documents and the use of bribery to launder illegally raised cattle into legal supply chains, producing clear illicit profits. Passages cite bribery/falsified paperwork (8,45) and quantified illicit profits (26,39), and the story\u2019s main purpose is to report this corrupt practice.",
+        "reasoning_effort": "high"
+      }
     },
     "ca92cf1edbc805a3cb3dfac96315511f5e386aee831c62314ea30831ee4bff93": {
       "api_usage": {
@@ -24175,6 +25419,91 @@
       "title": "Lagos data centers tap strained aquifers as millions struggle for clean water",
       "url": "https://news.mongabay.com/2026/12/lagos-data-centers-tap-strained-aquifers-as-millions-struggle-for-clean-water/"
     },
+    "d96fd9dcec7b6a256bc8d25ce4c37545a6a3e0cfd9398db247253abd394a2957": {
+      "api_usage": {
+        "input_tokens": 3963,
+        "output_tokens": 259,
+        "requests": 1,
+        "total_tokens": 4222
+      },
+      "article_focus": "digital rights / online freedom reporting",
+      "article_input": {
+        "available_text_chars": 7791,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "e1b01305f897bb1e67fb467edbe565c9ee2a6493293f62cad2d4b656dd8436a5",
+        "text_chars": 7791,
+        "truncated": false
+      },
+      "author": "Jean Sovon",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-16T08:07:30Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is an interview about digital rights, censorship, surveillance and legal advocacy in Kenya; it does not describe any abuse of entrusted power for private gain or a corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3963,
+          "output_tokens": 259,
+          "requests": 1,
+          "total_tokens": 4222
+        },
+        "article_focus": "digital rights / online freedom reporting",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is an interview about digital rights, censorship, surveillance and legal advocacy in Kenya; it does not describe any abuse of entrusted power for private gain or a corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Building resilient digital communities: Angela Minayo on the fight for online freedom in Kenya",
+      "url": "https://globalvoices.org/2026/12/15/building-resilient-digital-communities-angela-minayo-on-the-fight-for-online-freedom-in-kenya/"
+    },
     "d9afa58693c1dbe626d9937c0baef4282896f8661888695c8233200f425a852e": {
       "api_usage": {
         "input_tokens": 5859,
@@ -25027,6 +26356,91 @@
       "source": "Mongabay",
       "title": "In Brazil\u2019s prey-rich Pantanal, jaguars reveal a surprisingly social side",
       "url": "https://news.mongabay.com/short-article/2026/11/in-brazils-prey-rich-pantanal-jaguars-reveal-a-surprisingly-social-side/"
+    },
+    "e324ed68a48b8dcce0fd3419f3515c53f8eed80f96c5b7cfa03dd16b52f08c87": {
+      "api_usage": {
+        "input_tokens": 3950,
+        "output_tokens": 312,
+        "requests": 1,
+        "total_tokens": 4262
+      },
+      "article_focus": "other",
+      "article_input": {
+        "available_text_chars": 7271,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "e0d2b20b86f8ee9805b1880246bc600017332a46f86cace609af90125f4e7405",
+        "text_chars": 7271,
+        "truncated": false
+      },
+      "author": "Caroline Junker",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-16T08:07:57Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports animal communication research about marmosets; contains no allegations or descriptions of abuse of entrusted power, private gain, or corruption-related investigations.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3950,
+          "output_tokens": 312,
+          "requests": 1,
+          "total_tokens": 4262
+        },
+        "article_focus": "other",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports animal communication research about marmosets; contains no allegations or descriptions of abuse of entrusted power, private gain, or corruption-related investigations.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Marmosets take turns when communicating, just like humans",
+      "url": "https://news.mongabay.com/2026/12/marmosets-take-turns-when-communicating-just-like-humans/"
     },
     "e35279126a98042cd03d21273704629b7d5849904139cdc4868501cf605b9147": {
       "api_usage": {
@@ -26673,6 +28087,91 @@
       "title": "World Soil Day: Sustainability for the soil that sustains us",
       "url": "https://news.mongabay.com/short-article/2026/12/world-soil-day-sustainability-for-the-soil-that-sustains-us/"
     },
+    "ec781b4efdb71ba64f9a17544a0514df4bb1b4b6d2768282fe41456a076c660b": {
+      "api_usage": {
+        "input_tokens": 6018,
+        "output_tokens": 294,
+        "requests": 1,
+        "total_tokens": 6312
+      },
+      "article_focus": "Report on human\u2013elephant conflict mitigation efforts, impacts on local communities, and calls for lasting solutions",
+      "article_input": {
+        "available_text_chars": 14603,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "1ff04dd8594df53c793da81a4214f5f2ef136dcc01dff425fbee1edbdfb4d813",
+        "text_chars": 14603,
+        "truncated": false
+      },
+      "author": "Solomon Yimer",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-16T08:09:14Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on human\u2013elephant conflict mitigation and conservation measures, not on any alleged abuse of entrusted power or private gain; no corrupt conduct or improper benefit is described.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6018,
+          "output_tokens": 294,
+          "requests": 1,
+          "total_tokens": 6312
+        },
+        "article_focus": "Report on human\u2013elephant conflict mitigation efforts, impacts on local communities, and calls for lasting solutions",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on human\u2013elephant conflict mitigation and conservation measures, not on any alleged abuse of entrusted power or private gain; no corrupt conduct or improper benefit is described.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "In Ethiopia, elephant conflict measures offer some relief, with locals awaiting lasting solutions",
+      "url": "https://news.mongabay.com/2026/12/in-ethiopia-elephant-conflict-measures-offer-some-relief-with-locals-awaiting-lasting-solutions/"
+    },
     "ecb7dc1f0c468fd1b81f09679880ff8d32484a5d4eb92be267993fc82f19d3f2": {
       "api_usage": {
         "input_tokens": 3321,
@@ -27201,6 +28700,91 @@
       "source": "Mongabay",
       "title": "Honduras declares \u2018environmental emergency\u2019 in R\u00edo Pl\u00e1tano Biosphere Reserve",
       "url": "https://news.mongabay.com/short-article/2026/11/honduras-declares-environmental-emergency-in-rio-platano-biosphere-reserve/"
+    },
+    "f4158fe4b62a83949276e6814a65a5cad411e53fa65db0e8301213526c58307c": {
+      "api_usage": {
+        "input_tokens": 3418,
+        "output_tokens": 317,
+        "requests": 1,
+        "total_tokens": 3735
+      },
+      "article_focus": "Report on creation of protected jaguar refuges and conservation corridor in Brazil\u2019s Pantanal",
+      "article_input": {
+        "available_text_chars": 5196,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "605a724597384d6f012812f3e1e17023aeba649e8aa25176f3693a1513475822",
+        "text_chars": 5196,
+        "truncated": false
+      },
+      "author": "Shanna Hanbury",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-16T08:07:43Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports creation of jaguar refuges and conservation funding/donations; it contains no allegation or description of abuse of entrusted power for private gain or any corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3418,
+          "output_tokens": 317,
+          "requests": 1,
+          "total_tokens": 3735
+        },
+        "article_focus": "Report on creation of protected jaguar refuges and conservation corridor in Brazil\u2019s Pantanal",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports creation of jaguar refuges and conservation funding/donations; it contains no allegation or description of abuse of entrusted power for private gain or any corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "New jaguar refuge in Brazil\u2019s Pantanal closes major gap in habitat corridor",
+      "url": "https://news.mongabay.com/short-article/2026/12/new-jaguar-refuge-in-brazils-pantanal-closes-major-gap-in-habitat-corridor/"
     },
     "f4add6a1046785d23497b31873f5089736bdad64676749782a681d462b14d319": {
       "api_usage": {
@@ -28136,7 +29720,7 @@
     "https://news.mongabay.com/feed/",
     "https://globalvoices.org/feed/"
   ],
-  "last_checked_date": "2026-12-15",
+  "last_checked_date": "2026-12-16",
   "posted": {
     "16e73a92b8a802615bd3d0ab9c516ba39414e9184fa260e4f35cae472af1f69b": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3httumewek2n3",
     "19a6405497ffa177fea960322890e021655b0a61a46ab792dbc15185248e59dd": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3ndm2emfzzcfr",
@@ -28146,6 +29730,7 @@
     "548c34a7e21ee933e8d11de3b49a4d62d0161ea7df9772491fd381fbbc75066b": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/7d53oozl3xudn",
     "58360541cb8bc52dbb63cd3820311b1f047cbcc20d65e30407ef910b64b5b11b": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/7khk7cb7srldh",
     "5cc417834a276f0ff0c674f27e57c89bd56174e0f811cdc192a827661a02b9c1": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/7tl2rkh74ivsj",
+    "61d55efa8457a574fd53282737fe928330b4426c574633237980997c86f97511": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/a5peyze47jdfo",
     "6b675f6ca7837402364ce0714bdfc4957454214060d097d7d8e5406e47ecdf88": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/aqtuzhmnsax24",
     "6c2b5fae3b25a23ae57bd3818718e9893871f6707a8beed3e3cd980275d44304": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/aseuzpsxmfclu",
     "75439f5babebc3c23633bae23a97d6126993e07682d3359c9b6c0e6ee9723645": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/bekwzfipyrky4",
@@ -28160,6 +29745,7 @@
     "c01b678f85dbff348cda14bb32244276a8cb56859d4f993365fe39fa1bfc60ac": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/62avbly4xrzto",
     "c3177a0bbc886a5afd1c136b0f3c4622da8a6ec265e2839a998b65783f429424": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/6a7vu3iyckumu",
     "c50075cedfde695cd7af73e2b5e26545d056d3a831c8f8c54f10cb16265db5da": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/6e25ptvjxwuew",
+    "ca8625caf5a6293e214499c6ef438c4b1f64d0e83fa5ffab62168c3094994ecf": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/6p3l7tfuugedy",
     "cdf9ea3dee7a7d2fdab4882abcdb7b79db0f6cc100b110c9513dd789123f408d": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/6vyjebrrbozdj",
     "d034542a293a39ed643c91b449ef5434498224562bc81a0fcba1e16d81506a80": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/72h4o7conoijh",
     "d1c9e0177eb1dbc617d1a9f99dc824d14d15495a2ec8a8cced9f4f4013c2bfb0": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/75mj24xzf5qya",
@@ -28206,6 +29792,7 @@
     "0d7b1013642e5b04aea998d5b47c86e1f3af89adaabd4b81cd23e4cd9931e1af",
     "0d89e00e8ff8106615e840e9e360089c096e3f4fe65a2839d34cadd9643592e4",
     "0e23ee23fcefa1a960d740e0b9c7d5c06ec38f1fc07d47fb6238c402791d7455",
+    "0e39361d69e5264a78035cfd2b1f217395b963baf4ee01bd2dd6bdc081b127ad",
     "0ec10dfec00a261169d57a7f7cd13b5345244a05b0201f7bd94d5cbae33fad06",
     "0f09811be7433f08e39ed870737e678395378c402d9d2db65f6f6d177c27333e",
     "0f18db6752e697bffb66b03a29e928d0cc38c0a62a60c3c0a67cb6c0726c71de",
@@ -28249,6 +29836,7 @@
     "19a6405497ffa177fea960322890e021655b0a61a46ab792dbc15185248e59dd",
     "19f0422dbb9dbfc85ada2d667ae865a4d0d5e275076c922f6a4a9c6bd625aff9",
     "1a3d46a29c460801d61e59fce717f62da994b4be9f42cab5947a394972799617",
+    "1ae5b6eb983516c7bc542de93e8572b80eaf4963a05c0ba166b0d67f596065c4",
     "1b0542aa6c8f6e33697329ac042a6ee28e411043bddbf581d3d14cb9d65730cd",
     "1bb7616684eb2ff9e4f4e340d18b6b43d195728da9de8200171d67f5a3da9c43",
     "1cae637d893585f62d63e8254fdf3865501ebef7f722afc5c107a33b003c1ec2",
@@ -28293,6 +29881,7 @@
     "2a061958a56d79742820eac0c5672b42571eed316e0af973db351bc6235c708c",
     "2a65c5623e45ce30babbcbfad439b0f83de76070eb2aa10b3ab5a7b78b8a280b",
     "2af57e2b1b5d6158a8e6813171001f2829120c9f098ea257cd509634bd7c88ac",
+    "2b4cc6a93ebb10d0046b92d5ea6cb20c0671910528ce847e70803327d4f132ab",
     "2b9ff46a0d5193c1c5b98f826c26c7b0ff8c30cd6fac65137d8e1b233e0a0d3f",
     "2bf25838eae737264a88bcf47a1b675d7769bad9378d0e81cef00bb2987be75a",
     "2c6909ee8a217daca897f52c9989b3707f8d0f674905f60f7dd0e88ccc661395",
@@ -28357,6 +29946,7 @@
     "47647e662d1c7919329474bad62813a42375be0959ccdd24c5724b0433679698",
     "47bb81b3260f54b5084e93ca32ce68ff9f1b25f9e4a6f050ed75d2f3d051aee0",
     "47e8ee10fb17ee419f7ba820445150f188f776aa24f0dc77c5fbbce50bc436e3",
+    "4823ff72cbafa45bd138f24427ee2394e818b08ef73a900301e3ac65e8bcd245",
     "488cd5cf1f3110ea2888555d84cafa225dc189ddb39267f4399da9bf04308ddb",
     "490d63fb47530eabcb97b67da155a5794264c48e360aaf8e8d7cf3021efce5cc",
     "493f0dadcbd9a2c2bf4541c530b1b57724bdb6323e43e1cd62efdec03ea8244b",
@@ -28421,7 +30011,9 @@
     "5fd896140c8247e325829daa1e7f651eb194c39271c71ad7c84be2b771686801",
     "602e2c258b1377d6f3bc0ae81ec810b04e568d5cedfdc3c6045808e0db9456e0",
     "609280de9a94fda74157943c5b873b75e888b40c6fe5b78453fd5b2a275456e2",
+    "60ea46c15d55908753f51c5a1ac20e6f7809393ca8deffb56d705c028c0011ce",
     "61c7c210c3e4abc3ac6d009cef12e4fc17989ac49475c6e043b3e7805358baa4",
+    "61d55efa8457a574fd53282737fe928330b4426c574633237980997c86f97511",
     "62711518d243883399b4bd8f239d33ca354e5f4e952a99e300035d2888de8adf",
     "62b5d88a70778541be986ba38ba7254f727c96cb8ec29d480ac081daef089580",
     "636c5cec5dcabce7ad0294bde0e5618babec178c6706f183ff3797dd76c40b08",
@@ -28458,6 +30050,7 @@
     "6d8226aac7b911b508fcdb80bb61bd6e7cd614e49816bcd75c080c533a204888",
     "6dc968203959902fae48848709e285c770592c1aef8167ff876ae0d5b958fb99",
     "6ded87de6b6017b40bbc86bafee8d83436ab34fd14c419080e4769f4b5ad7483",
+    "6e1156352a49ac03891c07da6f0dee0e3d4a7c72a30d1974b7ce582d53eff107",
     "6e2d27f875b60caf22d8d1777f0f0b6b47c88b39f57ddac9c83955a275621dff",
     "6e447a4de0db00cbd5b5aed4b5b02f64f3b850283acd44f1bfe64c85fe35d183",
     "6e51fe1ebaa3d1b67e70b34a7436bf9ba1fc1c1def11303ca3f2ad7520edfc36",
@@ -28475,6 +30068,7 @@
     "72857455d495984473a2a0700196ab1f9889f59088c452465f982c8853fc1736",
     "7320a48302f8bcb0386acb7c7d83e83079047cd52105dbb951b6958dc6f39f8c",
     "7349f45bb8ea9ba9d7be7c1857da4114facb2fcad46b62a7771b6a2e67fe2687",
+    "737a28fdd8407a4525700b60f79039678cc96f81515cac10bf9eddb1fa19f2a7",
     "743af9b4f39e90fb8e679a31bdefd3338f3a95f7d4660762af6d70049a5075f5",
     "746d9e406ab9586d96a0f444337926254f8beb98a36fa9b877458bc115726f6b",
     "7496ef0a3136cad210472169634c0570563fd79c8322e989a01f35da113a352b",
@@ -28570,6 +30164,7 @@
     "961deab99c06c297cff017fa28265bd751c990977c96254843485a5f0e551053",
     "966e7582248ffbc134ab07f7df0eaa8dc55afe97099364150b9119397ed3e382",
     "96b37c9b71c024dc4f04fd78a3df8eb1688a1c992db10674a33ab58ac39cb791",
+    "96b825d0bba0f58e835dc47b9e412749ddcc52b81badd34062bf1841d1afacdf",
     "96fc5fea4175cdfdb36a167622dc552e693f06b4cefe86f0dacdd22fb9343b13",
     "970fa8cd1fc4a6bbb336349627d9c882bd6ca9cb9731c99bbeda415818712d0e",
     "97120f26cae028120e881d78ab4443c549a1dbef4cf1f8558fe30924c9e050a6",
@@ -28618,11 +30213,13 @@
     "a4f88eec5649e3bf5d4aec14de4e278d38e911bc7b1302ba0605887f003c6779",
     "a502e639773a64842d6c8103f392c3f6de8cc5025c316d96dc173edea22c605c",
     "a5bf88b212fc0c64ac5895ef908236e75cd0ddf02b1ae18f19a7faf081a7892d",
+    "a61331864aa43f47f441928889de2927742edfed7e1d8962b594f30d85a17fd5",
     "a6aa128b712cdfe8c77266431d875075ed07d360b85675cec317974cbd5550e4",
     "a6c22379f6d39115de7cb65acdc64a90f91ff31b1939e7f4befd525a13babe8a",
     "a7d829c34e8fbcc448f6edc94f7c1b612ea46338291d98b3cee48e05a7362514",
     "a8dd0137d17b8b26c40df4cde196c047226baf53b9b9450f8ac555d90f39a131",
     "aac139561d3365105a3cebe6a5c96744722544c48404d3f1d02532169dc08f9a",
+    "ab1bf948698a950b5b6c8e494febbd43ebc9f27bd286ebc1d9e5a281567830bf",
     "abbe566fe3e2cac0f61685c0a48c62f8fc8f7404e8c469d47b3893471aeddf9d",
     "acb631e584693264d6df3ef22ecc8fe6a59af00b8a27aaa5b3823097b2bd8f4a",
     "ad3b81aafd8434ab6833e6db26c20fb53412ef6562a6c454cf03a3410b0c5ce5",
@@ -28664,6 +30261,7 @@
     "bddb4f0d5ea77f057f17f612dee8f972552978ab2b7820345d5acaf7788f4fe0",
     "bde37555f86293342febed08319bfcf81fdea04b30b20ffda3f1dbf8d290d880",
     "be1e4839c2610b94a6201ab0b1214d85efbf79fcb15a33d9acd51373eb613f82",
+    "bedca9d431aa6677e3d02cee4700bee0df076d4f22b0348e039ec15f095828f2",
     "bee3c44f0370be6560544454cac95c0a99f28d9ccbe5c6cc68cacd9508594a9c",
     "bf2f0b47723b0cff4b9f2b83b8583ee6c29a7cd5df635f0a9252e21fc92e30d7",
     "bf2fa7ae9d1faee61acfbbb94dc97876af33c20163461b9e66555f089e101879",
@@ -28694,6 +30292,7 @@
     "ca232b73cfb3974a0b8a03dd43d4333e078db4c4db92c2fa4e59ec857f635abe",
     "ca3b0c0126629d0d8f34ee258863a062b2a638ff4ecc2dbf3fe8ed90751c6c05",
     "ca73ff8adba562d46885af5e1d8128d117fb799fa287c1ae0922208f06c3792f",
+    "ca8625caf5a6293e214499c6ef438c4b1f64d0e83fa5ffab62168c3094994ecf",
     "ca92cf1edbc805a3cb3dfac96315511f5e386aee831c62314ea30831ee4bff93",
     "caa03c786a01c487f44cabd4cb8b211d1b1f05ba3546c001d6215b3646f6ad9b",
     "cab2231cee199baf5eee9e33aa73235481db1169bc39574bd1bec536904a6a86",
@@ -28740,6 +30339,7 @@
     "d8d8b095f3b58c07698ef228ed05b6a7405edf8093f6dfb52dbc3f78462afa13",
     "d91b555839c22525da0c4d16d12aa2a94ce1527931e92e0c5cb80fd1e6a21d35",
     "d926b0503b97e7e0fe9b069eb258d09bc7ada88efca65930fcbbe2e488fb9954",
+    "d96fd9dcec7b6a256bc8d25ce4c37545a6a3e0cfd9398db247253abd394a2957",
     "d9afa58693c1dbe626d9937c0baef4282896f8661888695c8233200f425a852e",
     "d9b3c01a3c179832813e18c12ff9562a0f6a03049fd6894d63b20adac0cb3bb8",
     "d9e8e89b59b94a3d76e3f1f80c1fc232a61c8f7d5c5ece47b069ac52b8a42128",
@@ -28767,6 +30367,7 @@
     "e25760de44e2c204cc3ff6846aa20c13205dfb68a58796601760fc48232b4d64",
     "e2a435125806a49ed0696aabf399b4d09a00f36a525c45b1f15d9941c94f74fb",
     "e2a5fc68ea3bfea7c90a3f7a95ced2011df8e90d964af9224f9de590aeef561d",
+    "e324ed68a48b8dcce0fd3419f3515c53f8eed80f96c5b7cfa03dd16b52f08c87",
     "e35279126a98042cd03d21273704629b7d5849904139cdc4868501cf605b9147",
     "e35ff155a7cedb0641bd3a8d3078c4983838858783d7df06b7a143c5fffeab47",
     "e3c0bb2c35f6bf550b50c4f7a292595d4c0d5591e53d3eabc84f611d416c9d4f",
@@ -28796,6 +30397,7 @@
     "ebb7cd26cc00624e0049c15062f0c367f89b3cfa4fcf3061d44a0b2cc48ffcb5",
     "ebc3399faa1ff2be0effd6b2cd1708298e63974231f354c127c21181ddd1a2cd",
     "ec33d60f4946d7bba032c687d1d2d539abb4609590c6df0d0945136cf69467bb",
+    "ec781b4efdb71ba64f9a17544a0514df4bb1b4b6d2768282fe41456a076c660b",
     "ec8e8dee0454417924be7160a7cb353f9bef50b2bc7bf9686bbfdb87b626aa10",
     "ecb7dc1f0c468fd1b81f09679880ff8d32484a5d4eb92be267993fc82f19d3f2",
     "ecddd3f6adf9b5e766a1fdb70f4ac8435fb5e37d84608b9498d89df48435855f",
@@ -28810,6 +30412,7 @@
     "f33594fbf71d18adcb48e45003fde2ca89959e29815a7b3eb4a5bfb5e73ab571",
     "f3ef4a7336023e694cf65be4e38aa0ba244c355859cbdc301f11f9c390cea26d",
     "f4112d64d50ca03da2e6df131b6d97381ec0623f1323b4acce19c334dc88cb01",
+    "f4158fe4b62a83949276e6814a65a5cad411e53fa65db0e8301213526c58307c",
     "f4add6a1046785d23497b31873f5089736bdad64676749782a681d462b14d319",
     "f522985ab89ca730ceed793a1ed161464cce664afca869af94067ed0ba0cc052",
     "f5cfcc5fc7b7d737acd754d3ce868147e8c7f84998faf617379baa979d3e883e",
