@@ -5,90 +5,90 @@
       {
         "api_usage": {
           "input_tokens": 3970,
-          "output_tokens": 2219,
+          "output_tokens": 2548,
           "requests": 2,
-          "total_tokens": 6189
+          "total_tokens": 6518
         },
         "case": "public_kickbacks",
         "decision": "publish",
         "expected": "publish",
-        "reason": "Prosecutors allege a mayor used her procurement authority to steer contracts to a supplier in exchange for payments into her personal account and a shell company she controls. The piece directly reports an active corruption inquiry showing entrusted-power abuse for private gain, meeting publication criteria.",
+        "reason": "Prosecutors allege a mayor used her contract-awarding authority to steer public procurement to a supplier in return for payments into her personal account and to a shell company she controlled. The article's main focus is this alleged kickback scheme, meeting abuse-of-power, private-gain, and substantive reporting criteria.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 3968,
-          "output_tokens": 2041,
+          "output_tokens": 2250,
           "requests": 2,
-          "total_tokens": 6009
+          "total_tokens": 6218
         },
         "case": "private_embezzlement",
         "decision": "publish",
         "expected": "publish",
-        "reason": "The article reports investigators' allegations that a private company treasurer, entrusted with staff pension assets, secretly transferred those assets to his own investment company and concealed the transfers for personal enrichment. This establishes abuse of an entrusted role, an improper private benefit, and the piece's main focus is the alleged embezzlement.",
+        "reason": "The article alleges investigators that a private company treasurer diverted staff pension assets to his own investment company and concealed the transfers\u2014a clear abuse of an entrusted role for private enrichment, and the piece's main focus is that alleged embezzlement.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 1854,
-          "output_tokens": 431,
+          "output_tokens": 416,
           "requests": 1,
-          "total_tokens": 2285
+          "total_tokens": 2270
         },
         "case": "foreign_disinformation",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article focuses on foreign disinformation and media-literacy training; it explicitly states there are no diverted resources, bribery, self-dealing or illicit financing, so it does not report corruption as defined.",
+        "reason": "Article focuses on countering foreign disinformation and media literacy, explicitly says there is no bribery, diverted resources, self-dealing or illicit financing. It does not allege abuse of an entrusted role or private gain linked to such abuse, so it does not meet the corruption criteria.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1857,
-          "output_tokens": 385,
+          "output_tokens": 427,
           "requests": 1,
-          "total_tokens": 2242
+          "total_tokens": 2284
         },
         "case": "industrial_subsidies",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article describes state bank support and competition concerns about subsidies, but explicitly denies allegations of self-dealing or corrupt acts and does not identify misuse of entrusted power or private gain. Coverage is about industrial policy/competition, not corruption.",
+        "reason": "Article reports state bank financing under government industrial policy and competition probes into subsidies; it does not allege misuse of entrusted power or a corrupt mechanism or private gain. Coverage focuses on industrial policy and competition, not concrete corruption.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1862,
-          "output_tokens": 317,
+          "output_tokens": 460,
           "requests": 1,
-          "total_tokens": 2179
+          "total_tokens": 2322
         },
         "case": "harmful_business",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article reports corporate moderation failures and revenue from harmful content but explicitly states there is no bribery, embezzlement, self-dealing or misuse of delegated authority; it therefore does not establish abuse of entrusted power for private gain as defined.",
+        "reason": "The article reports platform moderation failures and revenue from harmful content but explicitly states there is no bribery, embezzlement, self-dealing or misuse of entrusted authority. It does not allege abuse of an entrusted role for private gain, so it does not meet the corruption criteria.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1889,
-          "output_tokens": 444,
+          "output_tokens": 495,
           "requests": 1,
-          "total_tokens": 2333
+          "total_tokens": 2384
         },
         "case": "illustrative_anecdote",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article is an advocacy commentary about funding journalism; corruption is mentioned only as an illustrative historical example (no new findings) and is not the article's main focus, so it does not meet substantive corruption-coverage criteria for publication.",
+        "reason": "The piece is an opinion advocating funding for journalism; corruption is mentioned only as an illustrative past case. The article's main purpose is not reporting or analysing a concrete corrupt practice.",
         "status": "passed",
         "verified": false
       }
     ],
     "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "prompt_delivery": [
       {
         "model": "gpt-5-mini",
@@ -3919,6 +3919,91 @@
       "source": "Mongabay",
       "title": "Targeted by al-Shabaab for defending Kenya\u2019s ecosystems: Foundation founder gets award",
       "url": "https://news.mongabay.com/2026/11/targeted-by-al-shabaab-for-defending-kenyas-ecosystems-foundation-founder-gets-award/"
+    },
+    "1b4b30c51dda2cc7dcf8d74c9b3cf880a812f78671ae0716e84366d0de92ace0": {
+      "api_usage": {
+        "input_tokens": 3361,
+        "output_tokens": 376,
+        "requests": 1,
+        "total_tokens": 3737
+      },
+      "article_focus": "Report on decline in press freedom, public perceptions of media self-censorship and harassment of journalists in Hong Kong",
+      "article_input": {
+        "available_text_chars": 5588,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "1b8d2096fc67e4c287c7d609b6a4561c6c27bb9afe22073586f7e495c672d747",
+        "text_chars": 5588,
+        "truncated": false
+      },
+      "author": "Hong Kong Free Press",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-17T00:58:25Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports declining press freedom, self-censorship and harassment of journalists; it does not allege abuse of an entrusted role for private gain or describe a corrupt mechanism or improper benefit.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3361,
+          "output_tokens": 376,
+          "requests": 1,
+          "total_tokens": 3737
+        },
+        "article_focus": "Report on decline in press freedom, public perceptions of media self-censorship and harassment of journalists in Hong Kong",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports declining press freedom, self-censorship and harassment of journalists; it does not allege abuse of an entrusted role for private gain or describe a corrupt mechanism or improper benefit.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Hong Kong press freedom index hits record low among public, journalist group finds",
+      "url": "https://globalvoices.org/2026/12/16/hong-kong-press-freedom-index-hits-record-low-among-public-journalist-group-finds/"
     },
     "1bb7616684eb2ff9e4f4e340d18b6b43d195728da9de8200171d67f5a3da9c43": {
       "api_usage": {
@@ -7751,6 +7836,91 @@
       "title": "Could Antarctica one day sue polluters? Activists are laying the legal groundwork",
       "url": "https://news.mongabay.com/podcast/2026/12/could-antarctica-one-day-sue-polluters-activists-are-laying-the-legal-groundwork/"
     },
+    "485feacb9b723f4a5b1975c5492e94b4c5a62a38e523c235e73de34a907bd46c": {
+      "api_usage": {
+        "input_tokens": 5376,
+        "output_tokens": 413,
+        "requests": 1,
+        "total_tokens": 5789
+      },
+      "article_focus": "wildlife and stray animal rescue / urban animal welfare",
+      "article_input": {
+        "available_text_chars": 12134,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "7b545bc7ddac65588b729883365a5f9064427d233262ad2237a3cf614a3aa456",
+        "text_chars": 12134,
+        "truncated": false
+      },
+      "author": "Muhammad Talal",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-17T00:58:38Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is an interview about a solo animal-rescue effort in Karachi and focuses on wildlife/stray animal welfare, rescue challenges, and neighborhood-level solutions. It does not allege misuse of an entrusted role or any private gain tied to such misuse; no corrupt conduct is described.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5376,
+          "output_tokens": 413,
+          "requests": 1,
+          "total_tokens": 5789
+        },
+        "article_focus": "wildlife and stray animal rescue / urban animal welfare",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is an interview about a solo animal-rescue effort in Karachi and focuses on wildlife/stray animal welfare, rescue challenges, and neighborhood-level solutions. It does not allege misuse of an entrusted role or any private gain tied to such misuse; no corrupt conduct is described.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "How a one-man motorcycle ambulance helps save Karachi wildlife & strays: Interview with Syed Faisal",
+      "url": "https://news.mongabay.com/2026/12/how-a-one-man-motorcycle-ambulance-helps-save-karachi-wildlife-strays-interview-with-syed-faisal/"
+    },
     "488cd5cf1f3110ea2888555d84cafa225dc189ddb39267f4399da9bf04308ddb": {
       "api_usage": {
         "input_tokens": 1483,
@@ -10041,6 +10211,91 @@
       "source": "Mongabay",
       "title": "International marine biodiversity conference emphasizes the unsung and the unknown",
       "url": "https://news.mongabay.com/2026/11/international-marine-biodiversity-conference-emphasizes-the-unsung-and-the-unknown/"
+    },
+    "5947d4eb2a54231abf6b97e3244d0912a80e02738da2a7956b533b2053081691": {
+      "api_usage": {
+        "input_tokens": 7487,
+        "output_tokens": 506,
+        "requests": 1,
+        "total_tokens": 7993
+      },
+      "article_focus": "Reporting on revival of a river-dredging infrastructure project and its social-environmental impacts and procedural concerns (lack of prior consultation, weak studies).",
+      "article_input": {
+        "available_text_chars": 19447,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "72df351caa80d00cb62a7d9c5b1a252c2092791da4927bc89020dc74134a375b",
+        "text_chars": 19447,
+        "truncated": false
+      },
+      "author": "Cristina Fern\u00e1ndez AguilarKaren de la Torre",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-17T00:58:34Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on an infrastructure project\u2019s environmental, social and procedural controversies (dredging, Indigenous consultation, ecological risks) but does not allege misuse of an entrusted role for private gain (no bribery, embezzlement, self-dealing or improper benefit is described).",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 7487,
+          "output_tokens": 506,
+          "requests": 1,
+          "total_tokens": 7993
+        },
+        "article_focus": "Reporting on revival of a river-dredging infrastructure project and its social-environmental impacts and procedural concerns (lack of prior consultation, weak studies).",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on an infrastructure project\u2019s environmental, social and procedural controversies (dredging, Indigenous consultation, ecological risks) but does not allege misuse of an entrusted role for private gain (no bribery, embezzlement, self-dealing or improper benefit is described).",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Peru rebrands its Amazon Waterway project, but keeps controversial dredging",
+      "url": "https://news.mongabay.com/2026/12/peru-rebrands-amazon-waterway-controversial-dredging/"
     },
     "5a3597d15643f4007a1af93f63e2e5deff8d996e18f687946c0d2b67c4438b51": {
       "api_usage": {
@@ -15488,6 +15743,91 @@
       "source": "Mongabay",
       "title": "Jamaica celebrates milestone in effort to bring its native iguana back from extinction",
       "url": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/"
+    },
+    "8101b4b2806bc8ff7543ba18501ee1bc6bdbe7d2a62a621b9232dc1e06a4b4bf": {
+      "api_usage": {
+        "input_tokens": 4468,
+        "output_tokens": 465,
+        "requests": 1,
+        "total_tokens": 4933
+      },
+      "article_focus": "Report on postponement of a U.S. government deep-sea mining lease sale for the Northern Mariana Islands, legal challenges over endangered species protections, procedural issues and stakeholder reactions.",
+      "article_input": {
+        "available_text_chars": 9004,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "baeda5c051ea533c19fb2c3a00702fa8cf21acd44dd4c81c9e9b42cd267ffa5b",
+        "text_chars": 9004,
+        "truncated": false
+      },
+      "author": "Elizabeth Claire Alberts",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-17T00:58:43Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "industrial_policy_or_competition",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports on a postponed deep-sea mining lease sale, legal challenges, environmental concerns and agency procedural errors but does not allege or document an abuse of entrusted power linked to concrete private gain (bribery, self-dealing, embezzlement or favoritism). Coverage is policy/environmental rather than a corruption investigation.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4468,
+          "output_tokens": 465,
+          "requests": 1,
+          "total_tokens": 4933
+        },
+        "article_focus": "Report on postponement of a U.S. government deep-sea mining lease sale for the Northern Mariana Islands, legal challenges over endangered species protections, procedural issues and stakeholder reactions.",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "industrial_policy_or_competition",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports on a postponed deep-sea mining lease sale, legal challenges, environmental concerns and agency procedural errors but does not allege or document an abuse of entrusted power linked to concrete private gain (bribery, self-dealing, embezzlement or favoritism). Coverage is policy/environmental rather than a corruption investigation.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "US government postpones deep-sea mining sale planned for the Northern Mariana Islands",
+      "url": "https://news.mongabay.com/2026/12/us-government-postpones-deep-sea-mining-sale-planned-for-the-northern-mariana-islands/"
     },
     "8262167c17ec1cc6dbef94050735f2b63b88be73c8bb52fbd07d219bb7d87abb": {
       "api_usage": {
@@ -24754,6 +25094,91 @@
         "reasoning_effort": "high"
       }
     },
+    "d0eab7ad438e63937822fe039706319f37410c7ac5fda1660415ff361a57cae0": {
+      "api_usage": {
+        "input_tokens": 5541,
+        "output_tokens": 406,
+        "requests": 1,
+        "total_tokens": 5947
+      },
+      "article_focus": "obituary / tribute and environmental advocacy (quotes compilation)",
+      "article_input": {
+        "available_text_chars": 12148,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "0a75f84df90a054d72a4a0fbb082b42599734c020a2a65473a16e3fb5bc4bcc9",
+        "text_chars": 12148,
+        "truncated": false
+      },
+      "author": "Latoya Abulu",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-17T00:58:29Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is an obituary/compilation of Chief Raoni\u2019s statements about Indigenous rights and environmental protection. It reports conflicts with extractive actors and authorities but does not document an identified entrusted-role abuse tied to a concrete private benefit or a focused corruption investigation, so the corruption criteria are not met.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5541,
+          "output_tokens": 406,
+          "requests": 1,
+          "total_tokens": 5947
+        },
+        "article_focus": "obituary / tribute and environmental advocacy (quotes compilation)",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is an obituary/compilation of Chief Raoni\u2019s statements about Indigenous rights and environmental protection. It reports conflicts with extractive actors and authorities but does not document an identified entrusted-role abuse tied to a concrete private benefit or a focused corruption investigation, so the corruption criteria are not met.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "In the words of Chief Raoni, defender of the Amazon, who has died",
+      "url": "https://news.mongabay.com/2026/12/in-the-words-of-chief-raoni-who-passed-away-in-2026/"
+    },
     "d1c9e0177eb1dbc617d1a9f99dc824d14d15495a2ec8a8cced9f4f4013c2bfb0": {
       "api_usage": {
         "input_tokens": 7536,
@@ -30485,7 +30910,7 @@
     "https://news.mongabay.com/feed/",
     "https://globalvoices.org/feed/"
   ],
-  "last_checked_date": "2026-12-16",
+  "last_checked_date": "2026-12-17",
   "posted": {
     "16e73a92b8a802615bd3d0ab9c516ba39414e9184fa260e4f35cae472af1f69b": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3httumewek2n3",
     "19a6405497ffa177fea960322890e021655b0a61a46ab792dbc15185248e59dd": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3ndm2emfzzcfr",
@@ -30605,6 +31030,7 @@
     "1a3d46a29c460801d61e59fce717f62da994b4be9f42cab5947a394972799617",
     "1ae5b6eb983516c7bc542de93e8572b80eaf4963a05c0ba166b0d67f596065c4",
     "1b0542aa6c8f6e33697329ac042a6ee28e411043bddbf581d3d14cb9d65730cd",
+    "1b4b30c51dda2cc7dcf8d74c9b3cf880a812f78671ae0716e84366d0de92ace0",
     "1bb7616684eb2ff9e4f4e340d18b6b43d195728da9de8200171d67f5a3da9c43",
     "1cae637d893585f62d63e8254fdf3865501ebef7f722afc5c107a33b003c1ec2",
     "1ce0b470440191d7a65970a79596b9a2263cc9fa02a61a33736b75483c7fff8a",
@@ -30714,6 +31140,7 @@
     "47bb81b3260f54b5084e93ca32ce68ff9f1b25f9e4a6f050ed75d2f3d051aee0",
     "47e8ee10fb17ee419f7ba820445150f188f776aa24f0dc77c5fbbce50bc436e3",
     "4823ff72cbafa45bd138f24427ee2394e818b08ef73a900301e3ac65e8bcd245",
+    "485feacb9b723f4a5b1975c5492e94b4c5a62a38e523c235e73de34a907bd46c",
     "488cd5cf1f3110ea2888555d84cafa225dc189ddb39267f4399da9bf04308ddb",
     "490d63fb47530eabcb97b67da155a5794264c48e360aaf8e8d7cf3021efce5cc",
     "493f0dadcbd9a2c2bf4541c530b1b57724bdb6323e43e1cd62efdec03ea8244b",
@@ -30756,6 +31183,7 @@
     "58360541cb8bc52dbb63cd3820311b1f047cbcc20d65e30407ef910b64b5b11b",
     "58675491d1eb8d8ef29c18613bddec2d8f0f3e1e333db6f749673f19b368d7c7",
     "5873c4ddd44a6c17aefab617691c86873c04d71ad96385412ad407a1b0748c57",
+    "5947d4eb2a54231abf6b97e3244d0912a80e02738da2a7956b533b2053081691",
     "595dca31bb98ceb5cc9712628f7147134cc09b7c68a56c2df55c33ee6123e110",
     "59f1b9b7c2315f224b9ef25c96ff67d0583598a0a2ee768e7915360d65614411",
     "5a3597d15643f4007a1af93f63e2e5deff8d996e18f687946c0d2b67c4438b51",
@@ -30880,6 +31308,7 @@
     "80cc2c6d1c8bdf302c6cbed59bb93e7990ce0a51c72d4e0886a762d308dfcbe2",
     "80d9998b73d8142cfd9d494f8b2abf4316bfe6f742404a0d6e326562bdd3ee3d",
     "80ee68fdfb6f6649d2246ee132a3198a1da29f663add790e7ac866166dc4c0f2",
+    "8101b4b2806bc8ff7543ba18501ee1bc6bdbe7d2a62a621b9232dc1e06a4b4bf",
     "812d62b831c2296e2414e9f052a8b3e4eb91ef999e69627230ff7cbc408765fe",
     "8173a8f14fa4db9cea809a17328ee5929949217836244585bffd51c8ab9585b7",
     "8262167c17ec1cc6dbef94050735f2b63b88be73c8bb52fbd07d219bb7d87abb",
@@ -31088,6 +31517,7 @@
     "d034542a293a39ed643c91b449ef5434498224562bc81a0fcba1e16d81506a80",
     "d07e18c9c694dea7be04bfc372b745120a12ee57392eeb18ec638389b20215e0",
     "d08d6c0a0b796c95181c318b74cd7163d5cfae904905cf652d16bd5359660a70",
+    "d0eab7ad438e63937822fe039706319f37410c7ac5fda1660415ff361a57cae0",
     "d14cc2c4cd08967e112e0a1e5b0debb7a6b836264c13dc4f952795d95de3bce8",
     "d189043fe2fd6300a0449eaa95576f71a21c5b4011fbcf2234cb86c27b6011ea",
     "d1c9e0177eb1dbc617d1a9f99dc824d14d15495a2ec8a8cced9f4f4013c2bfb0",
