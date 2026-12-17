@@ -16962,6 +16962,91 @@
       "title": "How Mongabay became more than I imagined",
       "url": "https://news.mongabay.com/2026/12/how-mongabay-became-more-than-i-imagined/"
     },
+    "8679e87ecab838a4e4762049e6d97acb181f63122514e35b8a9338d1ce7711e1": {
+      "api_usage": {
+        "input_tokens": 3349,
+        "output_tokens": 701,
+        "requests": 1,
+        "total_tokens": 4050
+      },
+      "article_focus": "News report of arrest and seizure of 949 ant nests smuggled from Brazil for the pet trade",
+      "article_input": {
+        "available_text_chars": 5284,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "1f76024ef2328fd638e543bbdd2800f0e6e9661f9fba4d1a3f97001a402f2ed6",
+        "text_chars": 5284,
+        "truncated": false
+      },
+      "author": "Spoorthy Raman",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-17T23:07:34Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports the seizure of illegally collected ants and the arrest of a private individual for wildlife-smuggling offenses. It does not allege abuse of an entrusted public or fiduciary role or describe a corrupt mechanism for private gain tied to such a role, so it does not meet the strict definition of corruption used here.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3349,
+          "output_tokens": 701,
+          "requests": 1,
+          "total_tokens": 4050
+        },
+        "article_focus": "News report of arrest and seizure of 949 ant nests smuggled from Brazil for the pet trade",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports the seizure of illegally collected ants and the arrest of a private individual for wildlife-smuggling offenses. It does not allege abuse of an entrusted public or fiduciary role or describe a corrupt mechanism for private gain tied to such a role, so it does not meet the strict definition of corruption used here.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Brazilian authorities arrest German citizen with more than 900 live ants at airport",
+      "url": "https://news.mongabay.com/short-article/2026/12/brazilian-authorities-arrest-german-citizen-with-more-than-900-live-ants-at-airport/"
+    },
     "88462f057c2e98a97923bbdccaf8e87793e49182a722e55c42951b503892a7ba": {
       "api_usage": {
         "input_tokens": 1509,
@@ -23869,6 +23954,91 @@
       "title": "Latin American communities bet on growing food without harming the soil",
       "url": "https://news.mongabay.com/2026/12/latin-american-communities-food-without-harming-soil/"
     },
+    "c266dca667d41c302429a394d0707c7f752088752d191a419f88cac8060efe67": {
+      "api_usage": {
+        "input_tokens": 4907,
+        "output_tokens": 423,
+        "requests": 1,
+        "total_tokens": 5330
+      },
+      "article_focus": "conservation reporting / scientific analysis of leopard habitat connectivity and threats (snaring, habitat loss)",
+      "article_input": {
+        "available_text_chars": 10058,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "515890d077a3a81c01257d426e3727f127a7d2010c53a150f29923571fd9cea2",
+        "text_chars": 10058,
+        "truncated": false
+      },
+      "author": "Liz Kimbrough",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-17T23:07:24Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is a conservation report mapping leopard habitat and threats (snaring, habitat fragmentation). It does not allege abuse of an entrusted role for private gain or describe bribery, self-dealing, embezzlement or other corrupt mechanisms.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4907,
+          "output_tokens": 423,
+          "requests": 1,
+          "total_tokens": 5330
+        },
+        "article_focus": "conservation reporting / scientific analysis of leopard habitat connectivity and threats (snaring, habitat loss)",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is a conservation report mapping leopard habitat and threats (snaring, habitat fragmentation). It does not allege abuse of an entrusted role for private gain or describe bribery, self-dealing, embezzlement or other corrupt mechanisms.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Enough habitat remains for Southeast Asia\u2019s leopards to make a comeback \u2014 if the snaring stops",
+      "url": "https://news.mongabay.com/2026/12/enough-habitat-remains-for-southeast-asias-leopards-to-make-a-comeback-if-the-snaring-stops/"
+    },
     "c2ad5f24cfa2197c80b4c7b45527527a64cdab7cb41ce16603651b6045eb3f15": {
       "api_usage": {
         "input_tokens": 1163,
@@ -24598,6 +24768,91 @@
       "source": "Mongabay",
       "title": "Communities around DRC\u2019s Upemba National Park say conservation comes at a cost",
       "url": "https://news.mongabay.com/2026/11/communities-around-drcs-upemba-national-park-say-conservation-comes-at-a-cost/"
+    },
+    "ca6cf3adc00d6807a60915fa523a21bc2a2a57ff0cc1570ee5a3004de9b23565": {
+      "api_usage": {
+        "input_tokens": 5354,
+        "output_tokens": 433,
+        "requests": 1,
+        "total_tokens": 5787
+      },
+      "article_focus": "Report on a scientific study testing environmental DNA (eDNA) methods to detect southern cassowaries and discussion of the method's conservation utility and limits.",
+      "article_input": {
+        "available_text_chars": 12023,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "e100dcc0306e2851ccc265c3e5f192db60b66e80808a309dddcecaf367de80fa",
+        "text_chars": 12023,
+        "truncated": false
+      },
+      "author": "Claudia Geib",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-17T23:07:28Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is a conservation/science report about using eDNA to detect cassowaries. It contains no allegation or description of abuse of an entrusted role or of private gain tied to such abuse; corruption is not the subject or explanation of the events.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5354,
+          "output_tokens": 433,
+          "requests": 1,
+          "total_tokens": 5787
+        },
+        "article_focus": "Report on a scientific study testing environmental DNA (eDNA) methods to detect southern cassowaries and discussion of the method's conservation utility and limits.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is a conservation/science report about using eDNA to detect cassowaries. It contains no allegation or description of abuse of an entrusted role or of private gain tied to such abuse; corruption is not the subject or explanation of the events.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Australian researchers use environmental DNA to detect the massive yet hard-to-find cassowary",
+      "url": "https://news.mongabay.com/2026/12/australian-researchers-use-environmental-dna-to-detect-the-massive-yet-hard-to-find-cassowary/"
     },
     "ca73ff8adba562d46885af5e1d8128d117fb799fa287c1ae0922208f06c3792f": {
       "api_usage": {
@@ -32527,6 +32782,7 @@
     "842a16a096ac220e28ddd2622d00c7ee26f87d1ba20f55a5ae6f7c9b97b4eb35",
     "844318798f9f4c7a3b89c6ddefc83339d0cf2c1755c0288ea78f676cb6f7b90c",
     "84a50efd1f33cacf204200fa471c5f60725466a8d235893ee23c597aa1fbd4a4",
+    "8679e87ecab838a4e4762049e6d97acb181f63122514e35b8a9338d1ce7711e1",
     "878410766ce99015e93ab2f53b7a4fc5dcf26f0506f8c66bd7a96b12acefd096",
     "87e0d1ce728987a7221a51d0e7a2a9cdace2e6aac29cef6137310fa78df5f428",
     "87ff9af1a0a0b52a4a737194b83adbd95bf76ecfcb9ac655deba7de06936db1f",
@@ -32689,6 +32945,7 @@
     "c1dfb7739f2b766eb780803364c7d1d9e1d53204e233202f5f71ddb965389911",
     "c210778bbcc58c75f37d9ef4758df1e53fa458fe7ceab03503ee120c49aebaa3",
     "c22233f7528a802ea4d632dfa7af45fb616075b78178ee5e790cd9aea5708f48",
+    "c266dca667d41c302429a394d0707c7f752088752d191a419f88cac8060efe67",
     "c2ad5f24cfa2197c80b4c7b45527527a64cdab7cb41ce16603651b6045eb3f15",
     "c2c948cf8d93531ca3c5ad99c8c61d4e88c11caf3b30aa344f8d299d087cf83d",
     "c3177a0bbc886a5afd1c136b0f3c4622da8a6ec265e2839a998b65783f429424",
@@ -32705,6 +32962,7 @@
     "c8fe4c75e56591fa7abea595010b7ad0f0a12165b82f3941a14811aca6517fc2",
     "ca232b73cfb3974a0b8a03dd43d4333e078db4c4db92c2fa4e59ec857f635abe",
     "ca3b0c0126629d0d8f34ee258863a062b2a638ff4ecc2dbf3fe8ed90751c6c05",
+    "ca6cf3adc00d6807a60915fa523a21bc2a2a57ff0cc1570ee5a3004de9b23565",
     "ca73ff8adba562d46885af5e1d8128d117fb799fa287c1ae0922208f06c3792f",
     "ca8625caf5a6293e214499c6ef438c4b1f64d0e83fa5ffab62168c3094994ecf",
     "ca92cf1edbc805a3cb3dfac96315511f5e386aee831c62314ea30831ee4bff93",
