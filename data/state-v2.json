@@ -14430,6 +14430,91 @@
       "title": "Indonesia\u2019s domestic palm oil market carries the biggest deforestation footprint",
       "url": "https://news.mongabay.com/2026/11/indonesias-domestic-palm-oil-market-carries-the-biggest-deforestation-footprint/"
     },
+    "77fa5a685ef0897feac0bac01712ffd6ff0882bde066bb1afb3807aa30ec755a": {
+      "api_usage": {
+        "input_tokens": 3484,
+        "output_tokens": 445,
+        "requests": 1,
+        "total_tokens": 3929
+      },
+      "article_focus": "Regional overview of Caribbean climate and political developments in 2026 (environmental stories, political impacts, culture)",
+      "article_input": {
+        "available_text_chars": 6094,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "0535d02a46f4bc81eb762d12de8d974636771fcfcfb2f589a4e6806990d846e4",
+        "text_chars": 6094,
+        "truncated": false
+      },
+      "author": "Janine Mendes-Franco",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-17T07:21:18Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is a broad regional overview of climate and political developments in the Caribbean; it does not allege or analyse any specific abuse of entrusted power or improper private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3484,
+          "output_tokens": 445,
+          "requests": 1,
+          "total_tokens": 3929
+        },
+        "article_focus": "Regional overview of Caribbean climate and political developments in 2026 (environmental stories, political impacts, culture)",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is a broad regional overview of climate and political developments in the Caribbean; it does not allege or analyse any specific abuse of entrusted power or improper private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "At the crossroads of climate and politics: The Caribbean in 2026",
+      "url": "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026/"
+    },
     "78b2d8891655796b8544a12b44b662fe76d4687b79aa92f950e892f071874fcf": {
       "api_usage": {
         "input_tokens": 5373,
@@ -20685,6 +20770,91 @@
       "title": "Smallholder farmers struggle on El Ni\u00f1o frontline; will the world help?",
       "url": "https://news.mongabay.com/2026/11/smallholder-farmers-struggle-on-el-nino-frontline-will-the-world-help/"
     },
+    "a740b94a1bbd47e0cef04e6e26a7aa9f3c07fd1aef8b85328172c58e71f7054b": {
+      "api_usage": {
+        "input_tokens": 7183,
+        "output_tokens": 384,
+        "requests": 1,
+        "total_tokens": 7567
+      },
+      "article_focus": "Year\u2011end review of tropical forest trends, drivers (fires, agriculture, mining), policy changes, funding and monitoring advances",
+      "article_input": {
+        "available_text_chars": 18613,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "7328562591cb084e2ff451963b23805db913b1848f9f97a2ec30ca4b2d89bfe2",
+        "text_chars": 18613,
+        "truncated": false
+      },
+      "author": "Rhett Ayers Butler",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-17T07:21:22Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a broad review of rainforest trends, conservation, policy and funding; it does not allege or document the abuse of an entrusted role for private gain or any concrete corrupt mechanism tying specific actors to improper benefits.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 7183,
+          "output_tokens": 384,
+          "requests": 1,
+          "total_tokens": 7567
+        },
+        "article_focus": "Year\u2011end review of tropical forest trends, drivers (fires, agriculture, mining), policy changes, funding and monitoring advances",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a broad review of rainforest trends, conservation, policy and funding; it does not allege or document the abuse of an entrusted role for private gain or any concrete corrupt mechanism tying specific actors to improper benefits.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "The year in rainforests 2026",
+      "url": "https://news.mongabay.com/2026/12/the-year-in-rainforests-2026/"
+    },
     "a7d829c34e8fbcc448f6edc94f7c1b612ea46338291d98b3cee48e05a7362514": {
       "api_usage": {
         "input_tokens": 4891,
@@ -21844,6 +22014,21 @@
       "source": "Global Voices",
       "title": "Capital flows while people are sidelined in China\u2013Africa cooperation",
       "url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation/"
+    },
+    "b96f041802647561deda31f353a5c56e50eb821d20d539cf1271e9e56110aa3a": {
+      "checked_at": "2026-12-17T07:21:26Z",
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "decision": "review",
+      "evidence": [],
+      "id": "b96f041802647561deda31f353a5c56e50eb821d20d539cf1271e9e56110aa3a",
+      "reason": "Insufficient article body; automatic retry required.",
+      "retry_after": "2026-12-17T07:51:26Z",
+      "retry_kind": "classification",
+      "retryable": true,
+      "source": "Mongabay",
+      "technical_attempts": 1,
+      "title": "Sri Lanka\u2019s elephants suffer social breakdown as habitat degrades",
+      "url": "https://news.mongabay.com/short-article/2026/12/sri-lankas-elephants-suffer-social-breakdown-as-habitat-degrades/"
     },
     "b98c2fa8d721066f6de177a4ef581a0d3aca8353c171cda721b6a67c19aafcbf": {
       "api_usage": {
@@ -30246,6 +30431,91 @@
       "title": "Support Global Voices\u2019 December Spotlight: Digital Communities",
       "url": "https://globalvoices.org/2026/11/19/support-global-voices-december-spotlight-digital-communities/"
     },
+    "f7978364e9f0a2bf2c991f661d8ace3ca1f0aba7d740f0bf68584554a6185054": {
+      "api_usage": {
+        "input_tokens": 5501,
+        "output_tokens": 319,
+        "requests": 1,
+        "total_tokens": 5820
+      },
+      "article_focus": "Ecology and restoration outcomes for bird diversity in logged forests",
+      "article_input": {
+        "available_text_chars": 12705,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "d54595480170a17222b91445fd8bac602fd20a50fa26e9134688b771971f7ea0",
+        "text_chars": 12705,
+        "truncated": false
+      },
+      "author": "Carolyn Cowan",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-17T07:21:26Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is about ecological restoration and bird recovery in logged Borneo forests; it does not allege misuse of entrusted power or private gain, nor does it analyse corruption as an explanation.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5501,
+          "output_tokens": 319,
+          "requests": 1,
+          "total_tokens": 5820
+        },
+        "article_focus": "Ecology and restoration outcomes for bird diversity in logged forests",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is about ecological restoration and bird recovery in logged Borneo forests; it does not allege misuse of entrusted power or private gain, nor does it analyse corruption as an explanation.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "In logged forests, leaving nature alone may be better for the birds, Borneo study shows",
+      "url": "https://news.mongabay.com/2026/12/in-logged-forests-leaving-nature-alone-may-be-better-for-the-birds-borneo-study-shows/"
+    },
     "f7e2f710757f6aed83caa2562ca3ee827b22edc31005e764ad7bfbac54320802": {
       "api_usage": {
         "input_tokens": 1210,
@@ -31278,6 +31548,7 @@
     "775d4042fcf55132e00e9e83f0e35194e9e188f0c36923d3277d098aafcdd6f5",
     "776b4148d2c2cdf3ea107c8af51f0110b8a1f26760aa0cc60896d6f4a5977186",
     "77c9077e14bc68721659a82769f1de9d017fcaa0b1a68796dbd587059d61f54b",
+    "77fa5a685ef0897feac0bac01712ffd6ff0882bde066bb1afb3807aa30ec755a",
     "78524d1ce41bc2124daa3c1720729f316832b66654307cb55889c6af7ff08436",
     "78b2d8891655796b8544a12b44b662fe76d4687b79aa92f950e892f071874fcf",
     "79006c1053c8ac21f07139a92f01b09ba2bde226b31e592e60b3a53df0df78c0",
@@ -31416,6 +31687,7 @@
     "a61331864aa43f47f441928889de2927742edfed7e1d8962b594f30d85a17fd5",
     "a6aa128b712cdfe8c77266431d875075ed07d360b85675cec317974cbd5550e4",
     "a6c22379f6d39115de7cb65acdc64a90f91ff31b1939e7f4befd525a13babe8a",
+    "a740b94a1bbd47e0cef04e6e26a7aa9f3c07fd1aef8b85328172c58e71f7054b",
     "a7d829c34e8fbcc448f6edc94f7c1b612ea46338291d98b3cee48e05a7362514",
     "a8dd0137d17b8b26c40df4cde196c047226baf53b9b9450f8ac555d90f39a131",
     "aac139561d3365105a3cebe6a5c96744722544c48404d3f1d02532169dc08f9a",
@@ -31628,6 +31900,7 @@
     "f72aaccca7fce8dbd98259f71656a219324146e806e7aa13685f25a026eb4c38",
     "f75df30ac8ae0b48c7a32b133460759bb1c94517f5fd7aaa028bf2cbb295d306",
     "f77cb7cb0fed7a485aa5a5ad9b0740b54ef2327b4b867819f47cb6e215b8cc66",
+    "f7978364e9f0a2bf2c991f661d8ace3ca1f0aba7d740f0bf68584554a6185054",
     "f7e2f710757f6aed83caa2562ca3ee827b22edc31005e764ad7bfbac54320802",
     "f7f4a3be81defe27f822c6d26ab6359e4832b598ab041a751f39b935cf48e04f",
     "f952bc60b150bb192486b868ae33b3b26438d3ff7737ea562380c6001fb343ca",
