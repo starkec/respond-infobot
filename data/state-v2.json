@@ -9403,6 +9403,91 @@
       "title": "Wildlife trafficking persists in West, Central Africa despite crackdowns: Report",
       "url": "https://news.mongabay.com/2026/11/wildlife-trafficking-persists-in-west-central-africa-despite-crackdowns-report/"
     },
+    "54af27b08acae98c9f3ca2f7ec3270fd2095c624471dfc7b95068cbd6cb68ecb": {
+      "api_usage": {
+        "input_tokens": 5260,
+        "output_tokens": 545,
+        "requests": 1,
+        "total_tokens": 5805
+      },
+      "article_focus": "Explaining why some Indigenous Kichwa communities accepted/continued oil extraction in Yasun\u00ed\u2014drivers include preexisting pollution, unmet needs, negotiated compensation and access to services; also reports that extraction continues despite a referendum.",
+      "article_input": {
+        "available_text_chars": 11967,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "b5fd0e1af25065ef6dca70fd45f7df3867d2f58b976478ec9ce20b75147b7521",
+        "text_chars": 11967,
+        "truncated": false
+      },
+      "author": "Aimee Gabay",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-17T14:39:56Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports why some Indigenous communities accepted oil extraction (compensation, services) and ongoing production despite a referendum, but it does not allege any abuse of an entrusted role or a corrupt mechanism linking public power to private gain. No concrete corruption case is established in the text.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5260,
+          "output_tokens": 545,
+          "requests": 1,
+          "total_tokens": 5805
+        },
+        "article_focus": "Explaining why some Indigenous Kichwa communities accepted/continued oil extraction in Yasun\u00ed\u2014drivers include preexisting pollution, unmet needs, negotiated compensation and access to services; also reports that extraction continues despite a referendum.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports why some Indigenous communities accepted oil extraction (compensation, services) and ongoing production despite a referendum, but it does not allege any abuse of an entrusted role or a corrupt mechanism linking public power to private gain. No concrete corruption case is established in the text.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Why some Indigenous people voted to keep oil flowing in Ecuador\u2019s Yasun\u00ed",
+      "url": "https://news.mongabay.com/2026/12/why-some-indigenous-people-voted-to-keep-oil-flowing-in-ecuadors-yasuni/"
+    },
     "54cb6d50ff92394b12e73640d58a5870a177c1bc819a4017fca113652bb239de": {
       "api_usage": {
         "input_tokens": 5630,
@@ -22016,17 +22101,17 @@
       "url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation/"
     },
     "b96f041802647561deda31f353a5c56e50eb821d20d539cf1271e9e56110aa3a": {
-      "checked_at": "2026-12-17T07:21:26Z",
+      "checked_at": "2026-12-17T14:39:41Z",
       "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
       "decision": "review",
       "evidence": [],
       "id": "b96f041802647561deda31f353a5c56e50eb821d20d539cf1271e9e56110aa3a",
       "reason": "Insufficient article body; automatic retry required.",
-      "retry_after": "2026-12-17T07:51:26Z",
+      "retry_after": "2026-12-17T16:39:41Z",
       "retry_kind": "classification",
       "retryable": true,
       "source": "Mongabay",
-      "technical_attempts": 1,
+      "technical_attempts": 2,
       "title": "Sri Lanka\u2019s elephants suffer social breakdown as habitat degrades",
       "url": "https://news.mongabay.com/short-article/2026/12/sri-lankas-elephants-suffer-social-breakdown-as-habitat-degrades/"
     },
@@ -23789,6 +23874,91 @@
       "source": "Global Voices",
       "title": "In Ukraine, youth are finding their voices in the digital democracy",
       "url": "https://globalvoices.org/2026/11/10/in-ukraine-youth-are-finding-their-voices-in-the-digital-democracy/"
+    },
+    "c78836d0bc4cf2e0efb4ab1de4e97e2027b0d89720427a4704e2bc31673e5bbe": {
+      "api_usage": {
+        "input_tokens": 7685,
+        "output_tokens": 523,
+        "requests": 1,
+        "total_tokens": 8208
+      },
+      "article_focus": "Analysis of the EU\u2019s Critical Raw Materials policy, dependence on foreign capital and how strategic mining projects and their outputs are controlled and financed.",
+      "article_input": {
+        "available_text_chars": 19971,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "009f65ed3e8b48ef3808cd6da8ecbb000a801f35965f2c9b67df8c1e65b98ff1",
+        "text_chars": 19971,
+        "truncated": false
+      },
+      "author": "\u00c1lvaro Merino",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-17T14:39:48Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "industrial_policy_or_competition",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article analyses EU mining policy, strategic autonomy and foreign ownership of projects but contains no allegation or evidence of abuse of entrusted power for private gain. It describes economic, regulatory and strategic issues, not a concrete corrupt act or mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 7685,
+          "output_tokens": 523,
+          "requests": 1,
+          "total_tokens": 8208
+        },
+        "article_focus": "Analysis of the EU\u2019s Critical Raw Materials policy, dependence on foreign capital and how strategic mining projects and their outputs are controlled and financed.",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "industrial_policy_or_competition",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article analyses EU mining policy, strategic autonomy and foreign ownership of projects but contains no allegation or evidence of abuse of entrusted power for private gain. It describes economic, regulatory and strategic issues, not a concrete corrupt act or mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "EDJNet",
+      "title": "The European Mining Illusion",
+      "url": "https://www.europeandatajournalism.eu/cp_data_news/europe-strategic-autonomy/"
     },
     "c80a0000e6716c98dab827b135871b15b6759599063e46a0277b2cd00e022f72": {
       "api_usage": {
@@ -28431,6 +28601,91 @@
       "title": "US bill to speed up clean energy projects could also fast-track fossil fuels",
       "url": "https://news.mongabay.com/short-article/2026/11/us-bill-to-speed-up-clean-energy-projects-could-also-fast-track-fossil-fuels/"
     },
+    "e7445f9507eed4034db4e1645a1dbccea5492d0a32200a9a3ec77380500e415a": {
+      "api_usage": {
+        "input_tokens": 7834,
+        "output_tokens": 350,
+        "requests": 1,
+        "total_tokens": 8184
+      },
+      "article_focus": "profile/interview about a journalist and environmental reporting",
+      "article_input": {
+        "available_text_chars": 20394,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "363aad69ec00706316753381f347d804c274f42b6f18d9c0c91d16a5c4d095bb",
+        "text_chars": 20394,
+        "truncated": false
+      },
+      "author": "Alejandro Prescott-Cornejo",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-17T14:39:51Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is a profile/interview about a journalist's work on environmental reporting and defenders; it does not allege any misuse of entrusted power, corrupt mechanisms, or private gain linked to such misuse. No concrete corruption case is described.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 7834,
+          "output_tokens": 350,
+          "requests": 1,
+          "total_tokens": 8184
+        },
+        "article_focus": "profile/interview about a journalist and environmental reporting",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is a profile/interview about a journalist's work on environmental reporting and defenders; it does not allege any misuse of entrusted power, corrupt mechanisms, or private gain linked to such misuse. No concrete corruption case is described.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Gonzalo Ortu\u00f1o on the power of reporting from a place of indignation in Latin America",
+      "url": "https://news.mongabay.com/2026/12/gonzalo-ortuno-on-the-power-of-reporting-from-a-place-of-indignation-in-latin-america/"
+    },
     "e83f386a00584013c89a5b33b4cdad96786f110307887194b5cfa5242d933ae3": {
       "api_usage": {
         "input_tokens": 6791,
@@ -31442,6 +31697,7 @@
     "5366bddbbf744d8bd15e22755c0e7dabc0bd6a02957687b1d2c409014ea7d533",
     "5444061ba823fe45d5d2cd6ecae9ec5c04a1aa0a035a173febfc58983949af40",
     "548c34a7e21ee933e8d11de3b49a4d62d0161ea7df9772491fd381fbbc75066b",
+    "54af27b08acae98c9f3ca2f7ec3270fd2095c624471dfc7b95068cbd6cb68ecb",
     "54cb6d50ff92394b12e73640d58a5870a177c1bc819a4017fca113652bb239de",
     "54e9eed7436c367cb920d5d6b8feea2b0f6d8ac897b5073bf6b15742ce351ad1",
     "5615c09ee016541a9ff354ffe2eafeac0ff7c1964b33cb8d5660378340feef4e",
@@ -31761,6 +32017,7 @@
     "c67dbdb399a9bd4bb30ba8b01bece9cde69d8bbdd2c8fec24b72d00180a12e39",
     "c71221afdd9ea8fb2eea23f98e9fe2fef475c9ce4b3d32d0c8b927e0bf63b85c",
     "c713f42f80056e9db262aabfd8f860e3f345f63188dd4de9fc22dea8e4bf4d81",
+    "c78836d0bc4cf2e0efb4ab1de4e97e2027b0d89720427a4704e2bc31673e5bbe",
     "c80a0000e6716c98dab827b135871b15b6759599063e46a0277b2cd00e022f72",
     "c8fe4c75e56591fa7abea595010b7ad0f0a12165b82f3941a14811aca6517fc2",
     "ca232b73cfb3974a0b8a03dd43d4333e078db4c4db92c2fa4e59ec857f635abe",
@@ -31858,6 +32115,7 @@
     "e6bd82ecbfe5e4a38deb337f3019969029f626cfd1d99fff96cee9ae2a3bc05f",
     "e6d670bde16f2a9c69f5dd473c42a4850b36bfff3fd65ab32c54c03c05b1f442",
     "e736fc7febbfc54e187992cfd79dabb1803f6a20fa4164b43aeee9db506833a7",
+    "e7445f9507eed4034db4e1645a1dbccea5492d0a32200a9a3ec77380500e415a",
     "e83f386a00584013c89a5b33b4cdad96786f110307887194b5cfa5242d933ae3",
     "e9134299ff2d0ac61525b25c07def8de19fed1357eafbb008d78726180749817",
     "e93629b93a2b0cb382bd8a8f41a23dcb588c3ad384a36ccf4d660f158907593a",
