@@ -269,6 +269,91 @@
       "title": "Beyond Nitazenes: A New Generation of Deadly Synthetic Opioids Emerges",
       "url": "https://www.bellingcat.com/news/2026/12/05/beyond-nitazenes-a-new-generation-of-deadly-synthetic-opioids-emerges/"
     },
+    "00643f0d2c31dea797d06b102cf3807c3a68fbf9b4d757309426106f60a53e46": {
+      "api_usage": {
+        "input_tokens": 5327,
+        "output_tokens": 380,
+        "requests": 1,
+        "total_tokens": 5707
+      },
+      "article_focus": "Profile of a Nigerian environmental activist and his organization\u2019s work documenting oil pollution and building community capacity; reporting on environmental impacts and advocacy.",
+      "article_input": {
+        "available_text_chars": 12327,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "e9f05da407040acb9d1042b03bb69122ecadb6a702ae2e745fc01ead419b42ed",
+        "text_chars": 12327,
+        "truncated": false
+      },
+      "author": "Tarinipre Francis",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-17T19:24:08Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is a profile of an environmental activist and community monitoring work on oil pollution; it does not allege or describe any abuse of an entrusted role for private gain or any explicit corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5327,
+          "output_tokens": 380,
+          "requests": 1,
+          "total_tokens": 5707
+        },
+        "article_focus": "Profile of a Nigerian environmental activist and his organization\u2019s work documenting oil pollution and building community capacity; reporting on environmental impacts and advocacy.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is a profile of an environmental activist and community monitoring work on oil pollution; it does not allege or describe any abuse of an entrusted role for private gain or any explicit corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "A young activist from Nigeria brings the hidden toll of oil pollution to light",
+      "url": "https://news.mongabay.com/2026/12/a-young-activist-from-nigeria-brings-the-hidden-toll-of-oil-pollution-to-light/"
+    },
     "0090ad31de4f68c6c1ffd7e7638f273a8e32a183ca1cd479383fc279e1321be8": {
       "api_usage": {
         "input_tokens": 2531,
@@ -2750,6 +2835,91 @@
       "title": "Study maps jaguars across the Americas to help their populations rebound",
       "url": "https://news.mongabay.com/2026/11/study-maps-jaguars-across-the-americas-to-help-their-populations-rebound/"
     },
+    "15d4dfa0cfca7b9d855b9bfd2a406af256a6ebd8c68eaee461eb7a0bbb8a6830": {
+      "api_usage": {
+        "input_tokens": 3219,
+        "output_tokens": 317,
+        "requests": 1,
+        "total_tokens": 3536
+      },
+      "article_focus": "commentary/overview of justice systems and a Spotlight roundup",
+      "article_input": {
+        "available_text_chars": 5324,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "a603e9344f3b560d1e0299837f55050a8e63b93993a2eb2038f5eefd0063dd0e",
+        "text_chars": 5324,
+        "truncated": false
+      },
+      "author": "Malka Older",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-17T19:24:04Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is a general commentary about justice as infrastructure and a roundup of justice-related stories; it does not allege or describe an abuse of an entrusted role or any concrete private gain tied to such abuse.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3219,
+          "output_tokens": 317,
+          "requests": 1,
+          "total_tokens": 3536
+        },
+        "article_focus": "commentary/overview of justice systems and a Spotlight roundup",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is a general commentary about justice as infrastructure and a roundup of justice-related stories; it does not allege or describe an abuse of an entrusted role or any concrete private gain tied to such abuse.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "The critical work of maintaining our justice systems",
+      "url": "https://globalvoices.org/2026/12/17/the-critical-work-of-maintaining-our-justice-systems/"
+    },
     "1616a9fe44f6e110a20a18d3dc0ef3cd062020dc3f3f7b811c23f97f93753f24": {
       "api_usage": {
         "input_tokens": 3177,
@@ -5165,6 +5335,91 @@
       "source": "Mongabay",
       "title": "Mongabay Kids launches Wild Guardians: A free education initiative to engage children with nature",
       "url": "https://news.mongabay.com/short-article/2026/11/mongabay-kids-launches-wild-guardians-a-free-education-initiative-to-engage-children-with-nature/"
+    },
+    "2832f32edcaed81da8637df154671d4edb672de6048a1751ee50187174cee937": {
+      "api_usage": {
+        "input_tokens": 3355,
+        "output_tokens": 431,
+        "requests": 1,
+        "total_tokens": 3786
+      },
+      "article_focus": "Report on the growing number of secret or asymmetric international agreements governing critical minerals, their geopolitical context, and lack of environmental safeguards.",
+      "article_input": {
+        "available_text_chars": 5251,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "c378da40d2a2d7c54e4c7104c361c4b24ebd47fffa12a1c2b38f6772f0ece117",
+        "text_chars": 5251,
+        "truncated": false
+      },
+      "author": "Ashoka Mukpo",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-17T19:25:28Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "industrial_policy_or_competition",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on secrecy and asymmetric terms in international critical-minerals agreements and environmental safeguards; it does not allege that entrusted officials abused their roles for private gain or describe a corrupt mechanism (bribery, self-dealing, diversion). The piece is policy/geopolitics reporting, not concrete corruption coverage.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3355,
+          "output_tokens": 431,
+          "requests": 1,
+          "total_tokens": 3786
+        },
+        "article_focus": "Report on the growing number of secret or asymmetric international agreements governing critical minerals, their geopolitical context, and lack of environmental safeguards.",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "industrial_policy_or_competition",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on secrecy and asymmetric terms in international critical-minerals agreements and environmental safeguards; it does not allege that entrusted officials abused their roles for private gain or describe a corrupt mechanism (bribery, self-dealing, diversion). The piece is policy/geopolitics reporting, not concrete corruption coverage.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Nearly half of the world\u2019s critical minerals agreements are secret",
+      "url": "https://news.mongabay.com/short-article/2026/12/nearly-half-of-the-worlds-critical-minerals-agreements-are-secret/"
     },
     "28cfa440f921f99b87db89413983a4707e5798acea44c1cfd37e6822bb902efb": {
       "api_usage": {
@@ -12568,6 +12823,91 @@
       "title": "Patax\u00f3 Indigenous people protest the arrest of a female vice-chief in Brazil\u2019s Bahia",
       "url": "https://news.mongabay.com/short-article/2026/11/pataxo-indigenous-people-protest-the-arrest-of-a-female-vice-chief-in-brazils-bahia/"
     },
+    "6ac704b738090a432d3316e934f72aae1a280f099c2026c4f9173a8d6b1f29d6": {
+      "api_usage": {
+        "input_tokens": 2740,
+        "output_tokens": 375,
+        "requests": 1,
+        "total_tokens": 3115
+      },
+      "article_focus": "other",
+      "article_input": {
+        "available_text_chars": 3146,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "f21f65500f16e81968eaced10ea74bb923f536a380f9c949d2c015b4fae6c394",
+        "text_chars": 3146,
+        "truncated": false
+      },
+      "author": "Associated Press",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-17T19:25:18Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports PFAS contamination and says federal officials 'downplayed the risk' but provides no factual evidence in the supplied text of an abuse of an entrusted role for private gain (no bribery, self-dealing, diverted resources, or beneficiary identified). Therefore it does not meet the strict corruption criteria.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2740,
+          "output_tokens": 375,
+          "requests": 1,
+          "total_tokens": 3115
+        },
+        "article_focus": "other",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports PFAS contamination and says federal officials 'downplayed the risk' but provides no factual evidence in the supplied text of an abuse of an entrusted role for private gain (no bribery, self-dealing, diverted resources, or beneficiary identified). Therefore it does not meet the strict corruption criteria.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "US officials found forever chemicals from sewage sludge in milk and beef. They downplayed the risk",
+      "url": "https://news.mongabay.com/short-article/2026/12/us-officials-found-forever-chemicals-from-sewage-sludge-in-milk-and-beef-they-downplayed-the-risk/"
+    },
     "6b58309f0986114e8dad04e65ad99983626003eac7c07401f4f3fd5b9a52a148": {
       "api_usage": {
         "input_tokens": 3336,
@@ -16253,6 +16593,172 @@
       "source": "Global Voices",
       "title": "Venezuela\u2019s transition journey: A narrative on the crucial role of the judiciary",
       "url": "https://globalvoices.org/2026/11/30/venezuelas-transition-journey-a-narrative-on-the-crucial-role-of-the-judiciary/"
+    },
+    "8339085b3862ec288f3888434bf4cb3db0520bc5bb96136fc54b72075f964a36": {
+      "api_usage": {
+        "input_tokens": 14250,
+        "output_tokens": 9073,
+        "requests": 2,
+        "total_tokens": 23323
+      },
+      "article_focus": "Reporting on a mining-related environmental disaster and an alleged campaign of intimidation/collusion by the mining company and government to silence villagers' court case and drive resettlement.",
+      "article_input": {
+        "available_text_chars": 17257,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "273d8b3df271e0936db9145c1b8e17ec2f274864e5405b3767e64990585b3da6",
+        "text_chars": 17257,
+        "truncated": false
+      },
+      "author": "Victoria Schneider",
+      "benefit_type": "other_explicit_corrupt_benefit",
+      "checked_at": "2026-12-17T19:25:13Z",
+      "checks": {
+        "abuse_of_entrusted_power": true,
+        "private_gain": true,
+        "substantive_corruption_coverage": true
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "Sino-Metals Leach Zambia (subsidiary of CNMC), with alleged involvement of the Office of the Vice President\u2019s Department of Resettlement and Zambia police",
+        "alleged_abuse": "Forcible evictions, demolitions, shutting off water, detention/harassment of journalists and residents, and pressuring/coercing residents to sign letters withdrawing their court case (conditioning resettlement on withdrawal)",
+        "beneficiary": "Sino-Metals Leach Zambia (the mining company), with potential secondary benefit to implicated government actors in avoiding litigation",
+        "entrusted_role": "Mine operator and government resettlement officials/police entrusted with environmental management, resettlement oversight and law enforcement",
+        "improper_benefit": "Neutralising the villagers' legal challenge (withdrawal of court claims), thereby reducing or avoiding liability, compensation and remediation obligations"
+      },
+      "coverage_type": "corruption_reporting",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [
+          "stop forcibly evicting people, demolishing homes, shutting off potable water supplies, harassing residents of Kalusale, and coercing them into withdrawing their court case against the company and the government.",
+          "against the company and government agencies involved in the response. \u201cSino-Metals, with the office of the vice president [OVP, which is overseeing the resettlement] and the police are forcing the people who have taken",
+          "than a dozen local and foreign journalists and civil society members trying to gather more information about the incident. The mine\u2019s guards, locally referred to as the \u201cmine police,\u201d brought their detainees to the"
+        ],
+        "private_gain": [
+          "Kalusale, a community in the immediate vicinity of the mine\u2019s tailings facilities, allege that the company and the Zambian government are using the resettlement scheme to squash a court case filed against Sino-Metals.",
+          "against the company and government agencies involved in the response. \u201cSino-Metals, with the office of the vice president [OVP, which is overseeing the resettlement] and the police are forcing the people who have taken",
+          "facilitated by the Department of Resettlement under the OVP, with a counterproposal that the company rejected. Now, the company is allegedly approaching petitioners on the ground, pressuring them to withdraw from the"
+        ],
+        "substantive_corruption_coverage": [
+          "Zambian villagers took a Chinese mining company to court. A campaign of intimidation followed Victoria Schneider 17 Dec 2026 Africa A dam failure at Sino-Metals Leach Zambia\u2019s copper mine in 2025 released hundreds of",
+          "stop forcibly evicting people, demolishing homes, shutting off potable water supplies, harassing residents of Kalusale, and coercing them into withdrawing their court case against the company and the government.",
+          "against the company and government agencies involved in the response. \u201cSino-Metals, with the office of the vice president [OVP, which is overseeing the resettlement] and the police are forcing the people who have taken"
+        ]
+      },
+      "decision": "publish",
+      "evidence": [
+        "stop forcibly evicting people, demolishing homes, shutting off potable water supplies, harassing residents of Kalusale, and coercing them into withdrawing their court case against the company and the government.",
+        "against the company and government agencies involved in the response. \u201cSino-Metals, with the office of the vice president [OVP, which is overseeing the resettlement] and the police are forcing the people who have taken",
+        "facilitated by the Department of Resettlement under the OVP, with a counterproposal that the company rejected. Now, the company is allegedly approaching petitioners on the ground, pressuring them to withdraw from the"
+      ],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports alleged collusion between Sino-Metals and Zambian government/police to coerce villagers into withdrawing a court case after a 2025 tailings-dam collapse. Text includes a High Court order and multiple first-hand allegations that OVP/resettlement officials and police pressured residents (conditioning resettlement on withdrawal), showing abuse of entrusted power for private gain.",
+      "reasoning_effort": "high",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6997,
+          "output_tokens": 1046,
+          "requests": 1,
+          "total_tokens": 8043
+        },
+        "article_focus": "Reporting on alleged coercion and intimidation tied to a legal case brought by villagers after a mining tailings dam collapse, and the contested resettlement and compensation process.",
+        "benefit_type": "other_explicit_corrupt_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "Sino-Metals Leach Zambia (subsidiary of CNMC) jointly with Zambian government offices and police (including the Office of the Vice President\u2019s Department of Resettlement and local police/mine security)",
+          "alleged_abuse": "Forcing or pressuring residents to sign letters withdrawing a court case, forcibly evicting people, demolishing homes, shutting off potable water, harassment and detention by mine security and handing detainees to police",
+          "beneficiary": "Sino-Metals Leach Zambia (the Chinese mining company)",
+          "entrusted_role": "Government resettlement officials (OVP Department of Resettlement), Zambian police, and other law-enforcement/official actors entrusted with public authority and protection",
+          "improper_benefit": "Undermining and shrinking legal challenge and potential compensation/ remediation liabilities by coercing withdrawal of the court case and expediting resettlement on the company\u2019s terms"
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "against the company and government agencies involved in the response. \u201cSino-Metals, with the office of the vice president [OVP, which is overseeing the resettlement] and the police are forcing the people who have taken",
+            "immediately demolish their emptied homes, he said. \u201cThey are using the mine police as well as Zambia police and government officials so no one is allowed to take a picture of [the letter],\u201d the resident said. Mongabay",
+            "reached out to the Zambian police for a response but had not received one at the time of publishing. This month, Zambia\u2019s High Court ordered Sino-Metals to stop forcibly evicting people, demolishing homes, shutting off"
+          ],
+          "private_gain": [
+            "stop forcibly evicting people, demolishing homes, shutting off potable water supplies, harassing residents of Kalusale, and coercing them into withdrawing their court case against the company and the government.",
+            "Kalusale, a community in the immediate vicinity of the mine\u2019s tailings facilities, allege that the company and the Zambian government are using the resettlement scheme to squash a court case filed against Sino-Metals.",
+            "facilitated by the Department of Resettlement under the OVP, with a counterproposal that the company rejected. Now, the company is allegedly approaching petitioners on the ground, pressuring them to withdraw from the"
+          ],
+          "substantive_corruption_coverage": [
+            "Zambian villagers took a Chinese mining company to court. A campaign of intimidation followed Victoria Schneider 17 Dec 2026 Africa A dam failure at Sino-Metals Leach Zambia\u2019s copper mine in 2025 released hundreds of",
+            "\u201cpollution control zone.\u201d The assessment does not explain, however, how the zone was identified or specify its boundaries. A just resettlement? In September 2025, 176 community members from Kalusale took Sino-Metals to",
+            "facilitated by the Department of Resettlement under the OVP, with a counterproposal that the company rejected. Now, the company is allegedly approaching petitioners on the ground, pressuring them to withdraw from the"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "against the company and government agencies involved in the response. \u201cSino-Metals, with the office of the vice president [OVP, which is overseeing the resettlement] and the police are forcing the people who have taken",
+          "reached out to the Zambian police for a response but had not received one at the time of publishing. This month, Zambia\u2019s High Court ordered Sino-Metals to stop forcibly evicting people, demolishing homes, shutting off",
+          "facilitated by the Department of Resettlement under the OVP, with a counterproposal that the company rejected. Now, the company is allegedly approaching petitioners on the ground, pressuring them to withdraw from the"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "The article documents alleged misuse of government and police authority (including OVP resettlement officials and police) to coerce villagers into withdrawing a court case and to carry out evictions/demolitions that benefit the mining company by undermining litigation and compensation claims. These passages establish entrusted-role abuse, a linked private benefit, and the story\u2019s main focus is the coercive campaign.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Zambian villagers took a Chinese mining company to court. A campaign of intimidation followed",
+      "url": "https://news.mongabay.com/2026/12/zambian-villagers-took-a-chinese-mining-company-to-court-a-campaign-of-intimidation-followed/",
+      "verification": {
+        "api_usage": {
+          "input_tokens": 7253,
+          "output_tokens": 8027,
+          "requests": 1,
+          "total_tokens": 15280
+        },
+        "article_focus": "Reporting on a mining-related environmental disaster and an alleged campaign of intimidation/collusion by the mining company and government to silence villagers' court case and drive resettlement.",
+        "benefit_type": "other_explicit_corrupt_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": true
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "Sino-Metals Leach Zambia (subsidiary of CNMC), with alleged involvement of the Office of the Vice President\u2019s Department of Resettlement and Zambia police",
+          "alleged_abuse": "Forcible evictions, demolitions, shutting off water, detention/harassment of journalists and residents, and pressuring/coercing residents to sign letters withdrawing their court case (conditioning resettlement on withdrawal)",
+          "beneficiary": "Sino-Metals Leach Zambia (the mining company), with potential secondary benefit to implicated government actors in avoiding litigation",
+          "entrusted_role": "Mine operator and government resettlement officials/police entrusted with environmental management, resettlement oversight and law enforcement",
+          "improper_benefit": "Neutralising the villagers' legal challenge (withdrawal of court claims), thereby reducing or avoiding liability, compensation and remediation obligations"
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "stop forcibly evicting people, demolishing homes, shutting off potable water supplies, harassing residents of Kalusale, and coercing them into withdrawing their court case against the company and the government.",
+            "against the company and government agencies involved in the response. \u201cSino-Metals, with the office of the vice president [OVP, which is overseeing the resettlement] and the police are forcing the people who have taken",
+            "than a dozen local and foreign journalists and civil society members trying to gather more information about the incident. The mine\u2019s guards, locally referred to as the \u201cmine police,\u201d brought their detainees to the"
+          ],
+          "private_gain": [
+            "Kalusale, a community in the immediate vicinity of the mine\u2019s tailings facilities, allege that the company and the Zambian government are using the resettlement scheme to squash a court case filed against Sino-Metals.",
+            "against the company and government agencies involved in the response. \u201cSino-Metals, with the office of the vice president [OVP, which is overseeing the resettlement] and the police are forcing the people who have taken",
+            "facilitated by the Department of Resettlement under the OVP, with a counterproposal that the company rejected. Now, the company is allegedly approaching petitioners on the ground, pressuring them to withdraw from the"
+          ],
+          "substantive_corruption_coverage": [
+            "Zambian villagers took a Chinese mining company to court. A campaign of intimidation followed Victoria Schneider 17 Dec 2026 Africa A dam failure at Sino-Metals Leach Zambia\u2019s copper mine in 2025 released hundreds of",
+            "stop forcibly evicting people, demolishing homes, shutting off potable water supplies, harassing residents of Kalusale, and coercing them into withdrawing their court case against the company and the government.",
+            "against the company and government agencies involved in the response. \u201cSino-Metals, with the office of the vice president [OVP, which is overseeing the resettlement] and the police are forcing the people who have taken"
+          ]
+        },
+        "decision": "publish",
+        "evidence": [
+          "stop forcibly evicting people, demolishing homes, shutting off potable water supplies, harassing residents of Kalusale, and coercing them into withdrawing their court case against the company and the government.",
+          "against the company and government agencies involved in the response. \u201cSino-Metals, with the office of the vice president [OVP, which is overseeing the resettlement] and the police are forcing the people who have taken",
+          "facilitated by the Department of Resettlement under the OVP, with a counterproposal that the company rejected. Now, the company is allegedly approaching petitioners on the ground, pressuring them to withdraw from the"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "The article reports alleged collusion between Sino-Metals and Zambian government/police to coerce villagers into withdrawing a court case after a 2025 tailings-dam collapse. Text includes a High Court order and multiple first-hand allegations that OVP/resettlement officials and police pressured residents (conditioning resettlement on withdrawal), showing abuse of entrusted power for private gain.",
+        "reasoning_effort": "high"
+      }
     },
     "842a16a096ac220e28ddd2622d00c7ee26f87d1ba20f55a5ae6f7c9b97b4eb35": {
       "api_usage": {
@@ -22101,17 +22607,17 @@
       "url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation/"
     },
     "b96f041802647561deda31f353a5c56e50eb821d20d539cf1271e9e56110aa3a": {
-      "checked_at": "2026-12-17T14:39:41Z",
+      "autonomous_exclusion": true,
+      "checked_at": "2026-12-17T19:23:59Z",
       "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-      "decision": "review",
+      "decision": "skip",
       "evidence": [],
       "id": "b96f041802647561deda31f353a5c56e50eb821d20d539cf1271e9e56110aa3a",
-      "reason": "Insufficient article body; automatic retry required.",
-      "retry_after": "2026-12-17T16:39:41Z",
+      "reason": "Automatically excluded after three technical attempts. Insufficient article body; automatic retry required.",
       "retry_kind": "classification",
-      "retryable": true,
+      "retryable": false,
       "source": "Mongabay",
-      "technical_attempts": 2,
+      "technical_attempts": 3,
       "title": "Sri Lanka\u2019s elephants suffer social breakdown as habitat degrades",
       "url": "https://news.mongabay.com/short-article/2026/12/sri-lankas-elephants-suffer-social-breakdown-as-habitat-degrades/"
     },
@@ -26596,6 +27102,91 @@
       "title": "Lear\u2019s macaw recovery may be stalling after two decades of growth in Brazil",
       "url": "https://news.mongabay.com/short-article/2026/11/lears-macaw-recovery-may-be-stalling-after-two-decades-of-growth-in-brazil/"
     },
+    "d87832231236871af395426bd8fd83161d4cf31fb73641ac3e8a2d04b10c0858": {
+      "api_usage": {
+        "input_tokens": 4183,
+        "output_tokens": 619,
+        "requests": 1,
+        "total_tokens": 4802
+      },
+      "article_focus": "Reporting on the exclusion of retreaded tires from the EU Deforestation Regulation after industry lobbying and a related error in the commission's economic analysis.",
+      "article_input": {
+        "available_text_chars": 7827,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "93089c0b7f4a3b975c3f575285f4884f92ae9f92c9847b153f58a6cc43d3e6ba",
+        "text_chars": 7827,
+        "truncated": false
+      },
+      "author": "Clark Merrefield",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-17T19:25:24Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports industry lobbying that led to a regulatory exemption and a commission data error, but does not allege or document the abuse of an entrusted role (e.g., bribery, self-dealing or diverting resources) or a concrete improper private benefit tied to such abuse.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4183,
+          "output_tokens": 619,
+          "requests": 1,
+          "total_tokens": 4802
+        },
+        "article_focus": "Reporting on the exclusion of retreaded tires from the EU Deforestation Regulation after industry lobbying and a related error in the commission's economic analysis.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports industry lobbying that led to a regulatory exemption and a commission data error, but does not allege or document the abuse of an entrusted role (e.g., bribery, self-dealing or diverting resources) or a concrete improper private benefit tied to such abuse.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Retreaded tires exempted from EU deforestation rules after lobbying, despite inflated benefits",
+      "url": "https://news.mongabay.com/2026/12/retreaded-tires-exempted-from-eu-deforestation-rules-after-lobbying-despite-inflated-benefits/"
+    },
     "d87905132e507522ecbfc073813b7dde5e9bde4960621febfd9f68f1282bfceb": {
       "api_usage": {
         "input_tokens": 2854,
@@ -29054,6 +29645,91 @@
       "title": "Should sacred forests count toward 30\u00d730 global conservation goals?: Study",
       "url": "https://news.mongabay.com/2026/12/should-sacred-forests-count-toward-30x30-global-conservation-goals-study/"
     },
+    "e9c5fcd1ff80945bafd827987ac386220ac24b6be00d3a3642c2eed656e712a4": {
+      "api_usage": {
+        "input_tokens": 5242,
+        "output_tokens": 325,
+        "requests": 1,
+        "total_tokens": 5567
+      },
+      "article_focus": "Commentary advocating for use of geographic knowledge and GIS to enable collective understanding and action toward sustainability",
+      "article_input": {
+        "available_text_chars": 12551,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "e8ca3f4ecacc23a3eeb0a51a2f5ed4426b83a127cc4041bfb262c6783dfb3192",
+        "text_chars": 12551,
+        "truncated": false
+      },
+      "author": "Jack Dangermond",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-17T19:24:12Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is an opinion piece advocating use of geographic knowledge/GIS for sustainability; it does not allege misuse of entrusted power, private gain, or any corrupt practice.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5242,
+          "output_tokens": 325,
+          "requests": 1,
+          "total_tokens": 5567
+        },
+        "article_focus": "Commentary advocating for use of geographic knowledge and GIS to enable collective understanding and action toward sustainability",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is an opinion piece advocating use of geographic knowledge/GIS for sustainability; it does not allege misuse of entrusted power, private gain, or any corrupt practice.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Advanced geographic knowledge can help us move toward sustainability, together (commentary)",
+      "url": "https://news.mongabay.com/2026/12/advanced-geographic-knowledge-can-help-us-move-toward-sustainability-together-commentary/"
+    },
     "e9d7945395b4758c6fecff516f2fcba47edd58299a46a1d98bfb4fa2e679e551": {
       "api_usage": {
         "input_tokens": 4460,
@@ -31449,6 +32125,7 @@
     "6b675f6ca7837402364ce0714bdfc4957454214060d097d7d8e5406e47ecdf88": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/aqtuzhmnsax24",
     "6c2b5fae3b25a23ae57bd3818718e9893871f6707a8beed3e3cd980275d44304": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/aseuzpsxmfclu",
     "75439f5babebc3c23633bae23a97d6126993e07682d3359c9b6c0e6ee9723645": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/bekwzfipyrky4",
+    "8339085b3862ec288f3888434bf4cb3db0520bc5bb96136fc54b72075f964a36": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/2aiccfgwa7v3c",
     "8ff6f2fbfcc730ed27b9dcb55e5572bdb584ab41503cd2c3a22f670f4f06bf99": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/2zxrmzjygigbh",
     "94b4fc2433a7fdbac43aec5be1aa051734b9c2256e6ed0fc2b8001b9708c67ca": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3dhbw6ktujzhu",
     "a26e383d5e466f57111ac61c4b918ba5cc55b1e70ae4abab2ad741a47aa0a800": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/46vlsbpj6gvur",
@@ -31476,6 +32153,7 @@
   "seen": [
     "000910a6256eb1027ed1989d936d913c597970a5f1dfb821cf621696c129e25a",
     "00582e495160e853af997b82a6723a68c220db8d250ab90a3c13a66a7e8e91b2",
+    "00643f0d2c31dea797d06b102cf3807c3a68fbf9b4d757309426106f60a53e46",
     "0090ad31de4f68c6c1ffd7e7638f273a8e32a183ca1cd479383fc279e1321be8",
     "00e3fc8f729f3598d44e5083cca439c4621d34cbed293810b52101cabe1a8e1f",
     "01a667cb1fd9cfcea2819986f0e5d6c0899b36f5e09c925023f7c07589524010",
@@ -31536,6 +32214,7 @@
     "13d200c5fb7d8ad05478bfe99bfda4d692316bc15ba56fbfb6cbf55153d0e148",
     "1474607e0685a52812007dd750cc3b8734c8c85b5f6153b985ae67cc178092c1",
     "1598a200ac5e8e1ad032f32338cc408bcc5de67d904098c781035708b878cbcb",
+    "15d4dfa0cfca7b9d855b9bfd2a406af256a6ebd8c68eaee461eb7a0bbb8a6830",
     "1616a9fe44f6e110a20a18d3dc0ef3cd062020dc3f3f7b811c23f97f93753f24",
     "163e614d710a3ca1d6295af11c1ca488426e720e16a15fdc2fc2fe9ee0891779",
     "16e3c53d58d184923b8ae05d9fe18ee1ce804b240504f01e77545ef168676c7e",
@@ -31586,6 +32265,7 @@
     "27afd2b9f36895853c44e0768d6a61f29873c637c116f9ee68f94ae8b1173bba",
     "27d00bf2e752b3048f5725b0e7795ace0b8c527665556c1158ba91fc5f8961d3",
     "27ff7bec288e4d515aaec1d0a77ec0692dd07fc733705db3d6399b13a4265d54",
+    "2832f32edcaed81da8637df154671d4edb672de6048a1751ee50187174cee937",
     "28ccbc04fc48ef89e6aa1c4f03780bb94b3b19df1945e13f366c725f1f8288fa",
     "28cfa440f921f99b87db89413983a4707e5798acea44c1cfd37e6822bb902efb",
     "291116e5b8aecba9bdfc66baf3d21398dfb69d04f3cdce37d085b8575ba5fb9a",
@@ -31756,6 +32436,7 @@
     "68add1151efdb9dcfe44bd6d4168e0eac77312027111c85e66b74da1c3006bd3",
     "68d6d35fd52bd1f0281bf7659e365eaaa5e6bd7c85f9820ad0c0210f00db9736",
     "68dcdcf5d8bfcac2122ad08ba5884c1fe403a147b718fe03cb07f1b8bd370046",
+    "6ac704b738090a432d3316e934f72aae1a280f099c2026c4f9173a8d6b1f29d6",
     "6b58309f0986114e8dad04e65ad99983626003eac7c07401f4f3fd5b9a52a148",
     "6b675f6ca7837402364ce0714bdfc4957454214060d097d7d8e5406e47ecdf88",
     "6b7112b74dd85d29e20a5d1af3ae637c8521c71c1782d90dd2e9088d783e460f",
@@ -31841,6 +32522,7 @@
     "8262167c17ec1cc6dbef94050735f2b63b88be73c8bb52fbd07d219bb7d87abb",
     "827a050053f14284d8379f11817e34fc3018459a8c1b416f90050eaed176b1b1",
     "8300262a1cd023e932348b602ab21bfd6f30a8f3b90e3088f745ecb8153cc902",
+    "8339085b3862ec288f3888434bf4cb3db0520bc5bb96136fc54b72075f964a36",
     "84065038687d9a853229bcf4223d03d9360ee044cba7ddd6d20ca94eba6c3f2e",
     "842a16a096ac220e28ddd2622d00c7ee26f87d1ba20f55a5ae6f7c9b97b4eb35",
     "844318798f9f4c7a3b89c6ddefc83339d0cf2c1755c0288ea78f676cb6f7b90c",
@@ -31975,6 +32657,7 @@
     "b7edb3d5bd1bb403514de52b8ac92ddb1d414530cc92b16d023d8ba106d78c2d",
     "b8850b9424f6121a0cac966f89cb1139651245804414e5a02abc6705332ceff8",
     "b9682fef22139c9a4a12e451d5419cd1edf8cb042056e3054258a512e212b2bc",
+    "b96f041802647561deda31f353a5c56e50eb821d20d539cf1271e9e56110aa3a",
     "b98c2fa8d721066f6de177a4ef581a0d3aca8353c171cda721b6a67c19aafcbf",
     "b98e8414c71f99a1de10ccc10f01a438ef296fd24ae589e5ba9abe78d7bd1b61",
     "b99938b14c0286f0e5eff63990b34cef3b75eba41f625df932d96841895a7c41",
@@ -32064,6 +32747,7 @@
     "d7a71cfb9e4f8fbe7963398b2a05abdc83d2a49a3139c3a564a6c36ee99aac2e",
     "d7e4cdbe4f8272f0db94d2eb5019430c20769f26ff9c7440cf75007ce711eaef",
     "d817a64be7500eb33d90ddc7fa634b3b11167fdba917dbb35c9b6798e4f3046e",
+    "d87832231236871af395426bd8fd83161d4cf31fb73641ac3e8a2d04b10c0858",
     "d87905132e507522ecbfc073813b7dde5e9bde4960621febfd9f68f1282bfceb",
     "d885499373e4ef843d17ea4f72e1f5012a4772231af019b1e12d483fe8ab43c4",
     "d8c04bcd696e326d2c177ea05391c45c39b6032bd4d8eb1a15b6e19029090e16",
@@ -32121,6 +32805,7 @@
     "e93629b93a2b0cb382bd8a8f41a23dcb588c3ad384a36ccf4d660f158907593a",
     "e99f155d16db74e86ecf04558fc0357d496b3926434add621d8c0d9bd3545ff0",
     "e9b4a61357576b6cf0a2a537c78fc257338e373c70294fd4ff1e850288f8df4a",
+    "e9c5fcd1ff80945bafd827987ac386220ac24b6be00d3a3642c2eed656e712a4",
     "e9d7945395b4758c6fecff516f2fcba47edd58299a46a1d98bfb4fa2e679e551",
     "ea0623a6d8134f8d83571241ac5d85e232510be395b60bd3e4e84e26c77c1e6f",
     "ea686289a6df11233af0dd5e3cc485017f39056f5951db9ead5b8363270ac6fd",
