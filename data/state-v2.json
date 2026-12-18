@@ -5,90 +5,90 @@
       {
         "api_usage": {
           "input_tokens": 3970,
-          "output_tokens": 2548,
+          "output_tokens": 2679,
           "requests": 2,
-          "total_tokens": 6518
+          "total_tokens": 6649
         },
         "case": "public_kickbacks",
         "decision": "publish",
         "expected": "publish",
-        "reason": "Prosecutors allege a mayor used her contract-awarding authority to steer public procurement to a supplier in return for payments into her personal account and to a shell company she controlled. The article's main focus is this alleged kickback scheme, meeting abuse-of-power, private-gain, and substantive reporting criteria.",
+        "reason": "Article reports prosecutors' allegations that a mayor used her procurement authority to steer contracts in exchange for payments traced to her personal account and a shell company she controlled, showing alleged abuse of entrusted power for private gain and an active investigation.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 3968,
-          "output_tokens": 2250,
+          "output_tokens": 2291,
           "requests": 2,
-          "total_tokens": 6218
+          "total_tokens": 6259
         },
         "case": "private_embezzlement",
         "decision": "publish",
         "expected": "publish",
-        "reason": "The article alleges investigators that a private company treasurer diverted staff pension assets to his own investment company and concealed the transfers\u2014a clear abuse of an entrusted role for private enrichment, and the piece's main focus is that alleged embezzlement.",
+        "reason": "The article reports investigators' allegations that a private-company treasurer abused his fiduciary role by transferring staff pension assets to his own investment company and concealing the transfers, indicating diversion of entrusted funds for personal enrichment.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 1854,
-          "output_tokens": 416,
+          "output_tokens": 493,
           "requests": 1,
-          "total_tokens": 2270
+          "total_tokens": 2347
         },
         "case": "foreign_disinformation",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article focuses on countering foreign disinformation and media literacy, explicitly says there is no bribery, diverted resources, self-dealing or illicit financing. It does not allege abuse of an entrusted role or private gain linked to such abuse, so it does not meet the corruption criteria.",
+        "reason": "Article focuses on foreign-state disinformation and volunteers teaching media literacy; it explicitly reports no bribery, diverted resources, self-dealing or illicit financing. No abuse of an entrusted role or private gain is alleged.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1857,
-          "output_tokens": 427,
+          "output_tokens": 366,
           "requests": 1,
-          "total_tokens": 2284
+          "total_tokens": 2223
         },
         "case": "industrial_subsidies",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article reports state bank financing under government industrial policy and competition probes into subsidies; it does not allege misuse of entrusted power or a corrupt mechanism or private gain. Coverage focuses on industrial policy and competition, not concrete corruption.",
+        "reason": "Article describes state bank support and competition concerns about subsidies/distorted competition, not an alleged abuse of entrusted power for private gain; it denies self-dealing or kickbacks. Does not meet the corruption definition here.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1862,
-          "output_tokens": 460,
+          "output_tokens": 380,
           "requests": 1,
-          "total_tokens": 2322
+          "total_tokens": 2242
         },
         "case": "harmful_business",
         "decision": "skip",
         "expected": "skip",
-        "reason": "The article reports platform moderation failures and revenue from harmful content but explicitly states there is no bribery, embezzlement, self-dealing or misuse of entrusted authority. It does not allege abuse of an entrusted role for private gain, so it does not meet the corruption criteria.",
+        "reason": "Article documents platform moderation failures and revenues from harmful content but explicitly states there is no bribery, embezzlement, self-dealing or misuse of entrusted authority; no corruption elements are established.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1889,
-          "output_tokens": 495,
+          "output_tokens": 507,
           "requests": 1,
-          "total_tokens": 2384
+          "total_tokens": 2396
         },
         "case": "illustrative_anecdote",
         "decision": "skip",
         "expected": "skip",
-        "reason": "The piece is an opinion advocating funding for journalism; corruption is mentioned only as an illustrative past case. The article's main purpose is not reporting or analysing a concrete corrupt practice.",
+        "reason": "Article is an advocacy commentary about funding journalism; it only references a past corruption case illustratively and does not primarily report or analyse corruption.",
         "status": "passed",
         "verified": false
       }
     ],
     "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "prompt_delivery": [
       {
         "model": "gpt-5-mini",
@@ -4649,6 +4649,91 @@
       "source": "Mongabay",
       "title": "What kind of wealth do Borneo\u2019s ancient rainforests hold?",
       "url": "https://news.mongabay.com/short-article/2026/11/what-kind-of-wealth-do-borneos-ancient-rainforests-hold/"
+    },
+    "227ca8793c0fd44715e880349b2a9ff5a1605c615c74bd69e401539c58d5c036": {
+      "api_usage": {
+        "input_tokens": 3350,
+        "output_tokens": 391,
+        "requests": 1,
+        "total_tokens": 3741
+      },
+      "article_focus": "Environmental reporting on reef health decline, drivers (pollution, coastal development, fishing, warming) and protection measures (MPAs)",
+      "article_input": {
+        "available_text_chars": 5032,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "126ceb1e17e98ea224a54509287ca3d717a31675e29311bd5df1894f3cdc2e55",
+        "text_chars": 5032,
+        "truncated": false
+      },
+      "author": "Bobby Bascomb",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-18T02:24:53Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports environmental degradation of the Mesoamerican Reef and conservation responses; it does not allege or describe abuse of entrusted power or private gain. No concrete corrupt conduct or improper benefit is established.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3350,
+          "output_tokens": 391,
+          "requests": 1,
+          "total_tokens": 3741
+        },
+        "article_focus": "Environmental reporting on reef health decline, drivers (pollution, coastal development, fishing, warming) and protection measures (MPAs)",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports environmental degradation of the Mesoamerican Reef and conservation responses; it does not allege or describe abuse of entrusted power or private gain. No concrete corrupt conduct or improper benefit is established.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Mesoamerican Reef hits record low as coral cover falls by nearly half",
+      "url": "https://news.mongabay.com/short-article/2026/12/mesoamerican-reef-hits-record-low-as-coral-cover-falls-by-nearly-half/"
     },
     "22bb7bfae18c6894ffe909963039c961cb9a538875a1abd3c1e6237bc2ea2dca": {
       "api_usage": {
@@ -32366,7 +32451,7 @@
     "https://news.mongabay.com/feed/",
     "https://globalvoices.org/feed/"
   ],
-  "last_checked_date": "2026-12-17",
+  "last_checked_date": "2026-12-18",
   "posted": {
     "16e73a92b8a802615bd3d0ab9c516ba39414e9184fa260e4f35cae472af1f69b": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3httumewek2n3",
     "19a6405497ffa177fea960322890e021655b0a61a46ab792dbc15185248e59dd": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3ndm2emfzzcfr",
@@ -32505,6 +32590,7 @@
     "2219ada5e27154d8e835252e1cc38d316e336d17f1e62b6c234ab0e732410bcc",
     "222c22357ac865b786de3f57d214bff992f7084f63e83210e667cfc2f8336de7",
     "224b48684b87d94500b08a0a6cfb39202ec64b8d06b2c46fa053770447100e6d",
+    "227ca8793c0fd44715e880349b2a9ff5a1605c615c74bd69e401539c58d5c036",
     "22bb7bfae18c6894ffe909963039c961cb9a538875a1abd3c1e6237bc2ea2dca",
     "22bf9e388ecd4b17bac41f744204e3eae6cf438340a2713dfd33b00a7ecb1acb",
     "231c4c9704ab18b3125182f4b6a06e27445163e4041373deac212e342bd8a3a4",
