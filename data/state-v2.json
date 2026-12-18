@@ -20625,6 +20625,91 @@
       "title": "Afro-Brazilian sacred groves can help cities be greener and beat the heat, study shows",
       "url": "https://news.mongabay.com/2026/12/afro-brazilian-sacred-groves-can-help-cities-be-greener-and-beat-the-heat-study-shows/"
     },
+    "98f48c22b8e7015a9892648b7d032c18caa946cfd3c0d840d7fd10671a2b1c0a": {
+      "api_usage": {
+        "input_tokens": 3326,
+        "output_tokens": 364,
+        "requests": 1,
+        "total_tokens": 3690
+      },
+      "article_focus": "Report on Prague consumers buying 'imperfect' Christmas trees sourced from forest thinning; environmental and market angle.",
+      "article_input": {
+        "available_text_chars": 4999,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "b575b12f72b6502f34b9f9442d8378530d8ad8009957cf1b34facde606b624fd",
+        "text_chars": 4999,
+        "truncated": false
+      },
+      "author": "Associated Press",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-18T23:56:06Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on sale of 'imperfect' Christmas trees from Czech forests; contains no allegation or description of abuse of entrusted power or private gain tied to such abuse. Topic is consumer/environmental and market alternative, not corruption.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3326,
+          "output_tokens": 364,
+          "requests": 1,
+          "total_tokens": 3690
+        },
+        "article_focus": "Report on Prague consumers buying 'imperfect' Christmas trees sourced from forest thinning; environmental and market angle.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on sale of 'imperfect' Christmas trees from Czech forests; contains no allegation or description of abuse of entrusted power or private gain tied to such abuse. Topic is consumer/environmental and market alternative, not corruption.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Prague shoppers snap up \u2018imperfect\u2019 Christmas trees from Czech forests",
+      "url": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests/"
+    },
     "9927955642799566541029a095c5f7d19956d098a1f8aacd45bd96145af33e46": {
       "api_usage": {
         "input_tokens": 3922,
@@ -22829,6 +22914,91 @@
       "source": "Mongabay",
       "title": "New York governor rejects proposed ban on tropical rainforest wood for public projects",
       "url": "https://news.mongabay.com/2026/12/new-york-governor-rejects-proposed-ban-on-tropical-rainforest-wood-for-public-projects/"
+    },
+    "abe12cfdf9fe56da46ed8609786b9584dcb1bed81f05fa1e0a6570c5c50e8587": {
+      "api_usage": {
+        "input_tokens": 3183,
+        "output_tokens": 330,
+        "requests": 1,
+        "total_tokens": 3513
+      },
+      "article_focus": "Report on rising dengue cases and health emergencies in Peru and Ecuador linked to El Ni\u00f1o-driven heat and flooding.",
+      "article_input": {
+        "available_text_chars": 4456,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "39dcafebd65813b8da73e465e3120523ab739b3644c51e7e2e98e2df00079b84",
+        "text_chars": 4456,
+        "truncated": false
+      },
+      "author": "Shanna Hanbury",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-18T23:56:02Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on a dengue outbreak driven by El Ni\u00f1o-related heat and floods; it does not allege misuse of entrusted power or any corrupt mechanism or private benefit.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3183,
+          "output_tokens": 330,
+          "requests": 1,
+          "total_tokens": 3513
+        },
+        "article_focus": "Report on rising dengue cases and health emergencies in Peru and Ecuador linked to El Ni\u00f1o-driven heat and flooding.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on a dengue outbreak driven by El Ni\u00f1o-related heat and floods; it does not allege misuse of entrusted power or any corrupt mechanism or private benefit.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Dengue surges in Peru and Ecuador amid El Ni\u00f1o-driven heat and floods",
+      "url": "https://news.mongabay.com/short-article/2026/12/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods/"
     },
     "acb631e584693264d6df3ef22ecc8fe6a59af00b8a27aaa5b3823097b2bd8f4a": {
       "api_usage": {
@@ -34217,6 +34387,7 @@
     "9839f615dc45cdfb081fa94337a887a53f14afbc834902454537ad528f368dbc",
     "9885b549041a3e8bcad2b8ffa71f8e1b795b494344314b0706faf0d6b9feb711",
     "98e80fa5f9fe9265d35682ea1ebcc7d3bf4e01569674d2e6ac9086fb56095085",
+    "98f48c22b8e7015a9892648b7d032c18caa946cfd3c0d840d7fd10671a2b1c0a",
     "9927955642799566541029a095c5f7d19956d098a1f8aacd45bd96145af33e46",
     "994b6b3d9dc91f85b906e2e97692d7f817647c0471f00ad847ab55f5c81e5764",
     "995148b782a6e4c36851d26b8ff0ec9278bfb078897cac2610538fb9a36597dd",
@@ -34268,6 +34439,7 @@
     "aac139561d3365105a3cebe6a5c96744722544c48404d3f1d02532169dc08f9a",
     "ab1bf948698a950b5b6c8e494febbd43ebc9f27bd286ebc1d9e5a281567830bf",
     "abbe566fe3e2cac0f61685c0a48c62f8fc8f7404e8c469d47b3893471aeddf9d",
+    "abe12cfdf9fe56da46ed8609786b9584dcb1bed81f05fa1e0a6570c5c50e8587",
     "acb631e584693264d6df3ef22ecc8fe6a59af00b8a27aaa5b3823097b2bd8f4a",
     "ad3b81aafd8434ab6833e6db26c20fb53412ef6562a6c454cf03a3410b0c5ce5",
     "adc2451de586a46718eaf4af0169adf82fed255748fa23a50122e84a7423dc1a",
