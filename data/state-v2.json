@@ -15365,6 +15365,91 @@
       "title": "At the crossroads of climate and politics: The Caribbean in 2026",
       "url": "https://globalvoices.org/2026/12/17/at-the-crossroads-of-climate-and-politics-the-caribbean-in-2026/"
     },
+    "7893e5556dbb69d34450135b6dc7efe808c3a9de23788b316cf2db843dbbdf5a": {
+      "api_usage": {
+        "input_tokens": 6333,
+        "output_tokens": 596,
+        "requests": 1,
+        "total_tokens": 6929
+      },
+      "article_focus": "Community-led documentation of medicinal plants and biodiversity conservation in Huaylillas, and threats posed by overlapping legal and illegal mining activity.",
+      "article_input": {
+        "available_text_chars": 15257,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "fd328b0e2553d3e838b5f5d182e604be631b016999964225802140bbe943d2f1",
+        "text_chars": 15257,
+        "truncated": false
+      },
+      "author": "Valeria Vicente V\u00e1squez",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-18T15:48:25Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "industrial_policy_or_competition",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article focuses on women documenting medicinal plants and the environmental threat from mining concessions. It reports that authorities granted concessions overlapping a conservation area but does not allege misuse of an entrusted role or link those grants to private corrupt benefit. The text lacks concrete claims of abuse of entrusted power for private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6333,
+          "output_tokens": 596,
+          "requests": 1,
+          "total_tokens": 6929
+        },
+        "article_focus": "Community-led documentation of medicinal plants and biodiversity conservation in Huaylillas, and threats posed by overlapping legal and illegal mining activity.",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "industrial_policy_or_competition",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article focuses on women documenting medicinal plants and the environmental threat from mining concessions. It reports that authorities granted concessions overlapping a conservation area but does not allege misuse of an entrusted role or link those grants to private corrupt benefit. The text lacks concrete claims of abuse of entrusted power for private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "In the Peruvian Andes, women farmers protect medicinal plants from mining",
+      "url": "https://news.mongabay.com/2026/12/peruvian-andes-women-farmers-medicinal-plants-mining/"
+    },
     "78b2d8891655796b8544a12b44b662fe76d4687b79aa92f950e892f071874fcf": {
       "api_usage": {
         "input_tokens": 5373,
@@ -19982,6 +20067,91 @@
       "title": "Indonesia rescue center to open new Bangka slow loris facility, urges review of \u2018possibly extinct\u2019 status",
       "url": "https://news.mongabay.com/2026/12/indonesia-rescue-center-to-open-new-bangka-slow-loris-facility-urges-review-of-possibly-extinct-status/"
     },
+    "97f57e3a5a97ac706ed05abd4b0f3334e4f0d6b2d037c698b95223b4a15088f7": {
+      "api_usage": {
+        "input_tokens": 4332,
+        "output_tokens": 656,
+        "requests": 1,
+        "total_tokens": 4988
+      },
+      "article_focus": "Report on results of a month\u2011long international law\u2011enforcement operation (Operation Thunder) seizing wildlife specimens and identifying suspects involved in wildlife trafficking.",
+      "article_input": {
+        "available_text_chars": 8515,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "48c0e2128a6efe115c07ef7ee0fd539034f4fb8a01bcd62630ec76a4853f5642",
+        "text_chars": 8515,
+        "truncated": false
+      },
+      "author": "Spoorthy Raman",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-18T15:48:30Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports on international wildlife-trafficking seizures and criminal suspects but does not allege abuse of an entrusted public, fiduciary or organisational role for private gain. It describes illegal trade and profits, not corruption by trusted officials or self\u2011dealing, so it does not meet the strict definition of corruption required for publication.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4332,
+          "output_tokens": 656,
+          "requests": 1,
+          "total_tokens": 4988
+        },
+        "article_focus": "Report on results of a month\u2011long international law\u2011enforcement operation (Operation Thunder) seizing wildlife specimens and identifying suspects involved in wildlife trafficking.",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports on international wildlife-trafficking seizures and criminal suspects but does not allege abuse of an entrusted public, fiduciary or organisational role for private gain. It describes illegal trade and profits, not corruption by trusted officials or self\u2011dealing, so it does not meet the strict definition of corruption required for publication.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "More than 60,000 wildlife specimens seized in annual global operation involving 139 countries",
+      "url": "https://news.mongabay.com/2026/12/more-than-60000-wildlife-specimens-seized-in-annual-global-operation-involving-139-countries/"
+    },
     "980f7fe6640780fb8d32f7d18285dc408ad7ef3ddf4d446480aa818ba2d91b36": {
       "api_usage": {
         "input_tokens": 3397,
@@ -20199,6 +20369,91 @@
       "source": "Mongabay",
       "title": "Americas\u2019 largest monkey faces sharp decline in the Brazilian mountains",
       "url": "https://news.mongabay.com/2026/12/americas-largest-monkey-faces-sharp-decline-in-the-brazilian-mountains/"
+    },
+    "98e80fa5f9fe9265d35682ea1ebcc7d3bf4e01569674d2e6ac9086fb56095085": {
+      "api_usage": {
+        "input_tokens": 5410,
+        "output_tokens": 394,
+        "requests": 1,
+        "total_tokens": 5804
+      },
+      "article_focus": "Report on a study showing that Afro-Brazilian sacred groves (Candombl\u00e9 terreiros) provide cooling and ecosystem services for cities, and discussion of threats from urban development and lack of heritage protection.",
+      "article_input": {
+        "available_text_chars": 12233,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "373014d5daab6ce90ad56276b8784e72db7b9cce3b076ad744133278104c2770",
+        "text_chars": 12233,
+        "truncated": false
+      },
+      "author": "Marina Martinez",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-18T15:48:20Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports on a scientific study of Afro-Brazilian sacred groves and their ecosystem/climate benefits and discusses threats from real-estate speculation and religious racism, but it does not allege or describe an abuse of an entrusted role or a concrete corrupt mechanism producing private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5410,
+          "output_tokens": 394,
+          "requests": 1,
+          "total_tokens": 5804
+        },
+        "article_focus": "Report on a study showing that Afro-Brazilian sacred groves (Candombl\u00e9 terreiros) provide cooling and ecosystem services for cities, and discussion of threats from urban development and lack of heritage protection.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports on a scientific study of Afro-Brazilian sacred groves and their ecosystem/climate benefits and discusses threats from real-estate speculation and religious racism, but it does not allege or describe an abuse of an entrusted role or a concrete corrupt mechanism producing private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Afro-Brazilian sacred groves can help cities be greener and beat the heat, study shows",
+      "url": "https://news.mongabay.com/2026/12/afro-brazilian-sacred-groves-can-help-cities-be-greener-and-beat-the-heat-study-shows/"
     },
     "9927955642799566541029a095c5f7d19956d098a1f8aacd45bd96145af33e46": {
       "api_usage": {
@@ -23963,6 +24218,91 @@
       "title": "\u2018Vote for trees\u2019: Taiwan community pins hope on \u2018Forest Grandma\u2019 to save beloved woods",
       "url": "https://news.mongabay.com/2026/11/vote-for-trees-taiwan-community-pins-hope-on-forest-grandma-to-save-beloved-woods/"
     },
+    "bf64d69885c23e5cf3d3c42fc1c0ec3f4fbc7a6a3c7c4011f7fd33bf266be61a": {
+      "api_usage": {
+        "input_tokens": 4810,
+        "output_tokens": 681,
+        "requests": 1,
+        "total_tokens": 5491
+      },
+      "article_focus": "Report on a conservation MoU and controversy around allegations against a private wildlife organisation",
+      "article_input": {
+        "available_text_chars": 10354,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "101f86f9daa557c73b98341c713fe68275f0a858b0a6de8bb1d3518bcbce60aa",
+        "text_chars": 10354,
+        "truncated": false
+      },
+      "author": "Linda Ngari",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-18T15:48:41Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports a government MoU with a private wildlife organisation and notes allegations of illegal animal trade and financial crimes against that organisation, but it does not allege that any entrusted public or fiduciary role was abused for private gain. No concrete misuse of an entrusted role or linked private benefit is established in the text.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4810,
+          "output_tokens": 681,
+          "requests": 1,
+          "total_tokens": 5491
+        },
+        "article_focus": "Report on a conservation MoU and controversy around allegations against a private wildlife organisation",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports a government MoU with a private wildlife organisation and notes allegations of illegal animal trade and financial crimes against that organisation, but it does not allege that any entrusted public or fiduciary role was abused for private gain. No concrete misuse of an entrusted role or linked private benefit is established in the text.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Vantara\u2019s 10-year conservation deal with Madagascar draws scrutiny",
+      "url": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny/"
+    },
     "c01747f0a64d0b437d4038e23a1618b5eb3ef73814d0cc582124ed5ef4b0c3d4": {
       "api_usage": {
         "input_tokens": 5930,
@@ -27429,6 +27769,91 @@
       "title": "Relearning how to live with wolves in Europe",
       "url": "https://news.mongabay.com/short-article/2026/11/relearning-how-to-live-with-wolves-in-europe/"
     },
+    "d4d9355efb2a5b99d19a027f550e16de7f6b1988a6db8050d61b3177355f22a0": {
+      "api_usage": {
+        "input_tokens": 5176,
+        "output_tokens": 364,
+        "requests": 1,
+        "total_tokens": 5540
+      },
+      "article_focus": "Report of a scientific study showing traditional Sri Lankan coconut-shell salt pots (lunu polkatta) can reduce microplastic contamination in salt and discussion of possible mechanisms and further research.",
+      "article_input": {
+        "available_text_chars": 12130,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "8412caf0451beb2061f0a2ffadbedca59b245652fe0d05386b0c0e17a97807d6",
+        "text_chars": 12130,
+        "truncated": false
+      },
+      "author": "Dilrukshi Handunnetti",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-18T15:48:34Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports a scientific study on coconut-shell salt containers reducing microplastics; it contains no allegations or descriptions of abuse of entrusted power or private gain tied to an entrusted role.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5176,
+          "output_tokens": 364,
+          "requests": 1,
+          "total_tokens": 5540
+        },
+        "article_focus": "Report of a scientific study showing traditional Sri Lankan coconut-shell salt pots (lunu polkatta) can reduce microplastic contamination in salt and discussion of possible mechanisms and further research.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports a scientific study on coconut-shell salt containers reducing microplastics; it contains no allegations or descriptions of abuse of entrusted power or private gain tied to an entrusted role.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "A traditional Sri Lankan salt pot may hold clues to reducing microplastics, study reveals",
+      "url": "https://news.mongabay.com/2026/12/a-traditional-sri-lankan-salt-pot-may-hold-clues-to-reducing-microplastics-study-reveals/"
+    },
     "d53d0c87821ba9e241378da3b4e91d191ec0abf36a3349a994745b54d809dfa7": {
       "api_usage": {
         "input_tokens": 4369,
@@ -29148,6 +29573,99 @@
       "source": "OCCRP",
       "title": "South Pacific Ponzi Scam \u201cKing\u201d Noah Musingku Dies",
       "url": "https://www.occrp.org/en/news/south-pacific-ponzi-scam-king-noah-musingku-dies"
+    },
+    "e1d2b276eeebcea91233f8226a7df0d4b019cbafa728544a721eb1e42ee376ca": {
+      "api_usage": {
+        "input_tokens": 2919,
+        "output_tokens": 391,
+        "requests": 1,
+        "total_tokens": 3310
+      },
+      "article_focus": "Describe a new online El Ni\u00f1o Explorer map and its projected rainfall and temperature scenarios for regions including the Amazon.",
+      "article_input": {
+        "available_text_chars": 3733,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "4a55c9e6b75b69b9b6019650511067978753f01a6a0a47cae9369aa22992d4d5",
+        "text_chars": 3733,
+        "truncated": false
+      },
+      "author": "Shanna Hanbury",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-18T15:48:45Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [
+        "New interactive map shows how El Ni\u00f1o could reshape rainfall and temperatures Shanna Hanbury 18 Dec 2026 Global A new online map shows how the current El Ni\u00f1o, one of the strongest on record, could change rainfall",
+        "patterns and temperatures across four continents. Mongabay Brasil\u2019s Amait\u00ea Santos reported that the tool shows projected monthly scenarios through June 2027, when El Ni\u00f1o is expected to subside. The El Ni\u00f1o Explorer ,",
+        "built by French-Brazilian company MORFO , has maps that cover South America, North America, Africa and Europe. It lets users search by municipality or postal code and zoom in or out of the map for more or less detailed"
+      ],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article describes an interactive El Ni\u00f1o mapping tool and climate projections; it does not allege misuse of entrusted power or any corrupt benefit. No factual basis for corruption categories or a corruption case is present.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2919,
+          "output_tokens": 391,
+          "requests": 1,
+          "total_tokens": 3310
+        },
+        "article_focus": "Describe a new online El Ni\u00f1o Explorer map and its projected rainfall and temperature scenarios for regions including the Amazon.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [
+          "New interactive map shows how El Ni\u00f1o could reshape rainfall and temperatures Shanna Hanbury 18 Dec 2026 Global A new online map shows how the current El Ni\u00f1o, one of the strongest on record, could change rainfall",
+          "patterns and temperatures across four continents. Mongabay Brasil\u2019s Amait\u00ea Santos reported that the tool shows projected monthly scenarios through June 2027, when El Ni\u00f1o is expected to subside. The El Ni\u00f1o Explorer ,",
+          "built by French-Brazilian company MORFO , has maps that cover South America, North America, Africa and Europe. It lets users search by municipality or postal code and zoom in or out of the map for more or less detailed"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "Article describes an interactive El Ni\u00f1o mapping tool and climate projections; it does not allege misuse of entrusted power or any corrupt benefit. No factual basis for corruption categories or a corruption case is present.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "New interactive map shows how El Ni\u00f1o could reshape rainfall and temperatures",
+      "url": "https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures/"
     },
     "e25760de44e2c204cc3ff6846aa20c13205dfb68a58796601760fc48232b4d64": {
       "api_usage": {
@@ -33342,6 +33860,7 @@
     "77c9077e14bc68721659a82769f1de9d017fcaa0b1a68796dbd587059d61f54b",
     "77fa5a685ef0897feac0bac01712ffd6ff0882bde066bb1afb3807aa30ec755a",
     "78524d1ce41bc2124daa3c1720729f316832b66654307cb55889c6af7ff08436",
+    "7893e5556dbb69d34450135b6dc7efe808c3a9de23788b316cf2db843dbbdf5a",
     "78b2d8891655796b8544a12b44b662fe76d4687b79aa92f950e892f071874fcf",
     "79006c1053c8ac21f07139a92f01b09ba2bde226b31e592e60b3a53df0df78c0",
     "797a25b4578166cbd19e04b744020805468b791ca808e2423d0586bcd042fc2c",
@@ -33435,10 +33954,12 @@
     "97120f26cae028120e881d78ab4443c549a1dbef4cf1f8558fe30924c9e050a6",
     "97855d723ee65c4d1a2a1c4a9a23b3cea96783c16e239e847f9b5cda4c336217",
     "9798071e78478e5ef6f56d12406accd934642b2af949c6ed3a81db4f468a605d",
+    "97f57e3a5a97ac706ed05abd4b0f3334e4f0d6b2d037c698b95223b4a15088f7",
     "980f7fe6640780fb8d32f7d18285dc408ad7ef3ddf4d446480aa818ba2d91b36",
     "981d86811afc547a72e76ae2fa18cd3f518c525d271e5e01a5c1849d3b455408",
     "9839f615dc45cdfb081fa94337a887a53f14afbc834902454537ad528f368dbc",
     "9885b549041a3e8bcad2b8ffa71f8e1b795b494344314b0706faf0d6b9feb711",
+    "98e80fa5f9fe9265d35682ea1ebcc7d3bf4e01569674d2e6ac9086fb56095085",
     "9927955642799566541029a095c5f7d19956d098a1f8aacd45bd96145af33e46",
     "994b6b3d9dc91f85b906e2e97692d7f817647c0471f00ad847ab55f5c81e5764",
     "995148b782a6e4c36851d26b8ff0ec9278bfb078897cac2610538fb9a36597dd",
@@ -33535,6 +34056,7 @@
     "bf2f0b47723b0cff4b9f2b83b8583ee6c29a7cd5df635f0a9252e21fc92e30d7",
     "bf2fa7ae9d1faee61acfbbb94dc97876af33c20163461b9e66555f089e101879",
     "bf55f7fbfd3e7bdd8ce96d5ac997f72fe2e06a82bf6e71054f301234a6984189",
+    "bf64d69885c23e5cf3d3c42fc1c0ec3f4fbc7a6a3c7c4011f7fd33bf266be61a",
     "c01747f0a64d0b437d4038e23a1618b5eb3ef73814d0cc582124ed5ef4b0c3d4",
     "c01b678f85dbff348cda14bb32244276a8cb56859d4f993365fe39fa1bfc60ac",
     "c05343c18689f647b281d1da429fc19d7059ec791f4854391f71411515cc46e0",
@@ -33598,6 +34120,7 @@
     "d3aedc238ffe003b2aa3bcdc98865cec5009bb6c2cff532b3dd445cb8702de36",
     "d3f244a148b8f06dac2a017175c387af59e1fcd4b94ee626d2673216e2049a9c",
     "d4ce781fdd36226ef26db033d8fec4ceb69e784928a9450ec2580c6785d87daf",
+    "d4d9355efb2a5b99d19a027f550e16de7f6b1988a6db8050d61b3177355f22a0",
     "d53d0c87821ba9e241378da3b4e91d191ec0abf36a3349a994745b54d809dfa7",
     "d5b7722f529c7ba67ecde628ef2e3b73d5fa782d70705e77c371d003b365b7a6",
     "d5d04040527d6b170f46ef927374a3f3e250dd64d74977cefe5f75c66e156f97",
@@ -33641,6 +34164,7 @@
     "e0fa8a5c7916b70307f6b4461ba60cca8c24b748cc3990629b5c4da55ad77bef",
     "e146157b44a1e87e9fe41dba0dffbfbb271b5ef3a69a6a77baf2a8c670edeef5",
     "e1aae06a6c4326ebcca70f83433cd9cef28114ab91878f46dbbd0206b22dd02c",
+    "e1d2b276eeebcea91233f8226a7df0d4b019cbafa728544a721eb1e42ee376ca",
     "e25760de44e2c204cc3ff6846aa20c13205dfb68a58796601760fc48232b4d64",
     "e2a435125806a49ed0696aabf399b4d09a00f36a525c45b1f15d9941c94f74fb",
     "e2a5fc68ea3bfea7c90a3f7a95ced2011df8e90d964af9224f9de590aeef561d",
