@@ -7900,6 +7900,91 @@
       "title": "Wildlife trade regulator CITES lifts sanctions against Laos, prompting conservation concerns",
       "url": "https://news.mongabay.com/2026/11/wildlife-trade-regulator-cites-lifts-sanctions-against-laos-prompting-conservation-concerns/"
     },
+    "4692e77d4b6afbed67decd64ecb1768262cbf63c4eb668b22df334d18e088c2c": {
+      "api_usage": {
+        "input_tokens": 4980,
+        "output_tokens": 572,
+        "requests": 1,
+        "total_tokens": 5552
+      },
+      "article_focus": "Report on Pokhara\u2019s municipal waste-management crisis, temporary dumping sites, community impacts and plans for a private processing facility.",
+      "article_input": {
+        "available_text_chars": 10764,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "3dc561a4ff675f488b36e5e0dbceeb5c4f52492059f6bd1fe91493fdcfe34cde",
+        "text_chars": 10764,
+        "truncated": false
+      },
+      "author": "Durga Rana Magar",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-18T08:52:04Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "general_corporate_harm_or_negligence",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports a municipal waste-management crisis and planning for a private processing plant but contains no allegation or evidence of abuse of entrusted power for private gain (no bribery, self-dealing, embezzlement or patronage). It describes operational, planning and community-consent issues, not a corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4980,
+          "output_tokens": 572,
+          "requests": 1,
+          "total_tokens": 5552
+        },
+        "article_focus": "Report on Pokhara\u2019s municipal waste-management crisis, temporary dumping sites, community impacts and plans for a private processing facility.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "general_corporate_harm_or_negligence",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports a municipal waste-management crisis and planning for a private processing plant but contains no allegation or evidence of abuse of entrusted power for private gain (no bribery, self-dealing, embezzlement or patronage). It describes operational, planning and community-consent issues, not a corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Nepal\u2019s \u2018Pure as Paradise\u2019 tourism hub struggles with a waste crisis",
+      "url": "https://news.mongabay.com/2026/12/nepals-pure-as-paradise-tourism-hub-struggles-with-a-waste-crisis/"
+    },
     "46d8d2b5e7d5d536c541909ca45c7faea15b1846f9fe490738da804819758ada": {
       "api_usage": {
         "input_tokens": 2707,
@@ -9084,6 +9169,91 @@
       "source": "Mongabay",
       "title": "Kuala Lumpur otters raise river revival hopes",
       "url": "https://news.mongabay.com/2026/11/kuala-lumpur-otters-raise-river-clean-up-hopes/"
+    },
+    "4ff90547f2db887d9f62f51eb8a3bc62b84e45d4ddcadaaa79fbab834df71847": {
+      "api_usage": {
+        "input_tokens": 5270,
+        "output_tokens": 646,
+        "requests": 1,
+        "total_tokens": 5916
+      },
+      "article_focus": "reporting on a legal ruling holding pulpwood companies liable for fire-related environmental damage and peatland restoration",
+      "article_input": {
+        "available_text_chars": 12073,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "aa64f255bd8916db766ad0943262536b19705f7861dd8a159d309a0a840b0674",
+        "text_chars": 12073,
+        "truncated": false
+      },
+      "author": "Hans Nicholas Jong",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-18T08:51:53Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports an environmental legal ruling against private companies for fires and peatland damage, but does not establish abuse of an entrusted public/fiduciary role for private gain under the strict definition of corruption used here. The allegations describe illegal burning and environmental harm, yet no concrete corrupt mechanism (bribery, self-dealing, diversion of entrusted assets or illicit enrichment tied to an entrusted role) is shown.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5270,
+          "output_tokens": 646,
+          "requests": 1,
+          "total_tokens": 5916
+        },
+        "article_focus": "reporting on a legal ruling holding pulpwood companies liable for fire-related environmental damage and peatland restoration",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports an environmental legal ruling against private companies for fires and peatland damage, but does not establish abuse of an entrusted public/fiduciary role for private gain under the strict definition of corruption used here. The allegations describe illegal burning and environmental harm, yet no concrete corrupt mechanism (bribery, self-dealing, diversion of entrusted assets or illicit enrichment tied to an entrusted role) is shown.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Indonesian residents win landmark Supreme Court ruling over haze-causing fires",
+      "url": "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/"
     },
     "50383df571faed352bb52a1be4a9b2c5c6f23d8393a59d2f11a7a98ed1b831c3": {
       "api_usage": {
@@ -10985,6 +11155,91 @@
       "source": "Mongabay",
       "title": "Ecuador copper mine advancing despite opposition from Indigenous communities",
       "url": "https://news.mongabay.com/2026/11/ecuador-copper-mine-advancing-despite-opposition-from-indigenous-communities/"
+    },
+    "5ae0ae349f9338028f6eca04e92a944537a3903878014f4402042736dd834de2": {
+      "api_usage": {
+        "input_tokens": 3288,
+        "output_tokens": 483,
+        "requests": 1,
+        "total_tokens": 3771
+      },
+      "article_focus": "Research, funding and conservation gaps that leave tropical insect diversity understudied",
+      "article_input": {
+        "available_text_chars": 5335,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "9546bd9d17f0695bccedebd017c1accff4e6c81ae237c4a4e428a370842ae272",
+        "text_chars": 5335,
+        "truncated": false
+      },
+      "author": "Naina Rao",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-18T08:51:58Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article discusses research, funding and conservation shortfalls for tropical insects and mentions inequitable practices (e.g., 'parachuting') but contains no allegation of abuse of an entrusted role for private gain or a concrete corrupt mechanism. It is focused on science and conservation gaps, not a corruption case.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3288,
+          "output_tokens": 483,
+          "requests": 1,
+          "total_tokens": 3771
+        },
+        "article_focus": "Research, funding and conservation gaps that leave tropical insect diversity understudied",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article discusses research, funding and conservation shortfalls for tropical insects and mentions inequitable practices (e.g., 'parachuting') but contains no allegation of abuse of an entrusted role for private gain or a concrete corrupt mechanism. It is focused on science and conservation gaps, not a corruption case.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Why are tropical insects being ignored by science?",
+      "url": "https://news.mongabay.com/short-article/2026/12/why-are-tropical-insects-being-ignored-by-science/"
     },
     "5ae502f99a8cb2e24dac520da79e25e6c95ba94dffd650770cdc7f279afa996d": {
       "api_usage": {
@@ -14115,6 +14370,91 @@
       "title": "Family stories keep alive Georgia\u2019s democratic past and the memory of Soviet repression",
       "url": "https://globalvoices.org/2026/11/19/sharing-family-histories-about-a-region-in-georgias-democratic-past-and-soviet-repression/"
     },
+    "70f5401bf8facbd8ca967604c1c57a2d6e61cf8f775a8eb1cbb4c8eac230eef2": {
+      "api_usage": {
+        "input_tokens": 2566,
+        "output_tokens": 348,
+        "requests": 1,
+        "total_tokens": 2914
+      },
+      "article_focus": "Explaining lab-grown coral (coral IVF) as a conservation technique and its potential to boost reproduction and resilience of reefs.",
+      "article_input": {
+        "available_text_chars": 2617,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "ce6591d85d12467fc8e7072af04a68a81c513432e914c9511b9df2de3746098f",
+        "text_chars": 2617,
+        "truncated": false
+      },
+      "author": "Abhishyant Kidangoor",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-18T08:52:08Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is about coral IVF and reef conservation; it contains no allegations or descriptions of abuse of entrusted power or private gain. No corruption case is presented.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2566,
+          "output_tokens": 348,
+          "requests": 1,
+          "total_tokens": 2914
+        },
+        "article_focus": "Explaining lab-grown coral (coral IVF) as a conservation technique and its potential to boost reproduction and resilience of reefs.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is about coral IVF and reef conservation; it contains no allegations or descriptions of abuse of entrusted power or private gain. No corruption case is presented.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Can lab-grown coral save threatened reefs?",
+      "url": "https://news.mongabay.com/short-article/2026/12/can-lab-grown-coral-save-threatened-reefs/"
+    },
     "71b5ee627a401655c28414450118be9984db1aa1d2a2803aa3ec4bf96735c59c": {
       "api_usage": {
         "input_tokens": 3765,
@@ -16423,6 +16763,91 @@
       "source": "Mongabay",
       "title": "US government postpones deep-sea mining sale planned for the Northern Mariana Islands",
       "url": "https://news.mongabay.com/2026/12/us-government-postpones-deep-sea-mining-sale-planned-for-the-northern-mariana-islands/"
+    },
+    "820d34554b3f78e78a56629ad65cb1c221d9b74f9deaef9e122e52f1e0365d4f": {
+      "api_usage": {
+        "input_tokens": 3291,
+        "output_tokens": 406,
+        "requests": 1,
+        "total_tokens": 3697
+      },
+      "article_focus": "Report on Rohingya refugees restoring degraded landscapes in Bangladesh using traditional agroforestry and aid-supported rehabilitation programs.",
+      "article_input": {
+        "available_text_chars": 5013,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "22e67ad5aace2f31422f28c10f65c8085f96b1e47935ba2ed5baf94b40c28713",
+        "text_chars": 5013,
+        "truncated": false
+      },
+      "author": "Naina Rao",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-18T08:51:47Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article describes Rohingya refugees using traditional agroforestry to rehabilitate degraded land and aid projects; it contains no allegation of abuse of entrusted power or private gain and does not focus on corruption.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3291,
+          "output_tokens": 406,
+          "requests": 1,
+          "total_tokens": 3697
+        },
+        "article_focus": "Report on Rohingya refugees restoring degraded landscapes in Bangladesh using traditional agroforestry and aid-supported rehabilitation programs.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article describes Rohingya refugees using traditional agroforestry to rehabilitate degraded land and aid projects; it contains no allegation of abuse of entrusted power or private gain and does not focus on corruption.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Rohingya refugees in Bangladesh use traditional agroforestry to restore degraded landscapes",
+      "url": "https://news.mongabay.com/short-article/2026/12/rohingya-refugees-in-bangladesh-use-traditional-agroforestry-to-restore-degraded-landscapes/"
     },
     "8262167c17ec1cc6dbef94050735f2b63b88be73c8bb52fbd07d219bb7d87abb": {
       "api_usage": {
@@ -20308,6 +20733,91 @@
       "source": "Mongabay",
       "title": "Jaguar trade goes underground as law enforcement strengthens in Latin America",
       "url": "https://news.mongabay.com/2026/12/jaguar-trade-goes-underground-as-law-enforcement-strengthens-in-latin-america/"
+    },
+    "9b04cdc2bac06fc4ab32cd8ac0582e684ce123de3b3d97db90f2de1d34ae62e4": {
+      "api_usage": {
+        "input_tokens": 4192,
+        "output_tokens": 453,
+        "requests": 1,
+        "total_tokens": 4645
+      },
+      "article_focus": "Analysis of how authoritarian governments in Latin America use digital censorship, surveillance, propaganda and disinformation to intimidate and control communities online.",
+      "article_input": {
+        "available_text_chars": 9044,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "2ec9236d5cc3776afce89c0fc7265e2e32249274aaa34eb4ffc791d5cc9f2102",
+        "text_chars": 9044,
+        "truncated": false
+      },
+      "author": "Gabriela Mesones Rojo",
+      "autonomous_exclusion": true,
+      "benefit_type": "political_influence_without_corrupt_mechanism",
+      "checked_at": "2026-12-18T08:51:43Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "disinformation_or_repression",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article analyzes state digital repression, surveillance and disinformation as tools of political control, but it does not allege abuse of an entrusted role for private gain or describe a concrete corrupt mechanism or improper personal benefit.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4192,
+          "output_tokens": 453,
+          "requests": 1,
+          "total_tokens": 4645
+        },
+        "article_focus": "Analysis of how authoritarian governments in Latin America use digital censorship, surveillance, propaganda and disinformation to intimidate and control communities online.",
+        "benefit_type": "political_influence_without_corrupt_mechanism",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "disinformation_or_repression",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article analyzes state digital repression, surveillance and disinformation as tools of political control, but it does not allege abuse of an entrusted role for private gain or describe a concrete corrupt mechanism or improper personal benefit.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Digital repression in Latin America: \u2018You don\u2019t need to arrest everyone to make a whole community afraid to speak\u2019",
+      "url": "https://globalvoices.org/2026/12/18/digital-repression-in-latin-america-you-dont-need-to-arrest-everyone-to-make-a-whole-community-afraid-to-speak/"
     },
     "9cbb3aced155e6ed25fad231d04e02599b2954edd4ca73917616fce70b7283fc": {
       "api_usage": {
@@ -32678,6 +33188,7 @@
     "4524c9f9358089d4774acbf38fd8914235e455b41b7ec23b80079d748e2b9845",
     "45c3d3327f58d875b0605d0c8a2175e0c2efd0528968f4ca5b275308276fad20",
     "466515a4e1c2a54ee912f7973b9d4054c314bf73e519a3a1ca76955263173a43",
+    "4692e77d4b6afbed67decd64ecb1768262cbf63c4eb668b22df334d18e088c2c",
     "46d8d2b5e7d5d536c541909ca45c7faea15b1846f9fe490738da804819758ada",
     "4701bde88fee159962f3bf2a7fe7cc78f9c9f1d8b19b2d870feb356dcf621031",
     "4713b1827831de6743e94d7d395a7730d9e337b85d0c4f8b4ce4bf926fe07f44",
@@ -32705,6 +33216,7 @@
     "4eb316218f39c81d614b298b38caa96943d35bba21596064fcb88ef9107f62fb",
     "4f4aeba905ded89aba4b630a5266836ee24e70638645251202f762641b260fb7",
     "4f8abe3e96ab31ad68ab990d43e01016caf8bafb4eb312997632dd615a9dc85b",
+    "4ff90547f2db887d9f62f51eb8a3bc62b84e45d4ddcadaaa79fbab834df71847",
     "50383df571faed352bb52a1be4a9b2c5c6f23d8393a59d2f11a7a98ed1b831c3",
     "50a6f459fb65eed75f486af331ac9da3278ce980e9837195aa371441a8addb64",
     "50e81e4e4ba9ddfc7d0c35564e74dbd89381da7290bd13dea606bbab8a7b0679",
@@ -32739,6 +33251,7 @@
     "5a9d0e0935d2582357edf7e8989601040c26151c524460078ee1bef4048dfc69",
     "5abde0b4f0abb7a7b79c17df4159671c77b6de7e479e822c3b28adf46389348b",
     "5abfb9b774bee392e1e9262d8a4dc015d7514191ab3c7fb2dc4ce13f71b6cf07",
+    "5ae0ae349f9338028f6eca04e92a944537a3903878014f4402042736dd834de2",
     "5ae502f99a8cb2e24dac520da79e25e6c95ba94dffd650770cdc7f279afa996d",
     "5b1df8d0f7df9ada3bc955d5b3b21cfbe359ae2de5cf655a103593e3ab9a9b80",
     "5c0cd04a5b8f019c0df88de2618e7aa8e17daeef17fe618f423ad84bab623508",
@@ -32805,6 +33318,7 @@
     "6f64491ec6d2550ed68ce58425e2eaeca53a74342e736b412b2d92c574c78e68",
     "70143b052a4b81a2d506de23b22dbc80be2ccca3155e70baf0a5d9d070d1a878",
     "70d233665e7711267cb44319baad6671d5963c4b1f0320af0f5785fe1cb6862e",
+    "70f5401bf8facbd8ca967604c1c57a2d6e61cf8f775a8eb1cbb4c8eac230eef2",
     "71b5ee627a401655c28414450118be9984db1aa1d2a2803aa3ec4bf96735c59c",
     "71d6b19e04252a506608a733253e47d81b63d4d57b92a077ee6731eb46ceec97",
     "722d699c8dc178485cfe802882f45b2f0f53c7879fcee92e2eb671f6d8e59181",
@@ -32860,6 +33374,7 @@
     "8101b4b2806bc8ff7543ba18501ee1bc6bdbe7d2a62a621b9232dc1e06a4b4bf",
     "812d62b831c2296e2414e9f052a8b3e4eb91ef999e69627230ff7cbc408765fe",
     "8173a8f14fa4db9cea809a17328ee5929949217836244585bffd51c8ab9585b7",
+    "820d34554b3f78e78a56629ad65cb1c221d9b74f9deaef9e122e52f1e0365d4f",
     "8262167c17ec1cc6dbef94050735f2b63b88be73c8bb52fbd07d219bb7d87abb",
     "827a050053f14284d8379f11817e34fc3018459a8c1b416f90050eaed176b1b1",
     "8300262a1cd023e932348b602ab21bfd6f30a8f3b90e3088f745ecb8153cc902",
@@ -32933,6 +33448,7 @@
     "9a63607b8ae3be55e7ed68943f3c006c69b1c70b7818ec4c5d047fffc21fb749",
     "9a70538e8b574c862cd4486ae2139001dff4d71cd018ad53a9846d0feebf66c0",
     "9aaf2678117a41790f1fd4fb0c8c5c7d6e48de9ac46b503016b7077b69146550",
+    "9b04cdc2bac06fc4ab32cd8ac0582e684ce123de3b3d97db90f2de1d34ae62e4",
     "9bc3fe4a67a00351b3ae60a45aad7a790e8ff27d61b9d050e9d73d6d23b5fdcc",
     "9be84e6c81b114b5ff156932b1e53914da17d3670b1bb33064c93796d76c2901",
     "9cb8e8fe0d24271bca9832a934c6ea2f1bed498180a667968c652ed62e7b9e07",
