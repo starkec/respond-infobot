@@ -7828,6 +7828,91 @@
       "title": "Indigenous nonprofit uses \u2018cultural burning\u2019 and aviation to restore Australian desert land",
       "url": "https://news.mongabay.com/short-article/2026/12/indigenous-nonprofit-uses-cultural-burning-and-aviation-to-restore-australian-desert-land/"
     },
+    "44b89b0682f7bb45ac2d9024b8e2bf0efc4d0ea85fd17952154cb4b454da238e": {
+      "api_usage": {
+        "input_tokens": 6417,
+        "output_tokens": 465,
+        "requests": 1,
+        "total_tokens": 6882
+      },
+      "article_focus": "Reporting on Colombia\u2019s offshore wind development, community concerns and historical broken promises",
+      "article_input": {
+        "available_text_chars": 15450,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "c13b7dda0993578ee927316b59761f8e14b0d54340a2dba222ac99f528ce00a5",
+        "text_chars": 15450,
+        "truncated": false
+      },
+      "author": "Mar\u00eda Paula Rubiano A.",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-18T20:34:09Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "general_corporate_harm_or_negligence",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports on offshore wind development and community mistrust, but it does not allege abuse of an entrusted role for private gain or describe a concrete corrupt mechanism or improper benefit. Issues are poor consultation, broken promises and state neglect, not established corruption per the provided text.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6417,
+          "output_tokens": 465,
+          "requests": 1,
+          "total_tokens": 6882
+        },
+        "article_focus": "Reporting on Colombia\u2019s offshore wind development, community concerns and historical broken promises",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "general_corporate_harm_or_negligence",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports on offshore wind development and community mistrust, but it does not allege abuse of an entrusted role for private gain or describe a concrete corrupt mechanism or improper benefit. Issues are poor consultation, broken promises and state neglect, not established corruption per the provided text.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Colombia\u2019s offshore wind ambitions meet communities wary of broken promises",
+      "url": "https://news.mongabay.com/2026/12/colombias-offshore-wind-ambitions-meet-communities-wary-of-broken-promises/"
+    },
     "44ff3c862d5d759a555fd5c4353384fa105bb915f2bdaec3b903d04f00b63754": {
       "api_usage": {
         "input_tokens": 1683,
@@ -14973,6 +15058,91 @@
       "title": "Rising cyanobacteria blooms in northern lakes spur research by Indigenous communities, researchers",
       "url": "https://news.mongabay.com/2026/12/rising-cyanobacteria-blooms-in-northern-lakes-spur-research-by-indigenous-communities-researchers/"
     },
+    "749972b735834735a45fb869238f4980e5e8254fe1d7e5ea36f91cc0765b7778": {
+      "api_usage": {
+        "input_tokens": 5510,
+        "output_tokens": 347,
+        "requests": 1,
+        "total_tokens": 5857
+      },
+      "article_focus": "Commentary on youth participation, tokenism, and outcomes at the UN biodiversity COP17; reflection on representation, implementation challenges, justice and finance gaps.",
+      "article_input": {
+        "available_text_chars": 12992,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "f8944a67ccc995dceafad6e706ae914b2586253f0d6b59df8f9aa6f2efd82750",
+        "text_chars": 12992,
+        "truncated": false
+      },
+      "author": "Luca Berardi",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-18T20:34:04Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a youth-focused commentary on participation and outcomes at biodiversity COP17; it discusses representation, tokenism, implementation and finance gaps but does not allege or analyse any concrete abuse of entrusted power for private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5510,
+          "output_tokens": 347,
+          "requests": 1,
+          "total_tokens": 5857
+        },
+        "article_focus": "Commentary on youth participation, tokenism, and outcomes at the UN biodiversity COP17; reflection on representation, implementation challenges, justice and finance gaps.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a youth-focused commentary on participation and outcomes at biodiversity COP17; it discusses representation, tokenism, implementation and finance gaps but does not allege or analyse any concrete abuse of entrusted power for private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "A seat at the table isn\u2019t enough: Youth reflections from biodiversity COP17 (commentary)",
+      "url": "https://news.mongabay.com/2026/12/a-seat-at-the-table-isnt-enough-youth-reflections-from-biodiversity-cop17-commentary/"
+    },
     "74c283e97e12ff87ee5cd143dc52c241e46fd646dc89dae28337c072e23cb98d": {
       "api_usage": {
         "input_tokens": 5128,
@@ -21073,6 +21243,91 @@
       "source": "Global Voices",
       "title": "Digital repression in Latin America: \u2018You don\u2019t need to arrest everyone to make a whole community afraid to speak\u2019",
       "url": "https://globalvoices.org/2026/12/18/digital-repression-in-latin-america-you-dont-need-to-arrest-everyone-to-make-a-whole-community-afraid-to-speak/"
+    },
+    "9b3a954138cc352a0a5ece51683dab61b1552c4e1e543f9c0adb71e23bb9fe6e": {
+      "api_usage": {
+        "input_tokens": 5728,
+        "output_tokens": 440,
+        "requests": 1,
+        "total_tokens": 6168
+      },
+      "article_focus": "Reporting on community organising and opposition to data center expansion, and the environmental, social and governance issues and policy responses that surround that expansion.",
+      "article_input": {
+        "available_text_chars": 14771,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "a3f7a6f3acf8b47fc51ea5a6f9d30b2b2ffcb8620a882236359b017afd14f5d6",
+        "text_chars": 14771,
+        "truncated": false
+      },
+      "author": "Civic Media Observatory",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-18T20:34:00Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "industrial_policy_or_competition",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article documents community resistance to data centers, environmental and governance concerns, and regulatory fast-tracking, but does not allege a concrete abuse of an entrusted role that produced a linked private improper benefit (no bribery, self-dealing, embezzlement or patronage is alleged).",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5728,
+          "output_tokens": 440,
+          "requests": 1,
+          "total_tokens": 6168
+        },
+        "article_focus": "Reporting on community organising and opposition to data center expansion, and the environmental, social and governance issues and policy responses that surround that expansion.",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "industrial_policy_or_competition",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article documents community resistance to data centers, environmental and governance concerns, and regulatory fast-tracking, but does not allege a concrete abuse of an entrusted role that produced a linked private improper benefit (no bribery, self-dealing, embezzlement or patronage is alleged).",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Resisting data centers: A shared narrative among community organizers",
+      "url": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers/"
     },
     "9cbb3aced155e6ed25fad231d04e02599b2954edd4ca73917616fce70b7283fc": {
       "api_usage": {
@@ -33702,6 +33957,7 @@
     "42ac81d68e0aa018bb2c0f5c87a17f394d231bffe8a6aeb4b63d145ca47af4eb",
     "449348fb253f9f37a2478a46d88dce85bb7f992b630db93fd40cc71903463be0",
     "4493842e5eae29986b2315f28c2e30d8db29e09d5402865db6bd78be825c14bc",
+    "44b89b0682f7bb45ac2d9024b8e2bf0efc4d0ea85fd17952154cb4b454da238e",
     "44ff3c862d5d759a555fd5c4353384fa105bb915f2bdaec3b903d04f00b63754",
     "4524c9f9358089d4774acbf38fd8914235e455b41b7ec23b80079d748e2b9845",
     "45c3d3327f58d875b0605d0c8a2175e0c2efd0528968f4ca5b275308276fad20",
@@ -33848,6 +34104,7 @@
     "743af9b4f39e90fb8e679a31bdefd3338f3a95f7d4660762af6d70049a5075f5",
     "746d9e406ab9586d96a0f444337926254f8beb98a36fa9b877458bc115726f6b",
     "7496ef0a3136cad210472169634c0570563fd79c8322e989a01f35da113a352b",
+    "749972b735834735a45fb869238f4980e5e8254fe1d7e5ea36f91cc0765b7778",
     "74c283e97e12ff87ee5cd143dc52c241e46fd646dc89dae28337c072e23cb98d",
     "751c8e9d696ff2dd5860f63efd76bf92e69a8809fb0f51d1c97b3701878edf9c",
     "75439f5babebc3c23633bae23a97d6126993e07682d3359c9b6c0e6ee9723645",
@@ -33970,6 +34227,7 @@
     "9a70538e8b574c862cd4486ae2139001dff4d71cd018ad53a9846d0feebf66c0",
     "9aaf2678117a41790f1fd4fb0c8c5c7d6e48de9ac46b503016b7077b69146550",
     "9b04cdc2bac06fc4ab32cd8ac0582e684ce123de3b3d97db90f2de1d34ae62e4",
+    "9b3a954138cc352a0a5ece51683dab61b1552c4e1e543f9c0adb71e23bb9fe6e",
     "9bc3fe4a67a00351b3ae60a45aad7a790e8ff27d61b9d050e9d73d6d23b5fdcc",
     "9be84e6c81b114b5ff156932b1e53914da17d3670b1bb33064c93796d76c2901",
     "9cb8e8fe0d24271bca9832a934c6ea2f1bed498180a667968c652ed62e7b9e07",
