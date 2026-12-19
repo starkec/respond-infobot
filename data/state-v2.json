@@ -11435,6 +11435,91 @@
       "title": "With the new shift in the U.S. Congress, time is running out on bills targeting drug patents",
       "url": "https://www.icij.org/investigations/cancer-calculus/with-the-new-shift-in-the-u-s-congress-time-is-running-out-on-bills-targeting-drug-patents/"
     },
+    "5bafd294633e369da069a7d2a94c8543bf5a2737bbb278912b23b0641b120aab": {
+      "api_usage": {
+        "input_tokens": 4261,
+        "output_tokens": 437,
+        "requests": 1,
+        "total_tokens": 4698
+      },
+      "article_focus": "Profile of piabeiro (ornamental fish) fishing communities, their livelihoods, challenges and shift toward fish-watching tourism in the Rio Negro Basin",
+      "article_input": {
+        "available_text_chars": 8220,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "b16f1d045106333b7250a1fd048f00f26e472fb81b82261b08edb72bb711a57d",
+        "text_chars": 8220,
+        "truncated": false
+      },
+      "author": "Julia Lima",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-19T11:03:11Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article profiles traditional ornamental fishers, local livelihoods and emerging fish-watching tourism; it does not allege or describe any abuse of entrusted power for private gain or a concrete corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4261,
+          "output_tokens": 437,
+          "requests": 1,
+          "total_tokens": 4698
+        },
+        "article_focus": "Profile of piabeiro (ornamental fish) fishing communities, their livelihoods, challenges and shift toward fish-watching tourism in the Rio Negro Basin",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article profiles traditional ornamental fishers, local livelihoods and emerging fish-watching tourism; it does not allege or describe any abuse of entrusted power for private gain or a concrete corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "When the Amazon is your aquarium",
+      "url": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium/"
+    },
     "5c0cd04a5b8f019c0df88de2618e7aa8e17daeef17fe618f423ad84bab623508": {
       "api_usage": {
         "input_tokens": 3365,
@@ -32619,6 +32704,91 @@
       "title": "In Kashmir, better weather monitoring could help mitigate cloudburst damage",
       "url": "https://news.mongabay.com/2026/12/in-kashmir-better-weather-monitoring-could-help-mitigate-cloudburst-damage/"
     },
+    "f063103ac4637483f314a48bb66eca803551090b703b3d68eac551e0f88f1da2": {
+      "api_usage": {
+        "input_tokens": 5184,
+        "output_tokens": 470,
+        "requests": 1,
+        "total_tokens": 5654
+      },
+      "article_focus": "reporting on the activities, influence and advocacy goals of a conservative nonprofit (Christian Council International) working against LGBTQ+ rights internationally",
+      "article_input": {
+        "available_text_chars": 11904,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "ab309d621b85b0867c4652bc6b4fbed50e4205d53ed8441580d690ef3e1dbaca",
+        "text_chars": 11904,
+        "truncated": false
+      },
+      "author": "Uncloseted Media",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-19T11:03:07Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article documents a conservative NGO's international lobbying and influence campaigns against LGBTQ+ rights but does not allege abuse of an entrusted role for private gain (no bribery, embezzlement, self-dealing or diverted resources). It reports political advocacy, not a concrete corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5184,
+          "output_tokens": 470,
+          "requests": 1,
+          "total_tokens": 5654
+        },
+        "article_focus": "reporting on the activities, influence and advocacy goals of a conservative nonprofit (Christian Council International) working against LGBTQ+ rights internationally",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article documents a conservative NGO's international lobbying and influence campaigns against LGBTQ+ rights but does not allege abuse of an entrusted role for private gain (no bribery, embezzlement, self-dealing or diverted resources). It reports political advocacy, not a concrete corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Inside the little-known nonprofit taking its anti-LGBTQ+ agenda worldwide",
+      "url": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide/"
+    },
     "f16f3b6cbb45f81534679138b639c083687c58a8f8cf14bf41b1d6adeaa94bbc": {
       "api_usage": {
         "input_tokens": 3212,
@@ -34198,6 +34368,7 @@
     "5ae0ae349f9338028f6eca04e92a944537a3903878014f4402042736dd834de2",
     "5ae502f99a8cb2e24dac520da79e25e6c95ba94dffd650770cdc7f279afa996d",
     "5b1df8d0f7df9ada3bc955d5b3b21cfbe359ae2de5cf655a103593e3ab9a9b80",
+    "5bafd294633e369da069a7d2a94c8543bf5a2737bbb278912b23b0641b120aab",
     "5c0cd04a5b8f019c0df88de2618e7aa8e17daeef17fe618f423ad84bab623508",
     "5c8e56482e9e27d537a0ed3fbe488c0d65cc341f9a0815f2fa0cc53b519dde95",
     "5cc417834a276f0ff0c674f27e57c89bd56174e0f811cdc192a827661a02b9c1",
@@ -34636,6 +34807,7 @@
     "ecddd3f6adf9b5e766a1fdb70f4ac8435fb5e37d84608b9498d89df48435855f",
     "ee69c3cdff7ba3c8e7929e016b97f6945a9a62126dc2dab2b27c395ce4706ebe",
     "ee8cf4177fa3c04e5e372c933847832155acde6fdfb57825d2307bd6a79be7a8",
+    "f063103ac4637483f314a48bb66eca803551090b703b3d68eac551e0f88f1da2",
     "f11b5c403c62c8db2153a6ff7516f268b7f9ddccf1bd3a5bfe2ba2497177af5f",
     "f16f3b6cbb45f81534679138b639c083687c58a8f8cf14bf41b1d6adeaa94bbc",
     "f175129e200f41dff0406a5dcb924fe19733c1d8da177a916247160895f6ada7",
