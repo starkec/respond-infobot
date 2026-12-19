@@ -18681,6 +18681,91 @@
       "title": "Citizen mapping shows failure to enforce gas flaring ban in Ecuador",
       "url": "https://news.mongabay.com/2026/12/citizen-mapping-shows-failure-to-enforce-gas-flaring-ban-in-ecuador/"
     },
+    "8b97f0bf1dc5a095d24386c14fdd7b9d7a629b0ae7ae8ebea328ea923990c3e6": {
+      "api_usage": {
+        "input_tokens": 3978,
+        "output_tokens": 363,
+        "requests": 1,
+        "total_tokens": 4341
+      },
+      "article_focus": "Description and analysis of a community project training women as grassroots paralegals to promote legal empowerment and address gender violence",
+      "article_input": {
+        "available_text_chars": 7780,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "356484da8df403e5f63e012f58d9c657526f6683ffaecf155e158dc6e550983f",
+        "text_chars": 7780,
+        "truncated": false
+      },
+      "author": "Fernanda Canofre",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-19T23:05:44Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article describes a community paralegal training program for women in Brazil, focused on legal empowerment, gender violence and climate-related vulnerability. It does not allege misuse of an entrusted role, private gain from such misuse, or analyse a corrupt practice as the main subject.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3978,
+          "output_tokens": 363,
+          "requests": 1,
+          "total_tokens": 4341
+        },
+        "article_focus": "Description and analysis of a community project training women as grassroots paralegals to promote legal empowerment and address gender violence",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article describes a community paralegal training program for women in Brazil, focused on legal empowerment, gender violence and climate-related vulnerability. It does not allege misuse of an entrusted role, private gain from such misuse, or analyse a corrupt practice as the main subject.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "A community project trains women to become grassroots paralegals in Brazil",
+      "url": "https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil/"
+    },
     "8c1d75d44c45bbc83f09e59980cae8e88c20a6a803b2054c0cdd2538a5c6a659": {
       "api_usage": {
         "input_tokens": 3666,
@@ -34521,6 +34606,7 @@
     "8af2c95f919253bb26a20c2cdedfd2c246b1b6514f0f28944cedc40546c34631",
     "8b6f258c6717808a0612fa1fb4ef9805ed4bf734603223f0999465079ac92259",
     "8b890a2b11334998adfcaa3e524b31ef5d6f43e4e40a23ec5881aa845445622a",
+    "8b97f0bf1dc5a095d24386c14fdd7b9d7a629b0ae7ae8ebea328ea923990c3e6",
     "8c1d75d44c45bbc83f09e59980cae8e88c20a6a803b2054c0cdd2538a5c6a659",
     "8c72a63accdddc1a589b02ed3a6867b315f04aa845e6359650fe4e1745202441",
     "8cb4f958575d5f565dcc07c6b04e179a6d5d5ef72cbc345f0b9bb40967a5e06c",
