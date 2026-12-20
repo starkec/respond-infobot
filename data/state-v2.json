@@ -22976,6 +22976,99 @@
       "title": "Botswana\u2019s trophy hunting quotas for elephants are unsustainable, new study suggests",
       "url": "https://news.mongabay.com/2026/12/botswanas-trophy-hunting-quotas-for-elephants-are-unsustainable-new-study-suggests/"
     },
+    "aa7c91316aab1c6d89823bdfa56c9e007cc30591b6a393725ac0571d2c9c9536": {
+      "api_usage": {
+        "input_tokens": 3777,
+        "output_tokens": 578,
+        "requests": 1,
+        "total_tokens": 4355
+      },
+      "article_focus": "Public-health policy reporting on front-of-package nutrition labeling, industry influence, and regulatory design in Latin America",
+      "article_input": {
+        "available_text_chars": 7575,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "59ec67d1ba424abcfb2c196a6211c3807df6a6b95ef07916f0d39a3543611315",
+        "text_chars": 7575,
+        "truncated": false
+      },
+      "author": "Carlos E. Flores",
+      "autonomous_exclusion": true,
+      "benefit_type": "political_influence_without_corrupt_mechanism",
+      "checked_at": "2026-12-20T08:15:31Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "general_corporate_harm_or_negligence",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [
+        "sectors of the ultra-processed food industry seek to influence regulations designed to reduce consumption of their products. According to his analysis, when governments begin discussing new regulations, some companies",
+        "question whether they are necessary or effective. If an initiative moves forward, companies may advocate voluntary measures instead of legally binding requirements, a strategy Gomes calls \u201cpolicy substitution.\u201d They may",
+        "also attempt to loosen the criteria, so that fewer products are required to display warning labels. Implementation deadlines can also become a battleground. Among the strategies Gomes describes are requests for delays"
+      ],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article discusses industry pressure and regulatory influence around nutrition labeling but does not describe an abuse of an entrusted role (e.g., officials diverting power or resources) nor a concrete private gain tied to such misuse. The piece is public-health policy reporting, not a report or analysis of a concrete corrupt act.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3777,
+          "output_tokens": 578,
+          "requests": 1,
+          "total_tokens": 4355
+        },
+        "article_focus": "Public-health policy reporting on front-of-package nutrition labeling, industry influence, and regulatory design in Latin America",
+        "benefit_type": "political_influence_without_corrupt_mechanism",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "general_corporate_harm_or_negligence",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [
+          "sectors of the ultra-processed food industry seek to influence regulations designed to reduce consumption of their products. According to his analysis, when governments begin discussing new regulations, some companies",
+          "question whether they are necessary or effective. If an initiative moves forward, companies may advocate voluntary measures instead of legally binding requirements, a strategy Gomes calls \u201cpolicy substitution.\u201d They may",
+          "also attempt to loosen the criteria, so that fewer products are required to display warning labels. Implementation deadlines can also become a battleground. Among the strategies Gomes describes are requests for delays"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "Article discusses industry pressure and regulatory influence around nutrition labeling but does not describe an abuse of an entrusted role (e.g., officials diverting power or resources) nor a concrete private gain tied to such misuse. The piece is public-health policy reporting, not a report or analysis of a concrete corrupt act.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Ecuador led Latin America on food labels; now it's time for the next step",
+      "url": "https://globalvoices.org/2026/12/20/ecuador-led-latin-america-on-food-labels-now-its-time-for-the-next-step/"
+    },
     "aac139561d3365105a3cebe6a5c96744722544c48404d3f1d02532169dc08f9a": {
       "api_usage": {
         "input_tokens": 1500,
@@ -34693,6 +34786,7 @@
     "a740b94a1bbd47e0cef04e6e26a7aa9f3c07fd1aef8b85328172c58e71f7054b",
     "a7d829c34e8fbcc448f6edc94f7c1b612ea46338291d98b3cee48e05a7362514",
     "a8dd0137d17b8b26c40df4cde196c047226baf53b9b9450f8ac555d90f39a131",
+    "aa7c91316aab1c6d89823bdfa56c9e007cc30591b6a393725ac0571d2c9c9536",
     "aac139561d3365105a3cebe6a5c96744722544c48404d3f1d02532169dc08f9a",
     "ab1bf948698a950b5b6c8e494febbd43ebc9f27bd286ebc1d9e5a281567830bf",
     "abbe566fe3e2cac0f61685c0a48c62f8fc8f7404e8c469d47b3893471aeddf9d",
