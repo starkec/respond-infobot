@@ -10386,6 +10386,91 @@
       "title": "Greta Thunberg arrives at UN climate talks saying \u2018everything we love is at stake\u2019",
       "url": "https://news.mongabay.com/short-article/2026/11/greta-thunberg-arrives-at-un-climate-talks-saying-everything-we-love-is-at-stake/"
     },
+    "572a9d8e1cb0449d04c9666fa95c2669f360d0488bb1e4b426a69f0f0fd0278f": {
+      "api_usage": {
+        "input_tokens": 9091,
+        "output_tokens": 315,
+        "requests": 1,
+        "total_tokens": 9406
+      },
+      "article_focus": "Obituaries and tributes to 94 ecologists, conservationists, environmental defenders and nature stewards who died in 2026",
+      "article_input": {
+        "available_text_chars": 29205,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "2cd227274d866fb03e5fe664793485874d557250a42f8bdbcd0e324e52cb5053",
+        "text_chars": 24000,
+        "truncated": true
+      },
+      "author": "Rhett Ayers Butler",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-21T07:56:01Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is an obituary compilation honoring 94 conservationists and stewards who died in 2026. It does not allege or analyze abuse of entrusted power for private gain, investigations, bribery, self-dealing, or similar corrupt mechanisms.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 9091,
+          "output_tokens": 315,
+          "requests": 1,
+          "total_tokens": 9406
+        },
+        "article_focus": "Obituaries and tributes to 94 ecologists, conservationists, environmental defenders and nature stewards who died in 2026",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is an obituary compilation honoring 94 conservationists and stewards who died in 2026. It does not allege or analyze abuse of entrusted power for private gain, investigations, bribery, self-dealing, or similar corrupt mechanisms.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "In memoriam: 94 lives devoted to nature",
+      "url": "https://news.mongabay.com/2026/12/in-memoriam-94-lives-devoted-to-nature/"
+    },
     "575363f772f18e74ca7548e3f396e74cf12a28cfd8d8843331647bc7b8b80615": {
       "api_usage": {
         "input_tokens": 2397,
@@ -10891,6 +10976,91 @@
       "source": "Mongabay",
       "title": "International marine biodiversity conference emphasizes the unsung and the unknown",
       "url": "https://news.mongabay.com/2026/11/international-marine-biodiversity-conference-emphasizes-the-unsung-and-the-unknown/"
+    },
+    "5892d2aa3d6179fe5cde30273d1589ecd65f6f5016355694031cdc7a9c22c529": {
+      "api_usage": {
+        "input_tokens": 5596,
+        "output_tokens": 321,
+        "requests": 1,
+        "total_tokens": 5917
+      },
+      "article_focus": "Analysis of Thailand\u2019s People\u2019s Solar rooftop program: objectives, costs, financing, technical and supply-chain constraints",
+      "article_input": {
+        "available_text_chars": 12727,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "118d23b227ac677b2f44964ff688aabdbfecb22a00357dc391eee7b3d7325541",
+        "text_chars": 12727,
+        "truncated": false
+      },
+      "author": "Parni Ray",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-21T07:56:05Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article describes Thailand's rooftop solar program, costs, supply-chain dependence and technical challenges but does not allege or document misuse of an entrusted role for private gain. No concrete corrupt mechanism, illicit benefit, or corrupt actor is identified.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5596,
+          "output_tokens": 321,
+          "requests": 1,
+          "total_tokens": 5917
+        },
+        "article_focus": "Analysis of Thailand\u2019s People\u2019s Solar rooftop program: objectives, costs, financing, technical and supply-chain constraints",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article describes Thailand's rooftop solar program, costs, supply-chain dependence and technical challenges but does not allege or document misuse of an entrusted role for private gain. No concrete corrupt mechanism, illicit benefit, or corrupt actor is identified.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Thailand\u2019s million-rooftop solar push runs up against cost and other constraints",
+      "url": "https://news.mongabay.com/2026/12/thailands-million-rooftop-solar-push-runs-up-against-cost-and-other-constraints/"
     },
     "5947d4eb2a54231abf6b97e3244d0912a80e02738da2a7956b533b2053081691": {
       "api_usage": {
@@ -34529,11 +34699,13 @@
     "567048c6690d7508eb65d905685dda2c27913debb6e77c73c4846620ca62f0a6",
     "56e77d79948e5c1a5e37fd266fe09fac327a0e2816fc7e6647fdf08a7941dcb0",
     "570d9768184970e6b98f787920c5fa0f70ec6e93c2059d93c6e004b92d071287",
+    "572a9d8e1cb0449d04c9666fa95c2669f360d0488bb1e4b426a69f0f0fd0278f",
     "575363f772f18e74ca7548e3f396e74cf12a28cfd8d8843331647bc7b8b80615",
     "57ecd8d088a91cfbe03f17650e2f962e04f95d0e5bf2b7ddbfcaf90cdf7c03b9",
     "58360541cb8bc52dbb63cd3820311b1f047cbcc20d65e30407ef910b64b5b11b",
     "58675491d1eb8d8ef29c18613bddec2d8f0f3e1e333db6f749673f19b368d7c7",
     "5873c4ddd44a6c17aefab617691c86873c04d71ad96385412ad407a1b0748c57",
+    "5892d2aa3d6179fe5cde30273d1589ecd65f6f5016355694031cdc7a9c22c529",
     "5947d4eb2a54231abf6b97e3244d0912a80e02738da2a7956b533b2053081691",
     "595dca31bb98ceb5cc9712628f7147134cc09b7c68a56c2df55c33ee6123e110",
     "59f1b9b7c2315f224b9ef25c96ff67d0583598a0a2ee768e7915360d65614411",
