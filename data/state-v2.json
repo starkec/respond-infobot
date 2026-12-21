@@ -4929,6 +4929,91 @@
       "title": "El Salvador farmers seek solutions as historic drought takes its toll",
       "url": "https://news.mongabay.com/2026/12/el-salvador-farmers-seek-solutions-as-historic-drought-takes-its-toll/"
     },
+    "2436f9899ae3a943170d86882edc1535caa56d8013b85c08292a8827c492c668": {
+      "api_usage": {
+        "input_tokens": 4473,
+        "output_tokens": 654,
+        "requests": 1,
+        "total_tokens": 5127
+      },
+      "article_focus": "Investigative report on how major food and beverage companies and trade associations use litigation to delay, weaken or block public-health measures (e.g., Brazil's RDC 24)",
+      "article_input": {
+        "available_text_chars": 9793,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "f3222b659aa63d9010445fa6d2a5ff395b16613e6a8b2a56868f549186c071a5",
+        "text_chars": 9793,
+        "truncated": false
+      },
+      "author": "O Joio E O Trigo",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-21T17:57:22Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "corruption_reporting",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article documents industry litigation to delay public-health rules but does not allege abuse of an entrusted public or fiduciary role; it describes private companies using courts for business advantage, not an entrusted-power misuse for private gain as defined. Therefore corruption criteria are not established.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4473,
+          "output_tokens": 654,
+          "requests": 1,
+          "total_tokens": 5127
+        },
+        "article_focus": "Investigative report on how major food and beverage companies and trade associations use litigation to delay, weaken or block public-health measures (e.g., Brazil's RDC 24)",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "corruption_reporting",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article documents industry litigation to delay public-health rules but does not allege abuse of an entrusted public or fiduciary role; it describes private companies using courts for business advantage, not an entrusted-power misuse for private gain as defined. Therefore corruption criteria are not established.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Ultra-processed food industry turns to the courts to delay public health policies in Brazil",
+      "url": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/"
+    },
     "25d731cd0499af7adf267fd7c9f16dff92b8924f468d1c10a195162b7ea830b8": {
       "api_usage": {
         "input_tokens": 2682,
@@ -9509,6 +9594,91 @@
       "source": "Mongabay",
       "title": "Survey of world\u2019s least-known penguin finds boom and bust in the sub-Antarctic Pacific",
       "url": "https://news.mongabay.com/2026/12/survey-of-worlds-least-known-penguin-finds-boom-and-bust-in-the-sub-antarctic-pacific/"
+    },
+    "51374436baa5dacf7fc87a17c965b74fef82e0f2d4cf06d71d208edaddb27aff": {
+      "api_usage": {
+        "input_tokens": 3418,
+        "output_tokens": 368,
+        "requests": 1,
+        "total_tokens": 3786
+      },
+      "article_focus": "Report on local candidate and community campaign to save an urban woodland from planned development",
+      "article_input": {
+        "available_text_chars": 5230,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "d9280549f3d36f344292a1f6f2ecde92610c6bef2cba8d44c7137cadaf9827ac",
+        "text_chars": 5230,
+        "truncated": false
+      },
+      "author": "Naina Rao",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-21T17:57:26Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "resource_or_rights_policy",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports an 83-year-old running for local office to protect woodland from a government development plan; it describes policy choices and environmental activism but contains no allegation or evidence of abuse of entrusted power for private gain or specific corrupt mechanisms.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3418,
+          "output_tokens": 368,
+          "requests": 1,
+          "total_tokens": 3786
+        },
+        "article_focus": "Report on local candidate and community campaign to save an urban woodland from planned development",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "resource_or_rights_policy",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports an 83-year-old running for local office to protect woodland from a government development plan; it describes policy choices and environmental activism but contains no allegation or evidence of abuse of entrusted power for private gain or specific corrupt mechanisms.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Taiwan\u2019s \u2018Forest Grandma,\u2019 83, runs for office to save an urban woodland",
+      "url": "https://news.mongabay.com/short-article/2026/12/taiwans-forest-grandma-83-runs-for-office-to-save-an-urban-woodland/"
     },
     "514b06529cd742d2ad397e8c5343cec71126ba93e5ea0332d8eb3c73b56291d3": {
       "api_usage": {
@@ -31046,6 +31216,91 @@
       "title": "A \u2018stunning,\u2019 colorful bird losing ground to deforestation and climate change: Study",
       "url": "https://news.mongabay.com/2026/11/a-stunning-colorful-bird-losing-ground-to-deforestation-and-climate-change-study/"
     },
+    "e56112ed90463e3a5e2f381498096e1b1d45a480d8474a78c39e7c1fb85c8301": {
+      "api_usage": {
+        "input_tokens": 2419,
+        "output_tokens": 520,
+        "requests": 1,
+        "total_tokens": 2939
+      },
+      "article_focus": "Science reporting: researchers recreated sounds of a Jurassic-era forest using fossilized insects from Inner Mongolia.",
+      "article_input": {
+        "available_text_chars": 2089,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "b18a790445f344ed01de588f6387c419c7e99a85ff478cb70bd14bbb3d17cbe6",
+        "text_chars": 2089,
+        "truncated": false
+      },
+      "author": "Jonathan Vit",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-21T17:57:31Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a science feature about reconstructing Jurassic-era forest sounds from fossilized insects; it contains no allegation, example, or analysis of abuse of entrusted power or private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2419,
+          "output_tokens": 520,
+          "requests": 1,
+          "total_tokens": 2939
+        },
+        "article_focus": "Science reporting: researchers recreated sounds of a Jurassic-era forest using fossilized insects from Inner Mongolia.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a science feature about reconstructing Jurassic-era forest sounds from fossilized insects; it contains no allegation, example, or analysis of abuse of entrusted power or private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "We now know what the Jurassic era sounded like",
+      "url": "https://news.mongabay.com/short-article/2026/12/we-now-know-what-the-jurassic-era-sounded-like/"
+    },
     "e6121dc01ad67179ac43558f107e19916cc33d8b573db30d0fa3c52b381429c3": {
       "api_usage": {
         "input_tokens": 3383,
@@ -34566,6 +34821,7 @@
     "22bf9e388ecd4b17bac41f744204e3eae6cf438340a2713dfd33b00a7ecb1acb",
     "231c4c9704ab18b3125182f4b6a06e27445163e4041373deac212e342bd8a3a4",
     "2391bc38ba09bc0ce3f848bf347a61d7372877b8cf00f63160bb319bc031a446",
+    "2436f9899ae3a943170d86882edc1535caa56d8013b85c08292a8827c492c668",
     "250b48593eb86ab206d04acafc0e70051ce5fd76ee47ec31881a195d2992e370",
     "252624f88b56db4d806c5090b1b5d4aeec533e8c23ae23574ff2ff99be4666fd",
     "25d731cd0499af7adf267fd7c9f16dff92b8924f468d1c10a195162b7ea830b8",
@@ -34682,6 +34938,7 @@
     "50383df571faed352bb52a1be4a9b2c5c6f23d8393a59d2f11a7a98ed1b831c3",
     "50a6f459fb65eed75f486af331ac9da3278ce980e9837195aa371441a8addb64",
     "50e81e4e4ba9ddfc7d0c35564e74dbd89381da7290bd13dea606bbab8a7b0679",
+    "51374436baa5dacf7fc87a17c965b74fef82e0f2d4cf06d71d208edaddb27aff",
     "514b06529cd742d2ad397e8c5343cec71126ba93e5ea0332d8eb3c73b56291d3",
     "514f7793f80048d694356ebb0bb158c75aaaebb437b761c65ae0fb56b672e9e7",
     "517345c3038162d346d016951e703091d2fde552f8d2fcbe8a4ea9f7fa45164d",
@@ -35127,6 +35384,7 @@
     "e3c0bb2c35f6bf550b50c4f7a292595d4c0d5591e53d3eabc84f611d416c9d4f",
     "e44953c7251e2664b275f392494339b7b4172f13bffd933938330a1344cc6d55",
     "e516881077ca357fd16813788f251bd48750670abd13fc50a934f9fa3ab0f2fa",
+    "e56112ed90463e3a5e2f381498096e1b1d45a480d8474a78c39e7c1fb85c8301",
     "e58a7148f74faa5523c686bb702dd2892b61917ade84670d2d0449f7b04fb9d9",
     "e5c08647d572e95a85f2417c092765588d031066a2d758137c8e4694a3117137",
     "e6121dc01ad67179ac43558f107e19916cc33d8b573db30d0fa3c52b381429c3",
