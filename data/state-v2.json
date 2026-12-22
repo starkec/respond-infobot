@@ -6515,17 +6515,93 @@
       "url": "https://news.mongabay.com/short-article/2026/12/chief-raoni-metuktire-spent-his-life-defending-the-amazon/"
     },
     "2d00843ed34d7baf78db77ebef4667ab919d092049eb3b2e59f7d8d1dd213567": {
-      "checked_at": "2026-12-22T15:01:55Z",
+      "api_usage": {
+        "input_tokens": 2480,
+        "output_tokens": 596,
+        "requests": 1,
+        "total_tokens": 3076
+      },
+      "article_focus": "Report of environmental/land impacts from cashew plantation expansion and Indigenous claims about forest clearance",
+      "article_input": {
+        "available_text_chars": 2326,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "94a45f8b39c53febaee1bd3210090cd25d612ae8c76a9d03938bb135c655f3cd",
+        "text_chars": 2326,
+        "truncated": false
+      },
+      "author": "",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-22T20:52:45Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
       "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-      "decision": "review",
-      "evidence": [],
-      "id": "2d00843ed34d7baf78db77ebef4667ab919d092049eb3b2e59f7d8d1dd213567",
-      "reason": "Publisher download failed or timed out.",
-      "retry_after": "2026-12-22T15:31:55Z",
-      "retry_kind": "classification",
-      "retryable": true,
+      "conduct_type": "general_corporate_harm_or_negligence",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [
+        "Cashew boom puts sacred forests under pressure Sandy Watt 22 Dec 2026 Asia As Cambodia\u2019s cashew industry expands rapidly to satisfy a rising global demand, Indigenous Kuy communities say that new plantations are",
+        "encroaching on forests that contain sacred sites and places of cultural importance. They allege that one of Cambodia\u2019s leading cashew companies is responsible for clearing the forest. The company denies the allegations."
+      ],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports Indigenous claims that a cashew company cleared sacred forest, but provides no allegation of abuse of an entrusted role or a corrupt mechanism (bribery, embezzlement, self\u2011dealing, etc.). This is environmental/land conflict reporting, not established corruption under the given definition.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2480,
+          "output_tokens": 596,
+          "requests": 1,
+          "total_tokens": 3076
+        },
+        "article_focus": "Report of environmental/land impacts from cashew plantation expansion and Indigenous claims about forest clearance",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "general_corporate_harm_or_negligence",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [
+          "Cashew boom puts sacred forests under pressure Sandy Watt 22 Dec 2026 Asia As Cambodia\u2019s cashew industry expands rapidly to satisfy a rising global demand, Indigenous Kuy communities say that new plantations are",
+          "encroaching on forests that contain sacred sites and places of cultural importance. They allege that one of Cambodia\u2019s leading cashew companies is responsible for clearing the forest. The company denies the allegations."
+        ],
+        "model": "gpt-5-mini",
+        "reason": "The article reports Indigenous claims that a cashew company cleared sacred forest, but provides no allegation of abuse of an entrusted role or a corrupt mechanism (bribery, embezzlement, self\u2011dealing, etc.). This is environmental/land conflict reporting, not established corruption under the given definition.",
+        "reasoning_effort": "low"
+      },
       "source": "Mongabay",
-      "technical_attempts": 1,
       "title": "Cashew boom puts sacred forests under pressure",
       "url": "https://news.mongabay.com/short-article/2026/12/cashew-boom-puts-sacred-forests-under-pressure/"
     },
@@ -7188,17 +7264,87 @@
       "url": "https://news.mongabay.com/2026/12/as-the-caspian-sea-shrinks-conservation-alone-wont-save-its-seals-commentary/"
     },
     "360e9da7b3f869507b7c2730993e7d76c23da27803ed029431eb79985e6726ff": {
-      "checked_at": "2026-12-22T15:01:55Z",
+      "api_usage": {
+        "input_tokens": 3185,
+        "output_tokens": 324,
+        "requests": 1,
+        "total_tokens": 3509
+      },
+      "article_focus": "Report on wildlife population decline and urban environmental pressures",
+      "article_input": {
+        "available_text_chars": 4666,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "f155beb7820d3b16d28ceb48d46360320ed7f6a3c33b969dba42144aa221ce26",
+        "text_chars": 4666,
+        "truncated": false
+      },
+      "author": "",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-22T20:52:39Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
       "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-      "decision": "review",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
       "evidence": [],
-      "id": "360e9da7b3f869507b7c2730993e7d76c23da27803ed029431eb79985e6726ff",
-      "reason": "Publisher download failed or timed out.",
-      "retry_after": "2026-12-22T15:31:55Z",
-      "retry_kind": "classification",
-      "retryable": true,
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on declines in urban sparrow populations and associated environmental causes; it contains no allegations or descriptions of abuse of entrusted power or private gain and does not focus on corruption.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3185,
+          "output_tokens": 324,
+          "requests": 1,
+          "total_tokens": 3509
+        },
+        "article_focus": "Report on wildlife population decline and urban environmental pressures",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on declines in urban sparrow populations and associated environmental causes; it contains no allegations or descriptions of abuse of entrusted power or private gain and does not focus on corruption.",
+        "reasoning_effort": "low"
+      },
       "source": "Mongabay",
-      "technical_attempts": 1,
       "title": "Hong Kong\u2019s urban sparrow population plunges to historic low, census finds",
       "url": "https://news.mongabay.com/short-article/2026/12/hong-kongs-urban-sparrow-population-plunges-to-historic-low-census-finds/"
     },
@@ -7299,17 +7445,87 @@
       "url": "https://globalvoices.org/2026/11/23/nigerien-women-lose-their-rights-before-ever-reaching-a-courtroom/"
     },
     "3a1cd1f73a914a9f8cc13dfea8ca3361a105b728727daba8975d4dc85d7095d5": {
-      "checked_at": "2026-12-22T15:01:56Z",
+      "api_usage": {
+        "input_tokens": 6636,
+        "output_tokens": 381,
+        "requests": 1,
+        "total_tokens": 7017
+      },
+      "article_focus": "Roundup/reviews of notable conservation and environment books published in 2026",
+      "article_input": {
+        "available_text_chars": 16461,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "6a1603b83b1d2032c74fa8d82c07885ce0546cb75695216ac29f3a3595e0229c",
+        "text_chars": 16461,
+        "truncated": false
+      },
+      "author": "",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-22T20:52:35Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
       "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-      "decision": "review",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
       "evidence": [],
-      "id": "3a1cd1f73a914a9f8cc13dfea8ca3361a105b728727daba8975d4dc85d7095d5",
-      "reason": "Publisher download failed or timed out.",
-      "retry_after": "2026-12-22T15:31:56Z",
-      "retry_kind": "classification",
-      "retryable": true,
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a roundup of books on conservation and the environment and does not report or analyse any specific allegation, misuse of an entrusted role, or improper private benefit. No passages establish corrupt conduct or mechanisms.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6636,
+          "output_tokens": 381,
+          "requests": 1,
+          "total_tokens": 7017
+        },
+        "article_focus": "Roundup/reviews of notable conservation and environment books published in 2026",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a roundup of books on conservation and the environment and does not report or analyse any specific allegation, misuse of an entrusted role, or improper private benefit. No passages establish corrupt conduct or mechanisms.",
+        "reasoning_effort": "low"
+      },
       "source": "Mongabay",
-      "technical_attempts": 1,
       "title": "10 notable books on conservation and the environment published in 2026",
       "url": "https://news.mongabay.com/2026/12/10-notable-books-on-conservation-and-the-environment-published-in-2026__trashed/"
     },
@@ -10746,6 +10962,91 @@
       "source": "Mongabay",
       "title": "Indonesia\u2019s latest fire crackdown raises questions over corporate accountability",
       "url": "https://news.mongabay.com/2026/12/indonesias-latest-fire-crackdown-raises-questions-over-corporate-accountability/"
+    },
+    "56950bf508824dbf1bdd385ff5ae594de40d9195745ce87541f94de1fb96515b": {
+      "api_usage": {
+        "input_tokens": 4972,
+        "output_tokens": 336,
+        "requests": 1,
+        "total_tokens": 5308
+      },
+      "article_focus": "reporting the environmental and socioeconomic impacts of river pollution on Pune fisherfolk and their shift to alternative livelihoods",
+      "article_input": {
+        "available_text_chars": 10299,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "8101b6d3a778157049a2079b695ee58400e79a5fe11140ae969ce5f30c4c7529",
+        "text_chars": 10299,
+        "truncated": false
+      },
+      "author": "Stephin Thomas",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-22T20:52:54Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports environmental pollution and its socioeconomic impact on fisherfolk; it does not allege abuse of an entrusted role or describe private gain from such misuse. No concrete corrupt conduct or improper benefit is established.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4972,
+          "output_tokens": 336,
+          "requests": 1,
+          "total_tokens": 5308
+        },
+        "article_focus": "reporting the environmental and socioeconomic impacts of river pollution on Pune fisherfolk and their shift to alternative livelihoods",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports environmental pollution and its socioeconomic impact on fisherfolk; it does not allege abuse of an entrusted role or describe private gain from such misuse. No concrete corrupt conduct or improper benefit is established.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "From fishing to cleaning rivers: How pollution changed lives of Pune fisherfolk",
+      "url": "https://news.mongabay.com/2026/12/from-fishing-to-cleaning-rivers-how-pollution-changed-lives-of-pune-fisherfolk/"
     },
     "56e77d79948e5c1a5e37fd266fe09fac327a0e2816fc7e6647fdf08a7941dcb0": {
       "api_usage": {
@@ -18107,6 +18408,91 @@
       "source": "Mongabay",
       "title": "Rohingya refugees in Bangladesh use traditional agroforestry to restore degraded landscapes",
       "url": "https://news.mongabay.com/short-article/2026/12/rohingya-refugees-in-bangladesh-use-traditional-agroforestry-to-restore-degraded-landscapes/"
+    },
+    "822677edf96473e8467fc580fcb1aa2fe24a6ab8b69458db036381b352922c93": {
+      "api_usage": {
+        "input_tokens": 8219,
+        "output_tokens": 492,
+        "requests": 1,
+        "total_tokens": 8711
+      },
+      "article_focus": "Reporting on changes to Australian environmental/forestry policy and their implications for swift parrot conservation, and debate over drivers of decline (habitat loss vs. predation).",
+      "article_input": {
+        "available_text_chars": 22285,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "d7a2ccb919a2c17c568b8f0d272d4853824187072860464db74867502efa10d4",
+        "text_chars": 22285,
+        "truncated": false
+      },
+      "author": "Nick Rodway",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-22T20:52:50Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "industrial_policy_or_competition",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports environmental and forestry policy changes, conservation science and industry economics (subsidies, RFAs). It contains no allegation or evidence of officials or managers abusing entrusted power for private gain (bribery, self-dealing, embezzlement or favouritism). Thus it does not meet the strict corruption criteria.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 8219,
+          "output_tokens": 492,
+          "requests": 1,
+          "total_tokens": 8711
+        },
+        "article_focus": "Reporting on changes to Australian environmental/forestry policy and their implications for swift parrot conservation, and debate over drivers of decline (habitat loss vs. predation).",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "industrial_policy_or_competition",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports environmental and forestry policy changes, conservation science and industry economics (subsidies, RFAs). It contains no allegation or evidence of officials or managers abusing entrusted power for private gain (bribery, self-dealing, embezzlement or favouritism). Thus it does not meet the strict corruption criteria.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "For an Australian parrot facing extinction, new forestry rules may bring change \u2014 or more of the same",
+      "url": "https://news.mongabay.com/2026/12/for-an-australian-parrot-facing-extinction-new-forestry-rules-may-bring-change-or-more-of-the-same/"
     },
     "8262167c17ec1cc6dbef94050735f2b63b88be73c8bb52fbd07d219bb7d87abb": {
       "api_usage": {
@@ -27458,17 +27844,87 @@
       "url": "https://news.mongabay.com/short-article/2026/11/army-entire-u-s-stockpile-of-lead-azide-is-at-iowa-plant-and-set-to-be-detonated-wednesday-morning/"
     },
     "c88feb55caebc3687f1c688b130d36b00882c062f37277f57c8256170136edda": {
-      "checked_at": "2026-12-22T15:01:48Z",
+      "api_usage": {
+        "input_tokens": 4816,
+        "output_tokens": 787,
+        "requests": 1,
+        "total_tokens": 5603
+      },
+      "article_focus": "Reports on Madagascar\u2019s 10-year Memorandum of Understanding with Vantara, detailing the planned wildlife rescue/rehabilitation cooperation and public concerns about prior allegations of illegal animal trade and financial crimes against Vantara.",
+      "article_input": {
+        "available_text_chars": 10323,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "e2b5a619066c55cf5211e9add779062bf3ba83138a8e6252d093602bf26d227b",
+        "text_chars": 10323,
+        "truncated": false
+      },
+      "author": "",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-22T20:52:31Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
       "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-      "decision": "review",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
       "evidence": [],
-      "id": "c88feb55caebc3687f1c688b130d36b00882c062f37277f57c8256170136edda",
-      "reason": "Publisher download failed or timed out.",
-      "retry_after": "2026-12-22T15:31:48Z",
-      "retry_kind": "classification",
-      "retryable": true,
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports a conservation MoU and public scrutiny over past allegations against a private organisation, but it does not establish abuse of an entrusted role or a concrete private benefit tied to such an abuse. Corrupt mechanisms (bribery, self\u2011dealing, embezzlement) are not described or linked to the MoU, so the corruption criteria are not met.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4816,
+          "output_tokens": 787,
+          "requests": 1,
+          "total_tokens": 5603
+        },
+        "article_focus": "Reports on Madagascar\u2019s 10-year Memorandum of Understanding with Vantara, detailing the planned wildlife rescue/rehabilitation cooperation and public concerns about prior allegations of illegal animal trade and financial crimes against Vantara.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports a conservation MoU and public scrutiny over past allegations against a private organisation, but it does not establish abuse of an entrusted role or a concrete private benefit tied to such an abuse. Corrupt mechanisms (bribery, self\u2011dealing, embezzlement) are not described or linked to the MoU, so the corruption criteria are not met.",
+        "reasoning_effort": "low"
+      },
       "source": "Mongabay",
-      "technical_attempts": 1,
       "title": "Vantara\u2019s 10-year conservation deal with Madagascar draws scrutiny",
       "url": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny__trashed/"
     },
@@ -34592,6 +35048,91 @@
       "title": "New jaguar refuge in Brazil\u2019s Pantanal closes major gap in habitat corridor",
       "url": "https://news.mongabay.com/short-article/2026/12/new-jaguar-refuge-in-brazils-pantanal-closes-major-gap-in-habitat-corridor/"
     },
+    "f43363231e9b9402031b07968b2d1e5c87aaa69cd1a4b83fcce14d27d2f4ebd3": {
+      "api_usage": {
+        "input_tokens": 4447,
+        "output_tokens": 529,
+        "requests": 1,
+        "total_tokens": 4976
+      },
+      "article_focus": "Report on how state conservation designations may limit Indigenous access to customary forests, threatening noken cultural practices and community livelihoods; documents community concerns and cultural importance of noken.",
+      "article_input": {
+        "available_text_chars": 9171,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "6ccaeaf5ba42bb9f44a21c4865c376bd1e50099f7b69a29850583e8e0cf8a752",
+        "text_chars": 9171,
+        "truncated": false
+      },
+      "author": "Zulkifli Mangkau",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-22T20:52:59Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports cultural and conservation tensions over protected-area designation and access to customary forests, but presents no allegation of abuse of entrusted power for private gain or concrete corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4447,
+          "output_tokens": 529,
+          "requests": 1,
+          "total_tokens": 4976
+        },
+        "article_focus": "Report on how state conservation designations may limit Indigenous access to customary forests, threatening noken cultural practices and community livelihoods; documents community concerns and cultural importance of noken.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports cultural and conservation tensions over protected-area designation and access to customary forests, but presents no allegation of abuse of entrusted power for private gain or concrete corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Papua\u2019s \u2018noken mothers\u2019 fear loss of customary forests could threaten cultural heritage",
+      "url": "https://news.mongabay.com/2026/12/papuas-noken-mothers-fear-loss-of-customary-forests-could-threaten-cultural-heritage/"
+    },
     "f4add6a1046785d23497b31873f5089736bdad64676749782a681d462b14d319": {
       "api_usage": {
         "input_tokens": 1516,
@@ -35055,6 +35596,91 @@
       "source": "Mongabay",
       "title": "DRC\u2019s Critical Minerals Moment",
       "url": "https://news.mongabay.com/specials/2026/11/drcs-critical-minerals-moment/"
+    },
+    "f865c5466472e50cbdd7c1e9d02639b49edfe75e92d0209424d319551efd64ef": {
+      "api_usage": {
+        "input_tokens": 3314,
+        "output_tokens": 328,
+        "requests": 1,
+        "total_tokens": 3642
+      },
+      "article_focus": "Report on Maasai Olympics as a conservation and cultural initiative",
+      "article_input": {
+        "available_text_chars": 4928,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "b4eb19f00eacee13b9eec5489a2308173c5fe4827fd3eef63028054427fbedc6",
+        "text_chars": 4928,
+        "truncated": false
+      },
+      "author": "Lynet Otieno",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-22T20:53:03Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article focuses on Maasai cultural change and wildlife conservation (Maasai Olympics replacing lion-killing). It does not allege misuse of an entrusted role or any private gain from such misuse; no corrupt conduct is described.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3314,
+          "output_tokens": 328,
+          "requests": 1,
+          "total_tokens": 3642
+        },
+        "article_focus": "Report on Maasai Olympics as a conservation and cultural initiative",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article focuses on Maasai cultural change and wildlife conservation (Maasai Olympics replacing lion-killing). It does not allege misuse of an entrusted role or any private gain from such misuse; no corrupt conduct is described.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Young Maasai warriors swap lion-killing for Olympic sports to test prowess",
+      "url": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/"
     },
     "f98738982298e4d6676f2b7167f366ea848a56a1548efd6e0c6006fe3ba1b7d0": {
       "api_usage": {
@@ -35873,6 +36499,7 @@
     "2bf25838eae737264a88bcf47a1b675d7769bad9378d0e81cef00bb2987be75a",
     "2c6909ee8a217daca897f52c9989b3707f8d0f674905f60f7dd0e88ccc661395",
     "2d000a3d11f648d9c01d225100e24f39d3994ed512a0e619998f88da73ed4e5b",
+    "2d00843ed34d7baf78db77ebef4667ab919d092049eb3b2e59f7d8d1dd213567",
     "2d6e89728dba8ad52ff6b340e567284def611bd07f4e8868436b56ed8cf4a5c0",
     "2dce151e180e653c918188e0bd7fb5e67b06efac8b264a23994b5be32f24d28d",
     "2de8fd2eb1336ba35b03d1f327113f19d931049e12b44428fbe79749fd261bd9",
@@ -35894,6 +36521,7 @@
     "353d05e764c45d7a450be3ee870fbc0486b54434deb36c6400a43c62d4f9636c",
     "3560061b6e19676b419fb8a409056dc77128615a834e8e27543f0e1be29df1cb",
     "356c8f1f9ad05bca685e974458c11c78be2da6edcc6ec3ce00413844c7ce44a8",
+    "360e9da7b3f869507b7c2730993e7d76c23da27803ed029431eb79985e6726ff",
     "367597c4a93366c7db4fc448c33a40b726fd6da94c95c25fde4e6341f004784d",
     "36d0c2e60ff4677ce714baef2e098c32f606c5f75535f616e738aa4a940885c5",
     "36e62b61f7d4ed272e85bf963966107f56f39b4d8f1b489b83fd664c4602bfad",
@@ -35901,6 +36529,7 @@
     "39c25a7b0bdd3156d48f13060e59e442c2232c69eb9e9825a1facf085ac30544",
     "39e6b6eec3bcca0a5625309ca0913ea27a69f159d2ddd36cf88a7b222ff45dd8",
     "3a1c6210703ea550ec5c4177d02deaf4bf9c7f740d83ad5ade4ce154312c1aa3",
+    "3a1cd1f73a914a9f8cc13dfea8ca3361a105b728727daba8975d4dc85d7095d5",
     "3a68a3a519982a6ed18f1cf2e245c6380474061c53723c461b477221ab57b85a",
     "3a6b52e798a096226fdda7dce6abd7fe76c14aa258c6ce5317c67d02a81a94cd",
     "3aa6ff99eafada414d21693627caddfd1d7fae450106e88b0009bb00116b1231",
@@ -35976,6 +36605,7 @@
     "54e9eed7436c367cb920d5d6b8feea2b0f6d8ac897b5073bf6b15742ce351ad1",
     "5615c09ee016541a9ff354ffe2eafeac0ff7c1964b33cb8d5660378340feef4e",
     "567048c6690d7508eb65d905685dda2c27913debb6e77c73c4846620ca62f0a6",
+    "56950bf508824dbf1bdd385ff5ae594de40d9195745ce87541f94de1fb96515b",
     "56e77d79948e5c1a5e37fd266fe09fac327a0e2816fc7e6647fdf08a7941dcb0",
     "570d9768184970e6b98f787920c5fa0f70ec6e93c2059d93c6e004b92d071287",
     "572a9d8e1cb0449d04c9666fa95c2669f360d0488bb1e4b426a69f0f0fd0278f",
@@ -36124,6 +36754,7 @@
     "812d62b831c2296e2414e9f052a8b3e4eb91ef999e69627230ff7cbc408765fe",
     "8173a8f14fa4db9cea809a17328ee5929949217836244585bffd51c8ab9585b7",
     "820d34554b3f78e78a56629ad65cb1c221d9b74f9deaef9e122e52f1e0365d4f",
+    "822677edf96473e8467fc580fcb1aa2fe24a6ab8b69458db036381b352922c93",
     "8262167c17ec1cc6dbef94050735f2b63b88be73c8bb52fbd07d219bb7d87abb",
     "827a050053f14284d8379f11817e34fc3018459a8c1b416f90050eaed176b1b1",
     "8300262a1cd023e932348b602ab21bfd6f30a8f3b90e3088f745ecb8153cc902",
@@ -36321,6 +36952,7 @@
     "c713f42f80056e9db262aabfd8f860e3f345f63188dd4de9fc22dea8e4bf4d81",
     "c78836d0bc4cf2e0efb4ab1de4e97e2027b0d89720427a4704e2bc31673e5bbe",
     "c80a0000e6716c98dab827b135871b15b6759599063e46a0277b2cd00e022f72",
+    "c88feb55caebc3687f1c688b130d36b00882c062f37277f57c8256170136edda",
     "c8fe4c75e56591fa7abea595010b7ad0f0a12165b82f3941a14811aca6517fc2",
     "ca232b73cfb3974a0b8a03dd43d4333e078db4c4db92c2fa4e59ec857f635abe",
     "ca3b0c0126629d0d8f34ee258863a062b2a638ff4ecc2dbf3fe8ed90751c6c05",
@@ -36457,6 +37089,7 @@
     "f3ef4a7336023e694cf65be4e38aa0ba244c355859cbdc301f11f9c390cea26d",
     "f4112d64d50ca03da2e6df131b6d97381ec0623f1323b4acce19c334dc88cb01",
     "f4158fe4b62a83949276e6814a65a5cad411e53fa65db0e8301213526c58307c",
+    "f43363231e9b9402031b07968b2d1e5c87aaa69cd1a4b83fcce14d27d2f4ebd3",
     "f4add6a1046785d23497b31873f5089736bdad64676749782a681d462b14d319",
     "f508cf4fffdd4f0cd9d5a5e5eba43055d59a80d680d62b776232e04c181e0da6",
     "f522985ab89ca730ceed793a1ed161464cce664afca869af94067ed0ba0cc052",
@@ -36472,6 +37105,7 @@
     "f7978364e9f0a2bf2c991f661d8ace3ca1f0aba7d740f0bf68584554a6185054",
     "f7e2f710757f6aed83caa2562ca3ee827b22edc31005e764ad7bfbac54320802",
     "f7f4a3be81defe27f822c6d26ab6359e4832b598ab041a751f39b935cf48e04f",
+    "f865c5466472e50cbdd7c1e9d02639b49edfe75e92d0209424d319551efd64ef",
     "f952bc60b150bb192486b868ae33b3b26438d3ff7737ea562380c6001fb343ca",
     "f98738982298e4d6676f2b7167f366ea848a56a1548efd6e0c6006fe3ba1b7d0",
     "f98d19c06f63cfbe160cbb961beca8c2859e3785d1d589412396d171674c1a51",
