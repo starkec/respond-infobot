@@ -6514,6 +6514,21 @@
       "title": "Chief Raoni Metuktire spent his life defending the Amazon",
       "url": "https://news.mongabay.com/short-article/2026/12/chief-raoni-metuktire-spent-his-life-defending-the-amazon/"
     },
+    "2d00843ed34d7baf78db77ebef4667ab919d092049eb3b2e59f7d8d1dd213567": {
+      "checked_at": "2026-12-22T15:01:55Z",
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "decision": "review",
+      "evidence": [],
+      "id": "2d00843ed34d7baf78db77ebef4667ab919d092049eb3b2e59f7d8d1dd213567",
+      "reason": "Publisher download failed or timed out.",
+      "retry_after": "2026-12-22T15:31:55Z",
+      "retry_kind": "classification",
+      "retryable": true,
+      "source": "Mongabay",
+      "technical_attempts": 1,
+      "title": "Cashew boom puts sacred forests under pressure",
+      "url": "https://news.mongabay.com/short-article/2026/12/cashew-boom-puts-sacred-forests-under-pressure/"
+    },
     "2de8fd2eb1336ba35b03d1f327113f19d931049e12b44428fbe79749fd261bd9": {
       "api_usage": {
         "input_tokens": 2440,
@@ -6691,6 +6706,91 @@
       "source": "Global Voices",
       "title": "COP 31 was a flop \u2014 so where do Small Island Developing States go from here?",
       "url": "https://globalvoices.org/2026/12/01/cop-31-was-a-flop-so-where-do-small-island-developing-states-go-from-here/"
+    },
+    "2edfc9357ff152c78f64661ea6a72e7791470a36d6ec608af1b567312eb9b6ed": {
+      "api_usage": {
+        "input_tokens": 3614,
+        "output_tokens": 384,
+        "requests": 1,
+        "total_tokens": 3998
+      },
+      "article_focus": "Reporting and commentary on gender discrimination in hiring linked to China's three-child policy and childcare economics",
+      "article_input": {
+        "available_text_chars": 6680,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "606b629a4f5872d2e21a6edc661c7ed86470b66e62494aff68a3520c694a4225",
+        "text_chars": 6680,
+        "truncated": false
+      },
+      "author": "Lina Ma",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-22T15:01:54Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on gender discrimination and employers' statistical discrimination against women of childbearing age; it does not allege abuse of an entrusted role for private gain or describe a corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3614,
+          "output_tokens": 384,
+          "requests": 1,
+          "total_tokens": 3998
+        },
+        "article_focus": "Reporting and commentary on gender discrimination in hiring linked to China's three-child policy and childcare economics",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on gender discrimination and employers' statistical discrimination against women of childbearing age; it does not allege abuse of an entrusted role for private gain or describe a corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "A human resource specialist in China admits men are prioritized in hiring decisions",
+      "url": "https://globalvoices.org/2026/12/22/a-human-resource-specialist-in-china-admits-men-prioritized-in-hiring-decisions/"
     },
     "3087e4ce7289364234d948ba0e8c812900234b497f3744d89afc4711627b2389": {
       "api_usage": {
@@ -7087,6 +7187,21 @@
       "title": "As the Caspian Sea shrinks, conservation alone won\u2019t save its seals (commentary)",
       "url": "https://news.mongabay.com/2026/12/as-the-caspian-sea-shrinks-conservation-alone-wont-save-its-seals-commentary/"
     },
+    "360e9da7b3f869507b7c2730993e7d76c23da27803ed029431eb79985e6726ff": {
+      "checked_at": "2026-12-22T15:01:55Z",
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "decision": "review",
+      "evidence": [],
+      "id": "360e9da7b3f869507b7c2730993e7d76c23da27803ed029431eb79985e6726ff",
+      "reason": "Publisher download failed or timed out.",
+      "retry_after": "2026-12-22T15:31:55Z",
+      "retry_kind": "classification",
+      "retryable": true,
+      "source": "Mongabay",
+      "technical_attempts": 1,
+      "title": "Hong Kong\u2019s urban sparrow population plunges to historic low, census finds",
+      "url": "https://news.mongabay.com/short-article/2026/12/hong-kongs-urban-sparrow-population-plunges-to-historic-low-census-finds/"
+    },
     "36d0c2e60ff4677ce714baef2e098c32f606c5f75535f616e738aa4a940885c5": {
       "api_usage": {
         "input_tokens": 1471,
@@ -7182,6 +7297,21 @@
       "source": "Global Voices",
       "title": "Nigerien women lose their rights before ever reaching a courtroom",
       "url": "https://globalvoices.org/2026/11/23/nigerien-women-lose-their-rights-before-ever-reaching-a-courtroom/"
+    },
+    "3a1cd1f73a914a9f8cc13dfea8ca3361a105b728727daba8975d4dc85d7095d5": {
+      "checked_at": "2026-12-22T15:01:56Z",
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "decision": "review",
+      "evidence": [],
+      "id": "3a1cd1f73a914a9f8cc13dfea8ca3361a105b728727daba8975d4dc85d7095d5",
+      "reason": "Publisher download failed or timed out.",
+      "retry_after": "2026-12-22T15:31:56Z",
+      "retry_kind": "classification",
+      "retryable": true,
+      "source": "Mongabay",
+      "technical_attempts": 1,
+      "title": "10 notable books on conservation and the environment published in 2026",
+      "url": "https://news.mongabay.com/2026/12/10-notable-books-on-conservation-and-the-environment-published-in-2026__trashed/"
     },
     "3a6b52e798a096226fdda7dce6abd7fe76c14aa258c6ce5317c67d02a81a94cd": {
       "api_usage": {
@@ -15328,6 +15458,91 @@
       "source": "Mongabay",
       "title": "Can lab-grown coral save threatened reefs?",
       "url": "https://news.mongabay.com/short-article/2026/12/can-lab-grown-coral-save-threatened-reefs/"
+    },
+    "7118fcb245717bea6549a6a57a1e3ded9dd03b666d2cc7810e9d6d4636345b62": {
+      "api_usage": {
+        "input_tokens": 4549,
+        "output_tokens": 379,
+        "requests": 1,
+        "total_tokens": 4928
+      },
+      "article_focus": "analysis of how autocrats and populists use public holidays and symbols to claim legitimacy and control",
+      "article_input": {
+        "available_text_chars": 8850,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "cb2241878cefbe6499c8d32674040f7acb7b35047a1592f029653cc617109d8c",
+        "text_chars": 8850,
+        "truncated": false
+      },
+      "author": "Viera Zuborova",
+      "autonomous_exclusion": true,
+      "benefit_type": "political_influence_without_corrupt_mechanism",
+      "checked_at": "2026-12-22T15:02:01Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "disinformation_or_repression",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article discusses political/cultural manipulation of holidays and symbolism by autocrats and populists, but does not allege abuse of an entrusted role for private gain or describe concrete corrupt mechanisms or improper personal benefits.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4549,
+          "output_tokens": 379,
+          "requests": 1,
+          "total_tokens": 4928
+        },
+        "article_focus": "analysis of how autocrats and populists use public holidays and symbols to claim legitimacy and control",
+        "benefit_type": "political_influence_without_corrupt_mechanism",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "disinformation_or_repression",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article discusses political/cultural manipulation of holidays and symbolism by autocrats and populists, but does not allege abuse of an entrusted role for private gain or describe concrete corrupt mechanisms or improper personal benefits.",
+        "reasoning_effort": "low"
+      },
+      "source": "CORRECTIV",
+      "title": "Decorated by Decree: How autocrats and populists claim December",
+      "url": "https://correctiv.org/en/latest-stories/international-en/2026/12/22/decorated-by-decree-how-autocrats-and-populists-claim-december/"
     },
     "71b5ee627a401655c28414450118be9984db1aa1d2a2803aa3ec4bf96735c59c": {
       "api_usage": {
@@ -27242,6 +27457,21 @@
       "title": "Army: Entire U.S. stockpile of lead azide is at Iowa plant and set to be detonated Wednesday morning",
       "url": "https://news.mongabay.com/short-article/2026/11/army-entire-u-s-stockpile-of-lead-azide-is-at-iowa-plant-and-set-to-be-detonated-wednesday-morning/"
     },
+    "c88feb55caebc3687f1c688b130d36b00882c062f37277f57c8256170136edda": {
+      "checked_at": "2026-12-22T15:01:48Z",
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "decision": "review",
+      "evidence": [],
+      "id": "c88feb55caebc3687f1c688b130d36b00882c062f37277f57c8256170136edda",
+      "reason": "Publisher download failed or timed out.",
+      "retry_after": "2026-12-22T15:31:48Z",
+      "retry_kind": "classification",
+      "retryable": true,
+      "source": "Mongabay",
+      "technical_attempts": 1,
+      "title": "Vantara\u2019s 10-year conservation deal with Madagascar draws scrutiny",
+      "url": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny__trashed/"
+    },
     "ca232b73cfb3974a0b8a03dd43d4333e078db4c4db92c2fa4e59ec857f635abe": {
       "api_usage": {
         "input_tokens": 6845,
@@ -35647,6 +35877,7 @@
     "2dce151e180e653c918188e0bd7fb5e67b06efac8b264a23994b5be32f24d28d",
     "2de8fd2eb1336ba35b03d1f327113f19d931049e12b44428fbe79749fd261bd9",
     "2e7e6073134ed9c71c91f3e5910c428704b747dc7e6796bb491e77c28f656444",
+    "2edfc9357ff152c78f64661ea6a72e7791470a36d6ec608af1b567312eb9b6ed",
     "2eed5c5afd63e5f5d765615bd54b45c23332925106fcc5ce4585ca49e3b569ac",
     "2f9035c46468d5014dac7192fee61c88a2f5c1d5e4b790a06f40e126b3e72dd7",
     "30804fa98bf9965a612a768607a843f70e2820597c503fefadf2f188c32bbad2",
@@ -35834,6 +36065,7 @@
     "70d233665e7711267cb44319baad6671d5963c4b1f0320af0f5785fe1cb6862e",
     "70ddb76ccb93be01f232b9811d38862943eaa6d0a1e65cea32441b4be995aa7d",
     "70f5401bf8facbd8ca967604c1c57a2d6e61cf8f775a8eb1cbb4c8eac230eef2",
+    "7118fcb245717bea6549a6a57a1e3ded9dd03b666d2cc7810e9d6d4636345b62",
     "71b5ee627a401655c28414450118be9984db1aa1d2a2803aa3ec4bf96735c59c",
     "71d6b19e04252a506608a733253e47d81b63d4d57b92a077ee6731eb46ceec97",
     "722d699c8dc178485cfe802882f45b2f0f53c7879fcee92e2eb671f6d8e59181",
