@@ -7001,6 +7001,91 @@
       "title": "Digital photography and AI help researchers document humpback whales\u2019 comeback in Rio",
       "url": "https://news.mongabay.com/2026/12/digital-photography-and-ai-help-researchers-document-humpback-whales-comeback-in-rio/"
     },
+    "31d01805e5dfe4f1342f44b5c70ec8d16ad9e90d95062837996836e89c0b8776": {
+      "api_usage": {
+        "input_tokens": 5217,
+        "output_tokens": 787,
+        "requests": 1,
+        "total_tokens": 6004
+      },
+      "article_focus": "Obituary / tribute and reporting on Indigenous rights and environmental struggles",
+      "article_input": {
+        "available_text_chars": 11251,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "3bde25c31af00416356f769b6b07fd25122f6592ead6fbc309fd0963645f381e",
+        "text_chars": 11251,
+        "truncated": false
+      },
+      "author": "Liam Anderson",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-23T21:21:57Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "resource_or_rights_policy",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is an obituary/tribute reporting Raoni's life and Indigenous struggles. It describes policy decisions and broken promises (e.g., highways, dams) and illegal invaders, but does not allege a specific abuse of an entrusted role tied to concrete private gain (bribery, self-dealing, diversion). Therefore corruption criteria are not all met.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5217,
+          "output_tokens": 787,
+          "requests": 1,
+          "total_tokens": 6004
+        },
+        "article_focus": "Obituary / tribute and reporting on Indigenous rights and environmental struggles",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "resource_or_rights_policy",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is an obituary/tribute reporting Raoni's life and Indigenous struggles. It describes policy decisions and broken promises (e.g., highways, dams) and illegal invaders, but does not allege a specific abuse of an entrusted role tied to concrete private gain (bribery, self-dealing, diversion). Therefore corruption criteria are not all met.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Brazil bids farewell to the leader who showed Indigenous peoples\u2019 struggle to the world",
+      "url": "https://globalvoices.org/2026/12/23/brazil-bids-farewell-to-the-leader-who-showed-indigenous-peoples-struggle-to-the-world/"
+    },
     "32acf5b502767c4af74dfe4ad39479afa89225633c38c0570f0d96595151e65b": {
       "api_usage": {
         "input_tokens": 2505,
@@ -18009,6 +18094,91 @@
       "source": "Global Voices",
       "title": "Q&A: Meet Kambai Akau, Tyap Language Activist",
       "url": "https://globalvoices.org/2026/12/12/qa-meet-kambai-akau-tyap-language-activist/"
+    },
+    "7f11211eceef53ca33a76524e765e49a13d842d3347e884fe26cac36459be131": {
+      "api_usage": {
+        "input_tokens": 3367,
+        "output_tokens": 337,
+        "requests": 1,
+        "total_tokens": 3704
+      },
+      "article_focus": "Highlighting youth conservation initiatives, education programs and funding challenges for youth-led biodiversity action.",
+      "article_input": {
+        "available_text_chars": 5419,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "42a196ae1cc9357d36f87e75b68706331fe738d571d9b743c787b2c38ab71238",
+        "text_chars": 5419,
+        "truncated": false
+      },
+      "author": "David Brown",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-23T21:22:01Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a general feature on youth conservation initiatives and funding challenges; it does not allege or describe any abuse of entrusted power or concrete corrupt mechanism or improper private benefit.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3367,
+          "output_tokens": 337,
+          "requests": 1,
+          "total_tokens": 3704
+        },
+        "article_focus": "Highlighting youth conservation initiatives, education programs and funding challenges for youth-led biodiversity action.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a general feature on youth conservation initiatives and funding challenges; it does not allege or describe any abuse of entrusted power or concrete corrupt mechanism or improper private benefit.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Young people take on the challenges of protecting the natural world in 2026",
+      "url": "https://news.mongabay.com/short-article/2026/12/young-people-take-on-the-challenges-of-protecting-the-natural-world-in-2026/"
     },
     "8046eabcbef633f224a1d91cae88024986dcf447c781c897133f2797ebdb516a": {
       "api_usage": {
@@ -32292,6 +32462,91 @@
       "title": "Taiwan\u2019s tea growers adapt to climate change by letting nature take control",
       "url": "https://news.mongabay.com/short-article/2026/11/taiwans-tea-growers-adapt-to-climate-change-by-letting-nature-take-control/"
     },
+    "db76a11800fcbae2759b1cd823dc9e6b1e81f7e9d7ecb2fa550df0b7fb9bfbf2": {
+      "api_usage": {
+        "input_tokens": 4247,
+        "output_tokens": 398,
+        "requests": 1,
+        "total_tokens": 4645
+      },
+      "article_focus": "Describe Wikimedia User Group Nigeria's work to document Nigeria online and related projects, challenges, and partnerships with government for cultural documentation.",
+      "article_input": {
+        "available_text_chars": 8665,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "56869b8ba5a15532c0046447870b656ccd5a60d21c0ecd3a6958283af9a94576",
+        "text_chars": 8665,
+        "truncated": false
+      },
+      "author": "Guest Contributor",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-23T21:21:49Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article describes Wikimedia volunteers documenting Nigerian heritage and photos \u2014 no allegation or description of abuse of entrusted power or private gain. It's about digital community work, not corruption.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4247,
+          "output_tokens": 398,
+          "requests": 1,
+          "total_tokens": 4645
+        },
+        "article_focus": "Describe Wikimedia User Group Nigeria's work to document Nigeria online and related projects, challenges, and partnerships with government for cultural documentation.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article describes Wikimedia volunteers documenting Nigerian heritage and photos \u2014 no allegation or description of abuse of entrusted power or private gain. It's about digital community work, not corruption.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "From Lagos to Abuja, Wikipedia volunteers are making Nigeria visible online",
+      "url": "https://globalvoices.org/2026/12/23/from-lagos-to-abuja-wikipedia-volunteers-are-making-nigeria-visible-online/"
+    },
     "db845d337814ecd8966d7a4808c16b98b37b0684761e11f4f6cecc8917bbdf6e": {
       "api_usage": {
         "input_tokens": 4003,
@@ -37616,6 +37871,7 @@
     "3087e4ce7289364234d948ba0e8c812900234b497f3744d89afc4711627b2389",
     "319938c7a7d56a11948d8f8b6bb284b84e18b8741a0cbf508068042ac8bcef6f",
     "31c363318254347e52276989867de0a08e55f6d48e37201c0757176f1d69b561",
+    "31d01805e5dfe4f1342f44b5c70ec8d16ad9e90d95062837996836e89c0b8776",
     "3205e9b96345b7511cf0632973f27022798f72d965ff7c413910a89684814bb8",
     "32372d315d5d21da8f59e4686bc7c4c25bcc8d41cf61d4b0f6eace60f27c8965",
     "32acf5b502767c4af74dfe4ad39479afa89225633c38c0570f0d96595151e65b",
@@ -37847,6 +38103,7 @@
     "7e1ce069f2174428327bf16360908d942a05a66feeff737c375e273e1622c1f3",
     "7e8c0d1ca7eb6cb8dc9b0ed0ff1d6f5d11090b92ef7661040bfbf40e94818bc5",
     "7ec92fd0baccc57f4fa005fb4cb5938701b59a1d0af8aeb4942324630f515d61",
+    "7f11211eceef53ca33a76524e765e49a13d842d3347e884fe26cac36459be131",
     "7fa3d586abded865a9738b153e864fa06d980c86026ed0efaf48746d8d325e56",
     "8046eabcbef633f224a1d91cae88024986dcf447c781c897133f2797ebdb516a",
     "804dd3e475584dcd370ab98ee0c7e13ce84b1bc69b7a841673a8ec6df21a9eb3",
@@ -38131,6 +38388,7 @@
     "d9e8e89b59b94a3d76e3f1f80c1fc232a61c8f7d5c5ece47b069ac52b8a42128",
     "da208b86985d64c4a1977f1f511507be5493a92d195591934466a1b2b241de99",
     "da9c59073d839dc41ca098efd7625967d8af62b5646e9aa069235d7c1c00889f",
+    "db76a11800fcbae2759b1cd823dc9e6b1e81f7e9d7ecb2fa550df0b7fb9bfbf2",
     "db845d337814ecd8966d7a4808c16b98b37b0684761e11f4f6cecc8917bbdf6e",
     "dc2b294397906f4f3da5b5ab7be81778d37b4f6a79d293f7ed71cc23cc0e29ea",
     "dc2ea624d2380288f14a144e902199025ded04d22599549a77f108b459ffa2de",
