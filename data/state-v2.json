@@ -9468,6 +9468,91 @@
       "title": "Saving cheetahs requires shift in conservation thinking & succession planning (analysis)",
       "url": "https://news.mongabay.com/2026/12/saving-cheetahs-requires-shift-in-conservation-thinking-succession-planning-analysis/"
     },
+    "4ba1eb754f20c60ea48962a85298f20e5d220fa1da312764337e6f23804c7681": {
+      "api_usage": {
+        "input_tokens": 2445,
+        "output_tokens": 547,
+        "requests": 1,
+        "total_tokens": 2992
+      },
+      "article_focus": "Investigate the supply chain driving Chiang Mai\u2019s smoke season (agricultural/land-use fires and related supply chain issues).",
+      "article_input": {
+        "available_text_chars": 2129,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "1f078e791de5f30410b52abbe908a0a0601f18855d7e5f0dd5c130e194beb606",
+        "text_chars": 2129,
+        "truncated": false
+      },
+      "author": "Andrew NachemsonGerald FlynnPhilip Jacobson",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-23T07:54:05Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Supplied passages contain only metadata and titles; no substantive reporting on corrupt conduct, entrusted-role misuse, or improper private benefit is present. Cannot establish corruption criteria from the provided text.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2445,
+          "output_tokens": 547,
+          "requests": 1,
+          "total_tokens": 2992
+        },
+        "article_focus": "Investigate the supply chain driving Chiang Mai\u2019s smoke season (agricultural/land-use fires and related supply chain issues).",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Supplied passages contain only metadata and titles; no substantive reporting on corrupt conduct, entrusted-role misuse, or improper private benefit is present. Cannot establish corruption criteria from the provided text.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "The hazy supply chain behind Chiang Mai\u2019s smoke season",
+      "url": "https://news.mongabay.com/2026/12/can-anyone-trace-thailands-corn-a-hazy-supply-chain-undercuts-efforts-to-end-smoke-season/"
+    },
     "4bc6af3ca71817f02dddaed5bedacdbaf8dd53c0ab1904d1e7e41782c10e1808": {
       "api_usage": {
         "input_tokens": 3338,
@@ -19117,6 +19202,91 @@
       "title": "How Mongabay became more than I imagined",
       "url": "https://news.mongabay.com/2026/12/how-mongabay-became-more-than-i-imagined/"
     },
+    "864b41c73a2b8fc26f6df94cef29625907e6d0fcb126252a62174de08170bdf9": {
+      "api_usage": {
+        "input_tokens": 5100,
+        "output_tokens": 430,
+        "requests": 1,
+        "total_tokens": 5530
+      },
+      "article_focus": "Report on dove population trends and hunting impacts after an airgun ban in Bangladesh",
+      "article_input": {
+        "available_text_chars": 10653,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "807f0f90e06e023c6b7a6dbde48c7ff03309b01e890ea25192d9bd829bc4dd3f",
+        "text_chars": 10653,
+        "truncated": false
+      },
+      "author": "Kamran Reza Chowdhury",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-23T07:54:10Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports wildlife conservation and effects of an airgun ban, with law enforcement activity mentioned, but contains no allegation of officials abusing entrusted power for private gain or any corrupt mechanism. It therefore does not meet the definition of corruption.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5100,
+          "output_tokens": 430,
+          "requests": 1,
+          "total_tokens": 5530
+        },
+        "article_focus": "Report on dove population trends and hunting impacts after an airgun ban in Bangladesh",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports wildlife conservation and effects of an airgun ban, with law enforcement activity mentioned, but contains no allegation of officials abusing entrusted power for private gain or any corrupt mechanism. It therefore does not meet the definition of corruption.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
+      "url": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue/"
+    },
     "8660fe5e248223642b6f0a727d5357da69d5b7c0fcbc93fee9146dfd28c51f30": {
       "api_usage": {
         "input_tokens": 6070,
@@ -21198,6 +21368,91 @@
       "title": "In India, uncertain fish catch affects fisherwomen\u2019s identity and mental health",
       "url": "https://news.mongabay.com/short-article/2026/12/in-india-uncertain-fish-catch-affects-fisherwomens-identity-and-mental-health/"
     },
+    "92d1a458917495dff2beb71d66857766333a647f39e298cf1d3d162ecd8302a9": {
+      "api_usage": {
+        "input_tokens": 2462,
+        "output_tokens": 289,
+        "requests": 1,
+        "total_tokens": 2751
+      },
+      "article_focus": "other",
+      "article_input": {
+        "available_text_chars": 2142,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "318a8a8c243e4a08d38c313b8eaf0e8823f93a06ab8e0b3c1b93e99173527818",
+        "text_chars": 2142,
+        "truncated": false
+      },
+      "author": "Robin Hicks",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-23T07:53:59Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Provided article text contains only headlines, metadata and navigation items; it lacks substantive reporting about actors, entrusted roles, specific misuse, or benefits. No concrete allegations or facts meet the corruption criteria.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2462,
+          "output_tokens": 289,
+          "requests": 1,
+          "total_tokens": 2751
+        },
+        "article_focus": "other",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Provided article text contains only headlines, metadata and navigation items; it lacks substantive reporting about actors, entrusted roles, specific misuse, or benefits. No concrete allegations or facts meet the corruption criteria.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Clearing peatlands in West Kalimantan expose loophole in pulp and paper giant APP\u2019s sustainability pledge",
+      "url": "https://news.mongabay.com/2026/12/clearing-peatlands-in-west-kalimantan-expose-loophole-in-pulp-and-paper-giant-apps-sustainability-pledge/"
+    },
     "93dfe2b3fe5024e43eae6df2975163a5e3105dde8d2710883456864369ccbc61": {
       "api_usage": {
         "input_tokens": 3252,
@@ -23143,6 +23398,91 @@
       "source": "Global Voices",
       "title": "Resisting data centers: A shared narrative among community organizers",
       "url": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers/"
+    },
+    "9c2ed2417d1e4b7673b4faf0e71ee7fd98956b8b74fae3cb5d2cae8f82f055a6": {
+      "api_usage": {
+        "input_tokens": 7118,
+        "output_tokens": 408,
+        "requests": 1,
+        "total_tokens": 7526
+      },
+      "article_focus": "conservation_and_livelihood_transition",
+      "article_input": {
+        "available_text_chars": 18994,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "a2423531d857d939f751e9b6b7c88cbf10d086e53675c16050fc241364a5df71",
+        "text_chars": 18994,
+        "truncated": false
+      },
+      "author": "Dilrukshi Handunnetti",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-23T07:54:15Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is an interview about conservation and livelihood transitions; it does not allege abuse of entrusted power for private gain or describe a concrete corrupt mechanism or improper benefit.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 7118,
+          "output_tokens": 408,
+          "requests": 1,
+          "total_tokens": 7526
+        },
+        "article_focus": "conservation_and_livelihood_transition",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is an interview about conservation and livelihood transitions; it does not allege abuse of entrusted power for private gain or describe a concrete corrupt mechanism or improper benefit.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi",
+      "url": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi/"
     },
     "9cbb3aced155e6ed25fad231d04e02599b2954edd4ca73917616fce70b7283fc": {
       "api_usage": {
@@ -36832,6 +37172,7 @@
     "4b5820e35b60ab0eeff40fc88150309090db155b15634ccb61160e81c9cd546d",
     "4b5bf258ea2e93cf931d2e958313d72e076689ba8bcce8bb67bd4b9f5ad7734c",
     "4b606e171a7551dd0bb258f685ee9021466688600f7cadeab0cb5b4a6032bad9",
+    "4ba1eb754f20c60ea48962a85298f20e5d220fa1da312764337e6f23804c7681",
     "4bc6af3ca71817f02dddaed5bedacdbaf8dd53c0ab1904d1e7e41782c10e1808",
     "4c7b67df2094b0a5d30845a71e6d17d4a606e8ab3597fcb1594b11dc1390319d",
     "4c8c54bffa8d3402b43a2cd4e375a94d8f7eb33322f994f476e10e7c839d10d7",
@@ -37018,6 +37359,7 @@
     "842a16a096ac220e28ddd2622d00c7ee26f87d1ba20f55a5ae6f7c9b97b4eb35",
     "844318798f9f4c7a3b89c6ddefc83339d0cf2c1755c0288ea78f676cb6f7b90c",
     "84a50efd1f33cacf204200fa471c5f60725466a8d235893ee23c597aa1fbd4a4",
+    "864b41c73a2b8fc26f6df94cef29625907e6d0fcb126252a62174de08170bdf9",
     "8660fe5e248223642b6f0a727d5357da69d5b7c0fcbc93fee9146dfd28c51f30",
     "8679e87ecab838a4e4762049e6d97acb181f63122514e35b8a9338d1ce7711e1",
     "878410766ce99015e93ab2f53b7a4fc5dcf26f0506f8c66bd7a96b12acefd096",
@@ -37060,6 +37402,7 @@
     "91475f88e6ef75e11e5bf03f641b473a8d156b22ff6b0c7c8ee6deee0409f08b",
     "91addbfcf193f0f3c038ed3d765ff33c7edf190a10c1ea90e9a3e0e11beaf74c",
     "92315aad84b5cafc33ab8d0713eed8d12d77c1a341d5f33ab50cf220196f374d",
+    "92d1a458917495dff2beb71d66857766333a647f39e298cf1d3d162ecd8302a9",
     "93842ee99e5b3fccdc0be32cee4325089a91a344934a37ff181f4d8a064fc700",
     "93dfe2b3fe5024e43eae6df2975163a5e3105dde8d2710883456864369ccbc61",
     "948401d17cd51c8ba62947c783afe6db9c1783c62f66cb6d203b04d601aab3d2",
@@ -37094,6 +37437,7 @@
     "9b3a954138cc352a0a5ece51683dab61b1552c4e1e543f9c0adb71e23bb9fe6e",
     "9bc3fe4a67a00351b3ae60a45aad7a790e8ff27d61b9d050e9d73d6d23b5fdcc",
     "9be84e6c81b114b5ff156932b1e53914da17d3670b1bb33064c93796d76c2901",
+    "9c2ed2417d1e4b7673b4faf0e71ee7fd98956b8b74fae3cb5d2cae8f82f055a6",
     "9cb8e8fe0d24271bca9832a934c6ea2f1bed498180a667968c652ed62e7b9e07",
     "9cbb3aced155e6ed25fad231d04e02599b2954edd4ca73917616fce70b7283fc",
     "9cedf0d05d423d4a84cc4f0d818b455edd3988c1b98d9cd9a80f42a8e1bcac94",
