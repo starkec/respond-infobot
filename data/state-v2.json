@@ -9226,6 +9226,91 @@
       "title": "Antarctica Day 2026: Celebrating a wild place with many conservation challenges",
       "url": "https://news.mongabay.com/short-article/2026/12/antarctica-day-2026-celebrating-a-wild-place-with-many-conservation-challenges/"
     },
+    "4a09bde21205ffe1916a341ac6febd1ab8262dd0737587e42c20eaeff97cd1ca": {
+      "api_usage": {
+        "input_tokens": 3413,
+        "output_tokens": 459,
+        "requests": 1,
+        "total_tokens": 3872
+      },
+      "article_focus": "Report on mass sea turtle mortality in the Philippines and investigators\u2019 efforts to determine causes",
+      "article_input": {
+        "available_text_chars": 5410,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "ba62d9e9219210f0db98484849fbd7f1c2dd1950b853cd20610dc3aa8ced04ce",
+        "text_chars": 5410,
+        "truncated": false
+      },
+      "author": "Naina Rao",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-23T15:50:31Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "resource_or_rights_policy",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports a wildlife mortality event and investigations into causes (fishing, toxins, mining). It does not allege misuse of an entrusted role or link deaths to private gain or corrupt mechanisms, so corruption criteria are not met.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3413,
+          "output_tokens": 459,
+          "requests": 1,
+          "total_tokens": 3872
+        },
+        "article_focus": "Report on mass sea turtle mortality in the Philippines and investigators\u2019 efforts to determine causes",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "resource_or_rights_policy",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports a wildlife mortality event and investigations into causes (fishing, toxins, mining). It does not allege misuse of an entrusted role or link deaths to private gain or corrupt mechanisms, so corruption criteria are not met.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Mass sea turtle deaths in the Philippines reach 247 as authorities search for causes",
+      "url": "https://news.mongabay.com/short-article/2026/12/mass-sea-turtle-deaths-in-the-philippines-reach-247-as-authorities-search-for-causes/"
+    },
     "4a132d1169f022ec0362aa9ab1d77ff7dd978777fdf4988c9a4bd87368fb4f5c": {
       "api_usage": {
         "input_tokens": 1517,
@@ -21174,6 +21259,91 @@
       "title": "Caribbean fish conservation must look beyond reefs (commentary)",
       "url": "https://news.mongabay.com/2026/12/caribbean-fish-conservation-must-look-beyond-reefs-commentary/"
     },
+    "9091ba15fe122937851f630e708706c554500bf3186edc8b8df3924dd53523ae": {
+      "api_usage": {
+        "input_tokens": 8929,
+        "output_tokens": 495,
+        "requests": 1,
+        "total_tokens": 9424
+      },
+      "article_focus": "Interview about the Bezos Earth Fund\u2019s conservation philanthropy, its initiatives, funding models, and challenges in channeling money to local communities.",
+      "article_input": {
+        "available_text_chars": 39821,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "3e010b8f05b51634dd510ff558a376c8d06ccb52351c0e52b417f97611f0fdd2",
+        "text_chars": 24000,
+        "truncated": true
+      },
+      "author": "David Akana",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-23T15:50:20Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is an interview about the Bezos Earth Fund\u2019s conservation philanthropy; mentions of corruption are brief, vague and anecdotal (e.g., some funds \u2018redirected\u2019), without a concrete, attributable misuse of an entrusted role or a clearly identified improper private benefit. It does not substantively report or analyse a specific corrupt practice.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 8929,
+          "output_tokens": 495,
+          "requests": 1,
+          "total_tokens": 9424
+        },
+        "article_focus": "Interview about the Bezos Earth Fund\u2019s conservation philanthropy, its initiatives, funding models, and challenges in channeling money to local communities.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is an interview about the Bezos Earth Fund\u2019s conservation philanthropy; mentions of corruption are brief, vague and anecdotal (e.g., some funds \u2018redirected\u2019), without a concrete, attributable misuse of an entrusted role or a clearly identified improper private benefit. It does not substantively report or analyse a specific corrupt practice.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Bezos Earth Fund\u2019s Cristi\u00e1n Samper on the promise \u2014 and limits \u2014 of conservation philanthropy",
+      "url": "https://news.mongabay.com/2026/12/bezos-earth-funds-cristian-samper-on-the-promise-and-limits-of-conservation-philanthropy/"
+    },
     "91475f88e6ef75e11e5bf03f641b473a8d156b22ff6b0c7c8ee6deee0409f08b": {
       "api_usage": {
         "input_tokens": 5899,
@@ -23399,6 +23569,91 @@
       "title": "Resisting data centers: A shared narrative among community organizers",
       "url": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers/"
     },
+    "9b71acc0058bd495d97db009e9b42ce1e798b730d5b29d5946a5a03480235206": {
+      "api_usage": {
+        "input_tokens": 3999,
+        "output_tokens": 711,
+        "requests": 1,
+        "total_tokens": 4710
+      },
+      "article_focus": "Q&A interview about a book on tech billionaires' political influence, radicalization and money in politics",
+      "article_input": {
+        "available_text_chars": 7473,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "e3eecffde9679574e843603bc0077b7c527559779a0433b65eaa47c24ea48b5f",
+        "text_chars": 7473,
+        "truncated": false
+      },
+      "author": "Carmen Molina Acosta",
+      "autonomous_exclusion": true,
+      "benefit_type": "political_influence_without_corrupt_mechanism",
+      "checked_at": "2026-12-23T15:50:04Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "corrupt_financing_or_influence_buying",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The piece is an interview about Jacob Silverman\u2019s book on the political radicalization of tech billionaires and money in politics. It discusses influence, donations and affiliated actors anecdotally but does not report a concrete allegation of entrusted-power abuse tied to a specific improper private benefit or provide investigative detail establishing corruption.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3999,
+          "output_tokens": 711,
+          "requests": 1,
+          "total_tokens": 4710
+        },
+        "article_focus": "Q&A interview about a book on tech billionaires' political influence, radicalization and money in politics",
+        "benefit_type": "political_influence_without_corrupt_mechanism",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "corrupt_financing_or_influence_buying",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The piece is an interview about Jacob Silverman\u2019s book on the political radicalization of tech billionaires and money in politics. It discusses influence, donations and affiliated actors anecdotally but does not report a concrete allegation of entrusted-power abuse tied to a specific improper private benefit or provide investigative detail establishing corruption.",
+        "reasoning_effort": "low"
+      },
+      "source": "ICIJ",
+      "title": "\u2018Invariably about money\u2019: A Q&A with ICIJ\u2019s Jacob Silverman on Gilded Rage",
+      "url": "https://www.icij.org/news/2026/12/invariably-about-money-a-qa-with-icijs-jacob-silverman-on-gilded-rage/"
+    },
     "9c2ed2417d1e4b7673b4faf0e71ee7fd98956b8b74fae3cb5d2cae8f82f055a6": {
       "api_usage": {
         "input_tokens": 7118,
@@ -24322,6 +24577,91 @@
       "source": "Mongabay",
       "title": "Ghana could earn millions from verified reductions in deforestation",
       "url": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation/"
+    },
+    "a314e806031123efeae5287716ce4c63509c3aadda55a87f2d0402bc251053e9": {
+      "api_usage": {
+        "input_tokens": 3009,
+        "output_tokens": 343,
+        "requests": 1,
+        "total_tokens": 3352
+      },
+      "article_focus": "Report on ecological research: wolf-mediated seed dispersal and blueberry germination",
+      "article_input": {
+        "available_text_chars": 4070,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "e96aa059255ee5832c9e191399861e87f80c2bca40bfdbfab583fd4155a2830a",
+        "text_chars": 4070,
+        "truncated": false
+      },
+      "author": "Rhett A. Butler",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-23T15:50:13Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is an ecological report on wolves aiding blueberry seed germination; it does not allege abuse of an entrusted role or any private gain from such misuse. Mentions of policy actions (delisting wolves) are political context, not described as corrupt conduct.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3009,
+          "output_tokens": 343,
+          "requests": 1,
+          "total_tokens": 3352
+        },
+        "article_focus": "Report on ecological research: wolf-mediated seed dispersal and blueberry germination",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is an ecological report on wolves aiding blueberry seed germination; it does not allege abuse of an entrusted role or any private gain from such misuse. Mentions of policy actions (delisting wolves) are political context, not described as corrupt conduct.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "A trip through a wolf\u2019s gut helps blueberries grow",
+      "url": "https://news.mongabay.com/short-article/2026/12/a-trip-through-a-wolfs-gut-helps-blueberries-grow/"
     },
     "a3c169f3390afaf40edfceb96c44463ff249651681e607991c8c8ae3936e87c8": {
       "api_usage": {
@@ -26298,6 +26638,91 @@
       "source": "Global Voices",
       "title": "Capital flows while people are sidelined in China\u2013Africa cooperation",
       "url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation/"
+    },
+    "b8fa89c4a3b8a1b9ad30dda388a19c4aecdc4959305902c50faf47e094e99a2e": {
+      "api_usage": {
+        "input_tokens": 3352,
+        "output_tokens": 433,
+        "requests": 1,
+        "total_tokens": 3785
+      },
+      "article_focus": "Report on the 2026 Arctic Report Card, its findings, and the publication occurring without NOAA support due to US government funding/staffing cuts",
+      "article_input": {
+        "available_text_chars": 5276,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "6d2c1eb4849fb2a7dcfc5e399323ddbe971c5cf89419d2daf114dc2432ccda88",
+        "text_chars": 5276,
+        "truncated": false
+      },
+      "author": "Bobby Bascomb",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-23T15:50:25Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports the Arctic Report Card and NOAA withdrawal due to government budget cuts; it describes policy impacts but does not allege misuse of an entrusted role for private gain or identify a corrupt mechanism or beneficiary.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3352,
+          "output_tokens": 433,
+          "requests": 1,
+          "total_tokens": 3785
+        },
+        "article_focus": "Report on the 2026 Arctic Report Card, its findings, and the publication occurring without NOAA support due to US government funding/staffing cuts",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports the Arctic Report Card and NOAA withdrawal due to government budget cuts; it describes policy impacts but does not allege misuse of an entrusted role for private gain or identify a corrupt mechanism or beneficiary.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "First \u2018state of the Arctic\u2019 report published without NOAA support paints grim picture",
+      "url": "https://news.mongabay.com/short-article/2026/12/first-state-of-the-arctic-report-published-without-noaa-support-paints-grim-picture/"
     },
     "b96f041802647561deda31f353a5c56e50eb821d20d539cf1271e9e56110aa3a": {
       "autonomous_exclusion": true,
@@ -29374,6 +29799,91 @@
       "source": "OCCRP",
       "title": "Collapsed Surrogacy Agency Loses U.S. Civil Case After Court No-Show",
       "url": "https://www.occrp.org/en/news/collapsed-surrogacy-agency-loses-us-civil-case-after-court-no-show"
+    },
+    "ce92f844d67f4e25b3072b8c9e3bc2c0c921113247984f2b5f02e7c0a52ef160": {
+      "api_usage": {
+        "input_tokens": 2590,
+        "output_tokens": 317,
+        "requests": 1,
+        "total_tokens": 2907
+      },
+      "article_focus": "nature-based solution for livestock feed and climate resilience",
+      "article_input": {
+        "available_text_chars": 2682,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "9d07b4b351afe24e786f45ba2411d5b889b605527d7468fbf745f1c705a44353",
+        "text_chars": 2682,
+        "truncated": false
+      },
+      "author": "Juan Maza",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-23T15:50:09Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article describes nature-based livestock feed (bourgou) and climate resilience in Mali; it contains no allegations or descriptions of abuse of entrusted power, private gain, or corrupt mechanisms.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2590,
+          "output_tokens": 317,
+          "requests": 1,
+          "total_tokens": 2907
+        },
+        "article_focus": "nature-based solution for livestock feed and climate resilience",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article describes nature-based livestock feed (bourgou) and climate resilience in Mali; it contains no allegations or descriptions of abuse of entrusted power, private gain, or corrupt mechanisms.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "This ancient plant is saving Mali\u2019s herds",
+      "url": "https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds/"
     },
     "ce986e2e9ed6c060f9b400d60ceec6cf8fd15d76bc5eeed3eae56a7dfb93cded": {
       "api_usage": {
@@ -37167,6 +37677,7 @@
     "493f0dadcbd9a2c2bf4541c530b1b57724bdb6323e43e1cd62efdec03ea8244b",
     "49604a5d46ecf2bd7044a6870a3c43c15a879f38465d7e5736e97d9e82adb1e7",
     "49ca48dfd7e50ea269bacf7ba48a2138947ae57c0d33ac2e3ecc67319c9b3168",
+    "4a09bde21205ffe1916a341ac6febd1ab8262dd0737587e42c20eaeff97cd1ca",
     "4a132d1169f022ec0362aa9ab1d77ff7dd978777fdf4988c9a4bd87368fb4f5c",
     "4a4956fdbffba27c0bbfa4bbf96e5796ff966ac1623c4e8274a3a9e70dfe7e4d",
     "4b5820e35b60ab0eeff40fc88150309090db155b15634ccb61160e81c9cd546d",
@@ -37398,6 +37909,7 @@
     "8ff6f2fbfcc730ed27b9dcb55e5572bdb584ab41503cd2c3a22f670f4f06bf99",
     "904d611897b8a0f1be427ca2fd92fec4f6bf9a650bd3c4aa904acc08b77e38dc",
     "9051f24dcb030aec840437e3caed07ed278a32b72168041269274ea51d63121a",
+    "9091ba15fe122937851f630e708706c554500bf3186edc8b8df3924dd53523ae",
     "90c8b82479b25f2a652a96e038e5bbb1c51130c4c07fe4f13d2ca53c7b351903",
     "91475f88e6ef75e11e5bf03f641b473a8d156b22ff6b0c7c8ee6deee0409f08b",
     "91addbfcf193f0f3c038ed3d765ff33c7edf190a10c1ea90e9a3e0e11beaf74c",
@@ -37435,6 +37947,7 @@
     "9aaf2678117a41790f1fd4fb0c8c5c7d6e48de9ac46b503016b7077b69146550",
     "9b04cdc2bac06fc4ab32cd8ac0582e684ce123de3b3d97db90f2de1d34ae62e4",
     "9b3a954138cc352a0a5ece51683dab61b1552c4e1e543f9c0adb71e23bb9fe6e",
+    "9b71acc0058bd495d97db009e9b42ce1e798b730d5b29d5946a5a03480235206",
     "9bc3fe4a67a00351b3ae60a45aad7a790e8ff27d61b9d050e9d73d6d23b5fdcc",
     "9be84e6c81b114b5ff156932b1e53914da17d3670b1bb33064c93796d76c2901",
     "9c2ed2417d1e4b7673b4faf0e71ee7fd98956b8b74fae3cb5d2cae8f82f055a6",
@@ -37460,6 +37973,7 @@
     "a26e383d5e466f57111ac61c4b918ba5cc55b1e70ae4abab2ad741a47aa0a800",
     "a284a2a36a0551751e333beb9fd0c3d9e207da5505804634a3de2b9e920dc2ed",
     "a2a5b34566913c099164fe479da2ff195dab2851fd3a55fea934075e76b5f9f5",
+    "a314e806031123efeae5287716ce4c63509c3aadda55a87f2d0402bc251053e9",
     "a368545cc94846e126159f5383cdd5a846a7da10e70bdc449d29fbcacf8a26ee",
     "a37f6a59e7ef68bddb31dfeae5606edfaf835d130b4b5c9941da403de6428582",
     "a3c169f3390afaf40edfceb96c44463ff249651681e607991c8c8ae3936e87c8",
@@ -37505,6 +38019,7 @@
     "b7b56bab430c463403384885b5b210cb15989e33394dfb575b129d4eabb0d8da",
     "b7edb3d5bd1bb403514de52b8ac92ddb1d414530cc92b16d023d8ba106d78c2d",
     "b8850b9424f6121a0cac966f89cb1139651245804414e5a02abc6705332ceff8",
+    "b8fa89c4a3b8a1b9ad30dda388a19c4aecdc4959305902c50faf47e094e99a2e",
     "b9682fef22139c9a4a12e451d5419cd1edf8cb042056e3054258a512e212b2bc",
     "b96f041802647561deda31f353a5c56e50eb821d20d539cf1271e9e56110aa3a",
     "b98c2fa8d721066f6de177a4ef581a0d3aca8353c171cda721b6a67c19aafcbf",
@@ -37573,6 +38088,7 @@
     "cdf632b3fbf1a862739bb7eaf7cf5a9222791fbf1376e47f2c02c1f1d9a219e9",
     "cdf9ea3dee7a7d2fdab4882abcdb7b79db0f6cc100b110c9513dd789123f408d",
     "ce90d6ab9e3d1dc18fc8c3abbd43c8aaf1e03bd7a2684d69030c6ea722c2ab9d",
+    "ce92f844d67f4e25b3072b8c9e3bc2c0c921113247984f2b5f02e7c0a52ef160",
     "ce986e2e9ed6c060f9b400d60ceec6cf8fd15d76bc5eeed3eae56a7dfb93cded",
     "cef620d65138cd89c5713ddde03b13adecfd29deb30590414c65db968a3540bf",
     "cf03c88f11edde1de4d26566a514251f376fc742418a596517b3bdd537510510",
