@@ -5,90 +5,90 @@
       {
         "api_usage": {
           "input_tokens": 3970,
-          "output_tokens": 2040,
+          "output_tokens": 1839,
           "requests": 2,
-          "total_tokens": 6010
+          "total_tokens": 5809
         },
         "case": "public_kickbacks",
         "decision": "publish",
         "expected": "publish",
-        "reason": "The article's primary purpose is to report a prosecutors' investigation alleging a mayor abused her procurement authority to steer contracts in exchange for payments into her personal account and via a shell company \u2014 a clear alleged abuse of entrusted power for private gain.",
+        "reason": "Article directly reports prosecutors' allegation that a mayor abused her procurement authority to steer contracts in exchange for payments/kickbacks into her personal account and a shell company; it is substantive reporting on an alleged bribery scheme with clear entrusted role and private benefit.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 3968,
-          "output_tokens": 2442,
+          "output_tokens": 2863,
           "requests": 2,
-          "total_tokens": 6410
+          "total_tokens": 6831
         },
         "case": "private_embezzlement",
         "decision": "publish",
         "expected": "publish",
-        "reason": "Article reports a concrete allegation that a company's treasurer abused his fiduciary role by diverting staff pension assets to his own investment company for personal enrichment. The piece's main focus is this embezzlement case and investigators' allegations.",
+        "reason": "The article reports investigators' allegation that a company treasurer, entrusted with staff pension assets, secretly transferred those assets to his own investment company and concealed the transfers for personal enrichment. The piece's main focus is this alleged embezzlement and meets the corruption criteria.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 1854,
-          "output_tokens": 351,
+          "output_tokens": 414,
           "requests": 1,
-          "total_tokens": 2205
+          "total_tokens": 2268
         },
         "case": "foreign_disinformation",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article describes volunteers teaching media literacy to counter foreign disinformation and explicitly reports no corrupt acts; it does not allege abuse of entrusted power or private gain and corruption is not the article's focus.",
+        "reason": "Article is about foreign disinformation and media-literacy volunteers; it explicitly reports no bribery, diverted resources, self-dealing or illicit financing. No abuse of entrusted power or private gain is alleged and corruption is not the article's focus.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1857,
-          "output_tokens": 411,
+          "output_tokens": 399,
           "requests": 1,
-          "total_tokens": 2268
+          "total_tokens": 2256
         },
         "case": "industrial_subsidies",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article describes state bank acting under government industrial policy and competition authorities probing subsidies, but contains no allegation of abuse of entrusted power for private gain or specific corrupt mechanism; therefore it is not a corruption report under the strict definition.",
+        "reason": "Article reports state bank financing under industrial policy and competition authorities probing possible market distortion by subsidies; it does not allege misuse of an entrusted role for private gain (no bribery, self-dealing, diversion or patronage). Does not meet the corruption definition used here.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1862,
-          "output_tokens": 475,
+          "output_tokens": 589,
           "requests": 1,
-          "total_tokens": 2337
+          "total_tokens": 2451
         },
         "case": "harmful_business",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article documents platform moderation failures and revenue from harmful content but explicitly states there is no bribery, embezzlement or misuse of delegated authority; it does not allege abuse of entrusted power for private gain.",
+        "reason": "Article reports platform moderation failures and victims' claims of harm and revenue from abusive content, but contains no allegation of abuse of an entrusted role for private gain or any explicit corrupt mechanism.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1889,
-          "output_tokens": 420,
+          "output_tokens": 710,
           "requests": 1,
-          "total_tokens": 2309
+          "total_tokens": 2599
         },
         "case": "illustrative_anecdote",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article is primarily an advocacy commentary about funding journalism; corruption is mentioned as an illustrative past case, not the main focus, so it does not meet substantive corruption-coverage.",
+        "reason": "Article is an advocacy commentary on funding journalism that only uses a past corruption conviction as an illustrative example; corruption is not the article's substantive focus.",
         "status": "passed",
         "verified": false
       }
     ],
     "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "prompt_delivery": [
       {
         "model": "gpt-5-mini",
@@ -19420,6 +19420,91 @@
       "title": "How a feminist lens is shaping my climate reporting (commentary)",
       "url": "https://news.mongabay.com/2026/11/how-a-feminist-lens-is-shaping-my-climate-reporting-commentary/"
     },
+    "88a1ebbd71d19b317ea05978c5358f03185f34e72d637e5b11f4de55ab5d2bc7": {
+      "api_usage": {
+        "input_tokens": 5628,
+        "output_tokens": 403,
+        "requests": 1,
+        "total_tokens": 6031
+      },
+      "article_focus": "Reporting on operational, funding and integration challenges faced by volunteer forest fire brigades in Brazil\u2019s Amazon and broader fire-management policy and health impacts.",
+      "article_input": {
+        "available_text_chars": 13080,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "176005ffde7452e8bf28dc8a5dacff8a1ad559ec52abc3b3e89db7c31b62062f",
+        "text_chars": 13080,
+        "truncated": false
+      },
+      "author": "Amanda Magnani",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-23T01:27:27Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on volunteer fire brigades\u2019 operational challenges and funding gaps; it does not allege abuse of an entrusted role for private gain or describe a corrupt mechanism linking misuse to an improper benefit.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5628,
+          "output_tokens": 403,
+          "requests": 1,
+          "total_tokens": 6031
+        },
+        "article_focus": "Reporting on operational, funding and integration challenges faced by volunteer forest fire brigades in Brazil\u2019s Amazon and broader fire-management policy and health impacts.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on volunteer fire brigades\u2019 operational challenges and funding gaps; it does not allege abuse of an entrusted role for private gain or describe a corrupt mechanism linking misuse to an improper benefit.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Volunteer fire brigades face hurdles and funding gaps as Brazil\u2019s Amazon burns",
+      "url": "https://news.mongabay.com/2026/12/volunteer-fire-brigades-face-hurdles-and-funding-gaps-as-brazils-amazon-burns/"
+    },
     "8979a574345bd1943138e90cd6890733fbd0b75334ea6ffab3e6f2e016b10cfd": {
       "api_usage": {
         "input_tokens": 3428,
@@ -23276,6 +23361,91 @@
       "source": "Mongabay",
       "title": "Singapore investors hope for diplomatic help after Indonesia halts $50b electricity export push",
       "url": "https://news.mongabay.com/2026/11/singapore-investors-hope-for-diplomatic-help-after-indonesia-halts-50b-electricity-export-push/"
+    },
+    "9e1ad5331c60c538f3b379c00c6cfb433039184af0887031706519f6e3d6e0b9": {
+      "api_usage": {
+        "input_tokens": 9147,
+        "output_tokens": 281,
+        "requests": 1,
+        "total_tokens": 9428
+      },
+      "article_focus": "Profile/advocacy for kelp forest conservation and naming to increase protection (storytelling, biodiversity, and conservation actions).",
+      "article_input": {
+        "available_text_chars": 58817,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "ec1e3c39b46bc49a9341848cc93067dfb2887494eedb21100edc54c9dd2bfbc3",
+        "text_chars": 24000,
+        "truncated": true
+      },
+      "author": "Mike DiGirolamo",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-23T01:27:22Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a conservation feature about kelp forests, naming and protection; it contains no allegations or evidence of abuse of entrusted power or private gain tied to such abuse.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 9147,
+          "output_tokens": 281,
+          "requests": 1,
+          "total_tokens": 9428
+        },
+        "article_focus": "Profile/advocacy for kelp forest conservation and naming to increase protection (storytelling, biodiversity, and conservation actions).",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a conservation feature about kelp forests, naming and protection; it contains no allegations or evidence of abuse of entrusted power or private gain tied to such abuse.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "What\u2019s in a name? For little-known kelp forests, the chance at protection",
+      "url": "https://news.mongabay.com/podcast/2026/12/whats-in-a-name-for-little-known-kelp-forests-the-chance-at-protection/"
     },
     "9e66b50629e3387029ecf3f7fa6f81920e62203992e39ef212f2763ed91395ee": {
       "api_usage": {
@@ -35682,6 +35852,91 @@
       "title": "Young Maasai warriors swap lion-killing for Olympic sports to test prowess",
       "url": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/"
     },
+    "f8fd6ecd9372d82b68e13fdf391e8f11a390f099b74272dd71cfa5bf0d7a81ab": {
+      "api_usage": {
+        "input_tokens": 2815,
+        "output_tokens": 434,
+        "requests": 1,
+        "total_tokens": 3249
+      },
+      "article_focus": "Report of a deadly landslide and weather-related disaster response",
+      "article_input": {
+        "available_text_chars": 3388,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "1b4b95b1f375c9c789c0e22e3d3d26d303b208a68a2d20eda09347ccb9125d2e",
+        "text_chars": 3388,
+        "truncated": false
+      },
+      "author": "Associated Press",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-23T01:27:31Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports on a deadly landslide and heavy rains linked to El Ni\u00f1o; it contains no allegations or descriptions of misuse of entrusted power or private gain. No corrupt conduct or improper benefits are identified.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2815,
+          "output_tokens": 434,
+          "requests": 1,
+          "total_tokens": 3249
+        },
+        "article_focus": "Report of a deadly landslide and weather-related disaster response",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports on a deadly landslide and heavy rains linked to El Ni\u00f1o; it contains no allegations or descriptions of misuse of entrusted power or private gain. No corrupt conduct or improper benefits are identified.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Landslide kills at least 23 in Peru as El Ni\u00f1o brings heavy rains",
+      "url": "https://news.mongabay.com/short-article/2026/12/landslide-kills-at-least-23-in-peru-as-el-nino-brings-heavy-rains/"
+    },
     "f98738982298e4d6676f2b7167f366ea848a56a1548efd6e0c6006fe3ba1b7d0": {
       "api_usage": {
         "input_tokens": 3583,
@@ -36322,7 +36577,7 @@
     "https://news.mongabay.com/feed/",
     "https://globalvoices.org/feed/"
   ],
-  "last_checked_date": "2026-12-22",
+  "last_checked_date": "2026-12-23",
   "posted": {
     "16e73a92b8a802615bd3d0ab9c516ba39414e9184fa260e4f35cae472af1f69b": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3httumewek2n3",
     "19a6405497ffa177fea960322890e021655b0a61a46ab792dbc15185248e59dd": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3ndm2emfzzcfr",
@@ -36772,6 +37027,7 @@
     "88543d499c892af3db8235f8b98d246e70c85a654bc74f76cf9257e8b78d4329",
     "88596189e1dc1e93eeec3e08daf10906895f94b10f1c0efe02954350390009df",
     "885a9aa9504595c34c5aead1556950198d2f06e6912eee1ebc01a562926b5d84",
+    "88a1ebbd71d19b317ea05978c5358f03185f34e72d637e5b11f4de55ab5d2bc7",
     "88f35e7840e723dab63a91de28798ef059c7161bb5d4d076fb2e502f13fb4ebf",
     "8979a574345bd1943138e90cd6890733fbd0b75334ea6ffab3e6f2e016b10cfd",
     "89cd6ee5fa2f48a4787459e96453f9c7b91754ebfa6a1fa71787c9edff27d005",
@@ -36843,6 +37099,7 @@
     "9cedf0d05d423d4a84cc4f0d818b455edd3988c1b98d9cd9a80f42a8e1bcac94",
     "9d59e6aaf9ede17880012c76f7ae55d8b3e54d67ef0714860bc95e14481b13ed",
     "9dd957edcf3a8afb6036723390237f27629b73686e5f01e00a60d698ef12a446",
+    "9e1ad5331c60c538f3b379c00c6cfb433039184af0887031706519f6e3d6e0b9",
     "9e66b50629e3387029ecf3f7fa6f81920e62203992e39ef212f2763ed91395ee",
     "9e8a905f311ef4eb421eedae8c7606a35cec3fd86e2001cccfe3279c8459ea0a",
     "9ee569214ccfbfa2c7a1f5ff06b8d14fda5503e8061841d7a2b8faa46efcf91d",
@@ -37106,6 +37363,7 @@
     "f7e2f710757f6aed83caa2562ca3ee827b22edc31005e764ad7bfbac54320802",
     "f7f4a3be81defe27f822c6d26ab6359e4832b598ab041a751f39b935cf48e04f",
     "f865c5466472e50cbdd7c1e9d02639b49edfe75e92d0209424d319551efd64ef",
+    "f8fd6ecd9372d82b68e13fdf391e8f11a390f099b74272dd71cfa5bf0d7a81ab",
     "f952bc60b150bb192486b868ae33b3b26438d3ff7737ea562380c6001fb343ca",
     "f98738982298e4d6676f2b7167f366ea848a56a1548efd6e0c6006fe3ba1b7d0",
     "f98d19c06f63cfbe160cbb961beca8c2859e3785d1d589412396d171674c1a51",
