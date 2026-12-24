@@ -5410,6 +5410,91 @@
       "title": "Inside the Secretive, Contradictory World of Campaign Ads Funded by AI Super PACs",
       "url": "https://www.bellingcat.com/news/2026/11/02/ai-super-pacs-political-advertising/"
     },
+    "26ffdd3e6c40f520892366cbedd3bb5bb889d3d831b7e4387c6fdc4ba65c6a90": {
+      "api_usage": {
+        "input_tokens": 3349,
+        "output_tokens": 671,
+        "requests": 1,
+        "total_tokens": 4020
+      },
+      "article_focus": "Report on a Sri Lanka seizure and the broader unregulated global trade in exotic insects and invertebrates",
+      "article_input": {
+        "available_text_chars": 5338,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "2e8c54078711a8136679edee58a5d29d72f8d1c2dfbe63cc29dc8b64be4dc045",
+        "text_chars": 5338,
+        "truncated": false
+      },
+      "author": "Naina Rao",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-24T16:33:35Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports a wildlife trafficking seizure and discusses growing trade in insects; it mentions that trafficking 'fuels organized crime, corruption, and biopiracy' but provides no allegation or evidence of abuse of an entrusted role or a concrete corrupt mechanism tied to private gain. Therefore it does not meet the strict corruption criteria.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3349,
+          "output_tokens": 671,
+          "requests": 1,
+          "total_tokens": 4020
+        },
+        "article_focus": "Report on a Sri Lanka seizure and the broader unregulated global trade in exotic insects and invertebrates",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports a wildlife trafficking seizure and discusses growing trade in insects; it mentions that trafficking 'fuels organized crime, corruption, and biopiracy' but provides no allegation or evidence of abuse of an entrusted role or a concrete corrupt mechanism tied to private gain. Therefore it does not meet the strict corruption criteria.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Sri Lanka seizure highlights growing trade in unprotected insects and invertebrates",
+      "url": "https://news.mongabay.com/short-article/2026/12/sri-lanka-seizure-highlights-growing-trade-in-unprotected-insects-and-invertebrates/"
+    },
     "2709d7584e209fa604ced2796fc167589abc8402b491c1104ec6e0ef761ec347": {
       "api_usage": {
         "input_tokens": 3879,
@@ -7993,6 +8078,91 @@
       "title": "El Ni\u00f1o\u2019s hidden toll on trees emerges years later in Papua New Guinea rainforest",
       "url": "https://news.mongabay.com/2026/11/el-ninos-hidden-toll-on-trees-emerges-years-later-in-papua-new-guinea-rainforest/"
     },
+    "3fc1d34f541762d35bf781665f8a5d680613098ca2da96a020db0e4edc824fe9": {
+      "api_usage": {
+        "input_tokens": 3377,
+        "output_tokens": 260,
+        "requests": 1,
+        "total_tokens": 3637
+      },
+      "article_focus": "Climate change's role in extreme weather events (reporting/summary)",
+      "article_input": {
+        "available_text_chars": 5156,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "67e1d222f992cd5dda1c5d0ba096c89a66ba64301eb39c6ba9746d29e2861eda",
+        "text_chars": 5156,
+        "truncated": false
+      },
+      "author": "Naina Rao",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-24T16:33:38Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on extreme weather events and climate attribution; it does not allege misuse of entrusted power or any corrupt mechanism or improper private benefit.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3377,
+          "output_tokens": 260,
+          "requests": 1,
+          "total_tokens": 3637
+        },
+        "article_focus": "Climate change's role in extreme weather events (reporting/summary)",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on extreme weather events and climate attribution; it does not allege misuse of entrusted power or any corrupt mechanism or improper private benefit.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Five extreme weather events in 2026 where climate change played a central role",
+      "url": "https://news.mongabay.com/short-article/2026/12/five-extreme-weather-events-in-2026-where-climate-change-played-a-central-role/"
+    },
     "40116eac261bf62e7414067bdd753747977360e78270835047ddc9d60f47d3cb": {
       "api_usage": {
         "input_tokens": 3364,
@@ -9310,6 +9480,91 @@
       "source": "Mongabay",
       "title": "Spider-tailed vipers concealed by smugglers in sunflower seeds return to the wild in Iran",
       "url": "https://news.mongabay.com/short-article/2026/12/spider-tailed-vipers-concealed-by-smugglers-in-sunflower-seeds-return-to-the-wild-in-iran/"
+    },
+    "498dce275157dfcc52e9372ea1756850a3eee1442aa85ce6e21105b5732e9499": {
+      "api_usage": {
+        "input_tokens": 3176,
+        "output_tokens": 377,
+        "requests": 1,
+        "total_tokens": 3553
+      },
+      "article_focus": "Report of discovery of a new tree species (Orophea wuana) and taxonomic correction/reclassification of another species in China",
+      "article_input": {
+        "available_text_chars": 4527,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "35c0e5e6318b32a1d31175a85545d541b1f00f4fe5e171d290f5eca0252de42f",
+        "text_chars": 4527,
+        "truncated": false
+      },
+      "author": "Naina Rao",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-24T16:33:27Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports botanical discoveries and taxonomic reclassification in Yunnan, China. It contains no allegations or descriptions of abuse of entrusted power, corrupt mechanisms, or improper private gain; therefore it is not relevant to corruption reporting.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3176,
+          "output_tokens": 377,
+          "requests": 1,
+          "total_tokens": 3553
+        },
+        "article_focus": "Report of discovery of a new tree species (Orophea wuana) and taxonomic correction/reclassification of another species in China",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports botanical discoveries and taxonomic reclassification in Yunnan, China. It contains no allegations or descriptions of abuse of entrusted power, corrupt mechanisms, or improper private gain; therefore it is not relevant to corruption reporting.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Botanists discover a new tree species and reclassify another in China",
+      "url": "https://news.mongabay.com/short-article/2026/12/botanists-discover-a-new-tree-species-and-reclassify-another-in-china/"
     },
     "49ca48dfd7e50ea269bacf7ba48a2138947ae57c0d33ac2e3ecc67319c9b3168": {
       "api_usage": {
@@ -13643,6 +13898,91 @@
       "source": "Mongabay",
       "title": "Bigger and more-frequent wildfires threaten water supplies across the US",
       "url": "https://news.mongabay.com/short-article/2026/11/bigger-and-more-frequent-wildfires-threaten-water-supplies-across-the-us/"
+    },
+    "6336247cef26aae7a8e69a72ea33a2ce4a23bf5f453b459a9f2cf40a85197d36": {
+      "api_usage": {
+        "input_tokens": 4245,
+        "output_tokens": 291,
+        "requests": 1,
+        "total_tokens": 4536
+      },
+      "article_focus": "Report and analysis of a scientific meta-analysis on the ecological effects of human-made noise",
+      "article_input": {
+        "available_text_chars": 8394,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "2faf3c04c2b68cd5e0af7e4944daca61c9d97f7a83b63e7a663e2b5a0c07b42e",
+        "text_chars": 8394,
+        "truncated": false
+      },
+      "author": "Kelsey Nowakowski",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-24T16:33:21Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports scientific analysis of human-made noise impacts on wildlife; contains no allegations or evidence of misuse of entrusted power or private gain and does not focus on corruption.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4245,
+          "output_tokens": 291,
+          "requests": 1,
+          "total_tokens": 4536
+        },
+        "article_focus": "Report and analysis of a scientific meta-analysis on the ecological effects of human-made noise",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports scientific analysis of human-made noise impacts on wildlife; contains no allegations or evidence of misuse of entrusted power or private gain and does not focus on corruption.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Human-made noise changes 80% of species studied, analysis finds",
+      "url": "https://news.mongabay.com/2026/12/human-made-noise-changes-80-of-species-studied-analysis-finds/"
     },
     "636c5cec5dcabce7ad0294bde0e5618babec178c6706f183ff3797dd76c40b08": {
       "api_usage": {
@@ -26785,6 +27125,91 @@
       "title": "US companies apply to explore deep-sea mining in area bordering Pacific island states",
       "url": "https://news.mongabay.com/2026/11/us-companies-apply-to-explore-deep-sea-mining-in-area-bordering-pacific-island-states/"
     },
+    "b608f4f0284b35993c2d8092ebd367d09514dc3cf154f96fe4be7790455bf511": {
+      "api_usage": {
+        "input_tokens": 3329,
+        "output_tokens": 321,
+        "requests": 1,
+        "total_tokens": 3650
+      },
+      "article_focus": "Describing a newly identified walking mud spider species in Thailand and its soil-camouflaging behavior",
+      "article_input": {
+        "available_text_chars": 5088,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "904bda48e93a0cdc7f16ca1555caaa027752ef5f8d0d6f20cf4c3530f9b856ad",
+        "text_chars": 5088,
+        "truncated": false
+      },
+      "author": "Naina Rao",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-24T16:33:30Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a species description about a spider and contains no allegations or descriptions of abuse of entrusted power or private gain; it does not concern corruption.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3329,
+          "output_tokens": 321,
+          "requests": 1,
+          "total_tokens": 3650
+        },
+        "article_focus": "Describing a newly identified walking mud spider species in Thailand and its soil-camouflaging behavior",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a species description about a spider and contains no allegations or descriptions of abuse of entrusted power or private gain; it does not concern corruption.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "New spider species in Thailand camouflages itself with a thick coat of soil",
+      "url": "https://news.mongabay.com/short-article/2026/12/new-spider-species-in-thailand-camouflages-itself-with-a-thick-coat-of-soil/"
+    },
     "b6f97751fa0953104534a0881925a841b2bf709e328264605b48093a462e2e53": {
       "api_usage": {
         "input_tokens": 1526,
@@ -30029,6 +30454,91 @@
       "source": "Global Voices",
       "title": "Q&A: Meet Jemima Antwi , Twi Language Activist",
       "url": "https://globalvoices.org/2026/12/06/qa-meet-jemima-antwi-twi-language-activist/"
+    },
+    "cc7e94d8cd4bb297f53e3e10d96f3c92ca939fbc48a1de37c04784a6164c23d8": {
+      "api_usage": {
+        "input_tokens": 6990,
+        "output_tokens": 322,
+        "requests": 1,
+        "total_tokens": 7312
+      },
+      "article_focus": "Describing conservation efforts, restoration techniques (beaver dam analogs), and collaborative stewardship to maintain wildlife connectivity in the Columbia Lake Ecological Corridor amid climate change.",
+      "article_input": {
+        "available_text_chars": 17447,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "b565e8e88ddf163ad4c5fa58a568aa66c2520c6d915745dc186bedbfa68f96c8",
+        "text_chars": 17447,
+        "truncated": false
+      },
+      "author": "Jane Palmer",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-24T16:33:24Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a conservation feature about wetlands, wildlife connectivity and restoration; it does not allege or describe abuse of entrusted power for private gain or any corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6990,
+          "output_tokens": 322,
+          "requests": 1,
+          "total_tokens": 7312
+        },
+        "article_focus": "Describing conservation efforts, restoration techniques (beaver dam analogs), and collaborative stewardship to maintain wildlife connectivity in the Columbia Lake Ecological Corridor amid climate change.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a conservation feature about wetlands, wildlife connectivity and restoration; it does not allege or describe abuse of entrusted power for private gain or any corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Columbia River headwaters offer connected lands for wildlife, even as climate warms",
+      "url": "https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms/"
     },
     "cdf632b3fbf1a862739bb7eaf7cf5a9222791fbf1376e47f2c02c1f1d9a219e9": {
       "api_usage": {
@@ -38004,6 +38514,7 @@
     "25d731cd0499af7adf267fd7c9f16dff92b8924f468d1c10a195162b7ea830b8",
     "263194541dc2a29e327157301415a626c585799c29bf57d38debb77f85f5b33e",
     "2680a9c0b7f0af78f2d0e0b284d08c1426c33687e8972c8a4c925963a49bdfc6",
+    "26ffdd3e6c40f520892366cbedd3bb5bb889d3d831b7e4387c6fdc4ba65c6a90",
     "2709d7584e209fa604ced2796fc167589abc8402b491c1104ec6e0ef761ec347",
     "272fee4229bf2095f9f24003c975f589390b61e7e7e97f33bf4062e1af171ed9",
     "27308fbc213f504e312937c264bfcedc52dec5b1c750b03e2fcc92c2b39c8190",
@@ -38074,6 +38585,7 @@
     "3d11fb1cb1a53fa666d3d7f1c54ca407bc04aad6ff87345580e9ede5f8cd2aea",
     "3e643ff83cf2fbe0791d8950dadfb9f9cfe6a708a0484156cc7dbdea9ecc6e02",
     "3f29401a5421f43d53dd722dfc7e24dcedb860eaa4d4c8ec662c2f08a77b6d00",
+    "3fc1d34f541762d35bf781665f8a5d680613098ca2da96a020db0e4edc824fe9",
     "40116eac261bf62e7414067bdd753747977360e78270835047ddc9d60f47d3cb",
     "402c9aa041687475adc380f7fdd81ceeb736236d8d975994d53ad7edc2a20d63",
     "40cf22219a51098820cf366a183836d0aa5c4ee753044f30202c7d921740d26f",
@@ -38103,6 +38615,7 @@
     "490d63fb47530eabcb97b67da155a5794264c48e360aaf8e8d7cf3021efce5cc",
     "493f0dadcbd9a2c2bf4541c530b1b57724bdb6323e43e1cd62efdec03ea8244b",
     "49604a5d46ecf2bd7044a6870a3c43c15a879f38465d7e5736e97d9e82adb1e7",
+    "498dce275157dfcc52e9372ea1756850a3eee1442aa85ce6e21105b5732e9499",
     "49ca48dfd7e50ea269bacf7ba48a2138947ae57c0d33ac2e3ecc67319c9b3168",
     "4a09bde21205ffe1916a341ac6febd1ab8262dd0737587e42c20eaeff97cd1ca",
     "4a132d1169f022ec0362aa9ab1d77ff7dd978777fdf4988c9a4bd87368fb4f5c",
@@ -38179,6 +38692,7 @@
     "61d55efa8457a574fd53282737fe928330b4426c574633237980997c86f97511",
     "62711518d243883399b4bd8f239d33ca354e5f4e952a99e300035d2888de8adf",
     "62b5d88a70778541be986ba38ba7254f727c96cb8ec29d480ac081daef089580",
+    "6336247cef26aae7a8e69a72ea33a2ce4a23bf5f453b459a9f2cf40a85197d36",
     "636c5cec5dcabce7ad0294bde0e5618babec178c6706f183ff3797dd76c40b08",
     "64300ada088b75b30af7237c9e0a61f08291f5379026aa6e26019c13b01480b1",
     "643aed1aa8dd93439450482b47c8aa701f4c92aef4e0bb294b0c6a9c907bf8cc",
@@ -38442,6 +38956,7 @@
     "b3f2a72d93dad8d0ce7dc68d256e8eb3c75bc59cc0ecbf2a3f418ffacb047bb1",
     "b462926530d19c3fbed01273189c237a19f36b6d030866b6596c63db3dcafdbf",
     "b5bdbd885c73b3da78f8b7db7b6cfcabab4553283e4f43767d9f8fe3e30bd237",
+    "b608f4f0284b35993c2d8092ebd367d09514dc3cf154f96fe4be7790455bf511",
     "b6e71687b8e4e6ccb92fd999cbe3cb2c51db27dee2fcf7cd767623f0a7c06e4f",
     "b6f97751fa0953104534a0881925a841b2bf709e328264605b48093a462e2e53",
     "b76da1ee4af8be041336f5e2cedf25dbc079185a11eb94c82c79845066af1cb1",
@@ -38510,6 +39025,7 @@
     "cb25934f6534462f3bffab3bffd1660d037bf59f151f2a9d029098b646b4401e",
     "cbc943f9a9de0625a18d2ab6520da76ce675e7cd952b26174453b9e8312a6ca7",
     "cc15a2de280171ca8b00de412f3bd78b8c1978b392662ae1ca0a2bb8ae3101f0",
+    "cc7e94d8cd4bb297f53e3e10d96f3c92ca939fbc48a1de37c04784a6164c23d8",
     "cd2ffb662cd32b2d7e96ceb4f5f09495c671d2d1f443d746840ac058d7b82bd1",
     "cd495b1d4d7649376c63dd3d9a579ed1e3fd3c383fcea9c9e29d440922b96566",
     "cd4b16d86069a8181c5a35942891fc682a02852f356101d8932431af92ca3763",
