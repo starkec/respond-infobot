@@ -9396,6 +9396,91 @@
       "title": "Global clean energy transition demands millions of acres, threatening indigenous rights: Report",
       "url": "https://news.mongabay.com/short-article/2026/11/global-clean-energy-transition-demands-millions-of-acres-threatening-indigenous-rights-report-2/"
     },
+    "48eed527c15ad43b4f720d0c6118ddb6a705dec051b61ba1b8a5b2c895778863": {
+      "api_usage": {
+        "input_tokens": 5769,
+        "output_tokens": 585,
+        "requests": 1,
+        "total_tokens": 6354
+      },
+      "article_focus": "Year-end roundup highlighting environmental reporting impacts and outcomes from Mongabay\u2019s journalism in 2026.",
+      "article_input": {
+        "available_text_chars": 14276,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "d7167cdbf34187ad2c7073be9e981c913f4b7bf39110ff2fe028c92edad737bd",
+        "text_chars": 14276,
+        "truncated": false
+      },
+      "author": "Rhett Ayers Butler",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-24T21:37:11Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a year-end roundup of environmental reporting impacts; corruption is not the main subject and the text does not present a focused allegation of abuse of entrusted power for private gain. Examples mention wrongdoing (wildlife trafficking, improper permits) but the piece\u2019s primary purpose is impact reporting, not substantive corruption coverage.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5769,
+          "output_tokens": 585,
+          "requests": 1,
+          "total_tokens": 6354
+        },
+        "article_focus": "Year-end roundup highlighting environmental reporting impacts and outcomes from Mongabay\u2019s journalism in 2026.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a year-end roundup of environmental reporting impacts; corruption is not the main subject and the text does not present a focused allegation of abuse of entrusted power for private gain. Examples mention wrongdoing (wildlife trafficking, improper permits) but the piece\u2019s primary purpose is impact reporting, not substantive corruption coverage.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "From shark meat to turtle eggs, stories that helped make a difference",
+      "url": "https://news.mongabay.com/2026/12/from-shark-meat-to-turtle-eggs-stories-that-helped-make-a-difference/"
+    },
     "49604a5d46ecf2bd7044a6870a3c43c15a879f38465d7e5736e97d9e82adb1e7": {
       "api_usage": {
         "input_tokens": 3323,
@@ -27621,6 +27706,91 @@
       "title": "Weird and wonderful wildlife revealed in underexplored mountains",
       "url": "https://news.mongabay.com/short-article/2026/11/weird-and-wonderful-wildlife-revealed-in-underexplored-mountains/"
     },
+    "b998ddd8641682d94446bbbaa2b0ab140c7d5e9fe63e6843026bf2ed260003b9": {
+      "api_usage": {
+        "input_tokens": 6124,
+        "output_tokens": 622,
+        "requests": 1,
+        "total_tokens": 6746
+      },
+      "article_focus": "Overview of historical, social and political relations and tensions between Haiti and the Dominican Republic",
+      "article_input": {
+        "available_text_chars": 15273,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "97f831f108822bd5c42fd349335c6c30c91d2d28c4d4a5d9d8aacbe20f2cf73a",
+        "text_chars": 15273,
+        "truncated": false
+      },
+      "author": "Jude Pierre Louis",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-24T21:37:07Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a historical and socio-political overview of Haiti\u2013DR relations. It mentions weapons from Dominican stockpiles reaching gangs in Haiti but does not link that diversion to a specific misuse by an entrusted actor for private gain, so the corruption criteria are not all established.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6124,
+          "output_tokens": 622,
+          "requests": 1,
+          "total_tokens": 6746
+        },
+        "article_focus": "Overview of historical, social and political relations and tensions between Haiti and the Dominican Republic",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a historical and socio-political overview of Haiti\u2013DR relations. It mentions weapons from Dominican stockpiles reaching gangs in Haiti but does not link that diversion to a specific misuse by an entrusted actor for private gain, so the corruption criteria are not all established.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Shared island, complex history: How Haiti and the Dominican Republic coexist",
+      "url": "https://globalvoices.org/2026/12/24/shared-island-complex-history-how-haiti-and-the-dominican-republic-coexist/"
+    },
     "b99938b14c0286f0e5eff63990b34cef3b75eba41f625df932d96841895a7c41": {
       "api_usage": {
         "input_tokens": 1507,
@@ -27644,6 +27814,91 @@
       "source": "Mongabay",
       "title": "Fossil of extinct giant bird discovered in Flores cave, Indonesia",
       "url": "https://news.mongabay.com/short-article/2026/11/fossil-of-extinct-giant-bird-discovered-in-flores-cave-indonesia/"
+    },
+    "b9d57f9e6629bbadae44d88f691d871d43ebbc10b047c1a0a364d6dfb4296719": {
+      "api_usage": {
+        "input_tokens": 5530,
+        "output_tokens": 339,
+        "requests": 1,
+        "total_tokens": 5869
+      },
+      "article_focus": "Reporting on the discovery of a new orchid species and related conservation/rewilding efforts in Tanzania's Udzungwa Mountains.",
+      "article_input": {
+        "available_text_chars": 11685,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "13835cf44ee5210dab9b022e3f318763afead85c9164579f0e4e4f2d3d76e7c2",
+        "text_chars": 11685,
+        "truncated": false
+      },
+      "author": "Ryan Truscott",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-24T21:37:15Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a biodiversity/conservation piece about a newly discovered orchid and rewilding efforts; it contains no allegations or descriptions of abuse of entrusted power or private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5530,
+          "output_tokens": 339,
+          "requests": 1,
+          "total_tokens": 5869
+        },
+        "article_focus": "Reporting on the discovery of a new orchid species and related conservation/rewilding efforts in Tanzania's Udzungwa Mountains.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a biodiversity/conservation piece about a newly discovered orchid and rewilding efforts; it contains no allegations or descriptions of abuse of entrusted power or private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
+      "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/"
     },
     "ba27c230c1ee122b9f3b242285b6a72e1de6b69766cbf871981df89f8a574dca": {
       "api_usage": {
@@ -38612,6 +38867,7 @@
     "4823ff72cbafa45bd138f24427ee2394e818b08ef73a900301e3ac65e8bcd245",
     "485feacb9b723f4a5b1975c5492e94b4c5a62a38e523c235e73de34a907bd46c",
     "488cd5cf1f3110ea2888555d84cafa225dc189ddb39267f4399da9bf04308ddb",
+    "48eed527c15ad43b4f720d0c6118ddb6a705dec051b61ba1b8a5b2c895778863",
     "490d63fb47530eabcb97b67da155a5794264c48e360aaf8e8d7cf3021efce5cc",
     "493f0dadcbd9a2c2bf4541c530b1b57724bdb6323e43e1cd62efdec03ea8244b",
     "49604a5d46ecf2bd7044a6870a3c43c15a879f38465d7e5736e97d9e82adb1e7",
@@ -38968,7 +39224,9 @@
     "b96f041802647561deda31f353a5c56e50eb821d20d539cf1271e9e56110aa3a",
     "b98c2fa8d721066f6de177a4ef581a0d3aca8353c171cda721b6a67c19aafcbf",
     "b98e8414c71f99a1de10ccc10f01a438ef296fd24ae589e5ba9abe78d7bd1b61",
+    "b998ddd8641682d94446bbbaa2b0ab140c7d5e9fe63e6843026bf2ed260003b9",
     "b99938b14c0286f0e5eff63990b34cef3b75eba41f625df932d96841895a7c41",
+    "b9d57f9e6629bbadae44d88f691d871d43ebbc10b047c1a0a364d6dfb4296719",
     "ba27c230c1ee122b9f3b242285b6a72e1de6b69766cbf871981df89f8a574dca",
     "ba2c5537be419ede2417146dcee35157f447dec87c2e51ae3eb0e060c0428290",
     "bc1b2cbae2aca30271f874edc4ebbcdd5a4dce6cb0c990e31454b300449ced0d",
