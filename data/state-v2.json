@@ -16597,6 +16597,91 @@
       "title": "Rare flat-headed cat prefers elevated palms in Malaysian forest, says study",
       "url": "https://news.mongabay.com/short-article/2026/11/rare-flat-headed-cat-prefers-elevated-palms-in-malaysian-forest-says-study/"
     },
+    "746165d5024386115dd70806558da6554f9247384a7a314e3164d84139017c11": {
+      "api_usage": {
+        "input_tokens": 6150,
+        "output_tokens": 600,
+        "requests": 1,
+        "total_tokens": 6750
+      },
+      "article_focus": "Research findings on traits (body size, endemism/uniqueness) that drive demand for Australian reptiles in the illegal/global pet trade and conservation risks.",
+      "article_input": {
+        "available_text_chars": 14337,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "215003405acb97509d8b1eafa9a3baa5bde9d05a21945ce959cc1a31256e445a",
+        "text_chars": 14337,
+        "truncated": false
+      },
+      "author": "Marlowe Starling",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-24T08:55:33Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports illegal wildlife trade and demand drivers but does not allege misuse of an entrusted public or fiduciary role for private gain; no concrete corrupt mechanism or improper benefit tied to an entrusted role is described.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6150,
+          "output_tokens": 600,
+          "requests": 1,
+          "total_tokens": 6750
+        },
+        "article_focus": "Research findings on traits (body size, endemism/uniqueness) that drive demand for Australian reptiles in the illegal/global pet trade and conservation risks.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports illegal wildlife trade and demand drivers but does not allege misuse of an entrusted public or fiduciary role for private gain; no concrete corrupt mechanism or improper benefit tied to an entrusted role is described.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "These two traits spark demand for Australian reptiles in global pet trade, researchers find",
+      "url": "https://news.mongabay.com/2026/12/these-two-traits-spark-demand-for-australian-reptiles-in-global-pet-trade-researchers-find/"
+    },
     "746d9e406ab9586d96a0f444337926254f8beb98a36fa9b877458bc115726f6b": {
       "api_usage": {
         "input_tokens": 1079,
@@ -38154,6 +38239,7 @@
     "7349f45bb8ea9ba9d7be7c1857da4114facb2fcad46b62a7771b6a2e67fe2687",
     "737a28fdd8407a4525700b60f79039678cc96f81515cac10bf9eddb1fa19f2a7",
     "743af9b4f39e90fb8e679a31bdefd3338f3a95f7d4660762af6d70049a5075f5",
+    "746165d5024386115dd70806558da6554f9247384a7a314e3164d84139017c11",
     "746d9e406ab9586d96a0f444337926254f8beb98a36fa9b877458bc115726f6b",
     "7496ef0a3136cad210472169634c0570563fd79c8322e989a01f35da113a352b",
     "749972b735834735a45fb869238f4980e5e8254fe1d7e5ea36f91cc0765b7778",
