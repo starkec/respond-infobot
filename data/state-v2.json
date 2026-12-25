@@ -5,90 +5,90 @@
       {
         "api_usage": {
           "input_tokens": 3970,
-          "output_tokens": 2067,
+          "output_tokens": 2368,
           "requests": 2,
-          "total_tokens": 6037
+          "total_tokens": 6338
         },
         "case": "public_kickbacks",
         "decision": "publish",
         "expected": "publish",
-        "reason": "Prosecutors allege a mayor used her authority over public procurement to steer contracts to a supplier in exchange for payments into her personal account and a shell company. The story's main purpose is reporting that alleged kickback scheme, meeting abuse, private gain and substantive coverage criteria.",
+        "reason": "Prosecutors allege the mayor, who awarded contracts, steered public procurement to a supplier in exchange for payments into her personal account; investigators traced the payments to a shell company she controlled. The piece primarily reports a concrete bribery/kickback investigation.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 3968,
-          "output_tokens": 2718,
+          "output_tokens": 3040,
           "requests": 2,
-          "total_tokens": 6686
+          "total_tokens": 7008
         },
         "case": "private_embezzlement",
         "decision": "publish",
         "expected": "publish",
-        "reason": "The article reports investigators' allegation that a private company treasurer abused his fiduciary role by secretly transferring staff pension assets to his own investment company and concealing the transfers for personal enrichment.",
+        "reason": "Passages 1-2 allege a private company's treasurer, entrusted with managing staff pension assets, secretly transferred those assets to his own investment company and concealed the transfers for personal enrichment. The article's main purpose is reporting this alleged embezzlement/self-dealing.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 1854,
-          "output_tokens": 330,
+          "output_tokens": 626,
           "requests": 1,
-          "total_tokens": 2184
+          "total_tokens": 2480
         },
         "case": "foreign_disinformation",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article describes foreign-state disinformation and media literacy training; no abuse of entrusted power or private gain is alleged and corruption is not the article's main subject.",
+        "reason": "Article focuses on volunteers teaching media literacy against foreign disinformation and explicitly states no instances of diverted resources, bribery, corrupt appointments, self-dealing or illicit financing are reported, so it does not substantiate corruption under the definition provided.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1857,
-          "output_tokens": 522,
+          "output_tokens": 492,
           "requests": 1,
-          "total_tokens": 2379
+          "total_tokens": 2349
         },
         "case": "industrial_subsidies",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article describes state bank financing under an industrial policy mandate and competition concerns about subsidies; it explicitly denies allegations of self-dealing or corrupt mechanisms. No entrusted-power abuse or private gain via corruption is alleged, and corruption is not the article's main focus.",
+        "reason": "Article describes state bank lending as industrial policy and a competition probe into possible market distortion, but does not allege misuse of an entrusted role or private gain (no bribery, self-dealing, diversion or patronage). Corruption is not the article's main subject.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1862,
-          "output_tokens": 554,
+          "output_tokens": 396,
           "requests": 1,
-          "total_tokens": 2416
+          "total_tokens": 2258
         },
         "case": "harmful_business",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article reports platform moderation failures and revenue from harmful content but explicitly states there is no bribery, embezzlement, self-dealing or misuse of delegated authority; therefore it does not meet the definition of corruption.",
+        "reason": "Article explicitly states it describes no bribery, embezzlement, self-dealing or corrupt use of delegated authority; the piece is about moderation failures and harm, not abuse of entrusted power for private gain.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1889,
-          "output_tokens": 811,
+          "output_tokens": 580,
           "requests": 1,
-          "total_tokens": 2700
+          "total_tokens": 2469
         },
         "case": "illustrative_anecdote",
         "decision": "skip",
         "expected": "skip",
-        "reason": "The article is primarily an advocacy commentary arguing for funding journalism; corruption is mentioned only as an illustrative past case, so corruption is not the piece's main informational purpose.",
+        "reason": "Article is an advocacy commentary about funding journalism; corruption appears only as an illustrative past case and is not the article's main purpose, so it does not meet substantive-corruption coverage.",
         "status": "passed",
         "verified": false
       }
     ],
     "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "prompt_delivery": [
       {
         "model": "gpt-5-mini",
@@ -5183,6 +5183,91 @@
       "source": "Global Voices",
       "title": "Ultra-processed food industry turns to the courts to delay public health policies in Brazil",
       "url": "https://globalvoices.org/2026/12/21/ultra-processed-food-industry-turns-to-the-courts-to-delay-public-health-policies-in-brazil/"
+    },
+    "2533898721b34c7dc43da4d5177bdd8e770f4fa19154958778b6fc8e6fb243ef": {
+      "api_usage": {
+        "input_tokens": 6001,
+        "output_tokens": 275,
+        "requests": 1,
+        "total_tokens": 6276
+      },
+      "article_focus": "wildlife conservation / ecological study of elephant diets and ranger monitoring",
+      "article_input": {
+        "available_text_chars": 15457,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "31f27aabfdd89d49d9e9b2f05ce4992d3a1d6a6eee94f4691e6ab555fedf4732",
+        "text_chars": 15457,
+        "truncated": false
+      },
+      "author": "Dilrukshi Handunnetti",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-25T01:54:57Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is scientific/conservation reporting about elephant diets and ranger-based monitoring; it does not allege or describe misuse of an entrusted role for private gain or any corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6001,
+          "output_tokens": 275,
+          "requests": 1,
+          "total_tokens": 6276
+        },
+        "article_focus": "wildlife conservation / ecological study of elephant diets and ranger monitoring",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is scientific/conservation reporting about elephant diets and ranger-based monitoring; it does not allege or describe misuse of an entrusted role for private gain or any corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka",
+      "url": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/"
     },
     "25d731cd0499af7adf267fd7c9f16dff92b8924f468d1c10a195162b7ea830b8": {
       "api_usage": {
@@ -38617,7 +38702,7 @@
     "https://news.mongabay.com/feed/",
     "https://globalvoices.org/feed/"
   ],
-  "last_checked_date": "2026-12-24",
+  "last_checked_date": "2026-12-25",
   "posted": {
     "16e73a92b8a802615bd3d0ab9c516ba39414e9184fa260e4f35cae472af1f69b": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3httumewek2n3",
     "19a6405497ffa177fea960322890e021655b0a61a46ab792dbc15185248e59dd": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3ndm2emfzzcfr",
@@ -38766,6 +38851,7 @@
     "2436f9899ae3a943170d86882edc1535caa56d8013b85c08292a8827c492c668",
     "250b48593eb86ab206d04acafc0e70051ce5fd76ee47ec31881a195d2992e370",
     "252624f88b56db4d806c5090b1b5d4aeec533e8c23ae23574ff2ff99be4666fd",
+    "2533898721b34c7dc43da4d5177bdd8e770f4fa19154958778b6fc8e6fb243ef",
     "25d731cd0499af7adf267fd7c9f16dff92b8924f468d1c10a195162b7ea830b8",
     "263194541dc2a29e327157301415a626c585799c29bf57d38debb77f85f5b33e",
     "2680a9c0b7f0af78f2d0e0b284d08c1426c33687e8972c8a4c925963a49bdfc6",
