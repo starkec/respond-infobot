@@ -10233,6 +10233,176 @@
       "title": "Saving cheetahs requires shift in conservation thinking & succession planning (analysis)",
       "url": "https://news.mongabay.com/2026/12/saving-cheetahs-requires-shift-in-conservation-thinking-succession-planning-analysis/"
     },
+    "4b6b247e3a5099a87ef4d881ea69537354c41699dc9e2e71171d91a74a9c7bea": {
+      "api_usage": {
+        "input_tokens": 2539,
+        "output_tokens": 440,
+        "requests": 1,
+        "total_tokens": 2979
+      },
+      "article_focus": "Report on wildlife rehabilitation and conservation success (release and birth of a re-wilded Grauer\u2019s gorilla)",
+      "article_input": {
+        "available_text_chars": 2461,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "208144d19e13215b1d890a5ff5746c2526dc9ae61f2f1063a2fc2415cc13696a",
+        "text_chars": 2461,
+        "truncated": false
+      },
+      "author": "Sandy Watt",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-25T16:38:05Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports a wildlife conservation success (rehabilitation and re-release of a Grauer\u2019s gorilla) and contains no allegations or descriptions of abuse of entrusted power, corrupt mechanisms, or improper private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2539,
+          "output_tokens": 440,
+          "requests": 1,
+          "total_tokens": 2979
+        },
+        "article_focus": "Report on wildlife rehabilitation and conservation success (release and birth of a re-wilded Grauer\u2019s gorilla)",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports a wildlife conservation success (rehabilitation and re-release of a Grauer\u2019s gorilla) and contains no allegations or descriptions of abuse of entrusted power, corrupt mechanisms, or improper private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Congo\u2019s endangered gorillas get a ray of hope",
+      "url": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/"
+    },
+    "4b8fe29f0230dec426b0e4b4fb209816a793e9ee88bebf0e2052d69b794cd708": {
+      "api_usage": {
+        "input_tokens": 3351,
+        "output_tokens": 636,
+        "requests": 1,
+        "total_tokens": 3987
+      },
+      "article_focus": "Report on New South Wales government decision to end commercial native hardwood logging by 2030 and shift timber production to softwood plantations, citing economic losses, conservation benefits and transition funding.",
+      "article_input": {
+        "available_text_chars": 5410,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "2088952367dc67f16d46351d47fd43a1a546d3b854cd7f4a35782accfb6d8fd3",
+        "text_chars": 5410,
+        "truncated": false
+      },
+      "author": "Naina Rao",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-25T16:38:20Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports a government policy decision to phase out native forest logging for economic and ecological reasons; it contains no allegation or description of abuse of entrusted power for private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3351,
+          "output_tokens": 636,
+          "requests": 1,
+          "total_tokens": 3987
+        },
+        "article_focus": "Report on New South Wales government decision to end commercial native hardwood logging by 2030 and shift timber production to softwood plantations, citing economic losses, conservation benefits and transition funding.",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports a government policy decision to phase out native forest logging for economic and ecological reasons; it contains no allegation or description of abuse of entrusted power for private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
+      "url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/"
+    },
     "4ba1eb754f20c60ea48962a85298f20e5d220fa1da312764337e6f23804c7681": {
       "api_usage": {
         "input_tokens": 2445,
@@ -11154,6 +11324,91 @@
       "source": "CORRECTIV",
       "title": "How we invented the Pancake Index",
       "url": "https://correctiv.org/en/europe/2026/11/09/how-we-invented-the-pancake-index/"
+    },
+    "5190aa85661c6089ad3226be2282bc1e6031379dbfcf6a5d9f9b056e98a41582": {
+      "api_usage": {
+        "input_tokens": 3406,
+        "output_tokens": 443,
+        "requests": 1,
+        "total_tokens": 3849
+      },
+      "article_focus": "Report on ecological research showing how tunnelling dung beetles bury chimpanzee-dispersed seeds and enhance germination, aiding rainforest regeneration.",
+      "article_input": {
+        "available_text_chars": 5284,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "9def14294334e8841fc7cfb91b5ac0b1ae758cf1e92860154b448e96542ec241",
+        "text_chars": 5284,
+        "truncated": false
+      },
+      "author": "Ryan Truscott",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-25T16:38:02Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is an ecological report on dung beetles aiding seed germination and rainforest regeneration; it contains no allegations or descriptions of abuse of entrusted power or private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3406,
+          "output_tokens": 443,
+          "requests": 1,
+          "total_tokens": 3849
+        },
+        "article_focus": "Report on ecological research showing how tunnelling dung beetles bury chimpanzee-dispersed seeds and enhance germination, aiding rainforest regeneration.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is an ecological report on dung beetles aiding seed germination and rainforest regeneration; it contains no allegations or descriptions of abuse of entrusted power or private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Giant dung beetles help chimpanzees regenerate rainforests",
+      "url": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/"
     },
     "51975c8997028ddee9124c556cb93d8768d161824c9d56112822a8a60c0de21a": {
       "api_usage": {
@@ -23242,6 +23497,91 @@
       "title": "Our shores, our stories: Caribbean people\u2019s right to land, sea, knowledge and their own futures",
       "url": "https://globalvoices.org/2026/12/09/our-shores-our-stories-caribbean-peoples-right-to-land-sea-knowledge-and-their-own-futures/"
     },
+    "971ad8f0e67699d03e3a79057d0283b4ba7af96fcd784d58bae1a8ceacb62d48": {
+      "api_usage": {
+        "input_tokens": 3974,
+        "output_tokens": 949,
+        "requests": 1,
+        "total_tokens": 4923
+      },
+      "article_focus": "Wildlife conservation reporting on tigers, leopards and snow leopards in Nepal, population estimates and human-wildlife conflict",
+      "article_input": {
+        "available_text_chars": 7117,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "17347f68f887113d6e3358e46d9fbd50b800fda4c86c63c0ded5a1606a4d2538",
+        "text_chars": 7117,
+        "truncated": false
+      },
+      "author": "Abhaya Raj Joshi",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-25T16:38:11Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "industrial_policy_or_competition",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is primarily about big cats and conservation; the mention of hydropower licences in snow leopard habitat notes potentially improper licensing but does not establish a corrupt mechanism or concrete private gain linked to abuse of an entrusted role. Insufficient evidence for substantive corruption coverage.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3974,
+          "output_tokens": 949,
+          "requests": 1,
+          "total_tokens": 4923
+        },
+        "article_focus": "Wildlife conservation reporting on tigers, leopards and snow leopards in Nepal, population estimates and human-wildlife conflict",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "industrial_policy_or_competition",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is primarily about big cats and conservation; the mention of hydropower licences in snow leopard habitat notes potentially improper licensing but does not establish a corrupt mechanism or concrete private gain linked to abuse of an entrusted role. Insufficient evidence for substantive corruption coverage.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "In 2026, tigers grab headlines among big cats in Nepal",
+      "url": "https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal/"
+    },
     "97855d723ee65c4d1a2a1c4a9a23b3cea96783c16e239e847f9b5cda4c336217": {
       "api_usage": {
         "input_tokens": 4642,
@@ -26915,6 +27255,91 @@
       "source": "Mongabay",
       "title": "Why conservation needs independent journalism (commentary)",
       "url": "https://news.mongabay.com/2026/11/why-conservation-needs-independent-journalism/"
+    },
+    "ae4574ba6d621c480caa51beaeec3ab6e5dd94e90b2da2e80cacab3623a15ea2": {
+      "api_usage": {
+        "input_tokens": 4160,
+        "output_tokens": 413,
+        "requests": 1,
+        "total_tokens": 4573
+      },
+      "article_focus": "Describe and document the cultural significance, construction and uses of the Tirudui ped (a traditional Sora bamboo instrument) and argue for its preservation and documentation.",
+      "article_input": {
+        "available_text_chars": 8110,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "4634e8499c43e2f74d96d505ff70d4a357e2c5cc7c57c40cf6321757434d42bf",
+        "text_chars": 8110,
+        "truncated": false
+      },
+      "author": "Guest Contributor",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-25T16:37:58Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is a cultural/heritage piece about the Tirudui ped instrument and community life; it contains no allegation, description or analysis of abuse of entrusted power or private gain linked to such abuse.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4160,
+          "output_tokens": 413,
+          "requests": 1,
+          "total_tokens": 4573
+        },
+        "article_focus": "Describe and document the cultural significance, construction and uses of the Tirudui ped (a traditional Sora bamboo instrument) and argue for its preservation and documentation.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is a cultural/heritage piece about the Tirudui ped instrument and community life; it contains no allegation, description or analysis of abuse of entrusted power or private gain linked to such abuse.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Tirudui ped: A bamboo voice that carries a community in India",
+      "url": "https://globalvoices.org/2026/12/25/tirudui-ped-a-bamboo-voice-that-carries-a-community/"
     },
     "aed5854514aaa9e1ccac3381a562aea0f4a87970a2267e42afa4b4b56b0e15b8": {
       "api_usage": {
@@ -33628,6 +34053,91 @@
       "title": "Building resilient digital communities: Angela Minayo on the fight for online freedom in Kenya",
       "url": "https://globalvoices.org/2026/12/15/building-resilient-digital-communities-angela-minayo-on-the-fight-for-online-freedom-in-kenya/"
     },
+    "d97e2debfa9e14406ac781ecbdfe93230c63087b0ecdc73778d3b7ea3b6b89c5": {
+      "api_usage": {
+        "input_tokens": 3318,
+        "output_tokens": 512,
+        "requests": 1,
+        "total_tokens": 3830
+      },
+      "article_focus": "Reporting on a mining waste spill in Zambia and concerns about environmental oversight related to expanding copper production",
+      "article_input": {
+        "available_text_chars": 5277,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "691ab31ca1036c8eea2962d3e1eb7ef07fe3fe472b89c457d2473042ea41da59",
+        "text_chars": 5277,
+        "truncated": false
+      },
+      "author": "Victoria Schneider",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-25T16:38:16Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "general_corporate_harm_or_negligence",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports on a mining waste spill and concerns about environmental oversight but does not allege abuse of an entrusted role for private gain, bribery, self\u2011dealing or other corrupt mechanisms. It documents environmental harm and ownership history but provides no concrete corrupt conduct or improper benefit.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3318,
+          "output_tokens": 512,
+          "requests": 1,
+          "total_tokens": 3830
+        },
+        "article_focus": "Reporting on a mining waste spill in Zambia and concerns about environmental oversight related to expanding copper production",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "general_corporate_harm_or_negligence",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports on a mining waste spill and concerns about environmental oversight but does not allege abuse of an entrusted role for private gain, bribery, self\u2011dealing or other corrupt mechanisms. It documents environmental harm and ownership history but provides no concrete corrupt conduct or improper benefit.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Latest mining waste spill in Zambia raises concerns over environmental oversight",
+      "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/"
+    },
     "d9afa58693c1dbe626d9937c0baef4282896f8661888695c8233200f425a852e": {
       "api_usage": {
         "input_tokens": 5859,
@@ -39221,6 +39731,8 @@
     "4b5820e35b60ab0eeff40fc88150309090db155b15634ccb61160e81c9cd546d",
     "4b5bf258ea2e93cf931d2e958313d72e076689ba8bcce8bb67bd4b9f5ad7734c",
     "4b606e171a7551dd0bb258f685ee9021466688600f7cadeab0cb5b4a6032bad9",
+    "4b6b247e3a5099a87ef4d881ea69537354c41699dc9e2e71171d91a74a9c7bea",
+    "4b8fe29f0230dec426b0e4b4fb209816a793e9ee88bebf0e2052d69b794cd708",
     "4ba1eb754f20c60ea48962a85298f20e5d220fa1da312764337e6f23804c7681",
     "4bc6af3ca71817f02dddaed5bedacdbaf8dd53c0ab1904d1e7e41782c10e1808",
     "4c7b67df2094b0a5d30845a71e6d17d4a606e8ab3597fcb1594b11dc1390319d",
@@ -39238,6 +39750,7 @@
     "514b06529cd742d2ad397e8c5343cec71126ba93e5ea0332d8eb3c73b56291d3",
     "514f7793f80048d694356ebb0bb158c75aaaebb437b761c65ae0fb56b672e9e7",
     "517345c3038162d346d016951e703091d2fde552f8d2fcbe8a4ea9f7fa45164d",
+    "5190aa85661c6089ad3226be2282bc1e6031379dbfcf6a5d9f9b056e98a41582",
     "51975c8997028ddee9124c556cb93d8768d161824c9d56112822a8a60c0de21a",
     "51989c799b149321724451c6c3bbc5f131d3a092dba3b4d23aca86bfab16b31d",
     "52680ab1aa8ef9ae86b6eaa23c46a49dad72dd7585200d4a0c1a900f2bf2481e",
@@ -39469,6 +39982,7 @@
     "96fc5fea4175cdfdb36a167622dc552e693f06b4cefe86f0dacdd22fb9343b13",
     "970fa8cd1fc4a6bbb336349627d9c882bd6ca9cb9731c99bbeda415818712d0e",
     "97120f26cae028120e881d78ab4443c549a1dbef4cf1f8558fe30924c9e050a6",
+    "971ad8f0e67699d03e3a79057d0283b4ba7af96fcd784d58bae1a8ceacb62d48",
     "97855d723ee65c4d1a2a1c4a9a23b3cea96783c16e239e847f9b5cda4c336217",
     "9798071e78478e5ef6f56d12406accd934642b2af949c6ed3a81db4f468a605d",
     "97f57e3a5a97ac706ed05abd4b0f3334e4f0d6b2d037c698b95223b4a15088f7",
@@ -39541,6 +40055,7 @@
     "adc2451de586a46718eaf4af0169adf82fed255748fa23a50122e84a7423dc1a",
     "adf900c37bc2ef345eeaded08e1d1ab80b5dadbfbbfd7a393c458e01346a6fd7",
     "ae0358698415e799d17c937c4e5604a443fd4ce7c614f547210219aa6d1e2f15",
+    "ae4574ba6d621c480caa51beaeec3ab6e5dd94e90b2da2e80cacab3623a15ea2",
     "aed5854514aaa9e1ccac3381a562aea0f4a87970a2267e42afa4b4b56b0e15b8",
     "af4f0acdb11b7fd630130f5d3338cbe47b8e552171cf0071eafc24e13ca4b2ee",
     "af602226ea1fccefa3867a4e8254b132434a4c16ab17ad6d11c9b4ef0e1b2279",
@@ -39673,6 +40188,7 @@
     "d91b555839c22525da0c4d16d12aa2a94ce1527931e92e0c5cb80fd1e6a21d35",
     "d926b0503b97e7e0fe9b069eb258d09bc7ada88efca65930fcbbe2e488fb9954",
     "d96fd9dcec7b6a256bc8d25ce4c37545a6a3e0cfd9398db247253abd394a2957",
+    "d97e2debfa9e14406ac781ecbdfe93230c63087b0ecdc73778d3b7ea3b6b89c5",
     "d9afa58693c1dbe626d9937c0baef4282896f8661888695c8233200f425a852e",
     "d9b3c01a3c179832813e18c12ff9562a0f6a03049fd6894d63b20adac0cb3bb8",
     "d9e8e89b59b94a3d76e3f1f80c1fc232a61c8f7d5c5ece47b069ac52b8a42128",
