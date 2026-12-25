@@ -2447,6 +2447,91 @@
       "title": "Jaguarundi: Scientists race to protect a little-known Latin American wildcat",
       "url": "https://news.mongabay.com/2026/12/jaguarundi-scientists-race-to-protect-a-little-known-latin-american-wildcat/"
     },
+    "11e9d814188bd7ebcc3da8f24da88881e346fd58f30ca4c55d59d85784045ecf": {
+      "api_usage": {
+        "input_tokens": 5864,
+        "output_tokens": 333,
+        "requests": 1,
+        "total_tokens": 6197
+      },
+      "article_focus": "Report on detection, causes (climate-linked) and community-science response to a caribou disease outbreak in Canada\u2019s Arctic",
+      "article_input": {
+        "available_text_chars": 13740,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "0f1482a84c113a5ab1095d03103fe497c4bd450f5820e4b7f8ce2852dc912983",
+        "text_chars": 13740,
+        "truncated": false
+      },
+      "author": "Spoorthy Raman",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-25T09:04:44Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on an outbreak of parasitic disease in caribou and community-science collaboration; it contains no allegation or description of abuse of entrusted power for private gain, so it does not meet the strict corruption definition.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5864,
+          "output_tokens": 333,
+          "requests": 1,
+          "total_tokens": 6197
+        },
+        "article_focus": "Report on detection, causes (climate-linked) and community-science response to a caribou disease outbreak in Canada\u2019s Arctic",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on an outbreak of parasitic disease in caribou and community-science collaboration; it contains no allegation or description of abuse of entrusted power for private gain, so it does not meet the strict corruption definition.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
+      "url": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/"
+    },
     "11fb5c3638158d110ca7d9ad50cf56b25b65922699809650f0f2595daf576042": {
       "api_usage": {
         "input_tokens": 3393,
@@ -18860,6 +18945,91 @@
       "title": "Young people take on the challenges of protecting the natural world in 2026",
       "url": "https://news.mongabay.com/short-article/2026/12/young-people-take-on-the-challenges-of-protecting-the-natural-world-in-2026/"
     },
+    "80010b98ccb00948a6c141254850f4b93f33271fba22c7f203504e2b48b4010e": {
+      "api_usage": {
+        "input_tokens": 6674,
+        "output_tokens": 315,
+        "requests": 1,
+        "total_tokens": 6989
+      },
+      "article_focus": "Report on conservation and regional coordination for reappearing Greater Caribbean manatees",
+      "article_input": {
+        "available_text_chars": 15412,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "61891e63ac6dc2f91dc02c3daef037da0a6f79bdf749b0148c8f1c00eab894a8",
+        "text_chars": 15412,
+        "truncated": false
+      },
+      "author": "Kelsey Nowakowski",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-25T09:04:48Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a conservation/biology report about manatee sightings, regional monitoring and capacity-building. It contains no allegations or descriptions of misuse of entrusted power, private gain, or corrupt mechanisms. Therefore it does not meet the corruption criteria.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6674,
+          "output_tokens": 315,
+          "requests": 1,
+          "total_tokens": 6989
+        },
+        "article_focus": "Report on conservation and regional coordination for reappearing Greater Caribbean manatees",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a conservation/biology report about manatee sightings, regional monitoring and capacity-building. It contains no allegations or descriptions of misuse of entrusted power, private gain, or corrupt mechanisms. Therefore it does not meet the corruption criteria.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
+      "url": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/"
+    },
     "8046eabcbef633f224a1d91cae88024986dcf447c781c897133f2797ebdb516a": {
       "api_usage": {
         "input_tokens": 3669,
@@ -30686,6 +30856,91 @@
       "title": "Seoul welcomes back growing number of otters after habitat rehabilitation",
       "url": "https://news.mongabay.com/2026/12/seoul-welcomes-back-growing-number-of-otters-after-habitat-rehabilitation/"
     },
+    "cb4883116166fac3cd2622c2a755dd8d8129a17ee5d1ce95b2dff19f193810c4": {
+      "api_usage": {
+        "input_tokens": 5267,
+        "output_tokens": 347,
+        "requests": 1,
+        "total_tokens": 5614
+      },
+      "article_focus": "Reporting on the identification, population status and conservation needs of the Zanzibar tree hyrax (natural history/conservation).",
+      "article_input": {
+        "available_text_chars": 10931,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "9da34f423370004a6c0cdb0cd14848d6deff58ba016fe1fe0f7f8c9c51f36a18",
+        "text_chars": 10931,
+        "truncated": false
+      },
+      "author": "Ryan Truscott",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-25T09:04:51Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a conservation/natural-history story about Zanzibar tree hyraxes and habitat loss; it does not allege any abuse of an entrusted role or improper private gain tied to such an abuse.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5267,
+          "output_tokens": 347,
+          "requests": 1,
+          "total_tokens": 5614
+        },
+        "article_focus": "Reporting on the identification, population status and conservation needs of the Zanzibar tree hyrax (natural history/conservation).",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a conservation/natural-history story about Zanzibar tree hyraxes and habitat loss; it does not allege any abuse of an entrusted role or improper private gain tied to such an abuse.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "\u2018Strange laughter\u2019: Zanzibar\u2019s small, furry elephant cousin could fall silent",
+      "url": "https://news.mongabay.com/2026/12/strange-laughter-zanzibars-small-furry-elephant-cousin-could-fall-silent/"
+    },
     "cbc943f9a9de0625a18d2ab6520da76ce675e7cd952b26174453b9e8312a6ca7": {
       "api_usage": {
         "input_tokens": 3014,
@@ -38797,6 +39052,7 @@
     "11c39482659e5ce091bf42fad269bb97a764b544b695645b2c2aa3c235a32f81",
     "11c54a86b7ce87f5a288bc477fac391cb9e1b4d921981bcf53984297c1f2f0f8",
     "11cbfe99c78a1626b5f07004611355c054cd85f923d27e9a35de004fd2ec34d0",
+    "11e9d814188bd7ebcc3da8f24da88881e346fd58f30ca4c55d59d85784045ecf",
     "11fb5c3638158d110ca7d9ad50cf56b25b65922699809650f0f2595daf576042",
     "120863f7a08274db4eb05a59218465b0487abbc771a50ad847a217ae1fc86356",
     "133119192b63e44892249d20322306c8d8b1ca1fb5399437475772246843f98c",
@@ -39133,6 +39389,7 @@
     "7ec92fd0baccc57f4fa005fb4cb5938701b59a1d0af8aeb4942324630f515d61",
     "7f11211eceef53ca33a76524e765e49a13d842d3347e884fe26cac36459be131",
     "7fa3d586abded865a9738b153e864fa06d980c86026ed0efaf48746d8d325e56",
+    "80010b98ccb00948a6c141254850f4b93f33271fba22c7f203504e2b48b4010e",
     "8046eabcbef633f224a1d91cae88024986dcf447c781c897133f2797ebdb516a",
     "804dd3e475584dcd370ab98ee0c7e13ce84b1bc69b7a841673a8ec6df21a9eb3",
     "8057ceded3b172f5dadaa34cdc1b0378ac7261577accaab3d58708342d4ed040",
@@ -39367,6 +39624,7 @@
     "caa03c786a01c487f44cabd4cb8b211d1b1f05ba3546c001d6215b3646f6ad9b",
     "cab2231cee199baf5eee9e33aa73235481db1169bc39574bd1bec536904a6a86",
     "cb25934f6534462f3bffab3bffd1660d037bf59f151f2a9d029098b646b4401e",
+    "cb4883116166fac3cd2622c2a755dd8d8129a17ee5d1ce95b2dff19f193810c4",
     "cbc943f9a9de0625a18d2ab6520da76ce675e7cd952b26174453b9e8312a6ca7",
     "cc15a2de280171ca8b00de412f3bd78b8c1978b392662ae1ca0a2bb8ae3101f0",
     "cc7e94d8cd4bb297f53e3e10d96f3c92ca939fbc48a1de37c04784a6164c23d8",
