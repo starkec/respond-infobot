@@ -27729,6 +27729,91 @@
       "title": "In Nepal, experts debate future of mega-dams after August\u2019s flood",
       "url": "https://news.mongabay.com/2026/11/in-nepal-experts-debate-future-of-mega-dams-after-augusts-flood/"
     },
+    "b2eb3fd7a6189f0c7abba66f881ea0f740427be0bcea006512b44f63a411f426": {
+      "api_usage": {
+        "input_tokens": 3271,
+        "output_tokens": 348,
+        "requests": 1,
+        "total_tokens": 3619
+      },
+      "article_focus": "Profile/interview about Onyekachi Ogbu and efforts to promote and digitise the Igbo language; discussion of projects, challenges and hopes for the language.",
+      "article_input": {
+        "available_text_chars": 5252,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "c9a8ab1604b01a95aad1a288a7ad982c6956896bc814207b069f0d71b57d731f",
+        "text_chars": 5252,
+        "truncated": false
+      },
+      "author": "Franca Umasoye Igwe",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-26T08:43:35Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is a profile/interview about Igbo language activism and digital promotion, with no allegations or descriptions of misuse of entrusted power or improper private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3271,
+          "output_tokens": 348,
+          "requests": 1,
+          "total_tokens": 3619
+        },
+        "article_focus": "Profile/interview about Onyekachi Ogbu and efforts to promote and digitise the Igbo language; discussion of projects, challenges and hopes for the language.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is a profile/interview about Igbo language activism and digital promotion, with no allegations or descriptions of misuse of entrusted power or improper private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "Q&A: Meet Onyekachi Ogbu, Igbo language activist",
+      "url": "https://globalvoices.org/2026/12/26/qa-meet-onyekachi-ogbu-igbo-language-activist/"
+    },
     "b3c33c1df3848c43f5d68642469709f7b5c47fb7c50522643de74045261befce": {
       "api_usage": {
         "input_tokens": 6842,
@@ -40065,6 +40150,7 @@
     "b1ccdbee0bd013167625f319dd658daa481aeea643bf63265a01fef1f31c5ee8",
     "b2630c6c7fc2b35ce8a2fb8d4371ae6020234b077059af7be6a26265ff3627e4",
     "b2a995b333e04194386fa0240cbfb5268844723642cc7aad353352083afb7ab7",
+    "b2eb3fd7a6189f0c7abba66f881ea0f740427be0bcea006512b44f63a411f426",
     "b3956a7cfd547bf33818603860d618c8ff00fad204feb46c0aabee2201a6b9b6",
     "b3c33c1df3848c43f5d68642469709f7b5c47fb7c50522643de74045261befce",
     "b3f2a72d93dad8d0ce7dc68d256e8eb3c75bc59cc0ecbf2a3f418ffacb047bb1",
