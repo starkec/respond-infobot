@@ -10852,6 +10852,91 @@
       "title": "Three-legged Persian leopard\u2019s 150-mile journey highlights Caucasus border hazards",
       "url": "https://news.mongabay.com/short-article/2026/11/three-legged-persian-leopards-150-mile-journey-highlights-caucasus-border-hazards/"
     },
+    "4f56072efdb59f55570af34a612a3691d3ccec8cc072e040efc9f7564bda2ea5": {
+      "api_usage": {
+        "input_tokens": 5157,
+        "output_tokens": 351,
+        "requests": 1,
+        "total_tokens": 5508
+      },
+      "article_focus": "Describing how low-cost AI tools and civic technology were used by Serbian protesters and watchdogs to document events, analyse media/propaganda and support democratic mobilisation.",
+      "article_input": {
+        "available_text_chars": 11607,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "aa427872394581f5976eee1189bb77f7a09ecd616a74bf435de145805587e56c",
+        "text_chars": 11607,
+        "truncated": false
+      },
+      "author": "Guest Contributor",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-27T09:29:58Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "disinformation_or_repression",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article describes civic tech, protests, state denial and surveillance/propaganda dynamics but does not allege officials abused entrusted power for private gain or describe a corrupt mechanism (bribery, embezzlement, self-dealing, etc.). Corruption is not the article's main subject.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5157,
+          "output_tokens": 351,
+          "requests": 1,
+          "total_tokens": 5508
+        },
+        "article_focus": "Describing how low-cost AI tools and civic technology were used by Serbian protesters and watchdogs to document events, analyse media/propaganda and support democratic mobilisation.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "disinformation_or_repression",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article describes civic tech, protests, state denial and surveillance/propaganda dynamics but does not allege officials abused entrusted power for private gain or describe a corrupt mechanism (bribery, embezzlement, self-dealing, etc.). Corruption is not the article's main subject.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "AI race and a new alternative for democracy: A Serbian story",
+      "url": "https://globalvoices.org/2026/12/27/ai-race-and-a-new-alternative-for-democracy-a-serbian-story/"
+    },
     "4f8abe3e96ab31ad68ab990d43e01016caf8bafb4eb312997632dd615a9dc85b": {
       "api_usage": {
         "input_tokens": 1478,
@@ -39826,6 +39911,7 @@
     "4d7253f0aa9f6dc9aae43b7e4a98d6fb4a47ab8b2dc809858e013b1763172e41",
     "4eb316218f39c81d614b298b38caa96943d35bba21596064fcb88ef9107f62fb",
     "4f4aeba905ded89aba4b630a5266836ee24e70638645251202f762641b260fb7",
+    "4f56072efdb59f55570af34a612a3691d3ccec8cc072e040efc9f7564bda2ea5",
     "4f8abe3e96ab31ad68ab990d43e01016caf8bafb4eb312997632dd615a9dc85b",
     "4ff90547f2db887d9f62f51eb8a3bc62b84e45d4ddcadaaa79fbab834df71847",
     "50383df571faed352bb52a1be4a9b2c5c6f23d8393a59d2f11a7a98ed1b831c3",
