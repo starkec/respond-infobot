@@ -12602,6 +12602,91 @@
       "title": "Amid rapid decline, West Africa\u2019s vultures deserve protection",
       "url": "https://news.mongabay.com/2026/12/amid-rapid-decline-west-africas-vultures-deserve-protection/"
     },
+    "5829a1559670736c7436b8e229d4f771c33dcae41b37df6bdc9a17d3a2d220d3": {
+      "api_usage": {
+        "input_tokens": 4437,
+        "output_tokens": 282,
+        "requests": 1,
+        "total_tokens": 4719
+      },
+      "article_focus": "agricultural research / soil fertility / biofertiliser trial",
+      "article_input": {
+        "available_text_chars": 8690,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "0846745472eb9d1c7534cf7401607117dfbc2afba39d9d114dd87a33ab4cccc1",
+        "text_chars": 8690,
+        "truncated": false
+      },
+      "author": "Amir Sadiq",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-28T08:17:29Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports agricultural research on fungi improving soil fertility and tigernut yields; it contains no allegations or descriptions of misuse of entrusted power or private gain tied to an entrusted role.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4437,
+          "output_tokens": 282,
+          "requests": 1,
+          "total_tokens": 4719
+        },
+        "article_focus": "agricultural research / soil fertility / biofertiliser trial",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports agricultural research on fungi improving soil fertility and tigernut yields; it contains no allegations or descriptions of misuse of entrusted power or private gain tied to an entrusted role.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Fungi show low-cost, eco-friendly potential to boost tigernut yields",
+      "url": "https://news.mongabay.com/2026/12/fungi-show-low-cost-eco-friendly-potential-to-boost-tigernut-yields/"
+    },
     "58360541cb8bc52dbb63cd3820311b1f047cbcc20d65e30407ef910b64b5b11b": {
       "api_usage": {
         "input_tokens": 13676,
@@ -32538,6 +32623,99 @@
         "reasoning_effort": "high"
       }
     },
+    "d0a7e0c87b1f45fe21a46d2d44214899ac28589763a0cd87aaa00245a677c4a1": {
+      "api_usage": {
+        "input_tokens": 4748,
+        "output_tokens": 591,
+        "requests": 1,
+        "total_tokens": 5339
+      },
+      "article_focus": "Reports scientific tracking of scalloped hammerhead migrations and highlights gaps in marine protection and fisheries management",
+      "article_input": {
+        "available_text_chars": 9438,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "32e869f6c8d3a1f3c9177b2c64426d0bf8a9b7a799aae2229ec1e0bc4148c84a",
+        "text_chars": 9438,
+        "truncated": false
+      },
+      "author": "Jules Struck",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-28T08:17:34Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "resource_or_rights_policy",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [
+        "sharks are exceptionally shielded by international laws and a multinational network of marine reserves, almost a third of those tracked were likely killed by illegal fishing. \u201cThere are still many gaps in spatial ocean",
+        "dark within 65 km (40 mi) of a fishing vessel or port, meaning the sharks were likely fished \u2014 either intentionally or accidentally as bycatch. The radius is meant to account for the commercial fishing longlines that",
+        "stretch from 14-108 km (8-67 mi) from the vessel. Ecuadorian vessels may also send small fishing skiffs 20-35 km (12-22 mi) away from the main boat, according to the study. Seven of the sharks considered \u201clikely fished\u201d"
+      ],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article documents shark migration and illegal fishing threatening sharks but does not allege abuse of an entrusted public or fiduciary role for private gain; it reports illegal fishing and management gaps rather than corruption by officials or managers.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4748,
+          "output_tokens": 591,
+          "requests": 1,
+          "total_tokens": 5339
+        },
+        "article_focus": "Reports scientific tracking of scalloped hammerhead migrations and highlights gaps in marine protection and fisheries management",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "resource_or_rights_policy",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [
+          "sharks are exceptionally shielded by international laws and a multinational network of marine reserves, almost a third of those tracked were likely killed by illegal fishing. \u201cThere are still many gaps in spatial ocean",
+          "dark within 65 km (40 mi) of a fishing vessel or port, meaning the sharks were likely fished \u2014 either intentionally or accidentally as bycatch. The radius is meant to account for the commercial fishing longlines that",
+          "stretch from 14-108 km (8-67 mi) from the vessel. Ecuadorian vessels may also send small fishing skiffs 20-35 km (12-22 mi) away from the main boat, according to the study. Seven of the sharks considered \u201clikely fished\u201d"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "Article documents shark migration and illegal fishing threatening sharks but does not allege abuse of an entrusted public or fiduciary role for private gain; it reports illegal fishing and management gaps rather than corruption by officials or managers.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Tracking pregnant hammerheads reveals migration routes \u2014 and gaps in ocean protection",
+      "url": "https://news.mongabay.com/2026/12/tracking-pregnant-hammerheads-reveals-migration-routes-and-gaps-in-ocean-protection/"
+    },
     "d0eab7ad438e63937822fe039706319f37410c7ac5fda1660415ff361a57cae0": {
       "api_usage": {
         "input_tokens": 5541,
@@ -39940,6 +40118,7 @@
     "572a9d8e1cb0449d04c9666fa95c2669f360d0488bb1e4b426a69f0f0fd0278f",
     "575363f772f18e74ca7548e3f396e74cf12a28cfd8d8843331647bc7b8b80615",
     "57ecd8d088a91cfbe03f17650e2f962e04f95d0e5bf2b7ddbfcaf90cdf7c03b9",
+    "5829a1559670736c7436b8e229d4f771c33dcae41b37df6bdc9a17d3a2d220d3",
     "58360541cb8bc52dbb63cd3820311b1f047cbcc20d65e30407ef910b64b5b11b",
     "58675491d1eb8d8ef29c18613bddec2d8f0f3e1e333db6f749673f19b368d7c7",
     "5873c4ddd44a6c17aefab617691c86873c04d71ad96385412ad407a1b0748c57",
@@ -40332,6 +40511,7 @@
     "d034542a293a39ed643c91b449ef5434498224562bc81a0fcba1e16d81506a80",
     "d07e18c9c694dea7be04bfc372b745120a12ee57392eeb18ec638389b20215e0",
     "d08d6c0a0b796c95181c318b74cd7163d5cfae904905cf652d16bd5359660a70",
+    "d0a7e0c87b1f45fe21a46d2d44214899ac28589763a0cd87aaa00245a677c4a1",
     "d0eab7ad438e63937822fe039706319f37410c7ac5fda1660415ff361a57cae0",
     "d14cc2c4cd08967e112e0a1e5b0debb7a6b836264c13dc4f952795d95de3bce8",
     "d189043fe2fd6300a0449eaa95576f71a21c5b4011fbcf2234cb86c27b6011ea",
