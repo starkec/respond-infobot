@@ -9287,6 +9287,91 @@
       "title": "Katastrophenschutz in Deutschland: Im Ernstfall kommt es auf den Wohnort an",
       "url": "https://correctiv.org/en/current/2026/10/22/katastrophenschutz-in-deutschland-im-ernstfall-kommt-es-auf-den-wohnort-an/"
     },
+    "473d869dfa85db3c54e7e284fa293b2a14578471192a064d3cd84c12374bfea6": {
+      "api_usage": {
+        "input_tokens": 6907,
+        "output_tokens": 449,
+        "requests": 1,
+        "total_tokens": 7356
+      },
+      "article_focus": "Assessing lithium extraction technologies, environmental impacts, and community consent in Bolivia",
+      "article_input": {
+        "available_text_chars": 16761,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "f9cd4787aad4e022571560828917a7ed4353f1aa83cf6b720d9a15be23934c51",
+        "text_chars": 16761,
+        "truncated": false
+      },
+      "author": "Anastasia Austin",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-28T19:15:09Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article focuses on technical, environmental and community-consent issues around lithium extraction; it mentions vague allegations of \u2018mismanagement and corruption\u2019 but provides no concrete abuse of an entrusted role or linked private gain. Does not substantively report a corruption case.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6907,
+          "output_tokens": 449,
+          "requests": 1,
+          "total_tokens": 7356
+        },
+        "article_focus": "Assessing lithium extraction technologies, environmental impacts, and community consent in Bolivia",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article focuses on technical, environmental and community-consent issues around lithium extraction; it mentions vague allegations of \u2018mismanagement and corruption\u2019 but provides no concrete abuse of an entrusted role or linked private gain. Does not substantively report a corruption case.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Bolivia\u2019s lithium gamble faces fresh questions over technology and community consent",
+      "url": "https://news.mongabay.com/2026/12/bolivias-lithium-gamble-faces-fresh-questions-over-technology-and-community-consent/"
+    },
     "47647e662d1c7919329474bad62813a42375be0959ccdd24c5724b0433679698": {
       "api_usage": {
         "input_tokens": 3411,
@@ -18200,6 +18285,91 @@
       "title": "Indonesia\u2019s domestic palm oil market carries the biggest deforestation footprint",
       "url": "https://news.mongabay.com/2026/11/indonesias-domestic-palm-oil-market-carries-the-biggest-deforestation-footprint/"
     },
+    "77f5f638909fd848f3ac182a63249321078327d5006c81a35baa6a3df522087e": {
+      "api_usage": {
+        "input_tokens": 3311,
+        "output_tokens": 349,
+        "requests": 1,
+        "total_tokens": 3660
+      },
+      "article_focus": "Report on litigation and alleged environmental/health harms linked to historical mining operations in Kabwe and court decisions in South Africa",
+      "article_input": {
+        "available_text_chars": 5041,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "b795e880396aa6acbb46713702c5ca4da21c793ae7e47d227ef44e15c334173f",
+        "text_chars": 5041,
+        "truncated": false
+      },
+      "author": "Victoria Schneider",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-28T19:15:13Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "general_corporate_harm_or_negligence",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "This article reports a civil lawsuit over alleged environmental lead poisoning and corporate liability, not an abuse of entrusted power for private gain. It documents health impacts and litigation but does not allege bribery, embezzlement, self\u2011dealing or misuse of a fiduciary/public role to obtain improper private benefit.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3311,
+          "output_tokens": 349,
+          "requests": 1,
+          "total_tokens": 3660
+        },
+        "article_focus": "Report on litigation and alleged environmental/health harms linked to historical mining operations in Kabwe and court decisions in South Africa",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "general_corporate_harm_or_negligence",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "This article reports a civil lawsuit over alleged environmental lead poisoning and corporate liability, not an abuse of entrusted power for private gain. It documents health impacts and litigation but does not allege bribery, embezzlement, self\u2011dealing or misuse of a fiduciary/public role to obtain improper private benefit.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Anglo American avoids class action over alleged lead poisoning at Zambian mine",
+      "url": "https://news.mongabay.com/short-article/2026/12/anglo-american-avoids-class-action-over-alleged-lead-poisoning-at-zambian-mine/"
+    },
     "77fa5a685ef0897feac0bac01712ffd6ff0882bde066bb1afb3807aa30ec755a": {
       "api_usage": {
         "input_tokens": 3484,
@@ -20732,6 +20902,91 @@
       "title": "How Mongabay became more than I imagined",
       "url": "https://news.mongabay.com/2026/12/how-mongabay-became-more-than-i-imagined/"
     },
+    "85ae73182af2deb07de8317aabc1bf8a1533f20a98cc9b458094eea603848091": {
+      "api_usage": {
+        "input_tokens": 3263,
+        "output_tokens": 321,
+        "requests": 1,
+        "total_tokens": 3584
+      },
+      "article_focus": "Overview of elephant conservation challenges, research findings and protected area management (biology, genetics, social structure, corridors).",
+      "article_input": {
+        "available_text_chars": 5172,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "3621378d0cefb497d158172a2b7452b90e9de3ff2b4e21278ced4ba68ccc682f",
+        "text_chars": 5172,
+        "truncated": false
+      },
+      "author": "David Brown",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-28T19:15:25Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is a roundup of elephant biology, behavior and conservation challenges; it contains no allegations or descriptions of abuse of entrusted power for private gain or other corrupt mechanisms.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3263,
+          "output_tokens": 321,
+          "requests": 1,
+          "total_tokens": 3584
+        },
+        "article_focus": "Overview of elephant conservation challenges, research findings and protected area management (biology, genetics, social structure, corridors).",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is a roundup of elephant biology, behavior and conservation challenges; it contains no allegations or descriptions of abuse of entrusted power for private gain or other corrupt mechanisms.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Four stories of elephants in 2026 and their conservation challenges",
+      "url": "https://news.mongabay.com/short-article/2026/12/four-stories-of-elephants-in-2026-and-their-conservation-challenges/"
+    },
     "864b41c73a2b8fc26f6df94cef29625907e6d0fcb126252a62174de08170bdf9": {
       "api_usage": {
         "input_tokens": 5100,
@@ -22295,6 +22550,91 @@
       "source": "Mongabay",
       "title": "Europe\u2019s wildlife crosses borders. Conservation efforts need to do the same",
       "url": "https://news.mongabay.com/2026/12/europes-wildlife-crosses-borders-conservation-efforts-need-to-do-the-same/"
+    },
+    "8d1e76b3567409f81b0c563df8621ce37e1482bb721929a33a5eb66c1b1e994b": {
+      "api_usage": {
+        "input_tokens": 6053,
+        "output_tokens": 447,
+        "requests": 1,
+        "total_tokens": 6500
+      },
+      "article_focus": "Investigative environmental reporting on deforestation and corporate supply-chain links in the viscose/wood-pulp industry",
+      "article_input": {
+        "available_text_chars": 14420,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "1052acadf8ddd89b1404048fcb555530848e161781801306baf7f0cdf8894aa5",
+        "text_chars": 14420,
+        "truncated": false
+      },
+      "author": "Elizabeth Schell",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-28T19:15:17Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article investigates deforestation linked to viscose supply chains and corporate supply-chain transparency; it documents environmental harm and possible corporate links but does not allege abuse of an entrusted role for private gain (no bribery, embezzlement, self-dealing or illicit patronage is established).",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6053,
+          "output_tokens": 447,
+          "requests": 1,
+          "total_tokens": 6500
+        },
+        "article_focus": "Investigative environmental reporting on deforestation and corporate supply-chain links in the viscose/wood-pulp industry",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article investigates deforestation linked to viscose supply chains and corporate supply-chain transparency; it documents environmental harm and possible corporate links but does not allege abuse of an entrusted role for private gain (no bribery, embezzlement, self-dealing or illicit patronage is established).",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Adidas, Zara and other major fashion brands linked to Indonesian deforestation through popular textile fabric",
+      "url": "https://news.mongabay.com/2026/12/adidas-zara-and-other-major-fashion-brands-linked-to-indonesian-deforestation-through-popular-textile-fabric/"
     },
     "8dc334d37d28c6223b93bd0893c4d5b5f11631b90410b10e9bc5e0bfb073ae1f": {
       "api_usage": {
@@ -25789,6 +26129,91 @@
       "source": "Mongabay",
       "title": "In Zimbabwe, trusted local guardians help communities coexist with lions",
       "url": "https://news.mongabay.com/podcast/2026/11/in-zimbabwe-trusted-local-guardians-help-communities-coexist-with-lions/"
+    },
+    "9fe8480ed6e3dd5122eec0f0b9b9f6436138093d2d208da74b98f82d15750953": {
+      "api_usage": {
+        "input_tokens": 4337,
+        "output_tokens": 399,
+        "requests": 1,
+        "total_tokens": 4736
+      },
+      "article_focus": "Advocacy for legal reform, equal protection and justice for marital rape survivors in Nepal",
+      "article_input": {
+        "available_text_chars": 9118,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "7d727d2122b622f81c4fbeda50e6d5b535e2c6a4138cf83b96184674549f061e",
+        "text_chars": 9118,
+        "truncated": false
+      },
+      "author": "Susmita Aryal",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-28T19:14:58Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article focuses on legal reform and justice for marital rape survivors in Nepal. It describes criminal law, court rulings, sentencing disparities and advocacy for equal treatment, but contains no allegation of abuse of an entrusted role for private gain, bribery, embezzlement, self-dealing or other corrupt mechanisms.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4337,
+          "output_tokens": 399,
+          "requests": 1,
+          "total_tokens": 4736
+        },
+        "article_focus": "Advocacy for legal reform, equal protection and justice for marital rape survivors in Nepal",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article focuses on legal reform and justice for marital rape survivors in Nepal. It describes criminal law, court rulings, sentencing disparities and advocacy for equal treatment, but contains no allegation of abuse of an entrusted role for private gain, bribery, embezzlement, self-dealing or other corrupt mechanisms.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "The urgent need for legal reform, equal protection, and justice for marital rape survivors in Nepal",
+      "url": "https://globalvoices.org/2026/12/28/the-urgent-need-for-legal-reform-equal-protection-and-justice-for-marital-rape-survivors-in-nepal/"
     },
     "9ff06fd68d37c32e2a6bc54eba436f57bcd52f63577de8bc6a3f63b5ed38a3c3": {
       "api_usage": {
@@ -30430,6 +30855,91 @@
       "title": "Liechtenstein Discontinued Investigation into Swiss Banker",
       "url": "https://www.occrp.org/en/news/liechtenstein-discontinued-investigation-into-swiss-banker"
     },
+    "c57c224fa2adaa751deac037113d493137e44a234affe6a5825c281f2124b50d": {
+      "api_usage": {
+        "input_tokens": 3374,
+        "output_tokens": 522,
+        "requests": 1,
+        "total_tokens": 3896
+      },
+      "article_focus": "Reporting on women farmers cultivating threatened Himalayan medicinal plants, conservation efforts and livelihood/land-ownership hurdles",
+      "article_input": {
+        "available_text_chars": 5291,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "49ae6ff3cc1f67613ecee5896b8e2ded78a87151080add8538a24dcd56e4f078",
+        "text_chars": 5291,
+        "truncated": false
+      },
+      "author": "Naina Rao",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-28T19:15:22Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on women cultivating and conserving Himalayan medicinal plants and administrative hurdles (land-certification) but contains no allegation or example of abuse of entrusted power or private gain; it is about conservation, livelihoods and gendered land rights, not corruption.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3374,
+          "output_tokens": 522,
+          "requests": 1,
+          "total_tokens": 3896
+        },
+        "article_focus": "Reporting on women farmers cultivating threatened Himalayan medicinal plants, conservation efforts and livelihood/land-ownership hurdles",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on women cultivating and conserving Himalayan medicinal plants and administrative hurdles (land-certification) but contains no allegation or example of abuse of entrusted power or private gain; it is about conservation, livelihoods and gendered land rights, not corruption.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Women farmers in India revive threatened Himalayan medicinal plants",
+      "url": "https://news.mongabay.com/short-article/2026/12/women-farmers-in-india-revive-threatened-himalayan-medicinal-plants/"
+    },
     "c5b4baa3616cf1420639fff5f75855953ee829cdf3c2e86e627d11e48baca1c7": {
       "api_usage": {
         "input_tokens": 3080,
@@ -34949,6 +35459,91 @@
       "source": "Mongabay",
       "title": "As butterflies sweep Sri Lanka, global study finds expanding ranges linked to climate change",
       "url": "https://news.mongabay.com/2026/11/as-butterflies-sweep-sri-lanka-global-study-finds-expanding-ranges-linked-to-climate-change/"
+    },
+    "dee7ed29ab081f7f60c842a9333813a8e9596e6b599e5c89db0ce1a6bde00e55": {
+      "api_usage": {
+        "input_tokens": 3537,
+        "output_tokens": 344,
+        "requests": 1,
+        "total_tokens": 3881
+      },
+      "article_focus": "Report on citizen-science survey findings showing large-scale decline in flying insects in the U.K. and conservation implications.",
+      "article_input": {
+        "available_text_chars": 5888,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "4e96ad8572eb7ef303243163f20bfa99e4ac188ace34cbc163eada3a1641ea25",
+        "text_chars": 5888,
+        "truncated": false
+      },
+      "author": "Jeremy Hance",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-28T19:15:05Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports scientific survey results on insect declines and conservation, with no allegations of abuse of entrusted power or private gain; no corrupt conduct is described.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3537,
+          "output_tokens": 344,
+          "requests": 1,
+          "total_tokens": 3881
+        },
+        "article_focus": "Report on citizen-science survey findings showing large-scale decline in flying insects in the U.K. and conservation implications.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports scientific survey results on insect declines and conservation, with no allegations of abuse of entrusted power or private gain; no corrupt conduct is described.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Bug splats show large-scale insect decline in the UK",
+      "url": "https://news.mongabay.com/2026/12/bug-splats-show-large-scale-insect-decline-in-the-uk/"
     },
     "df14889c774790d53c7f5bce40cbed403e2480d8f672adcb3e8883ad515928a6": {
       "api_usage": {
@@ -40061,6 +40656,7 @@
     "4701bde88fee159962f3bf2a7fe7cc78f9c9f1d8b19b2d870feb356dcf621031",
     "4713b1827831de6743e94d7d395a7730d9e337b85d0c4f8b4ce4bf926fe07f44",
     "473098c43d99aa6a105ae5a5ee8338443d2b87e747b8b49c42f673548b8b8ba2",
+    "473d869dfa85db3c54e7e284fa293b2a14578471192a064d3cd84c12374bfea6",
     "47647e662d1c7919329474bad62813a42375be0959ccdd24c5724b0433679698",
     "47bb81b3260f54b5084e93ca32ce68ff9f1b25f9e4a6f050ed75d2f3d051aee0",
     "47e8ee10fb17ee419f7ba820445150f188f776aa24f0dc77c5fbbce50bc436e3",
@@ -40228,6 +40824,7 @@
     "775d4042fcf55132e00e9e83f0e35194e9e188f0c36923d3277d098aafcdd6f5",
     "776b4148d2c2cdf3ea107c8af51f0110b8a1f26760aa0cc60896d6f4a5977186",
     "77c9077e14bc68721659a82769f1de9d017fcaa0b1a68796dbd587059d61f54b",
+    "77f5f638909fd848f3ac182a63249321078327d5006c81a35baa6a3df522087e",
     "77fa5a685ef0897feac0bac01712ffd6ff0882bde066bb1afb3807aa30ec755a",
     "78524d1ce41bc2124daa3c1720729f316832b66654307cb55889c6af7ff08436",
     "7893e5556dbb69d34450135b6dc7efe808c3a9de23788b316cf2db843dbbdf5a",
@@ -40275,6 +40872,7 @@
     "842a16a096ac220e28ddd2622d00c7ee26f87d1ba20f55a5ae6f7c9b97b4eb35",
     "844318798f9f4c7a3b89c6ddefc83339d0cf2c1755c0288ea78f676cb6f7b90c",
     "84a50efd1f33cacf204200fa471c5f60725466a8d235893ee23c597aa1fbd4a4",
+    "85ae73182af2deb07de8317aabc1bf8a1533f20a98cc9b458094eea603848091",
     "864b41c73a2b8fc26f6df94cef29625907e6d0fcb126252a62174de08170bdf9",
     "8660fe5e248223642b6f0a727d5357da69d5b7c0fcbc93fee9146dfd28c51f30",
     "8679e87ecab838a4e4762049e6d97acb181f63122514e35b8a9338d1ce7711e1",
@@ -40305,6 +40903,7 @@
     "8cb4f958575d5f565dcc07c6b04e179a6d5d5ef72cbc345f0b9bb40967a5e06c",
     "8cda957b533a3197ae23d4a1bab914a03be28f0efc67b5fe8175f6b13e0dd01e",
     "8ce3f175016c314f04dc9f20b836d0eef427ff6c6d5a86a916410c8cc2599ab4",
+    "8d1e76b3567409f81b0c563df8621ce37e1482bb721929a33a5eb66c1b1e994b",
     "8dc334d37d28c6223b93bd0893c4d5b5f11631b90410b10e9bc5e0bfb073ae1f",
     "8e996ca45f477386f8e9ab2afcf6a684147aa2607ba6c7a029ed0ff166947bcd",
     "8ec20459431eb00c86e74d95b9edef7d9b5a18c1272bebe1782f250927731c8f",
@@ -40368,6 +40967,7 @@
     "9ee569214ccfbfa2c7a1f5ff06b8d14fda5503e8061841d7a2b8faa46efcf91d",
     "9efe7b86b4e57b072e6d2875d4a30a11e648dfa250390ff007436c6a1e2e98dd",
     "9f0b4938742be925e26213b827738b74a07f424b513a836b79f5945659fbb81b",
+    "9fe8480ed6e3dd5122eec0f0b9b9f6436138093d2d208da74b98f82d15750953",
     "9ff06fd68d37c32e2a6bc54eba436f57bcd52f63577de8bc6a3f63b5ed38a3c3",
     "9ffcb854e8accf95e47445974da14afed69957400aa13d292b195bed8a29bad7",
     "a061a626161f44e19159282a60450fd4afc16a4c4df26abd5744bc4cb592efb2",
@@ -40471,6 +41071,7 @@
     "c3177a0bbc886a5afd1c136b0f3c4622da8a6ec265e2839a998b65783f429424",
     "c4e6055ff8aabf399e5b72e1f9a85831f071de786f456b92ff5c634e9b4cb0d7",
     "c50075cedfde695cd7af73e2b5e26545d056d3a831c8f8c54f10cb16265db5da",
+    "c57c224fa2adaa751deac037113d493137e44a234affe6a5825c281f2124b50d",
     "c5b4baa3616cf1420639fff5f75855953ee829cdf3c2e86e627d11e48baca1c7",
     "c5be85373b075d7e55dbba834558df2f88fd94ee2dc36155b3a1583e6ee706eb",
     "c67c013213da08e453b535885d6c1d306e1540e42bad38789414f53850d85089",
@@ -40557,6 +41158,7 @@
     "de32183e0b8a187c3dc41edc31791dccb42e6b6503e165db6bcbb891117d16e3",
     "de7a8aeddb5af25dd6dd756b982fd75ef35010b2becd7c3fc4b5db489b348ed2",
     "decbbfa10e0cbb2d2ceac50209a6e813eaa58a7aff86c75fda1acb69ba491b49",
+    "dee7ed29ab081f7f60c842a9333813a8e9596e6b599e5c89db0ce1a6bde00e55",
     "df14889c774790d53c7f5bce40cbed403e2480d8f672adcb3e8883ad515928a6",
     "df192183f462439a7f1af7b976f69cf540cdad83391767df69eb6498c2d35a74",
     "df8f9b3c859cf0904bb1c615275999c05f9e6a1445012bb0363ed655c2c073a7",
