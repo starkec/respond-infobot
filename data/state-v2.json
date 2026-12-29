@@ -8211,6 +8211,91 @@
       "title": "Bhutan wins $1.3m Earthshot Prize for maintaining 70% forest cover",
       "url": "https://news.mongabay.com/short-article/2026/11/bhutan-wins-1-3m-earthshot-prize-for-maintaining-70-forest-cover/"
     },
+    "38b4844c2a9c7fdd18ebe410afae613a31308f8157e3fbfb1c2c92fa889c7acb": {
+      "api_usage": {
+        "input_tokens": 2383,
+        "output_tokens": 338,
+        "requests": 1,
+        "total_tokens": 2721
+      },
+      "article_focus": "other",
+      "article_input": {
+        "available_text_chars": 1903,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "123c98458fceb37b7f0f890ecc4337f69fdf20c2a4e7693bcd3cc2ce9da08f18",
+        "text_chars": 1903,
+        "truncated": false
+      },
+      "author": "Mike DiGirolamo",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-29T18:06:23Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article body contains only headings, navigation and meta text without any reporting or analysis of corrupt conduct; no entrusted-role misuse or improper benefit is described.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2383,
+          "output_tokens": 338,
+          "requests": 1,
+          "total_tokens": 2721
+        },
+        "article_focus": "other",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article body contains only headings, navigation and meta text without any reporting or analysis of corrupt conduct; no entrusted-role misuse or improper benefit is described.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "The EUDR is set to commence. Here\u2019s what it will do.",
+      "url": "https://news.mongabay.com/podcast/2026/12/the-eudr-is-set-to-commence-heres-what-it-will-do/"
+    },
     "39c25a7b0bdd3156d48f13060e59e442c2232c69eb9e9825a1facf085ac30544": {
       "api_usage": {
         "input_tokens": 3999,
@@ -11023,6 +11108,91 @@
       "source": "Mongabay",
       "title": "The hazy supply chain behind Chiang Mai\u2019s smoke season",
       "url": "https://news.mongabay.com/2026/12/can-anyone-trace-thailands-corn-a-hazy-supply-chain-undercuts-efforts-to-end-smoke-season/"
+    },
+    "4bbf95996f8546af1f7dc2de86dfefb0ed5d6ed863607cbd487d6f798e1fa321": {
+      "api_usage": {
+        "input_tokens": 6379,
+        "output_tokens": 461,
+        "requests": 1,
+        "total_tokens": 6840
+      },
+      "article_focus": "Report on social and environmental impacts of proposed offshore wind projects and concerns about community consultation and local livelihoods",
+      "article_input": {
+        "available_text_chars": 15559,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "b8d7f11ecff4cf50b0f5ec97d8f27da0f13f855f33fa30e5e4d4a761a3879eed",
+        "text_chars": 15559,
+        "truncated": false
+      },
+      "author": "Lobato Felizola",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-29T18:05:55Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports social and environmental concerns about offshore wind and inadequate consultations, but does not allege a concrete abuse of an entrusted role linked to private gain (bribery, embezzlement, self-dealing or favoritism). The text describes token consultation and regulatory tactics but stops short of a specific corrupt mechanism or improper benefit tied to misuse of authority.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6379,
+          "output_tokens": 461,
+          "requests": 1,
+          "total_tokens": 6840
+        },
+        "article_focus": "Report on social and environmental impacts of proposed offshore wind projects and concerns about community consultation and local livelihoods",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports social and environmental concerns about offshore wind and inadequate consultations, but does not allege a concrete abuse of an entrusted role linked to private gain (bribery, embezzlement, self-dealing or favoritism). The text describes token consultation and regulatory tactics but stops short of a specific corrupt mechanism or improper benefit tied to misuse of authority.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Brazil\u2019s offshore wind push raises concerns for traditional fishing communities",
+      "url": "https://news.mongabay.com/2026/12/brazils-offshore-wind-push-raises-concerns-for-traditional-fishing-communities/"
     },
     "4bc6af3ca71817f02dddaed5bedacdbaf8dd53c0ab1904d1e7e41782c10e1808": {
       "api_usage": {
@@ -27069,6 +27239,91 @@
       "title": "Ghana could earn millions from verified reductions in deforestation",
       "url": "https://news.mongabay.com/short-article/2026/12/ghana-could-earn-millions-from-verified-reductions-in-deforestation/"
     },
+    "a2ba7f4de22f3e96b8d27c164445654d4437fbf9e31f07eefd7d2bd9d3aead9f": {
+      "api_usage": {
+        "input_tokens": 6771,
+        "output_tokens": 490,
+        "requests": 1,
+        "total_tokens": 7261
+      },
+      "article_focus": "Report on mining project impacts, land acquisition practices, and governance gaps (not primarily an expos\u00e9 of corruption)",
+      "article_input": {
+        "available_text_chars": 16966,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "7e4b6364ca0dadec1e63b26c3a8773847c3fde929719abc921b822a074af1bf1",
+        "text_chars": 16966,
+        "truncated": false
+      },
+      "author": "Victoria Schneider",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-29T18:06:08Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article documents disputed land acquisition and allegations that a mining company pressured farmers, but does not establish abuse of an entrusted public or fiduciary role nor a linked private gain by an entrusted actor. It reports potential harms and governance gaps rather than a concrete corrupt misuse of entrusted power.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6771,
+          "output_tokens": 490,
+          "requests": 1,
+          "total_tokens": 7261
+        },
+        "article_focus": "Report on mining project impacts, land acquisition practices, and governance gaps (not primarily an expos\u00e9 of corruption)",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article documents disputed land acquisition and allegations that a mining company pressured farmers, but does not establish abuse of an entrusted public or fiduciary role nor a linked private gain by an entrusted actor. It reports potential harms and governance gaps rather than a concrete corrupt misuse of entrusted power.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "US firm\u2019s copper ambitions put Zambian farmers in the path of a major new mine",
+      "url": "https://news.mongabay.com/2026/12/us-firms-copper-ambitions-put-zambian-farmers-in-the-path-of-a-major-new-mine/"
+    },
     "a314e806031123efeae5287716ce4c63509c3aadda55a87f2d0402bc251053e9": {
       "api_usage": {
         "input_tokens": 3009,
@@ -28666,6 +28921,91 @@
       "title": "Better data can help restore Himalayan ecosystems & prepare for climate risks (commentary)",
       "url": "https://news.mongabay.com/2026/11/better-data-can-help-restore-himalayan-ecosystems-prepare-for-climate-risks-commentary/"
     },
+    "b02656f06ecceb339a61b7f918de935111797eee6158a9be0ef9e4558a9f4a4f": {
+      "api_usage": {
+        "input_tokens": 6630,
+        "output_tokens": 656,
+        "requests": 1,
+        "total_tokens": 7286
+      },
+      "article_focus": "Overview of 2026 Amazon trends: political changes, deforestation data, environmental threats (El Ni\u00f1o, mining, mercury, fires), infrastructure and policy risks for 2027.",
+      "article_input": {
+        "available_text_chars": 16702,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "c1c684614f21c9bb59ef4f39a0b0bb13903990252e99a8ba845b3b8a3cf70fc2",
+        "text_chars": 16702,
+        "truncated": false
+      },
+      "author": "Alexandre de SantiLucas Berti",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-29T18:06:19Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports political shifts, environmental threats and illegal mining impacts but does not allege a concrete abuse of an entrusted role for private gain (no specific self-dealing, bribery, embezzlement or diverted entrusted assets tied to an official or fiduciary duty is described). Corruption as defined is not the article's main explanatory mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6630,
+          "output_tokens": 656,
+          "requests": 1,
+          "total_tokens": 7286
+        },
+        "article_focus": "Overview of 2026 Amazon trends: political changes, deforestation data, environmental threats (El Ni\u00f1o, mining, mercury, fires), infrastructure and policy risks for 2027.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports political shifts, environmental threats and illegal mining impacts but does not allege a concrete abuse of an entrusted role for private gain (no specific self-dealing, bribery, embezzlement or diverted entrusted assets tied to an official or fiduciary duty is described). Corruption as defined is not the article's main explanatory mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "The Amazon in 2027: Rainforest dodges right-wing sweep, but El Ni\u00f1o and mining loom",
+      "url": "https://news.mongabay.com/2026/12/the-amazon-in-2027-rainforest-dodges-right-wing-sweep-but-el-nino-and-mining-loom/"
+    },
     "b065b0e9a9c9524a2651a402911386b02d9588e658f8b69f53d29bc653047791": {
       "api_usage": {
         "input_tokens": 5320,
@@ -30244,6 +30584,91 @@
       "source": "Mongabay",
       "title": "Rising preterm births in Bangladesh linked to extreme heat, research suggests",
       "url": "https://news.mongabay.com/2026/11/rising-preterm-births-in-bangladesh-linked-to-extreme-heat-research-suggests/"
+    },
+    "ba2db02417a4b9d5b9973eb6fbb7690177df312ac3a80736cbe1207549a878b3": {
+      "api_usage": {
+        "input_tokens": 4502,
+        "output_tokens": 266,
+        "requests": 1,
+        "total_tokens": 4768
+      },
+      "article_focus": "species status and conservation measures",
+      "article_input": {
+        "available_text_chars": 9222,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "b68543409d95cbe9b56a3cef1e5af0a7248f23fc167f3a76555223d14280a327",
+        "text_chars": 9222,
+        "truncated": false
+      },
+      "author": "Sean Mowbray",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-29T18:05:59Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is a conservation report about fishing cat populations, threats and conservation measures. It does not allege misuse of entrusted power or any corrupt mechanism or private benefit linked to such misuse.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4502,
+          "output_tokens": 266,
+          "requests": 1,
+          "total_tokens": 4768
+        },
+        "article_focus": "species status and conservation measures",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is a conservation report about fishing cat populations, threats and conservation measures. It does not allege misuse of entrusted power or any corrupt mechanism or private benefit linked to such misuse.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Cambodia\u2019s fishing cats are in critical condition but \u2018not all hope is lost\u2019",
+      "url": "https://news.mongabay.com/2026/12/cambodias-fishing-cats-are-in-critical-condition-but-not-all-hope-is-lost/"
     },
     "bc1c5767fa50effee15933b9762c3fc0a4e6099e803c6a2a14b433295bfdf0e2": {
       "api_usage": {
@@ -38225,6 +38650,91 @@
       "title": "And then there were no railway lines left",
       "url": "https://www.europeandatajournalism.eu/cp_data_news/and-then-there-were-no-railway-lines-left/"
     },
+    "e959cbcb3e08a40398cea1440bbfd05a8a4af403a6c06381a3de18bec57574b9": {
+      "api_usage": {
+        "input_tokens": 6614,
+        "output_tokens": 455,
+        "requests": 1,
+        "total_tokens": 7069
+      },
+      "article_focus": "environmental and social impacts of deepening the Paran\u00e1 waterway and the concession process",
+      "article_input": {
+        "available_text_chars": 15858,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "18e1663e69fff2517d33ecb626a51f1cabae4f96d6adb279573d8387d228f441",
+        "text_chars": 15858,
+        "truncated": false
+      },
+      "author": "Ella Fern\u00e1ndez",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-29T18:06:13Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "other_explicit_corrupt_abuse",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports environmental and social impacts of a 25-year concession and possible procedural failures (missing studies) but does not allege or document an abuse of entrusted power linked to private gain (bribe, self-dealing, embezzlement or rigged procurement). Insufficient evidence of corruption under the strict definition.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6614,
+          "output_tokens": 455,
+          "requests": 1,
+          "total_tokens": 7069
+        },
+        "article_focus": "environmental and social impacts of deepening the Paran\u00e1 waterway and the concession process",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "other_explicit_corrupt_abuse",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports environmental and social impacts of a 25-year concession and possible procedural failures (missing studies) but does not allege or document an abuse of entrusted power linked to private gain (bribe, self-dealing, embezzlement or rigged procurement). Insufficient evidence of corruption under the strict definition.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "As Argentina deepens Paran\u00e1 waterway, fishers fear losing their livelihoods",
+      "url": "https://news.mongabay.com/2026/12/as-argentina-deepens-parana-waterway-fishers-fear-losing-their-livelihoods/"
+    },
     "e99f155d16db74e86ecf04558fc0357d496b3926434add621d8c0d9bd3545ff0": {
       "api_usage": {
         "input_tokens": 6888,
@@ -38754,6 +39264,91 @@
       "source": "Mongabay",
       "title": "Where family foundations can help marine conservation",
       "url": "https://news.mongabay.com/2026/11/where-family-foundations-can-help-marine-conservation/"
+    },
+    "ea7af52955ecd7ae4cfecc82b51cae1b0ef5901a694c6c4937a8736ec5d43407": {
+      "api_usage": {
+        "input_tokens": 6314,
+        "output_tokens": 333,
+        "requests": 1,
+        "total_tokens": 6647
+      },
+      "article_focus": "Describe and report on a research project using AI and bioacoustics to monitor Pantanal biodiversity and build trust with ranchers.",
+      "article_input": {
+        "available_text_chars": 14987,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "12121b979cb82d9e8b7d5660d0ba62ada9cef6d87a56a621e1ce193869f8d748",
+        "text_chars": 14987,
+        "truncated": false
+      },
+      "author": "Maxwell Radwin",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-29T18:05:50Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article describes an AI bioacoustics research project and landowner trust issues; it does not allege misuse of entrusted power for private gain or any concrete corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 6314,
+          "output_tokens": 333,
+          "requests": 1,
+          "total_tokens": 6647
+        },
+        "article_focus": "Describe and report on a research project using AI and bioacoustics to monitor Pantanal biodiversity and build trust with ranchers.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article describes an AI bioacoustics research project and landowner trust issues; it does not allege misuse of entrusted power for private gain or any concrete corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "An AI listening network could reveal how climate change is affecting Pantanal wildlife",
+      "url": "https://news.mongabay.com/2026/12/an-ai-listening-network-could-reveal-how-climate-change-is-affecting-pantanal-wildlife/"
     },
     "ea981252a38f353875500959ba2ee6c387c3b99e93528506fc195a0e19c38a51": {
       "api_usage": {
@@ -40206,6 +40801,91 @@
       "title": "Tiny Colorado shrew is the first new US land mammal named in 88 years",
       "url": "https://news.mongabay.com/2026/12/tiny-colorado-shrew-is-the-first-new-us-land-mammal-named-in-88-years/"
     },
+    "f593c68077758045061ea9291a42d2f66b857749d8af0fa161e2b7f573f3d933": {
+      "api_usage": {
+        "input_tokens": 8780,
+        "output_tokens": 296,
+        "requests": 1,
+        "total_tokens": 9076
+      },
+      "article_focus": "Analysis of regulatory and market responses to deforestation and the EU Deforestation Regulation (EUDR)",
+      "article_input": {
+        "available_text_chars": 32758,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "ddc717f7fecfd195babe22ab61ca966c804c81f0f63f4c487e046016800ec2d6",
+        "text_chars": 24000,
+        "truncated": true
+      },
+      "author": "Andrew W. LehrenElis\u00e2ngela Mendon\u00e7a",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-29T18:06:03Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article discusses EU deforestation regulation, market impacts, enforcement and international policy responses; it does not allege or describe misuse of an entrusted role for private gain or any specific corrupt mechanism.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 8780,
+          "output_tokens": 296,
+          "requests": 1,
+          "total_tokens": 9076
+        },
+        "article_focus": "Analysis of regulatory and market responses to deforestation and the EU Deforestation Regulation (EUDR)",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article discusses EU deforestation regulation, market impacts, enforcement and international policy responses; it does not allege or describe misuse of an entrusted role for private gain or any specific corrupt mechanism.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Europe is closing its doors to deforestation. Whether the world can catch up remains unclear",
+      "url": "https://news.mongabay.com/2026/12/europe-is-closing-its-doors-to-deforestation-whether-the-world-can-catch-up-remains-unclear/"
+    },
     "f5cfcc5fc7b7d737acd754d3ce868147e8c7f84998faf617379baa979d3e883e": {
       "api_usage": {
         "input_tokens": 3291,
@@ -41584,6 +42264,7 @@
     "36d0c2e60ff4677ce714baef2e098c32f606c5f75535f616e738aa4a940885c5",
     "36e62b61f7d4ed272e85bf963966107f56f39b4d8f1b489b83fd664c4602bfad",
     "381616738a845d909ac2607a88ca69c9ef36c511c16b656d57be342e21ed5e81",
+    "38b4844c2a9c7fdd18ebe410afae613a31308f8157e3fbfb1c2c92fa889c7acb",
     "39c25a7b0bdd3156d48f13060e59e442c2232c69eb9e9825a1facf085ac30544",
     "39e6b6eec3bcca0a5625309ca0913ea27a69f159d2ddd36cf88a7b222ff45dd8",
     "3a1c6210703ea550ec5c4177d02deaf4bf9c7f740d83ad5ade4ce154312c1aa3",
@@ -41644,6 +42325,7 @@
     "4b6b247e3a5099a87ef4d881ea69537354c41699dc9e2e71171d91a74a9c7bea",
     "4b8fe29f0230dec426b0e4b4fb209816a793e9ee88bebf0e2052d69b794cd708",
     "4ba1eb754f20c60ea48962a85298f20e5d220fa1da312764337e6f23804c7681",
+    "4bbf95996f8546af1f7dc2de86dfefb0ed5d6ed863607cbd487d6f798e1fa321",
     "4bc6af3ca71817f02dddaed5bedacdbaf8dd53c0ab1904d1e7e41782c10e1808",
     "4c7b67df2094b0a5d30845a71e6d17d4a606e8ab3597fcb1594b11dc1390319d",
     "4c8c54bffa8d3402b43a2cd4e375a94d8f7eb33322f994f476e10e7c839d10d7",
@@ -41946,6 +42628,7 @@
     "a26e383d5e466f57111ac61c4b918ba5cc55b1e70ae4abab2ad741a47aa0a800",
     "a284a2a36a0551751e333beb9fd0c3d9e207da5505804634a3de2b9e920dc2ed",
     "a2a5b34566913c099164fe479da2ff195dab2851fd3a55fea934075e76b5f9f5",
+    "a2ba7f4de22f3e96b8d27c164445654d4437fbf9e31f07eefd7d2bd9d3aead9f",
     "a314e806031123efeae5287716ce4c63509c3aadda55a87f2d0402bc251053e9",
     "a368545cc94846e126159f5383cdd5a846a7da10e70bdc449d29fbcacf8a26ee",
     "a37f6a59e7ef68bddb31dfeae5606edfaf835d130b4b5c9941da403de6428582",
@@ -41978,6 +42661,7 @@
     "af4f0acdb11b7fd630130f5d3338cbe47b8e552171cf0071eafc24e13ca4b2ee",
     "af602226ea1fccefa3867a4e8254b132434a4c16ab17ad6d11c9b4ef0e1b2279",
     "af641c7c2570a5196954388e0bf6c05ac75ba5fc5af7d0abcee232c8fcf0d306",
+    "b02656f06ecceb339a61b7f918de935111797eee6158a9be0ef9e4558a9f4a4f",
     "b065b0e9a9c9524a2651a402911386b02d9588e658f8b69f53d29bc653047791",
     "b0eb0e2c25f0806c6b8c15094a7d68a9602e8169e82184a3b7e64e8412f3c3a7",
     "b1857d4ba9390038c999ba18b4047d1cf6995884a66209f6f439167ba7347a64",
@@ -42009,6 +42693,7 @@
     "b9d57f9e6629bbadae44d88f691d871d43ebbc10b047c1a0a364d6dfb4296719",
     "ba27c230c1ee122b9f3b242285b6a72e1de6b69766cbf871981df89f8a574dca",
     "ba2c5537be419ede2417146dcee35157f447dec87c2e51ae3eb0e060c0428290",
+    "ba2db02417a4b9d5b9973eb6fbb7690177df312ac3a80736cbe1207549a878b3",
     "bc1b2cbae2aca30271f874edc4ebbcdd5a4dce6cb0c990e31454b300449ced0d",
     "bc1c5767fa50effee15933b9762c3fc0a4e6099e803c6a2a14b433295bfdf0e2",
     "bcd8cd77ac37aceec78daca5d2c51d06593f995b7e3a532c2857da9d2fefa4bc",
@@ -42165,12 +42850,14 @@
     "e83f386a00584013c89a5b33b4cdad96786f110307887194b5cfa5242d933ae3",
     "e9134299ff2d0ac61525b25c07def8de19fed1357eafbb008d78726180749817",
     "e93629b93a2b0cb382bd8a8f41a23dcb588c3ad384a36ccf4d660f158907593a",
+    "e959cbcb3e08a40398cea1440bbfd05a8a4af403a6c06381a3de18bec57574b9",
     "e99f155d16db74e86ecf04558fc0357d496b3926434add621d8c0d9bd3545ff0",
     "e9b4a61357576b6cf0a2a537c78fc257338e373c70294fd4ff1e850288f8df4a",
     "e9c5fcd1ff80945bafd827987ac386220ac24b6be00d3a3642c2eed656e712a4",
     "e9d7945395b4758c6fecff516f2fcba47edd58299a46a1d98bfb4fa2e679e551",
     "ea0623a6d8134f8d83571241ac5d85e232510be395b60bd3e4e84e26c77c1e6f",
     "ea686289a6df11233af0dd5e3cc485017f39056f5951db9ead5b8363270ac6fd",
+    "ea7af52955ecd7ae4cfecc82b51cae1b0ef5901a694c6c4937a8736ec5d43407",
     "ea981252a38f353875500959ba2ee6c387c3b99e93528506fc195a0e19c38a51",
     "eaa03c31387a48c0838df980db17562873b3adc6047b7125affc9734c39e8360",
     "eac99368c67d65b9d1cd61e3930725675e482d615bf3202b6aff54a9150f905e",
@@ -42200,6 +42887,7 @@
     "f4add6a1046785d23497b31873f5089736bdad64676749782a681d462b14d319",
     "f508cf4fffdd4f0cd9d5a5e5eba43055d59a80d680d62b776232e04c181e0da6",
     "f522985ab89ca730ceed793a1ed161464cce664afca869af94067ed0ba0cc052",
+    "f593c68077758045061ea9291a42d2f66b857749d8af0fa161e2b7f573f3d933",
     "f5cfcc5fc7b7d737acd754d3ce868147e8c7f84998faf617379baa979d3e883e",
     "f5d347b1cecaec1e949d925ff9baac9f15999259747c50ad708bd3f2cde4f428",
     "f67e25f5cf95b35d17b2022ce960c81af0dbef5591e5947e9cb44ddd2afe218b",
