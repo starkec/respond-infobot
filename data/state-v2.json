@@ -5,90 +5,90 @@
       {
         "api_usage": {
           "input_tokens": 3970,
-          "output_tokens": 2455,
+          "output_tokens": 2498,
           "requests": 2,
-          "total_tokens": 6425
+          "total_tokens": 6468
         },
         "case": "public_kickbacks",
         "decision": "publish",
         "expected": "publish",
-        "reason": "Prosecutors allege the mayor, who was responsible for awarding contracts, steered procurement to a supplier in exchange for payments traced to her personal account and a shell company she controlled. The article's main purpose is reporting this corruption investigation; the text supports abuse, private gain and substantive coverage.",
+        "reason": "The article directly reports prosecutors alleging a mayor abused her procurement authority by steering contracts in exchange for payments into her account/a shell company. The piece names the entrusted role, the alleged misuse and the private benefit (kickbacks), and is substantive reporting on a corruption investigation.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 3968,
-          "output_tokens": 2655,
+          "output_tokens": 3190,
           "requests": 2,
-          "total_tokens": 6623
+          "total_tokens": 7158
         },
         "case": "private_embezzlement",
         "decision": "publish",
         "expected": "publish",
-        "reason": "The article reports a concrete allegation that a company treasurer, entrusted with staff pension assets, secretly transferred those assets to his own investment company and concealed the transactions for personal enrichment (passages 1\u20132). This meets abuse of entrusted power, private gain, and is substantive corruption reporting.",
+        "reason": "Article reports investigators' allegation that a private company treasurer diverted staff pension assets to his own investment company and concealed the transfers for personal enrichment. The text establishes entrusted role, concrete improper benefit, and the story's main focus is the alleged embezzlement.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 1854,
-          "output_tokens": 428,
+          "output_tokens": 348,
           "requests": 1,
-          "total_tokens": 2282
+          "total_tokens": 2202
         },
         "case": "foreign_disinformation",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article is about foreign-state disinformation and volunteers teaching media literacy; it expressly reports no bribery, diverted resources, self-dealing or illicit financing. No abuse of an entrusted role or private gain is alleged, and corruption is not the article's focus.",
+        "reason": "Article focuses on volunteers teaching media literacy and explicitly states there is no reported bribery, embezzlement, self-dealing or illicit financing; no abuse of entrusted power or private gain is alleged.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1857,
-          "output_tokens": 343,
+          "output_tokens": 476,
           "requests": 1,
-          "total_tokens": 2200
+          "total_tokens": 2333
         },
         "case": "industrial_subsidies",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article describes state bank financing under industrial policy and notes competition probes into subsidies; it does not allege misuse of entrusted power or private gain, and explicitly denies self-dealing or kickbacks. Thus it is not a corruption report under the supplied text.",
+        "reason": "Article reports state-bank financing as industrial policy and a competition inquiry about subsidies; it does not allege abuse of entrusted power or an improper private benefit (no bribery, self-dealing or diversion). Coverage is about industrial policy/competition, not a concrete corruption case.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1862,
-          "output_tokens": 387,
+          "output_tokens": 407,
           "requests": 1,
-          "total_tokens": 2249
+          "total_tokens": 2269
         },
         "case": "harmful_business",
         "decision": "skip",
         "expected": "skip",
-        "reason": "The article documents moderation failures and revenue from harmful content but explicitly states there is no bribery, embezzlement, self-dealing or misuse of delegated authority; it does not describe abuse of entrusted power for private gain.",
+        "reason": "Article reports negligent content moderation and revenue from harmful content but explicitly states no bribery, embezzlement, self-dealing or misuse of delegated authority; it does not allege abuse of entrusted power for private gain.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1889,
-          "output_tokens": 750,
+          "output_tokens": 623,
           "requests": 1,
-          "total_tokens": 2639
+          "total_tokens": 2512
         },
         "case": "illustrative_anecdote",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article is an opinion piece advocating journalism funding; corruption is mentioned only as an illustrative past case and is not the article's main focus, so it does not meet substantive-corruption-coverage.",
+        "reason": "The piece is a commentary advocating funding for journalism; it only briefly cites an old, illustrative conviction and contains no substantive reporting or analysis of a concrete corrupt scheme tied to entrusted roles and improper benefit in this article. Corruption is not the article's main focus.",
         "status": "passed",
         "verified": false
       }
     ],
     "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "prompt_delivery": [
       {
         "model": "gpt-5-mini",
@@ -1952,6 +1952,91 @@
       "source": "Mongabay",
       "title": "As incidents spike, Sri Lanka identifies 17 tuskers considered at high risk",
       "url": "https://news.mongabay.com/2026/11/as-incidents-spike-sri-lanka-identifies-17-tuskers-considered-at-high-risk/"
+    },
+    "0fb54591cfed6fe7b40be5815189c5dfcfb3397bdf456ecb1fae85c2048e2231": {
+      "api_usage": {
+        "input_tokens": 2537,
+        "output_tokens": 318,
+        "requests": 1,
+        "total_tokens": 2855
+      },
+      "article_focus": "conservation storytelling / field reporting",
+      "article_input": {
+        "available_text_chars": 2490,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "ae1ee4090ef8ed249e52a5a80332723eb2d8e222d1bbe167494a8dc8f92bc367",
+        "text_chars": 2490,
+        "truncated": false
+      },
+      "author": "Izzy Sasada",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-29T02:31:55Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article is about conservation storytelling and field reporting; it does not allege or analyze any abuse of entrusted power or corrupt benefit. No passages establish a corruption case or the required criteria.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2537,
+          "output_tokens": 318,
+          "requests": 1,
+          "total_tokens": 2855
+        },
+        "article_focus": "conservation storytelling / field reporting",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article is about conservation storytelling and field reporting; it does not allege or analyze any abuse of entrusted power or corrupt benefit. No passages establish a corruption case or the required criteria.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Conservation storytelling: lessons from the field",
+      "url": "https://news.mongabay.com/short-article/2026/12/conservation-storytelling-lessons-from-the-field/"
     },
     "0fe33d20dee219f95c54cffa247db5233d3b1f3f33c2c79a88f2f5960e0c26e4": {
       "api_usage": {
@@ -28130,6 +28215,91 @@
       "title": "To reduce illegal fishing, get small scale fishers on board (commentary)",
       "url": "https://news.mongabay.com/2026/12/to-reduce-illegal-fishing-get-small-scale-fishers-on-board-commentary/"
     },
+    "b0eb0e2c25f0806c6b8c15094a7d68a9602e8169e82184a3b7e64e8412f3c3a7": {
+      "api_usage": {
+        "input_tokens": 5347,
+        "output_tokens": 341,
+        "requests": 1,
+        "total_tokens": 5688
+      },
+      "article_focus": "year-end roundup of Mongabay's most-read stories in 2026",
+      "article_input": {
+        "available_text_chars": 11687,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "edc8882bee6b62b44b4560b1a0506879e71e5ebd409ff0dc070b3c6a88ee2c8e",
+        "text_chars": 11687,
+        "truncated": false
+      },
+      "author": "Rhett Ayers Butler",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-29T02:32:03Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is a year-end list of most-read stories and does not report or analyze any concrete abuse of entrusted power for private gain; mentions of seizures and enforcement are descriptive but not allegations of corruption.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5347,
+          "output_tokens": 341,
+          "requests": 1,
+          "total_tokens": 5688
+        },
+        "article_focus": "year-end roundup of Mongabay's most-read stories in 2026",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is a year-end list of most-read stories and does not report or analyze any concrete abuse of entrusted power for private gain; mentions of seizures and enforcement are descriptive but not allegations of corruption.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Mongabay\u2019s 10 most-read stories of 2026",
+      "url": "https://news.mongabay.com/2026/12/mongabays-10-most-read-stories-of-2026/"
+    },
     "b1857d4ba9390038c999ba18b4047d1cf6995884a66209f6f439167ba7347a64": {
       "api_usage": {
         "input_tokens": 2837,
@@ -28848,6 +29018,91 @@
       "source": "Global Voices",
       "title": "Capital flows while people are sidelined in China\u2013Africa cooperation",
       "url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation/"
+    },
+    "b8e7fb5a863104219db3ec195046dbbb48a2a2689bb7d61a443f1e1fd5c0f0b4": {
+      "api_usage": {
+        "input_tokens": 5724,
+        "output_tokens": 375,
+        "requests": 1,
+        "total_tokens": 6099
+      },
+      "article_focus": "Report on community-led conservation wins and local livelihood strategies across Southeast Asia in 2026",
+      "article_input": {
+        "available_text_chars": 14017,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "65c7b8e5729ae9450e920adfc23f639e87393c0cb17e4adcfcd3b0be3c75276e",
+        "text_chars": 14017,
+        "truncated": false
+      },
+      "author": "Carolyn Cowan",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-29T02:31:59Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports community-led conservation successes and livelihoods; it contains no allegations or descriptions of abuse of entrusted power, private gain tied to that abuse, or an investigation/pattern of corruption. Therefore it does not meet the strict corruption criteria.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5724,
+          "output_tokens": 375,
+          "requests": 1,
+          "total_tokens": 6099
+        },
+        "article_focus": "Report on community-led conservation wins and local livelihood strategies across Southeast Asia in 2026",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports community-led conservation successes and livelihoods; it contains no allegations or descriptions of abuse of entrusted power, private gain tied to that abuse, or an investigation/pattern of corruption. Therefore it does not meet the strict corruption criteria.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "From ex-poachers to fishers, local communities led Southeast Asia\u2019s conservation wins in 2026",
+      "url": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/"
     },
     "b8fa89c4a3b8a1b9ad30dda388a19c4aecdc4959305902c50faf47e094e99a2e": {
       "api_usage": {
@@ -40410,7 +40665,7 @@
     "https://news.mongabay.com/feed/",
     "https://globalvoices.org/feed/"
   ],
-  "last_checked_date": "2026-12-28",
+  "last_checked_date": "2026-12-29",
   "posted": {
     "16e73a92b8a802615bd3d0ab9c516ba39414e9184fa260e4f35cae472af1f69b": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3httumewek2n3",
     "19a6405497ffa177fea960322890e021655b0a61a46ab792dbc15185248e59dd": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3ndm2emfzzcfr",
@@ -40493,6 +40748,7 @@
     "0f6ef09efb3ed9cc799b871c2d559fc8f2b593d4b102195a2a6a0e817bdb826f",
     "0f75511590469791aded30a5e408f04f519cbb1b81e2e83c75043c58628ff343",
     "0f97381b848f020e989af3bb68ac6b91dd7027fbbdfec103392989b937e946e1",
+    "0fb54591cfed6fe7b40be5815189c5dfcfb3397bdf456ecb1fae85c2048e2231",
     "0fe33d20dee219f95c54cffa247db5233d3b1f3f33c2c79a88f2f5960e0c26e4",
     "101573aa09b177a1f82cff3f2c62e587a839f6bb16c985ff2a91289f0d55182d",
     "101658e83cbc015a03028661381754d15a95fc2a0311235cdf0ac852243d780b",
@@ -41011,6 +41267,7 @@
     "af602226ea1fccefa3867a4e8254b132434a4c16ab17ad6d11c9b4ef0e1b2279",
     "af641c7c2570a5196954388e0bf6c05ac75ba5fc5af7d0abcee232c8fcf0d306",
     "b065b0e9a9c9524a2651a402911386b02d9588e658f8b69f53d29bc653047791",
+    "b0eb0e2c25f0806c6b8c15094a7d68a9602e8169e82184a3b7e64e8412f3c3a7",
     "b1857d4ba9390038c999ba18b4047d1cf6995884a66209f6f439167ba7347a64",
     "b1ccdbee0bd013167625f319dd658daa481aeea643bf63265a01fef1f31c5ee8",
     "b2630c6c7fc2b35ce8a2fb8d4371ae6020234b077059af7be6a26265ff3627e4",
@@ -41028,6 +41285,7 @@
     "b7b56bab430c463403384885b5b210cb15989e33394dfb575b129d4eabb0d8da",
     "b7edb3d5bd1bb403514de52b8ac92ddb1d414530cc92b16d023d8ba106d78c2d",
     "b8850b9424f6121a0cac966f89cb1139651245804414e5a02abc6705332ceff8",
+    "b8e7fb5a863104219db3ec195046dbbb48a2a2689bb7d61a443f1e1fd5c0f0b4",
     "b8fa89c4a3b8a1b9ad30dda388a19c4aecdc4959305902c50faf47e094e99a2e",
     "b9682fef22139c9a4a12e451d5419cd1edf8cb042056e3054258a512e212b2bc",
     "b96f041802647561deda31f353a5c56e50eb821d20d539cf1271e9e56110aa3a",
