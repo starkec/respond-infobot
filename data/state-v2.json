@@ -487,6 +487,91 @@
       "title": "While Russia tries to manipulate information, local civil society is teaching Armenians media literacy",
       "url": "https://globalvoices.org/2026/11/13/while-russia-tries-to-manipulate-information-local-civil-society-is-teaching-armenians-media-literacy/"
     },
+    "02449091ec95e67e928efe1926847b0dbf5396dc808128c35a34b2d25ca6037e": {
+      "api_usage": {
+        "input_tokens": 3286,
+        "output_tokens": 427,
+        "requests": 1,
+        "total_tokens": 3713
+      },
+      "article_focus": "Report on community and environmental opposition to a planned offshore LNG/F SRU project near Bali and its potential impacts",
+      "article_input": {
+        "available_text_chars": 5024,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "8ef2094c1742c2b6b574e35da670804b63c254a6ad876690ee437121d71d7c03",
+        "text_chars": 5024,
+        "truncated": false
+      },
+      "author": "Naina Rao",
+      "autonomous_exclusion": true,
+      "benefit_type": "ordinary_policy_or_business_benefit",
+      "checked_at": "2026-12-29T10:04:59Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "general_corporate_harm_or_negligence",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article reports community and environmental opposition to a proposed offshore LNG terminal; it contains no allegation or indication that entrusted power was abused for private gain or any corrupt mechanism. Thus it does not meet the corruption criteria.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3286,
+          "output_tokens": 427,
+          "requests": 1,
+          "total_tokens": 3713
+        },
+        "article_focus": "Report on community and environmental opposition to a planned offshore LNG/F SRU project near Bali and its potential impacts",
+        "benefit_type": "ordinary_policy_or_business_benefit",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "general_corporate_harm_or_negligence",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article reports community and environmental opposition to a proposed offshore LNG terminal; it contains no allegation or indication that entrusted power was abused for private gain or any corrupt mechanism. Thus it does not meet the corruption criteria.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Bali community leaders renew opposition to planned offshore LNG terminal",
+      "url": "https://news.mongabay.com/short-article/2026/12/bali-community-leaders-renew-opposition-to-planned-offshore-lng-terminal/"
+    },
     "025de3588076defb17ef8d257ef238b524e55e64c5fc0622bfe8e183ea6ef8b2": {
       "api_usage": {
         "input_tokens": 1477,
@@ -3065,6 +3150,91 @@
       "source": "Mongabay",
       "title": "Kichwa farmers fight against agrochemicals in the Ecuadorian Amazon",
       "url": "https://news.mongabay.com/2026/12/kichwa-farmers-agrochemicals-ecuadorian-amazon/"
+    },
+    "158ac6fd8b5ba87bbc6682dc7e0111ad691370f4aeae5980fea332efb16cb49b": {
+      "api_usage": {
+        "input_tokens": 3275,
+        "output_tokens": 356,
+        "requests": 1,
+        "total_tokens": 3631
+      },
+      "article_focus": "analysis of extreme weather events and climate change attribution",
+      "article_input": {
+        "available_text_chars": 5084,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "2b5bdcf7c18d05a9c30032c86de25df3a1367eaef5770cd2003b68fcda416fec",
+        "text_chars": 5084,
+        "truncated": false
+      },
+      "author": "Naina Rao",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-29T10:05:08Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports scientific analysis of extreme weather and climate attribution; it does not allege misuse of entrusted power or describe corrupt mechanisms or improper private benefits.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3275,
+          "output_tokens": 356,
+          "requests": 1,
+          "total_tokens": 3631
+        },
+        "article_focus": "analysis of extreme weather events and climate change attribution",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports scientific analysis of extreme weather and climate attribution; it does not allege misuse of entrusted power or describe corrupt mechanisms or improper private benefits.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Climate change amplified most extreme weather events studied in 2026",
+      "url": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/"
     },
     "1598a200ac5e8e1ad032f32338cc408bcc5de67d904098c781035708b878cbcb": {
       "api_usage": {
@@ -7858,6 +8028,117 @@
       "title": "Hong Kong\u2019s urban sparrow population plunges to historic low, census finds",
       "url": "https://news.mongabay.com/short-article/2026/12/hong-kongs-urban-sparrow-population-plunges-to-historic-low-census-finds/"
     },
+    "36bf4155c00245d412612169b0f01a3f499284efdd0342db760a631d794fb8be": {
+      "api_usage": {
+        "input_tokens": 4218,
+        "output_tokens": 1038,
+        "requests": 1,
+        "total_tokens": 5256
+      },
+      "article_focus": "Reporting on shrinking civic space, digital repression and how activists use online organizing as refuge and risk ahead of Nigeria's 2027 elections",
+      "article_input": {
+        "available_text_chars": 8707,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "c41f453ac2887893ccb2956a88974b66d93facfb0278a9482f6f2fa4cc201074",
+        "text_chars": 8707,
+        "truncated": false
+      },
+      "author": "Pamela Ephraim",
+      "autonomous_exclusion": true,
+      "benefit_type": "political_influence_without_corrupt_mechanism",
+      "checked_at": "2026-12-29T10:04:50Z",
+      "checks": {
+        "abuse_of_entrusted_power": true,
+        "private_gain": true,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "disinformation_or_repression",
+      "corruption_case": {
+        "actor": "Nigerian state / security agencies",
+        "alleged_abuse": "using publicly funded monitoring tools to identify and locate participants in protests and prosecuting online commentators under broad cybercrime laws",
+        "beneficiary": "the state / ruling authorities (by suppressing dissent)",
+        "entrusted_role": "operators of state surveillance and law enforcement with authority to intercept communications and enforce cybercrime laws",
+        "improper_benefit": "suppression of dissent and political advantage (reduced civic participation and intimidation of critics)"
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [
+          "Collaborative Investigative Journalism (CCIJ), detailed how public funds financed monitoring tools used against government critics and documented allegations that surveillance technologies were used to identify and",
+          "make a change needs to be on-ground. \u201d The chilling effect of law and surveillance Even behind a screen, civic spaces are far from safe in Nigeria. Nigerian journalists and other online commentators have been arrested,"
+        ],
+        "private_gain": [
+          "Collaborative Investigative Journalism (CCIJ), detailed how public funds financed monitoring tools used against government critics and documented allegations that surveillance technologies were used to identify and",
+          "question is not simply whether citizens can access digital platforms to participate in democratic life, but whether they can do so without fear of surveillance, intimidation or prosecution. The ability to organize"
+        ],
+        "substantive_corruption_coverage": [
+          "will explore the multiverse of digital communities \u2014 starting with our own. You can support this coverage by donating here . As Nigeria prepares for its 2027 general elections in January , the room for civic",
+          "question is not simply whether citizens can access digital platforms to participate in democratic life, but whether they can do so without fear of surveillance, intimidation or prosecution. The ability to organize"
+        ]
+      },
+      "decision": "skip",
+      "evidence": [
+        "Collaborative Investigative Journalism (CCIJ), detailed how public funds financed monitoring tools used against government critics and documented allegations that surveillance technologies were used to identify and",
+        "make a change needs to be on-ground. \u201d The chilling effect of law and surveillance Even behind a screen, civic spaces are far from safe in Nigeria. Nigerian journalists and other online commentators have been arrested,",
+        "disproportionate to the alleged harm. With legal frameworks such as the Lawful Interception of Communications Regulations and the Terrorism Prevention and Prohibition Act , which permit interception of communications"
+      ],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article documents state surveillance and prosecutions used to silence critics and protesters (publicly funded monitoring tools identifying participants), establishing misuse of entrusted powers for political advantage, but the piece's primary focus is civic space and digital rights ahead of elections rather than reporting or analysing corruption as a main subject.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4218,
+          "output_tokens": 1038,
+          "requests": 1,
+          "total_tokens": 5256
+        },
+        "article_focus": "Reporting on shrinking civic space, digital repression and how activists use online organizing as refuge and risk ahead of Nigeria's 2027 elections",
+        "benefit_type": "political_influence_without_corrupt_mechanism",
+        "checks": {
+          "abuse_of_entrusted_power": true,
+          "private_gain": true,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "disinformation_or_repression",
+        "corruption_case": {
+          "actor": "Nigerian state / security agencies",
+          "alleged_abuse": "using publicly funded monitoring tools to identify and locate participants in protests and prosecuting online commentators under broad cybercrime laws",
+          "beneficiary": "the state / ruling authorities (by suppressing dissent)",
+          "entrusted_role": "operators of state surveillance and law enforcement with authority to intercept communications and enforce cybercrime laws",
+          "improper_benefit": "suppression of dissent and political advantage (reduced civic participation and intimidation of critics)"
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [
+            "Collaborative Investigative Journalism (CCIJ), detailed how public funds financed monitoring tools used against government critics and documented allegations that surveillance technologies were used to identify and",
+            "make a change needs to be on-ground. \u201d The chilling effect of law and surveillance Even behind a screen, civic spaces are far from safe in Nigeria. Nigerian journalists and other online commentators have been arrested,"
+          ],
+          "private_gain": [
+            "Collaborative Investigative Journalism (CCIJ), detailed how public funds financed monitoring tools used against government critics and documented allegations that surveillance technologies were used to identify and",
+            "question is not simply whether citizens can access digital platforms to participate in democratic life, but whether they can do so without fear of surveillance, intimidation or prosecution. The ability to organize"
+          ],
+          "substantive_corruption_coverage": [
+            "will explore the multiverse of digital communities \u2014 starting with our own. You can support this coverage by donating here . As Nigeria prepares for its 2027 general elections in January , the room for civic",
+            "question is not simply whether citizens can access digital platforms to participate in democratic life, but whether they can do so without fear of surveillance, intimidation or prosecution. The ability to organize"
+          ]
+        },
+        "decision": "review",
+        "evidence": [
+          "Collaborative Investigative Journalism (CCIJ), detailed how public funds financed monitoring tools used against government critics and documented allegations that surveillance technologies were used to identify and",
+          "make a change needs to be on-ground. \u201d The chilling effect of law and surveillance Even behind a screen, civic spaces are far from safe in Nigeria. Nigerian journalists and other online commentators have been arrested,",
+          "disproportionate to the alleged harm. With legal frameworks such as the Lawful Interception of Communications Regulations and the Terrorism Prevention and Prohibition Act , which permit interception of communications"
+        ],
+        "model": "gpt-5-mini",
+        "reason": "Article documents state surveillance and prosecutions used to silence critics and protesters (publicly funded monitoring tools identifying participants), establishing misuse of entrusted powers for political advantage, but the piece's primary focus is civic space and digital rights ahead of elections rather than reporting or analysing corruption as a main subject.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "In Nigeria\u2019s repressed civic space, online organizing offers both refuge and risk ahead of elections",
+      "url": "https://globalvoices.org/2026/12/29/in-nigerias-repressed-civic-space-online-organizing-offers-both-refuge-and-risk-ahead-of-elections/"
+    },
     "36d0c2e60ff4677ce714baef2e098c32f606c5f75535f616e738aa4a940885c5": {
       "api_usage": {
         "input_tokens": 1471,
@@ -8332,6 +8613,91 @@
       "source": "Mongabay",
       "title": "El Ni\u00f1o\u2019s hidden toll on trees emerges years later in Papua New Guinea rainforest",
       "url": "https://news.mongabay.com/2026/11/el-ninos-hidden-toll-on-trees-emerges-years-later-in-papua-new-guinea-rainforest/"
+    },
+    "3e7c4ef2d45c42b80f2b034938f9ce3735bdd503347c9d0ad4e18fa7cf8dfeae": {
+      "api_usage": {
+        "input_tokens": 3253,
+        "output_tokens": 449,
+        "requests": 1,
+        "total_tokens": 3702
+      },
+      "article_focus": "Report announcing Mongabay's mercury contamination investigation winning a Brazilian journalism award and summarizing findings on mercury exposure in Amazonian communities",
+      "article_input": {
+        "available_text_chars": 4852,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "d3805d82719025eb3687134b1bffe72dc6d94eff5a749adfc42442b7ac677b8b",
+        "text_chars": 4852,
+        "truncated": false
+      },
+      "author": "Mongabay.com",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-29T10:05:04Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports on award-winning investigative journalism about mercury contamination; it does not allege misuse of entrusted power or private gain, and corruption is not the article\u2019s focus.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3253,
+          "output_tokens": 449,
+          "requests": 1,
+          "total_tokens": 3702
+        },
+        "article_focus": "Report announcing Mongabay's mercury contamination investigation winning a Brazilian journalism award and summarizing findings on mercury exposure in Amazonian communities",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports on award-winning investigative journalism about mercury contamination; it does not allege misuse of entrusted power or private gain, and corruption is not the article\u2019s focus.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Mongabay mercury contamination series wins top Brazilian journalism award",
+      "url": "https://news.mongabay.com/short-article/2026/12/mongabay-mercury-contamination-series-wins-top-brazilian-journalism-award/"
     },
     "3fc1d34f541762d35bf781665f8a5d680613098ca2da96a020db0e4edc824fe9": {
       "api_usage": {
@@ -15718,6 +16084,91 @@
       "source": "Mongabay",
       "title": "Drowned in fishing gear, struck by boats, North Atlantic right whales in serious trouble",
       "url": "https://news.mongabay.com/2026/11/drowned-in-fishing-gear-struck-by-boats-north-atlantic-right-whales-in-serious-trouble/"
+    },
+    "689f3ffa18be52a33bb2d09c20ff463242b33a52525b16f1acda81086ff9fbdb": {
+      "api_usage": {
+        "input_tokens": 2948,
+        "output_tokens": 428,
+        "requests": 1,
+        "total_tokens": 3376
+      },
+      "article_focus": "Highlighting Mongabay's top videos of 2026, their subjects and awards",
+      "article_input": {
+        "available_text_chars": 3976,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "15bb47d3da67f97a11398a7c4ba2d6d7fe3f48e4904607b7424ff0a31519d255",
+        "text_chars": 3976,
+        "truncated": false
+      },
+      "author": "",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-29T10:05:17Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article is a year-end roundup highlighting Mongabay's top videos and awards; it does not report or analyse any alleged misuse of entrusted power or concrete improper private gain.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 2948,
+          "output_tokens": 428,
+          "requests": 1,
+          "total_tokens": 3376
+        },
+        "article_focus": "Highlighting Mongabay's top videos of 2026, their subjects and awards",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article is a year-end roundup highlighting Mongabay's top videos and awards; it does not report or analyse any alleged misuse of entrusted power or concrete improper private gain.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Watch Mongabay\u2019s top videos of 2026",
+      "url": "https://news.mongabay.com/2026/12/watch-mongabays-top-videos-of-2026/"
     },
     "68d6d35fd52bd1f0281bf7659e365eaaa5e6bd7c85f9820ad0c0210f00db9736": {
       "api_usage": {
@@ -27713,6 +28164,91 @@
       "title": "Tigers reclaim lost territory in Thailand as conservation efforts start to pay off",
       "url": "https://news.mongabay.com/2026/11/tigers-reclaim-lost-territory-in-thailand-as-conservation-efforts-start-to-pay-off/"
     },
+    "ad621423bbf7ed8948aa044bd3727a5f357178021afb34abce73c4a7a4e265d5": {
+      "api_usage": {
+        "input_tokens": 4659,
+        "output_tokens": 390,
+        "requests": 1,
+        "total_tokens": 5049
+      },
+      "article_focus": "Report on a scientific study developing a machine-learning method to estimate and map tree counts in Rwanda and Tanzania, and discussion of its accuracy, limitations, and potential applications for forestry agencies.",
+      "article_input": {
+        "available_text_chars": 9782,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "5bfb4c9bb65fd7c1332f6b3f448d9d2d706612617cd3cb255c8d195b8c792919",
+        "text_chars": 9782,
+        "truncated": false
+      },
+      "author": "Claudia Geib",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-29T10:04:55Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article reports a scientific study on using machine learning to count trees in Rwanda and Tanzania; it contains no allegations or descriptions of abuse of entrusted power or private gain linked to such abuse.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4659,
+          "output_tokens": 390,
+          "requests": 1,
+          "total_tokens": 5049
+        },
+        "article_focus": "Report on a scientific study developing a machine-learning method to estimate and map tree counts in Rwanda and Tanzania, and discussion of its accuracy, limitations, and potential applications for forestry agencies.",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article reports a scientific study on using machine learning to count trees in Rwanda and Tanzania; it contains no allegations or descriptions of abuse of entrusted power or private gain linked to such abuse.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Study in Rwanda and Tanzania develops a \u2018more equitable\u2019 way to count trees",
+      "url": "https://news.mongabay.com/2026/12/study-in-rwanda-and-tanzania-develops-a-more-equitable-way-to-count-trees/"
+    },
     "ad6e9eb305fb86802d18910bd0a9df2947f34d4e65cc418031020b29ce60573b": {
       "api_usage": {
         "input_tokens": 4414,
@@ -29018,6 +29554,91 @@
       "source": "Global Voices",
       "title": "Capital flows while people are sidelined in China\u2013Africa cooperation",
       "url": "https://globalvoices.org/2026/12/07/capital-flows-while-people-are-sidelined-in-china-africa-cooperation/"
+    },
+    "b88113881499271e0df2bdab157d15df99fe4349a745ca8ff3136a2d82d5ed70": {
+      "api_usage": {
+        "input_tokens": 3062,
+        "output_tokens": 379,
+        "requests": 1,
+        "total_tokens": 3441
+      },
+      "article_focus": "Conservation status and policy implications of sacred forests and their role in biodiversity protection",
+      "article_input": {
+        "available_text_chars": 4202,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "08769b0c301cfd691bb82b7d4fe88aeaaf488a6720017d307d8101f9be2b8ca3",
+        "text_chars": 4202,
+        "truncated": false
+      },
+      "author": "Rhett Ayers Butler",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-29T10:05:13Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article discusses biodiversity and management of sacred forests, Indigenous consent and conservation designations; it does not allege abuse of an entrusted role for private gain or describe a concrete corrupt mechanism or improper benefit.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 3062,
+          "output_tokens": 379,
+          "requests": 1,
+          "total_tokens": 3441
+        },
+        "article_focus": "Conservation status and policy implications of sacred forests and their role in biodiversity protection",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article discusses biodiversity and management of sacred forests, Indigenous consent and conservation designations; it does not allege abuse of an entrusted role for private gain or describe a concrete corrupt mechanism or improper benefit.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Sacred forests are often rich in biodiversity. But many are shrinking",
+      "url": "https://news.mongabay.com/short-article/2026/12/sacred-forests-are-often-rich-in-biodiversity-but-many-are-shrinking/"
     },
     "b8e7fb5a863104219db3ec195046dbbb48a2a2689bb7d61a443f1e1fd5c0f0b4": {
       "api_usage": {
@@ -36864,6 +37485,91 @@
       "title": "We now know what the Jurassic era sounded like",
       "url": "https://news.mongabay.com/short-article/2026/12/we-now-know-what-the-jurassic-era-sounded-like/"
     },
+    "e59bbd8e31193121ccf12e96a6ade93cccaecb852dfbe45cf091bd30f7447903": {
+      "api_usage": {
+        "input_tokens": 4645,
+        "output_tokens": 521,
+        "requests": 1,
+        "total_tokens": 5166
+      },
+      "article_focus": "Roundup of Mongabay\u2019s most-read Southeast Asia conservation and wildlife stories of 2026",
+      "article_input": {
+        "available_text_chars": 9628,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "da0bc3180dd2f2ff6c87f09e4e8d275861c1f5568073d7b13933a397c8712c2f",
+        "text_chars": 9628,
+        "truncated": false
+      },
+      "author": "Basten Gokkon",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-29T10:05:23Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The piece is a roundup of most-read conservation stories; while it mentions an investigation into illegal wildlife trade (passage 11), the article does not report any abuse of an entrusted role or an improper private benefit tied to misuse of authority. It does not substantively cover corruption as its main subject.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 4645,
+          "output_tokens": 521,
+          "requests": 1,
+          "total_tokens": 5166
+        },
+        "article_focus": "Roundup of Mongabay\u2019s most-read Southeast Asia conservation and wildlife stories of 2026",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The piece is a roundup of most-read conservation stories; while it mentions an investigation into illegal wildlife trade (passage 11), the article does not report any abuse of an entrusted role or an improper private benefit tied to misuse of authority. It does not substantively cover corruption as its main subject.",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Mongabay\u2019s most-read Southeast Asia stories of 2026",
+      "url": "https://news.mongabay.com/2026/12/mongabays-most-read-southeast-asia-stories-of-2026/"
+    },
     "e6121dc01ad67179ac43558f107e19916cc33d8b573db30d0fa3c52b381429c3": {
       "api_usage": {
         "input_tokens": 3383,
@@ -40712,6 +41418,7 @@
     "00e3fc8f729f3598d44e5083cca439c4621d34cbed293810b52101cabe1a8e1f",
     "01a667cb1fd9cfcea2819986f0e5d6c0899b36f5e09c925023f7c07589524010",
     "01f3ceea2a743a1b31402a17f5cfa5632463aa3e71ca90dc0e7c9030f682e79f",
+    "02449091ec95e67e928efe1926847b0dbf5396dc808128c35a34b2d25ca6037e",
     "0253322edf9859751fb374929fbfca13f17b3fa10a7e7ed1e3e3ccbfc11b0d32",
     "025de3588076defb17ef8d257ef238b524e55e64c5fc0622bfe8e183ea6ef8b2",
     "03fe4a1f14be2af2dd8caea190b0d943de172489be0592a11d8e0571b827792b",
@@ -40770,6 +41477,7 @@
     "13817e8aa0ab7a5efacac0a09b5b3148a6e9a063de7d64ac252f96140af3b57e",
     "13d200c5fb7d8ad05478bfe99bfda4d692316bc15ba56fbfb6cbf55153d0e148",
     "1474607e0685a52812007dd750cc3b8734c8c85b5f6153b985ae67cc178092c1",
+    "158ac6fd8b5ba87bbc6682dc7e0111ad691370f4aeae5980fea332efb16cb49b",
     "1598a200ac5e8e1ad032f32338cc408bcc5de67d904098c781035708b878cbcb",
     "15d4dfa0cfca7b9d855b9bfd2a406af256a6ebd8c68eaee461eb7a0bbb8a6830",
     "1616a9fe44f6e110a20a18d3dc0ef3cd062020dc3f3f7b811c23f97f93753f24",
@@ -40872,6 +41580,7 @@
     "356c8f1f9ad05bca685e974458c11c78be2da6edcc6ec3ce00413844c7ce44a8",
     "360e9da7b3f869507b7c2730993e7d76c23da27803ed029431eb79985e6726ff",
     "367597c4a93366c7db4fc448c33a40b726fd6da94c95c25fde4e6341f004784d",
+    "36bf4155c00245d412612169b0f01a3f499284efdd0342db760a631d794fb8be",
     "36d0c2e60ff4677ce714baef2e098c32f606c5f75535f616e738aa4a940885c5",
     "36e62b61f7d4ed272e85bf963966107f56f39b4d8f1b489b83fd664c4602bfad",
     "381616738a845d909ac2607a88ca69c9ef36c511c16b656d57be342e21ed5e81",
@@ -40890,6 +41599,7 @@
     "3cf58729cfc0917a3ec800b6565126fa6cdbf5fa95212d94112a27b10eb939bf",
     "3d11fb1cb1a53fa666d3d7f1c54ca407bc04aad6ff87345580e9ede5f8cd2aea",
     "3e643ff83cf2fbe0791d8950dadfb9f9cfe6a708a0484156cc7dbdea9ecc6e02",
+    "3e7c4ef2d45c42b80f2b034938f9ce3735bdd503347c9d0ad4e18fa7cf8dfeae",
     "3f29401a5421f43d53dd722dfc7e24dcedb860eaa4d4c8ec662c2f08a77b6d00",
     "3fc1d34f541762d35bf781665f8a5d680613098ca2da96a020db0e4edc824fe9",
     "40116eac261bf62e7414067bdd753747977360e78270835047ddc9d60f47d3cb",
@@ -41022,6 +41732,7 @@
     "67d5710e91d0af9ef1a00959266c4921a1a070ad63d014ffc189cce5a279bd4f",
     "686ab66b2355d8702722980019473d6595fa356c0d2e9e02eb0fa46cef81e8ca",
     "687c76dd10640da6058825a6b85e7343d89473c063fd4e651efd506a19a0b1c6",
+    "689f3ffa18be52a33bb2d09c20ff463242b33a52525b16f1acda81086ff9fbdb",
     "68add1151efdb9dcfe44bd6d4168e0eac77312027111c85e66b74da1c3006bd3",
     "68d6d35fd52bd1f0281bf7659e365eaaa5e6bd7c85f9820ad0c0210f00db9736",
     "68dcdcf5d8bfcac2122ad08ba5884c1fe403a147b718fe03cb07f1b8bd370046",
@@ -41257,6 +41968,7 @@
     "abe12cfdf9fe56da46ed8609786b9584dcb1bed81f05fa1e0a6570c5c50e8587",
     "acb631e584693264d6df3ef22ecc8fe6a59af00b8a27aaa5b3823097b2bd8f4a",
     "ad3b81aafd8434ab6833e6db26c20fb53412ef6562a6c454cf03a3410b0c5ce5",
+    "ad621423bbf7ed8948aa044bd3727a5f357178021afb34abce73c4a7a4e265d5",
     "ad6e9eb305fb86802d18910bd0a9df2947f34d4e65cc418031020b29ce60573b",
     "adc2451de586a46718eaf4af0169adf82fed255748fa23a50122e84a7423dc1a",
     "adf900c37bc2ef345eeaded08e1d1ab80b5dadbfbbfd7a393c458e01346a6fd7",
@@ -41284,6 +41996,7 @@
     "b76da1ee4af8be041336f5e2cedf25dbc079185a11eb94c82c79845066af1cb1",
     "b7b56bab430c463403384885b5b210cb15989e33394dfb575b129d4eabb0d8da",
     "b7edb3d5bd1bb403514de52b8ac92ddb1d414530cc92b16d023d8ba106d78c2d",
+    "b88113881499271e0df2bdab157d15df99fe4349a745ca8ff3136a2d82d5ed70",
     "b8850b9424f6121a0cac966f89cb1139651245804414e5a02abc6705332ceff8",
     "b8e7fb5a863104219db3ec195046dbbb48a2a2689bb7d61a443f1e1fd5c0f0b4",
     "b8fa89c4a3b8a1b9ad30dda388a19c4aecdc4959305902c50faf47e094e99a2e",
@@ -41439,6 +42152,7 @@
     "e516881077ca357fd16813788f251bd48750670abd13fc50a934f9fa3ab0f2fa",
     "e56112ed90463e3a5e2f381498096e1b1d45a480d8474a78c39e7c1fb85c8301",
     "e58a7148f74faa5523c686bb702dd2892b61917ade84670d2d0449f7b04fb9d9",
+    "e59bbd8e31193121ccf12e96a6ade93cccaecb852dfbe45cf091bd30f7447903",
     "e5c08647d572e95a85f2417c092765588d031066a2d758137c8e4694a3117137",
     "e6121dc01ad67179ac43558f107e19916cc33d8b573db30d0fa3c52b381429c3",
     "e64217509b7a416959bbee28778ddb00d81b6eeef6f1069cf7b9b9c8ab96b933",
