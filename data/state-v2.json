@@ -33736,6 +33736,91 @@
       "title": "Collapsed Surrogacy Agency Loses U.S. Civil Case After Court No-Show",
       "url": "https://www.occrp.org/en/news/collapsed-surrogacy-agency-loses-us-civil-case-after-court-no-show"
     },
+    "cdff4746e267dd6d406514bf7cf6e43e364eb942a46736b97c41f823bc98ee23": {
+      "api_usage": {
+        "input_tokens": 5042,
+        "output_tokens": 301,
+        "requests": 1,
+        "total_tokens": 5343
+      },
+      "article_focus": "Profile of Kit Rocha and how her fandom/community mobilizes for social activism and mutual aid",
+      "article_input": {
+        "available_text_chars": 11236,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "3963b53676a7ce6e82451a1d52145c4da204af6074d642eb6b5c071b78138af9",
+        "text_chars": 11236,
+        "truncated": false
+      },
+      "author": "Malka Older",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-29T23:43:13Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "Article profiles an author-led fandom community and its activism; it does not allege misuse of entrusted power or concrete private gain from such misuse. No corrupt conduct is described.",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 5042,
+          "output_tokens": 301,
+          "requests": 1,
+          "total_tokens": 5343
+        },
+        "article_focus": "Profile of Kit Rocha and how her fandom/community mobilizes for social activism and mutual aid",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "Article profiles an author-led fandom community and its activism; it does not allege misuse of entrusted power or concrete private gain from such misuse. No corrupt conduct is described.",
+        "reasoning_effort": "low"
+      },
+      "source": "Global Voices",
+      "title": "How romance author Kit Rocha turned a fandom into a force for change",
+      "url": "https://globalvoices.org/2026/12/29/how-romance-author-kit-rocha-turned-a-fandom-into-a-force-for-change/"
+    },
     "ce92f844d67f4e25b3072b8c9e3bc2c0c921113247984f2b5f02e7c0a52ef160": {
       "api_usage": {
         "input_tokens": 2590,
@@ -42757,6 +42842,7 @@
     "cdb54425c9228617cd693f37b7d82d594ea0cf289b4d1809460f787ba946f467",
     "cdf632b3fbf1a862739bb7eaf7cf5a9222791fbf1376e47f2c02c1f1d9a219e9",
     "cdf9ea3dee7a7d2fdab4882abcdb7b79db0f6cc100b110c9513dd789123f408d",
+    "cdff4746e267dd6d406514bf7cf6e43e364eb942a46736b97c41f823bc98ee23",
     "ce90d6ab9e3d1dc18fc8c3abbd43c8aaf1e03bd7a2684d69030c6ea722c2ab9d",
     "ce92f844d67f4e25b3072b8c9e3bc2c0c921113247984f2b5f02e7c0a52ef160",
     "ce986e2e9ed6c060f9b400d60ceec6cf8fd15d76bc5eeed3eae56a7dfb93cded",
