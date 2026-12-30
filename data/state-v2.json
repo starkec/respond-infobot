@@ -11837,6 +11837,18 @@
       "title": "Indonesian residents win landmark Supreme Court ruling over haze-causing fires",
       "url": "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/"
     },
+    "501153b6eebd3dce6b4700fc3db69ddf360ab38137ae6b26cbf90ce9ef18dcc7": {
+      "checked_at": "2026-12-30T11:21:59Z",
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "decision": "review",
+      "evidence": [],
+      "id": "501153b6eebd3dce6b4700fc3db69ddf360ab38137ae6b26cbf90ce9ef18dcc7",
+      "reason": "LLM classification failed (HTTP 401, 401).",
+      "retryable": true,
+      "source": "Mongabay",
+      "title": "EU antideforestation law goes into effect \u2014 finally",
+      "url": "https://news.mongabay.com/short-article/2026/12/eu-antideforestation-law-goes-into-effect-finally/"
+    },
     "50383df571faed352bb52a1be4a9b2c5c6f23d8393a59d2f11a7a98ed1b831c3": {
       "api_usage": {
         "input_tokens": 3040,
