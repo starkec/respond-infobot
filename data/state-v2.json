@@ -5,90 +5,90 @@
       {
         "api_usage": {
           "input_tokens": 3970,
-          "output_tokens": 2498,
+          "output_tokens": 2599,
           "requests": 2,
-          "total_tokens": 6468
+          "total_tokens": 6569
         },
         "case": "public_kickbacks",
         "decision": "publish",
         "expected": "publish",
-        "reason": "The article directly reports prosecutors alleging a mayor abused her procurement authority by steering contracts in exchange for payments into her account/a shell company. The piece names the entrusted role, the alleged misuse and the private benefit (kickbacks), and is substantive reporting on a corruption investigation.",
+        "reason": "Prosecutors allege a mayor used her authority to steer public procurement to a supplier in exchange for payments into her personal account and a shell company she controlled. The article directly reports an alleged procurement kickback scheme \u2014 clear abuse of entrusted contracting power for private gain.",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 3968,
-          "output_tokens": 3190,
+          "output_tokens": 2532,
           "requests": 2,
-          "total_tokens": 7158
+          "total_tokens": 6500
         },
         "case": "private_embezzlement",
         "decision": "publish",
         "expected": "publish",
-        "reason": "Article reports investigators' allegation that a private company treasurer diverted staff pension assets to his own investment company and concealed the transfers for personal enrichment. The text establishes entrusted role, concrete improper benefit, and the story's main focus is the alleged embezzlement.",
+        "reason": "The article primarily reports an alleged embezzlement: a company treasurer entrusted with staff pension assets is accused of diverting them to his own investment company for personal enrichment (passages 1-2).",
         "status": "passed",
         "verified": true
       },
       {
         "api_usage": {
           "input_tokens": 1854,
-          "output_tokens": 348,
+          "output_tokens": 471,
           "requests": 1,
-          "total_tokens": 2202
+          "total_tokens": 2325
         },
         "case": "foreign_disinformation",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article focuses on volunteers teaching media literacy and explicitly states there is no reported bribery, embezzlement, self-dealing or illicit financing; no abuse of entrusted power or private gain is alleged.",
+        "reason": "Article describes foreign-state disinformation and volunteer media-literacy training and explicitly states there is no bribery, diverted resources, self-dealing or illicit financing. It does not report an abuse of entrusted power or private gain tied to corruption, nor is corruption the article's main focus.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1857,
-          "output_tokens": 476,
+          "output_tokens": 399,
           "requests": 1,
-          "total_tokens": 2333
+          "total_tokens": 2256
         },
         "case": "industrial_subsidies",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article reports state-bank financing as industrial policy and a competition inquiry about subsidies; it does not allege abuse of entrusted power or an improper private benefit (no bribery, self-dealing or diversion). Coverage is about industrial policy/competition, not a concrete corruption case.",
+        "reason": "Article describes state bank following industrial policy and competition concerns about subsidies; it does not allege abuse of entrusted power or private gain tied to corrupt mechanisms. Coverage is policy/competition, not substantive corruption reporting.",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1862,
-          "output_tokens": 407,
+          "output_tokens": 526,
           "requests": 1,
-          "total_tokens": 2269
+          "total_tokens": 2388
         },
         "case": "harmful_business",
         "decision": "skip",
         "expected": "skip",
-        "reason": "Article reports negligent content moderation and revenue from harmful content but explicitly states no bribery, embezzlement, self-dealing or misuse of delegated authority; it does not allege abuse of entrusted power for private gain.",
+        "reason": "Article reports platform moderation failures and revenue from harmful content but explicitly states there is no bribery, embezzlement or misuse of delegated authority; it does not substantiate corruption as defined (abuse of entrusted power for private gain).",
         "status": "passed",
         "verified": false
       },
       {
         "api_usage": {
           "input_tokens": 1889,
-          "output_tokens": 623,
+          "output_tokens": 645,
           "requests": 1,
-          "total_tokens": 2512
+          "total_tokens": 2534
         },
         "case": "illustrative_anecdote",
         "decision": "skip",
         "expected": "skip",
-        "reason": "The piece is a commentary advocating funding for journalism; it only briefly cites an old, illustrative conviction and contains no substantive reporting or analysis of a concrete corrupt scheme tied to entrusted roles and improper benefit in this article. Corruption is not the article's main focus.",
+        "reason": "Article is primarily a commentary advocating journalism funding; corruption is mentioned only as an illustrative past case, so the piece does not have substantive corruption coverage required for publication.",
         "status": "passed",
         "verified": false
       }
     ],
     "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "prompt_delivery": [
       {
         "model": "gpt-5-mini",
@@ -3041,6 +3041,91 @@
       "source": "Mongabay",
       "title": "From whale deaths to national security, misinformation buffets offshore wind development",
       "url": "https://news.mongabay.com/2026/12/from-whale-deaths-to-national-security-misinformation-buffets-offshore-wind-development/"
+    },
+    "1393e0dc9bff0dee3ca8b5c16e77c3831774161d500d4a416df47b382835f239": {
+      "api_usage": {
+        "input_tokens": 7230,
+        "output_tokens": 356,
+        "requests": 1,
+        "total_tokens": 7586
+      },
+      "article_focus": "environmental impact / Indigenous consultation regarding mine expansion and shipping noise",
+      "article_input": {
+        "available_text_chars": 17767,
+        "extractor": "article-body-v2",
+        "origin": "extracted article body",
+        "sha256": "69192984f3182a33306de0ee32782f592536301f1183b3dc2bdd03a430124c63",
+        "text_chars": 17767,
+        "truncated": false
+      },
+      "author": "Ruth Kamnitzer",
+      "autonomous_exclusion": true,
+      "benefit_type": "not_established",
+      "checked_at": "2026-12-30T03:47:16Z",
+      "checks": {
+        "abuse_of_entrusted_power": false,
+        "private_gain": false,
+        "substantive_corruption_coverage": false
+      },
+      "classifier_id": "c021b2cb9748f70855a3a55b93872f639a33298ce106b2f115c552dd0f177781",
+      "conduct_type": "no_concrete_corrupt_conduct",
+      "corruption_case": {
+        "actor": "",
+        "alleged_abuse": "",
+        "beneficiary": "",
+        "entrusted_role": "",
+        "improper_benefit": ""
+      },
+      "coverage_type": "other",
+      "criterion_evidence": {
+        "abuse_of_entrusted_power": [],
+        "private_gain": [],
+        "substantive_corruption_coverage": []
+      },
+      "decision": "skip",
+      "evidence": [],
+      "model": "gpt-5-mini",
+      "policy_hash": "c22aa91d49b61a21ef94223a424e2bfb0a4248b060c0bb171c92d46e02a3a7f6",
+      "provider": "uva",
+      "reason": "The article focuses on environmental impacts of a mine expansion and Indigenous consultation concerns; it does not allege or analyse abuse of entrusted power for private gain (no bribery, embezzlement, self-dealing or corrupt favouritism described).",
+      "reasoning_effort": "low",
+      "selection": {
+        "api_usage": {
+          "input_tokens": 7230,
+          "output_tokens": 356,
+          "requests": 1,
+          "total_tokens": 7586
+        },
+        "article_focus": "environmental impact / Indigenous consultation regarding mine expansion and shipping noise",
+        "benefit_type": "not_established",
+        "checks": {
+          "abuse_of_entrusted_power": false,
+          "private_gain": false,
+          "substantive_corruption_coverage": false
+        },
+        "conduct_type": "no_concrete_corrupt_conduct",
+        "corruption_case": {
+          "actor": "",
+          "alleged_abuse": "",
+          "beneficiary": "",
+          "entrusted_role": "",
+          "improper_benefit": ""
+        },
+        "coverage_type": "other",
+        "criterion_evidence": {
+          "abuse_of_entrusted_power": [],
+          "private_gain": [],
+          "substantive_corruption_coverage": []
+        },
+        "decision": "skip",
+        "evidence": [],
+        "model": "gpt-5-mini",
+        "reason": "The article focuses on environmental impacts of a mine expansion and Indigenous consultation concerns; it does not allege or analyse abuse of entrusted power for private gain (no bribery, embezzlement, self-dealing or corrupt favouritism described).",
+        "reasoning_effort": "low"
+      },
+      "source": "Mongabay",
+      "title": "Mine expansion threatens to drown out marine soundscape for whales in Canadian Arctic, WWF warns",
+      "url": "https://news.mongabay.com/2026/12/mine-expansion-threatens-to-drown-out-marine-soundscape-for-whales-in-canadian-arctic-wwf-warns/"
     },
     "13d200c5fb7d8ad05478bfe99bfda4d692316bc15ba56fbfb6cbf55153d0e148": {
       "api_usage": {
@@ -42136,7 +42221,7 @@
     "https://news.mongabay.com/feed/",
     "https://globalvoices.org/feed/"
   ],
-  "last_checked_date": "2026-12-29",
+  "last_checked_date": "2026-12-30",
   "posted": {
     "16e73a92b8a802615bd3d0ab9c516ba39414e9184fa260e4f35cae472af1f69b": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3httumewek2n3",
     "19a6405497ffa177fea960322890e021655b0a61a46ab792dbc15185248e59dd": "at://did:plc:lzmlnzqvphebtdx34yt2tn2i/app.bsky.feed.post/3ndm2emfzzcfr",
@@ -42240,6 +42325,7 @@
     "1346b7e7b4e34091e937621c1f931f773449969deca891623f1f064d99d27d3c",
     "136cc7bd9dbf5bb044e5dc9ec68dce7d3d28fb90231dbc6371be98180a13ac52",
     "13817e8aa0ab7a5efacac0a09b5b3148a6e9a063de7d64ac252f96140af3b57e",
+    "1393e0dc9bff0dee3ca8b5c16e77c3831774161d500d4a416df47b382835f239",
     "13d200c5fb7d8ad05478bfe99bfda4d692316bc15ba56fbfb6cbf55153d0e148",
     "1474607e0685a52812007dd750cc3b8734c8c85b5f6153b985ae67cc178092c1",
     "158ac6fd8b5ba87bbc6682dc7e0111ad691370f4aeae5980fea332efb16cb49b",
